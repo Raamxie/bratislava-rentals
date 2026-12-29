@@ -1,6 +1,8 @@
 name: Scrape + publish dashboard
 
 on:
+  push:
+    branches: [main]
   schedule:
     - cron: "0 */4 * * *" # every 4 hours (UTC)
   workflow_dispatch:
@@ -16,6 +18,8 @@ concurrency:
 
 jobs:
   scrape:
+    # The bot's own data commits must not re-trigger the workflow.
+    if: github.actor != 'github-actions[bot]'
     runs-on: ubuntu-latest
     outputs:
       changed: ${{ steps.commit.outputs.changed }}
