@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T17:45:52+00:00",
+  "updated_at": "2026-12-29T17:59:55+00:00",
   "listings": [
     {
       "id": "JuPnZRU-zKB",
@@ -26,7 +26,7 @@
       "parking": true,
       "posted_at": "2026-12-24T11:16:35.055Z",
       "verified": true,
-      "verified_at": "2026-12-29T17:45:36+00:00",
+      "verified_at": "2026-12-29T17:59:45+00:00",
       "score": 96,
       "reasons": [
         "€700/mo rent",
@@ -37,7 +37,7 @@
         "68 m²"
       ],
       "first_seen": "2026-12-29T04:53:39+00:00",
-      "last_seen": "2026-12-29T17:45:52+00:00",
+      "last_seen": "2026-12-29T17:59:55+00:00",
       "is_new": false
     },
     {
@@ -104,7 +104,7 @@
       "parking": true,
       "posted_at": "2026-12-23T10:41:00.905Z",
       "verified": true,
-      "verified_at": "2026-12-29T17:45:36+00:00",
+      "verified_at": "2026-12-29T17:59:45+00:00",
       "score": 84,
       "reasons": [
         "€850/mo rent",
@@ -115,7 +115,7 @@
         "80 m²"
       ],
       "first_seen": "2026-12-29T04:53:39+00:00",
-      "last_seen": "2026-12-29T17:45:52+00:00",
+      "last_seen": "2026-12-29T17:59:55+00:00",
       "is_new": false
     },
     {
@@ -182,7 +182,7 @@
       "parking": true,
       "posted_at": "2026-12-29T11:55:39.774Z",
       "verified": true,
-      "verified_at": "2026-12-29T17:45:36+00:00",
+      "verified_at": "2026-12-29T17:59:45+00:00",
       "score": 83,
       "reasons": [
         "€790/mo rent",
@@ -193,7 +193,7 @@
         "58 m²"
       ],
       "first_seen": "2026-12-29T17:12:11+00:00",
-      "last_seen": "2026-12-29T17:45:52+00:00",
+      "last_seen": "2026-12-29T17:59:55+00:00",
       "is_new": false
     },
     {
@@ -221,7 +221,7 @@
       "parking": true,
       "posted_at": "2026-12-28T17:40:32.946Z",
       "verified": true,
-      "verified_at": "2026-12-29T17:45:36+00:00",
+      "verified_at": "2026-12-29T17:59:45+00:00",
       "score": 81,
       "reasons": [
         "€550/mo rent",
@@ -232,7 +232,7 @@
         "60 m²"
       ],
       "first_seen": "2026-12-29T04:53:39+00:00",
-      "last_seen": "2026-12-29T17:45:52+00:00",
+      "last_seen": "2026-12-29T17:59:55+00:00",
       "is_new": false
     },
     {
@@ -260,7 +260,7 @@
       "parking": true,
       "posted_at": "2026-12-28T13:25:48.870Z",
       "verified": true,
-      "verified_at": "2026-12-29T17:45:36+00:00",
+      "verified_at": "2026-12-29T17:59:45+00:00",
       "score": 81,
       "reasons": [
         "€550/mo rent",
@@ -271,7 +271,7 @@
         "60 m²"
       ],
       "first_seen": "2026-12-29T04:53:39+00:00",
-      "last_seen": "2026-12-29T17:45:52+00:00",
+      "last_seen": "2026-12-29T17:59:55+00:00",
       "is_new": false
     },
     {
@@ -299,7 +299,7 @@
       "parking": true,
       "posted_at": "2026-12-28T13:43:21.428Z",
       "verified": true,
-      "verified_at": "2026-12-29T17:45:36+00:00",
+      "verified_at": "2026-12-29T17:59:45+00:00",
       "score": 80,
       "reasons": [
         "€750/mo rent",
@@ -310,7 +310,7 @@
         "54 m²"
       ],
       "first_seen": "2026-12-29T04:53:39+00:00",
-      "last_seen": "2026-12-29T17:45:52+00:00",
+      "last_seen": "2026-12-29T17:59:55+00:00",
       "is_new": false
     },
     {
@@ -338,7 +338,7 @@
       "parking": true,
       "posted_at": "2026-12-28T20:41:05.285Z",
       "verified": true,
-      "verified_at": "2026-12-29T17:45:36+00:00",
+      "verified_at": "2026-12-29T17:59:45+00:00",
       "score": 78,
       "reasons": [
         "€657.4/mo rent",
@@ -349,7 +349,7 @@
         "45 m²"
       ],
       "first_seen": "2026-12-29T04:53:39+00:00",
-      "last_seen": "2026-12-29T17:45:52+00:00",
+      "last_seen": "2026-12-29T17:59:55+00:00",
       "is_new": false
     },
     {
@@ -377,7 +377,7 @@
       "parking": true,
       "posted_at": "2026-12-28T21:29:10.158Z",
       "verified": true,
-      "verified_at": "2026-12-29T17:45:36+00:00",
+      "verified_at": "2026-12-29T17:59:45+00:00",
       "score": 78,
       "reasons": [
         "€650/mo rent",
@@ -388,7 +388,7 @@
         "50 m²"
       ],
       "first_seen": "2026-12-29T04:53:39+00:00",
-      "last_seen": "2026-12-29T17:45:52+00:00",
+      "last_seen": "2026-12-29T17:59:55+00:00",
       "is_new": false
     },
     {
@@ -416,7 +416,7 @@
       "parking": false,
       "posted_at": "2026-12-29T12:26:47.222Z",
       "verified": true,
-      "verified_at": "2026-12-29T17:45:36+00:00",
+      "verified_at": "2026-12-29T17:59:45+00:00",
       "score": 78,
       "reasons": [
         "€650/mo rent",
@@ -427,7 +427,7 @@
         "45 m²"
       ],
       "first_seen": "2026-12-29T17:12:11+00:00",
-      "last_seen": "2026-12-29T17:45:52+00:00",
+      "last_seen": "2026-12-29T17:59:55+00:00",
       "is_new": false
     },
     {
@@ -455,7 +455,7 @@
       "parking": false,
       "posted_at": "2026-12-28T13:20:47.388Z",
       "verified": true,
-      "verified_at": "2026-12-29T17:45:36+00:00",
+      "verified_at": "2026-12-29T17:59:45+00:00",
       "score": 77,
       "reasons": [
         "€800/mo rent",
@@ -466,7 +466,7 @@
         "59 m²"
       ],
       "first_seen": "2026-12-29T04:53:39+00:00",
-      "last_seen": "2026-12-29T17:45:52+00:00",
+      "last_seen": "2026-12-29T17:59:55+00:00",
       "is_new": false
     },
     {
@@ -494,7 +494,7 @@
       "parking": false,
       "posted_at": "2026-12-29T09:03:06.610Z",
       "verified": true,
-      "verified_at": "2026-12-29T17:45:36+00:00",
+      "verified_at": "2026-12-29T17:59:45+00:00",
       "score": 76,
       "reasons": [
         "€650/mo rent",
@@ -505,7 +505,7 @@
         "50 m²"
       ],
       "first_seen": "2026-12-29T17:12:11+00:00",
-      "last_seen": "2026-12-29T17:45:52+00:00",
+      "last_seen": "2026-12-29T17:59:55+00:00",
       "is_new": false
     },
     {
@@ -533,7 +533,7 @@
       "parking": true,
       "posted_at": "2026-12-28T19:10:47.441Z",
       "verified": true,
-      "verified_at": "2026-12-29T17:45:36+00:00",
+      "verified_at": "2026-12-29T17:59:45+00:00",
       "score": 75,
       "reasons": [
         "€960/mo rent",
@@ -544,7 +544,7 @@
         "55 m²"
       ],
       "first_seen": "2026-12-29T04:53:39+00:00",
-      "last_seen": "2026-12-29T17:45:52+00:00",
+      "last_seen": "2026-12-29T17:59:55+00:00",
       "is_new": false
     },
     {
@@ -650,7 +650,7 @@
       "parking": true,
       "posted_at": "2026-12-22T19:55:52.741Z",
       "verified": true,
-      "verified_at": "2026-12-29T17:45:36+00:00",
+      "verified_at": "2026-12-29T17:59:45+00:00",
       "score": 74,
       "reasons": [
         "€660/mo rent",
@@ -661,7 +661,7 @@
         "83 m²"
       ],
       "first_seen": "2026-12-29T04:53:39+00:00",
-      "last_seen": "2026-12-29T17:45:52+00:00",
+      "last_seen": "2026-12-29T17:59:55+00:00",
       "is_new": false
     },
     {
@@ -766,7 +766,7 @@
       "parking": true,
       "posted_at": "2026-12-28T13:02:45.547Z",
       "verified": true,
-      "verified_at": "2026-12-29T17:45:36+00:00",
+      "verified_at": "2026-12-29T17:59:45+00:00",
       "score": 72,
       "reasons": [
         "€885/mo rent",
@@ -777,7 +777,7 @@
         "81 m²"
       ],
       "first_seen": "2026-12-29T04:53:39+00:00",
-      "last_seen": "2026-12-29T17:45:52+00:00",
+      "last_seen": "2026-12-29T17:59:55+00:00",
       "is_new": false
     },
     {
@@ -844,7 +844,7 @@
       "parking": true,
       "posted_at": "2026-12-26T08:15:03.674Z",
       "verified": true,
-      "verified_at": "2026-12-29T17:45:36+00:00",
+      "verified_at": "2026-12-29T17:59:45+00:00",
       "score": 71,
       "reasons": [
         "€950/mo rent",
@@ -855,7 +855,7 @@
         "72 m²"
       ],
       "first_seen": "2026-12-29T04:53:39+00:00",
-      "last_seen": "2026-12-29T17:45:52+00:00",
+      "last_seen": "2026-12-29T17:59:55+00:00",
       "is_new": false
     },
     {
@@ -920,7 +920,7 @@
       "parking": false,
       "posted_at": "2026-12-29T11:51:12.896Z",
       "verified": true,
-      "verified_at": "2026-12-29T17:45:36+00:00",
+      "verified_at": "2026-12-29T17:59:45+00:00",
       "score": 71,
       "reasons": [
         "€690/mo rent",
@@ -931,7 +931,7 @@
         "56 m²"
       ],
       "first_seen": "2026-12-29T17:12:11+00:00",
-      "last_seen": "2026-12-29T17:45:52+00:00",
+      "last_seen": "2026-12-29T17:59:55+00:00",
       "is_new": false
     },
     {
@@ -959,7 +959,7 @@
       "parking": true,
       "posted_at": "2026-12-29T01:33:04.644Z",
       "verified": true,
-      "verified_at": "2026-12-29T17:45:36+00:00",
+      "verified_at": "2026-12-29T17:59:45+00:00",
       "score": 69,
       "reasons": [
         "€900/mo rent",
@@ -970,7 +970,7 @@
         "105 m²"
       ],
       "first_seen": "2026-12-29T04:53:39+00:00",
-      "last_seen": "2026-12-29T17:45:52+00:00",
+      "last_seen": "2026-12-29T17:59:55+00:00",
       "is_new": false
     },
     {
@@ -1076,7 +1076,7 @@
       "parking": false,
       "posted_at": "2026-12-29",
       "verified": true,
-      "verified_at": "2026-12-29T17:45:36+00:00",
+      "verified_at": "2026-12-29T17:59:45+00:00",
       "score": 65,
       "reasons": [
         "€705/mo rent",
@@ -1087,7 +1087,7 @@
         "70 m²"
       ],
       "first_seen": "2026-12-29T17:12:11+00:00",
-      "last_seen": "2026-12-29T17:45:52+00:00",
+      "last_seen": "2026-12-29T17:59:55+00:00",
       "is_new": false
     },
     {
@@ -1192,7 +1192,7 @@
       "parking": true,
       "posted_at": "2026-12-29T14:26:27.877Z",
       "verified": true,
-      "verified_at": "2026-12-29T17:45:36+00:00",
+      "verified_at": "2026-12-29T17:59:45+00:00",
       "score": 64,
       "reasons": [
         "€750/mo rent",
@@ -1203,7 +1203,7 @@
         "78 m²"
       ],
       "first_seen": "2026-12-29T17:12:11+00:00",
-      "last_seen": "2026-12-29T17:45:52+00:00",
+      "last_seen": "2026-12-29T17:59:55+00:00",
       "is_new": false
     },
     {
@@ -1231,7 +1231,7 @@
       "parking": true,
       "posted_at": "2026-12-23T10:50:41.862Z",
       "verified": true,
-      "verified_at": "2026-12-29T17:45:36+00:00",
+      "verified_at": "2026-12-29T17:59:45+00:00",
       "score": 63,
       "reasons": [
         "€710/mo rent",
@@ -1242,7 +1242,7 @@
         "58 m²"
       ],
       "first_seen": "2026-12-29T04:53:39+00:00",
-      "last_seen": "2026-12-29T17:45:52+00:00",
+      "last_seen": "2026-12-29T17:59:55+00:00",
       "is_new": false
     },
     {
@@ -1270,7 +1270,7 @@
       "parking": false,
       "posted_at": "2026-12-24T11:33:32.979Z",
       "verified": true,
-      "verified_at": "2026-12-29T17:45:36+00:00",
+      "verified_at": "2026-12-29T17:59:45+00:00",
       "score": 62,
       "reasons": [
         "€640/mo rent",
@@ -1281,7 +1281,7 @@
         "65 m²"
       ],
       "first_seen": "2026-12-29T04:53:39+00:00",
-      "last_seen": "2026-12-29T17:45:52+00:00",
+      "last_seen": "2026-12-29T17:59:55+00:00",
       "is_new": false
     },
     {
@@ -1309,7 +1309,7 @@
       "parking": false,
       "posted_at": "2026-12-29",
       "verified": true,
-      "verified_at": "2026-12-29T17:45:36+00:00",
+      "verified_at": "2026-12-29T17:59:45+00:00",
       "score": 62,
       "reasons": [
         "€350/mo rent",
@@ -1319,7 +1319,7 @@
         "availability date unknown"
       ],
       "first_seen": "2026-12-29T05:02:24+00:00",
-      "last_seen": "2026-12-29T17:45:52+00:00",
+      "last_seen": "2026-12-29T17:59:55+00:00",
       "is_new": false
     },
     {
@@ -1385,7 +1385,7 @@
       "parking": false,
       "posted_at": "2026-12-28",
       "verified": true,
-      "verified_at": "2026-12-29T17:45:36+00:00",
+      "verified_at": "2026-12-29T17:59:45+00:00",
       "score": 62,
       "reasons": [
         "€750/mo rent",
@@ -1396,7 +1396,7 @@
         "69 m²"
       ],
       "first_seen": "2026-12-29T05:02:24+00:00",
-      "last_seen": "2026-12-29T17:45:52+00:00",
+      "last_seen": "2026-12-29T17:59:55+00:00",
       "is_new": false
     },
     {
@@ -1424,7 +1424,7 @@
       "parking": false,
       "posted_at": "2026-12-27",
       "verified": true,
-      "verified_at": "2026-12-29T17:45:36+00:00",
+      "verified_at": "2026-12-29T17:59:45+00:00",
       "score": 62,
       "reasons": [
         "€800/mo rent",
@@ -1435,7 +1435,7 @@
         "68 m²"
       ],
       "first_seen": "2026-12-29T05:02:24+00:00",
-      "last_seen": "2026-12-29T17:45:52+00:00",
+      "last_seen": "2026-12-29T17:59:55+00:00",
       "is_new": false
     },
     {
@@ -1539,7 +1539,7 @@
       "parking": false,
       "posted_at": "2026-12-29",
       "verified": true,
-      "verified_at": "2026-12-29T17:45:36+00:00",
+      "verified_at": "2026-12-29T17:59:45+00:00",
       "score": 62,
       "reasons": [
         "€650/mo rent",
@@ -1549,7 +1549,7 @@
         "availability date unknown"
       ],
       "first_seen": "2026-12-29T17:12:11+00:00",
-      "last_seen": "2026-12-29T17:45:52+00:00",
+      "last_seen": "2026-12-29T17:59:55+00:00",
       "is_new": false
     },
     {
@@ -1577,7 +1577,7 @@
       "parking": false,
       "posted_at": "2026-12-24T11:51:28.543Z",
       "verified": true,
-      "verified_at": "2026-12-29T17:45:36+00:00",
+      "verified_at": "2026-12-29T17:59:45+00:00",
       "score": 61,
       "reasons": [
         "€550/mo rent",
@@ -1588,7 +1588,7 @@
         "60 m²"
       ],
       "first_seen": "2026-12-29T04:53:39+00:00",
-      "last_seen": "2026-12-29T17:45:52+00:00",
+      "last_seen": "2026-12-29T17:59:55+00:00",
       "is_new": false
     },
     {
@@ -1616,7 +1616,7 @@
       "parking": false,
       "posted_at": "2026-12-28T18:02:29.586Z",
       "verified": true,
-      "verified_at": "2026-12-29T17:45:36+00:00",
+      "verified_at": "2026-12-29T17:59:45+00:00",
       "score": 61,
       "reasons": [
         "€740/mo rent",
@@ -1627,7 +1627,7 @@
         "60 m²"
       ],
       "first_seen": "2026-12-29T04:53:39+00:00",
-      "last_seen": "2026-12-29T17:45:52+00:00",
+      "last_seen": "2026-12-29T17:59:55+00:00",
       "is_new": false
     },
     {
@@ -1694,7 +1694,7 @@
       "parking": false,
       "posted_at": "2026-12-28",
       "verified": true,
-      "verified_at": "2026-12-29T17:45:36+00:00",
+      "verified_at": "2026-12-29T17:59:45+00:00",
       "score": 61,
       "reasons": [
         "€740/mo rent",
@@ -1705,7 +1705,7 @@
         "60 m²"
       ],
       "first_seen": "2026-12-29T05:02:24+00:00",
-      "last_seen": "2026-12-29T17:45:52+00:00",
+      "last_seen": "2026-12-29T17:59:55+00:00",
       "is_new": false
     },
     {
@@ -1733,7 +1733,7 @@
       "parking": true,
       "posted_at": "2026-12-29T15:23:27.559Z",
       "verified": true,
-      "verified_at": "2026-12-29T17:45:36+00:00",
+      "verified_at": "2026-12-29T17:59:45+00:00",
       "score": 61,
       "reasons": [
         "€650/mo rent",
@@ -1744,7 +1744,7 @@
         "60.5 m²"
       ],
       "first_seen": "2026-12-29T17:12:11+00:00",
-      "last_seen": "2026-12-29T17:45:52+00:00",
+      "last_seen": "2026-12-29T17:59:55+00:00",
       "is_new": false
     },
     {
@@ -1809,7 +1809,7 @@
       "parking": false,
       "posted_at": "2026-12-28T14:03:11.596Z",
       "verified": true,
-      "verified_at": "2026-12-29T17:45:36+00:00",
+      "verified_at": "2026-12-29T17:59:45+00:00",
       "score": 60,
       "reasons": [
         "€900/mo rent",
@@ -1820,7 +1820,7 @@
         "73 m²"
       ],
       "first_seen": "2026-12-29T04:53:39+00:00",
-      "last_seen": "2026-12-29T17:45:52+00:00",
+      "last_seen": "2026-12-29T17:59:55+00:00",
       "is_new": false
     },
     {
@@ -1848,7 +1848,7 @@
       "parking": true,
       "posted_at": "2026-12-27T19:08:53.620Z",
       "verified": true,
-      "verified_at": "2026-12-29T17:45:36+00:00",
+      "verified_at": "2026-12-29T17:59:45+00:00",
       "score": 60,
       "reasons": [
         "€695/mo rent",
@@ -1859,7 +1859,7 @@
         "50 m²"
       ],
       "first_seen": "2026-12-29T04:53:39+00:00",
-      "last_seen": "2026-12-29T17:45:52+00:00",
+      "last_seen": "2026-12-29T17:59:55+00:00",
       "is_new": false
     },
     {
@@ -1926,7 +1926,7 @@
       "parking": true,
       "posted_at": "2026-12-25T09:40:48.540Z",
       "verified": true,
-      "verified_at": "2026-12-29T17:45:36+00:00",
+      "verified_at": "2026-12-29T17:59:45+00:00",
       "score": 60,
       "reasons": [
         "€560/mo rent",
@@ -1937,7 +1937,7 @@
         "50 m²"
       ],
       "first_seen": "2026-12-29T04:53:39+00:00",
-      "last_seen": "2026-12-29T17:45:52+00:00",
+      "last_seen": "2026-12-29T17:59:55+00:00",
       "is_new": false
     },
     {
@@ -1965,7 +1965,7 @@
       "parking": true,
       "posted_at": "2026-12-26T10:03:46.234Z",
       "verified": true,
-      "verified_at": "2026-12-29T17:45:36+00:00",
+      "verified_at": "2026-12-29T17:59:45+00:00",
       "score": 60,
       "reasons": [
         "€980/mo rent",
@@ -1976,7 +1976,7 @@
         "49.22 m²"
       ],
       "first_seen": "2026-12-29T04:53:39+00:00",
-      "last_seen": "2026-12-29T17:45:52+00:00",
+      "last_seen": "2026-12-29T17:59:55+00:00",
       "is_new": false
     },
     {
@@ -2018,6 +2018,45 @@
       "is_new": false
     },
     {
+      "id": "Ju_FnYPrnRY",
+      "source": "nehnutelnosti",
+      "title": "PRENÁJOM PEKNÉHO 2 IZBOVÉHO BYTU V NOVOSTAVBE RNDZ V RAČI S VEĽKOU TERASOU A GARÁŽOVÝM STÁTÍM",
+      "url": "https://www.nehnutelnosti.sk/detail/Ju_FnYPrnRY/prenajom-pekneho-2-izboveho-bytu-v-novostavbe-rndz-v-raci-s-velkou-terasou-a-garazovym-statim",
+      "price": 700.0,
+      "total_price": null,
+      "services": null,
+      "area": 52.0,
+      "rooms": 2,
+      "layout_raw": "2 rooms",
+      "layout_class": "fallback",
+      "district": "Rača",
+      "furnished": true,
+      "available_from": "2026-11-01",
+      "available_immediately": false,
+      "availability_unknown": false,
+      "image_url": "https://img.unitedclassifieds.sk/foto/Zml0LWluLzgwMHgyMDAwL2ZpbHRlcnM6cXVhbGl0eSg4MCk6Zm9ybWF0KHdlYnApL2p1bA==/u9i4bycJW_fss?st=EPCFkS9SETJcPoQLEmt01eS8djfn7cjzmX8dIfMMFQ0&ts=1792484188&e=0",
+      "category": "2 izbový byt",
+      "description": "Realitná kancelária ACCENTREAL ponúka exkluzívne na prenájom moderný 2 izbový byt s terasou situovaný v novom bytovom komplexe RENDEZ, ktorý sa nachádza v mestskej časti Rača na ulici Eduarda Wenzla.\n\nByt s plochou 52,00 m2 a s terasou o výmere 13,00 m2 sa nachádza sa na 3. poschodí v bytovom dome s výťahom, je ideálny pre pár alebo jednotlivca, bez domácich zvierat , nefajčiarov a je  k dispozícií od 01.11.2026.\n\nK bytu prislúcha veľká pivničná kobku o výmere 5,60 m2 a garážové parkovacie státia\n\nHľadáme niekoho seriózneho a spoľahlivého, ktorý sa bude o byt starať ako o svoj vlastný.\n\n- novostavba RENDEZ z roku 2023\n- 2 izbový byt s veľkou terasou orientovanou do tichého vnútrobloku\n- garážové státie a pivnica v cene bytu\n- úplne nový byt\n- kompletne zariadený, vrátane spotrebičov, kuchynského riadu, vysávača, lehátka a stolíku so        stoličkami na terase\n- krásny výhľad \n\n \n\nSlnečný byt pozostáva zo vstupnej chodby, kuchyne spojenej s obývacou izbou,  spálňa a kúpeľňa s toaletou. Loggia na ktorú je prístup z obývacej izby aj spálne dopĺňa celkovú harmonickú atmosféru bytu.\n\nCHARAKTERISTIKA BYTU:\n\nChodba - je vybavená dostatkom úložného priestoru formou vstavanej šatníkovej skrine a  vešiakovej steny.\nKuchyňa -  disponuje modernou kuchynskou  linkou v tvare U, so spotrebičmi: elektrický sporák s indukčnou varnou doskou, zabudovaná chladnička s mrazničkou, digestor, umývačka riadu, mikrovlnná rúra, jedálenský stôl so stoličkami. Kuchyňa je kompletne zariadená.\nObývacia izba -  je krásne presvetlená, pohodlná sedačka, konferenčný stolík, moderná obývačková zostava + TV a dverové sietky proti hmyzu\nSpálňa -  veľká manželská posteľ,2 nočné stolíky a  komoda\nKúpeľňa -  je vybavená vaňou, práčkou a kúpeľňovými skrinkami, umývadlo so zrkadlom s podsvietením, WC.\n\n\nNovostavba RENDEZ ponúka rezidentom okrem moderného vzhľadu a komfortného bývania aj detské ihrisko a komunitnú záhradu, ktoré sú súčasťou projektu.\n\n \n\nLOKALITA:\nBytový dom sa nachádza v novom projekte Rendez, ktoré je vybudované v blízkosti policajnej akadémie v Bratislave.\nKompletná občianska vybavenosť je v neďalekej Rači, 5 minút autom. Zastávka MHD je 5 min. chôdze od domu.\n\nDopravná dostupnosť do centra Bratislavy je bezproblémová aj vďaka električkovej, či autobusovej doprave a priamemu napojeniu na diaľničný obchvat mesta. \n\nCENA: nájom 700 EUR/mesiac + energie 200 EUR /mesiac (internet v réžií nájomcu)+ garážové parkovacie miesto 50,- EUR.\nCena za nájom je vrátane garážového parkovacieho miesta a pivnice je 950,- EUR.\n\nPri podpise nájomnej zmluvy sa platí nájomné vo výške 950,- EUR, depozit a provízia pre realitnú kanceláriu.\n\nByt je voľný od 01.11.2026.\n\n\nAk Vás ponuka zaujala a mali by ste záujem o obhliadku, kontaktujte nás prosím na tel. č. 0911 600 876, e-mailom na : cepkova@accentreal.sk alebo na adrese našej kancelárie: Accentreal, Drieňová 34, Bratislava.\n",
+      "balcony": true,
+      "elevator": true,
+      "parking": true,
+      "posted_at": "2026-12-29T17:42:18.419Z",
+      "verified": true,
+      "verified_at": "2026-12-29T17:59:45+00:00",
+      "score": 60,
+      "reasons": [
+        "€700/mo rent",
+        "utilities not stated",
+        "fallback layout 2 rooms",
+        "furnished",
+        "from 2026-11-01",
+        "52 m²"
+      ],
+      "first_seen": "2026-12-29T17:59:55+00:00",
+      "last_seen": "2026-12-29T17:59:55+00:00",
+      "is_new": true
+    },
+    {
       "id": "JuRTtlMCX97",
       "source": "nehnutelnosti",
       "title": "Arvin & Benet | Štýlový, svetlý byt v projekte Bory v Devínskej Novej Vsi",
@@ -2042,7 +2081,7 @@
       "parking": true,
       "posted_at": "2026-12-23T09:17:38.822Z",
       "verified": true,
-      "verified_at": "2026-12-29T17:45:36+00:00",
+      "verified_at": "2026-12-29T17:59:45+00:00",
       "score": 59,
       "reasons": [
         "€650/mo rent",
@@ -2052,7 +2091,7 @@
         "availability date unknown"
       ],
       "first_seen": "2026-12-29T04:53:39+00:00",
-      "last_seen": "2026-12-29T17:45:52+00:00",
+      "last_seen": "2026-12-29T17:59:55+00:00",
       "is_new": false
     },
     {
@@ -2080,7 +2119,7 @@
       "parking": true,
       "posted_at": "2026-12-28T11:34:25.856Z",
       "verified": true,
-      "verified_at": "2026-12-29T17:45:36+00:00",
+      "verified_at": "2026-12-29T17:59:45+00:00",
       "score": 59,
       "reasons": [
         "€900/mo rent",
@@ -2091,7 +2130,7 @@
         "80 m²"
       ],
       "first_seen": "2026-12-29T04:53:39+00:00",
-      "last_seen": "2026-12-29T17:45:52+00:00",
+      "last_seen": "2026-12-29T17:59:55+00:00",
       "is_new": false
     },
     {
@@ -2156,7 +2195,7 @@
       "parking": true,
       "posted_at": "2026-12-29",
       "verified": true,
-      "verified_at": "2026-12-29T17:45:36+00:00",
+      "verified_at": "2026-12-29T17:59:45+00:00",
       "score": 59,
       "reasons": [
         "€980/mo rent",
@@ -2167,7 +2206,7 @@
         "79 m²"
       ],
       "first_seen": "2026-12-29T05:02:24+00:00",
-      "last_seen": "2026-12-29T17:45:52+00:00",
+      "last_seen": "2026-12-29T17:59:55+00:00",
       "is_new": false
     },
     {
@@ -2195,7 +2234,7 @@
       "parking": false,
       "posted_at": "2026-12-29",
       "verified": true,
-      "verified_at": "2026-12-29T17:45:36+00:00",
+      "verified_at": "2026-12-29T17:59:45+00:00",
       "score": 59,
       "reasons": [
         "€990/mo rent",
@@ -2206,7 +2245,7 @@
         "88 m²"
       ],
       "first_seen": "2026-12-29T17:12:11+00:00",
-      "last_seen": "2026-12-29T17:45:52+00:00",
+      "last_seen": "2026-12-29T17:59:55+00:00",
       "is_new": false
     },
     {
@@ -2234,7 +2273,7 @@
       "parking": false,
       "posted_at": "2026-12-29",
       "verified": true,
-      "verified_at": "2026-12-29T17:45:36+00:00",
+      "verified_at": "2026-12-29T17:59:45+00:00",
       "score": 59,
       "reasons": [
         "€990/mo rent",
@@ -2245,7 +2284,7 @@
         "88 m²"
       ],
       "first_seen": "2026-12-29T17:12:11+00:00",
-      "last_seen": "2026-12-29T17:45:52+00:00",
+      "last_seen": "2026-12-29T17:59:55+00:00",
       "is_new": false
     },
     {
@@ -2312,7 +2351,7 @@
       "parking": true,
       "posted_at": "2026-12-28T19:43:28.503Z",
       "verified": true,
-      "verified_at": "2026-12-29T17:45:36+00:00",
+      "verified_at": "2026-12-29T17:59:45+00:00",
       "score": 58,
       "reasons": [
         "€750/mo rent",
@@ -2322,7 +2361,7 @@
         "available now"
       ],
       "first_seen": "2026-12-29T04:53:39+00:00",
-      "last_seen": "2026-12-29T17:45:52+00:00",
+      "last_seen": "2026-12-29T17:59:55+00:00",
       "is_new": false
     },
     {
@@ -2350,7 +2389,7 @@
       "parking": true,
       "posted_at": "2026-12-29T15:23:03.255Z",
       "verified": true,
-      "verified_at": "2026-12-29T17:45:36+00:00",
+      "verified_at": "2026-12-29T17:59:45+00:00",
       "score": 58,
       "reasons": [
         "€900/mo rent",
@@ -2361,7 +2400,7 @@
         "66.2 m²"
       ],
       "first_seen": "2026-12-29T17:12:11+00:00",
-      "last_seen": "2026-12-29T17:45:52+00:00",
+      "last_seen": "2026-12-29T17:59:55+00:00",
       "is_new": false
     },
     {
@@ -2389,7 +2428,7 @@
       "parking": false,
       "posted_at": "2026-12-25T11:21:54.391Z",
       "verified": true,
-      "verified_at": "2026-12-29T17:45:36+00:00",
+      "verified_at": "2026-12-29T17:59:45+00:00",
       "score": 57,
       "reasons": [
         "€950/mo rent",
@@ -2400,7 +2439,7 @@
         "77 m²"
       ],
       "first_seen": "2026-12-29T04:53:39+00:00",
-      "last_seen": "2026-12-29T17:45:52+00:00",
+      "last_seen": "2026-12-29T17:59:55+00:00",
       "is_new": false
     },
     {
@@ -2505,7 +2544,7 @@
       "parking": false,
       "posted_at": "2026-12-26",
       "verified": true,
-      "verified_at": "2026-12-29T17:45:36+00:00",
+      "verified_at": "2026-12-29T17:59:45+00:00",
       "score": 57,
       "reasons": [
         "€830/mo rent",
@@ -2516,7 +2555,7 @@
         "57 m²"
       ],
       "first_seen": "2026-12-29T05:02:24+00:00",
-      "last_seen": "2026-12-29T17:45:52+00:00",
+      "last_seen": "2026-12-29T17:59:55+00:00",
       "is_new": false
     },
     {
@@ -2582,7 +2621,7 @@
       "parking": false,
       "posted_at": "2026-12-29",
       "verified": true,
-      "verified_at": "2026-12-29T17:45:36+00:00",
+      "verified_at": "2026-12-29T17:59:45+00:00",
       "score": 57,
       "reasons": [
         "€749/mo rent",
@@ -2592,7 +2631,7 @@
         "available now"
       ],
       "first_seen": "2026-12-29T17:12:11+00:00",
-      "last_seen": "2026-12-29T17:45:52+00:00",
+      "last_seen": "2026-12-29T17:59:55+00:00",
       "is_new": false
     },
     {
@@ -2659,7 +2698,7 @@
       "parking": true,
       "posted_at": "2026-12-28T15:16:46.394Z",
       "verified": true,
-      "verified_at": "2026-12-29T17:45:36+00:00",
+      "verified_at": "2026-12-29T17:59:45+00:00",
       "score": 55,
       "reasons": [
         "€850/mo rent",
@@ -2670,7 +2709,7 @@
         "52 m²"
       ],
       "first_seen": "2026-12-29T04:53:39+00:00",
-      "last_seen": "2026-12-29T17:45:52+00:00",
+      "last_seen": "2026-12-29T17:59:55+00:00",
       "is_new": false
     },
     {
@@ -2698,7 +2737,7 @@
       "parking": false,
       "posted_at": "2026-12-29",
       "verified": true,
-      "verified_at": "2026-12-29T17:45:36+00:00",
+      "verified_at": "2026-12-29T17:59:45+00:00",
       "score": 55,
       "reasons": [
         "€650/mo rent",
@@ -2708,7 +2747,7 @@
         "availability date unknown"
       ],
       "first_seen": "2026-12-29T05:02:24+00:00",
-      "last_seen": "2026-12-29T17:45:52+00:00",
+      "last_seen": "2026-12-29T17:59:55+00:00",
       "is_new": false
     },
     {
@@ -2736,7 +2775,7 @@
       "parking": false,
       "posted_at": "2026-12-25T11:43:39.953Z",
       "verified": true,
-      "verified_at": "2026-12-29T17:45:36+00:00",
+      "verified_at": "2026-12-29T17:59:45+00:00",
       "score": 54,
       "reasons": [
         "€800/mo rent",
@@ -2747,7 +2786,7 @@
         "48 m²"
       ],
       "first_seen": "2026-12-29T04:53:39+00:00",
-      "last_seen": "2026-12-29T17:45:52+00:00",
+      "last_seen": "2026-12-29T17:59:55+00:00",
       "is_new": false
     },
     {
@@ -2813,7 +2852,7 @@
       "parking": true,
       "posted_at": "2026-12-23T20:24:33.221Z",
       "verified": true,
-      "verified_at": "2026-12-29T17:45:36+00:00",
+      "verified_at": "2026-12-29T17:59:45+00:00",
       "score": 53,
       "reasons": [
         "€950/mo rent",
@@ -2824,7 +2863,7 @@
         "55 m²"
       ],
       "first_seen": "2026-12-29T04:53:39+00:00",
-      "last_seen": "2026-12-29T17:45:52+00:00",
+      "last_seen": "2026-12-29T17:59:55+00:00",
       "is_new": false
     },
     {
@@ -2890,7 +2929,7 @@
       "parking": true,
       "posted_at": "2026-12-29",
       "verified": true,
-      "verified_at": "2026-12-29T17:45:36+00:00",
+      "verified_at": "2026-12-29T17:59:45+00:00",
       "score": 53,
       "reasons": [
         "€790/mo rent",
@@ -2901,7 +2940,7 @@
         "55 m²"
       ],
       "first_seen": "2026-12-29T17:12:11+00:00",
-      "last_seen": "2026-12-29T17:45:52+00:00",
+      "last_seen": "2026-12-29T17:59:55+00:00",
       "is_new": false
     },
     {
@@ -2929,7 +2968,7 @@
       "parking": false,
       "posted_at": "2026-12-27T15:11:12.983Z",
       "verified": true,
-      "verified_at": "2026-12-29T17:45:36+00:00",
+      "verified_at": "2026-12-29T17:59:45+00:00",
       "score": 52,
       "reasons": [
         "€1000/mo rent",
@@ -2940,7 +2979,7 @@
         "80 m²"
       ],
       "first_seen": "2026-12-29T04:53:39+00:00",
-      "last_seen": "2026-12-29T17:45:52+00:00",
+      "last_seen": "2026-12-29T17:59:55+00:00",
       "is_new": false
     },
     {
@@ -2968,7 +3007,7 @@
       "parking": true,
       "posted_at": "2026-12-28T13:22:52.305Z",
       "verified": true,
-      "verified_at": "2026-12-29T17:45:36+00:00",
+      "verified_at": "2026-12-29T17:59:45+00:00",
       "score": 51,
       "reasons": [
         "€849/mo rent",
@@ -2978,7 +3017,7 @@
         "from 2027-01-15"
       ],
       "first_seen": "2026-12-29T04:53:39+00:00",
-      "last_seen": "2026-12-29T17:45:52+00:00",
+      "last_seen": "2026-12-29T17:59:55+00:00",
       "is_new": false
     },
     {
@@ -3045,7 +3084,7 @@
       "parking": false,
       "posted_at": "2026-12-28",
       "verified": true,
-      "verified_at": "2026-12-29T17:45:36+00:00",
+      "verified_at": "2026-12-29T17:59:45+00:00",
       "score": 51,
       "reasons": [
         "€550/mo rent",
@@ -3056,7 +3095,7 @@
         "60 m²"
       ],
       "first_seen": "2026-12-29T05:02:24+00:00",
-      "last_seen": "2026-12-29T17:45:52+00:00",
+      "last_seen": "2026-12-29T17:59:55+00:00",
       "is_new": false
     },
     {
@@ -3084,7 +3123,7 @@
       "parking": false,
       "posted_at": "2026-12-29",
       "verified": true,
-      "verified_at": "2026-12-29T17:45:36+00:00",
+      "verified_at": "2026-12-29T17:59:45+00:00",
       "score": 51,
       "reasons": [
         "€550/mo rent",
@@ -3095,7 +3134,7 @@
         "60 m²"
       ],
       "first_seen": "2026-12-29T17:12:11+00:00",
-      "last_seen": "2026-12-29T17:45:52+00:00",
+      "last_seen": "2026-12-29T17:59:55+00:00",
       "is_new": false
     },
     {
@@ -3123,7 +3162,7 @@
       "parking": false,
       "posted_at": "2026-12-29",
       "verified": true,
-      "verified_at": "2026-12-29T17:45:36+00:00",
+      "verified_at": "2026-12-29T17:59:45+00:00",
       "score": 51,
       "reasons": [
         "€550/mo rent",
@@ -3134,7 +3173,7 @@
         "60 m²"
       ],
       "first_seen": "2026-12-29T17:12:11+00:00",
-      "last_seen": "2026-12-29T17:45:52+00:00",
+      "last_seen": "2026-12-29T17:59:55+00:00",
       "is_new": false
     },
     {
@@ -3162,7 +3201,7 @@
       "parking": false,
       "posted_at": "2026-12-29",
       "verified": true,
-      "verified_at": "2026-12-29T17:45:36+00:00",
+      "verified_at": "2026-12-29T17:59:45+00:00",
       "score": 51,
       "reasons": [
         "€550/mo rent",
@@ -3173,7 +3212,7 @@
         "60 m²"
       ],
       "first_seen": "2026-12-29T17:12:11+00:00",
-      "last_seen": "2026-12-29T17:45:52+00:00",
+      "last_seen": "2026-12-29T17:59:55+00:00",
       "is_new": false
     },
     {
@@ -3201,7 +3240,7 @@
       "parking": true,
       "posted_at": "2026-12-29T15:08:29.083Z",
       "verified": true,
-      "verified_at": "2026-12-29T17:45:36+00:00",
+      "verified_at": "2026-12-29T17:59:45+00:00",
       "score": 51,
       "reasons": [
         "€700/mo rent",
@@ -3212,7 +3251,7 @@
         "64 m²"
       ],
       "first_seen": "2026-12-29T17:12:11+00:00",
-      "last_seen": "2026-12-29T17:45:52+00:00",
+      "last_seen": "2026-12-29T17:59:55+00:00",
       "is_new": false
     },
     {
@@ -3355,7 +3394,7 @@
       "parking": false,
       "posted_at": "2026-12-29",
       "verified": true,
-      "verified_at": "2026-12-29T17:45:36+00:00",
+      "verified_at": "2026-12-29T17:59:45+00:00",
       "score": 50,
       "reasons": [
         "€650/mo rent",
@@ -3366,7 +3405,7 @@
         "82 m²"
       ],
       "first_seen": "2026-12-29T17:12:11+00:00",
-      "last_seen": "2026-12-29T17:45:52+00:00",
+      "last_seen": "2026-12-29T17:59:55+00:00",
       "is_new": false
     },
     {
@@ -3394,7 +3433,7 @@
       "parking": true,
       "posted_at": "2026-12-28T14:39:50.514Z",
       "verified": true,
-      "verified_at": "2026-12-29T17:45:36+00:00",
+      "verified_at": "2026-12-29T17:59:45+00:00",
       "score": 49,
       "reasons": [
         "€800/mo rent",
@@ -3405,7 +3444,7 @@
         "55 m²"
       ],
       "first_seen": "2026-12-29T04:53:39+00:00",
-      "last_seen": "2026-12-29T17:45:52+00:00",
+      "last_seen": "2026-12-29T17:59:55+00:00",
       "is_new": false
     },
     {
@@ -3433,7 +3472,7 @@
       "parking": true,
       "posted_at": "2026-12-29",
       "verified": true,
-      "verified_at": "2026-12-29T17:45:36+00:00",
+      "verified_at": "2026-12-29T17:59:45+00:00",
       "score": 49,
       "reasons": [
         "€780/mo rent",
@@ -3444,7 +3483,7 @@
         "63 m²"
       ],
       "first_seen": "2026-12-29T05:02:24+00:00",
-      "last_seen": "2026-12-29T17:45:52+00:00",
+      "last_seen": "2026-12-29T17:59:55+00:00",
       "is_new": false
     },
     {
@@ -3484,6 +3523,44 @@
       "first_seen": "2026-12-29T05:02:24+00:00",
       "last_seen": "2026-12-29T05:15:04+00:00",
       "is_new": false
+    },
+    {
+      "id": "29737737802548372",
+      "source": "facebook_group",
+      "title": "[Facebook] Ahojte 👋",
+      "url": "https://www.facebook.com/groups/736040483144823/posts/29737737802548372/",
+      "price": 700.0,
+      "total_price": 700.0,
+      "services": null,
+      "area": null,
+      "rooms": null,
+      "layout_raw": "2 rooms",
+      "layout_class": "fallback",
+      "district": null,
+      "furnished": null,
+      "available_from": null,
+      "available_immediately": false,
+      "availability_unknown": true,
+      "image_url": null,
+      "category": "Facebook group",
+      "description": "Ahojte 👋\nOd 1. 2. hľadáme v Bratislave 1-izbový, prípadne menší 2-izbový byt pre 2 pracujúce osoby. Sme nefajčiari a bez zvieratiek ❤️\n\n• cena do 700 € vrátane energií\n\n• dostupné parkovanie\n\nAk o niečom viete, budeme radi za správu. RK, prosím, nekontaktovať ✌🏼",
+      "balcony": false,
+      "elevator": false,
+      "parking": true,
+      "posted_at": "2026-12-27T21:10:50+00:00",
+      "verified": null,
+      "verified_at": null,
+      "score": 49,
+      "reasons": [
+        "€700/mo rent",
+        "€700 all-in",
+        "fallback layout 2 rooms",
+        "furnished unknown",
+        "availability date unknown"
+      ],
+      "first_seen": "2026-12-29T17:58:33+00:00",
+      "last_seen": "2026-12-29T17:58:33+00:00",
+      "is_new": true
     },
     {
       "id": "JuDyljnMcba",
@@ -3588,7 +3665,7 @@
       "parking": true,
       "posted_at": "2026-12-29",
       "verified": true,
-      "verified_at": "2026-12-29T17:45:36+00:00",
+      "verified_at": "2026-12-29T17:59:45+00:00",
       "score": 48,
       "reasons": [
         "€55/mo rent",
@@ -3599,7 +3676,7 @@
         "45 m²"
       ],
       "first_seen": "2026-12-29T17:12:11+00:00",
-      "last_seen": "2026-12-29T17:45:52+00:00",
+      "last_seen": "2026-12-29T17:59:55+00:00",
       "is_new": false
     },
     {
@@ -3627,7 +3704,7 @@
       "parking": false,
       "posted_at": "2026-12-28",
       "verified": true,
-      "verified_at": "2026-12-29T17:45:36+00:00",
+      "verified_at": "2026-12-29T17:59:45+00:00",
       "score": 47,
       "reasons": [
         "€950/mo rent",
@@ -3637,7 +3714,7 @@
         "availability date unknown"
       ],
       "first_seen": "2026-12-29T05:02:24+00:00",
-      "last_seen": "2026-12-29T17:45:52+00:00",
+      "last_seen": "2026-12-29T17:59:55+00:00",
       "is_new": false
     },
     {
@@ -3703,7 +3780,7 @@
       "parking": false,
       "posted_at": "2026-12-29",
       "verified": true,
-      "verified_at": "2026-12-29T17:45:36+00:00",
+      "verified_at": "2026-12-29T17:59:45+00:00",
       "score": 47,
       "reasons": [
         "€395/mo rent",
@@ -3713,7 +3790,7 @@
         "availability date unknown"
       ],
       "first_seen": "2026-12-29T17:12:11+00:00",
-      "last_seen": "2026-12-29T17:45:52+00:00",
+      "last_seen": "2026-12-29T17:59:55+00:00",
       "is_new": false
     },
     {
@@ -3741,7 +3818,7 @@
       "parking": true,
       "posted_at": "2026-12-28",
       "verified": true,
-      "verified_at": "2026-12-29T17:45:36+00:00",
+      "verified_at": "2026-12-29T17:59:45+00:00",
       "score": 46,
       "reasons": [
         "€730/mo rent",
@@ -3751,7 +3828,7 @@
         "availability date unknown"
       ],
       "first_seen": "2026-12-29T05:02:24+00:00",
-      "last_seen": "2026-12-29T17:45:52+00:00",
+      "last_seen": "2026-12-29T17:59:55+00:00",
       "is_new": false
     },
     {
@@ -3779,7 +3856,7 @@
       "parking": true,
       "posted_at": "2026-12-28",
       "verified": true,
-      "verified_at": "2026-12-29T17:45:36+00:00",
+      "verified_at": "2026-12-29T17:59:45+00:00",
       "score": 46,
       "reasons": [
         "€800/mo rent",
@@ -3789,7 +3866,7 @@
         "availability date unknown"
       ],
       "first_seen": "2026-12-29T05:02:24+00:00",
-      "last_seen": "2026-12-29T17:45:52+00:00",
+      "last_seen": "2026-12-29T17:59:55+00:00",
       "is_new": false
     },
     {
@@ -3817,7 +3894,7 @@
       "parking": false,
       "posted_at": "2026-12-29",
       "verified": true,
-      "verified_at": "2026-12-29T17:45:36+00:00",
+      "verified_at": "2026-12-29T17:59:45+00:00",
       "score": 46,
       "reasons": [
         "€570/mo rent",
@@ -3828,7 +3905,7 @@
         "52 m²"
       ],
       "first_seen": "2026-12-29T17:12:11+00:00",
-      "last_seen": "2026-12-29T17:45:52+00:00",
+      "last_seen": "2026-12-29T17:59:55+00:00",
       "is_new": false
     },
     {
@@ -3856,7 +3933,7 @@
       "parking": false,
       "posted_at": "2026-12-29T12:08:09.560Z",
       "verified": true,
-      "verified_at": "2026-12-29T17:45:36+00:00",
+      "verified_at": "2026-12-29T17:59:45+00:00",
       "score": 46,
       "reasons": [
         "€700/mo rent",
@@ -3867,7 +3944,7 @@
         "50 m²"
       ],
       "first_seen": "2026-12-29T17:12:11+00:00",
-      "last_seen": "2026-12-29T17:45:52+00:00",
+      "last_seen": "2026-12-29T17:59:55+00:00",
       "is_new": false
     },
     {
@@ -3895,7 +3972,7 @@
       "parking": false,
       "posted_at": "2026-12-29",
       "verified": true,
-      "verified_at": "2026-12-29T17:45:36+00:00",
+      "verified_at": "2026-12-29T17:59:45+00:00",
       "score": 46,
       "reasons": [
         "€730/mo rent",
@@ -3906,7 +3983,7 @@
         "45 m²"
       ],
       "first_seen": "2026-12-29T17:12:11+00:00",
-      "last_seen": "2026-12-29T17:45:52+00:00",
+      "last_seen": "2026-12-29T17:59:55+00:00",
       "is_new": false
     },
     {
@@ -4051,7 +4128,7 @@
       "parking": true,
       "posted_at": "2026-12-28",
       "verified": true,
-      "verified_at": "2026-12-29T17:45:36+00:00",
+      "verified_at": "2026-12-29T17:59:45+00:00",
       "score": 45,
       "reasons": [
         "€960/mo rent",
@@ -4062,7 +4139,7 @@
         "58 m²"
       ],
       "first_seen": "2026-12-29T05:02:24+00:00",
-      "last_seen": "2026-12-29T17:45:52+00:00",
+      "last_seen": "2026-12-29T17:59:55+00:00",
       "is_new": false
     },
     {
@@ -4128,7 +4205,7 @@
       "parking": false,
       "posted_at": "2026-12-29",
       "verified": true,
-      "verified_at": "2026-12-29T17:45:36+00:00",
+      "verified_at": "2026-12-29T17:59:45+00:00",
       "score": 45,
       "reasons": [
         "€698/mo rent",
@@ -4139,7 +4216,7 @@
         "68 m²"
       ],
       "first_seen": "2026-12-29T17:12:11+00:00",
-      "last_seen": "2026-12-29T17:45:52+00:00",
+      "last_seen": "2026-12-29T17:59:55+00:00",
       "is_new": false
     },
     {
@@ -4167,7 +4244,7 @@
       "parking": false,
       "posted_at": "2026-12-29",
       "verified": true,
-      "verified_at": "2026-12-29T17:45:36+00:00",
+      "verified_at": "2026-12-29T17:59:45+00:00",
       "score": 45,
       "reasons": [
         "€899/mo rent",
@@ -4178,7 +4255,7 @@
         "100 m²"
       ],
       "first_seen": "2026-12-29T17:12:11+00:00",
-      "last_seen": "2026-12-29T17:45:52+00:00",
+      "last_seen": "2026-12-29T17:59:55+00:00",
       "is_new": false
     },
     {
@@ -4206,7 +4283,7 @@
       "parking": true,
       "posted_at": "2026-12-23T09:15:43.194Z",
       "verified": true,
-      "verified_at": "2026-12-29T17:45:36+00:00",
+      "verified_at": "2026-12-29T17:59:45+00:00",
       "score": 44,
       "reasons": [
         "€900/mo rent",
@@ -4216,7 +4293,7 @@
         "available now"
       ],
       "first_seen": "2026-12-29T04:53:39+00:00",
-      "last_seen": "2026-12-29T17:45:52+00:00",
+      "last_seen": "2026-12-29T17:59:55+00:00",
       "is_new": false
     },
     {
@@ -4244,7 +4321,7 @@
       "parking": true,
       "posted_at": "2026-12-28",
       "verified": true,
-      "verified_at": "2026-12-29T17:45:36+00:00",
+      "verified_at": "2026-12-29T17:59:45+00:00",
       "score": 44,
       "reasons": [
         "€750/mo rent",
@@ -4254,7 +4331,7 @@
         "availability date unknown"
       ],
       "first_seen": "2026-12-29T05:02:24+00:00",
-      "last_seen": "2026-12-29T17:45:52+00:00",
+      "last_seen": "2026-12-29T17:59:55+00:00",
       "is_new": false
     },
     {
@@ -4360,7 +4437,7 @@
       "parking": false,
       "posted_at": "2026-12-27",
       "verified": true,
-      "verified_at": "2026-12-29T17:45:36+00:00",
+      "verified_at": "2026-12-29T17:59:45+00:00",
       "score": 44,
       "reasons": [
         "€800/mo rent",
@@ -4371,7 +4448,7 @@
         "51.5 m²"
       ],
       "first_seen": "2026-12-29T05:02:24+00:00",
-      "last_seen": "2026-12-29T17:45:52+00:00",
+      "last_seen": "2026-12-29T17:59:55+00:00",
       "is_new": false
     },
     {
@@ -4399,7 +4476,7 @@
       "parking": false,
       "posted_at": "2026-12-29",
       "verified": true,
-      "verified_at": "2026-12-29T17:45:36+00:00",
+      "verified_at": "2026-12-29T17:59:45+00:00",
       "score": 44,
       "reasons": [
         "€777/mo rent",
@@ -4410,7 +4487,7 @@
         "53 m²"
       ],
       "first_seen": "2026-12-29T17:12:11+00:00",
-      "last_seen": "2026-12-29T17:45:52+00:00",
+      "last_seen": "2026-12-29T17:59:55+00:00",
       "is_new": false
     },
     {
@@ -4438,7 +4515,7 @@
       "parking": false,
       "posted_at": "2026-12-29",
       "verified": true,
-      "verified_at": "2026-12-29T17:45:36+00:00",
+      "verified_at": "2026-12-29T17:59:45+00:00",
       "score": 44,
       "reasons": [
         "€779/mo rent",
@@ -4449,7 +4526,7 @@
         "53 m²"
       ],
       "first_seen": "2026-12-29T17:12:11+00:00",
-      "last_seen": "2026-12-29T17:45:52+00:00",
+      "last_seen": "2026-12-29T17:59:55+00:00",
       "is_new": false
     },
     {
@@ -4477,7 +4554,7 @@
       "parking": false,
       "posted_at": "2026-12-29",
       "verified": true,
-      "verified_at": "2026-12-29T17:45:36+00:00",
+      "verified_at": "2026-12-29T17:59:45+00:00",
       "score": 44,
       "reasons": [
         "€800/mo rent",
@@ -4488,7 +4565,7 @@
         "51 m²"
       ],
       "first_seen": "2026-12-29T17:12:11+00:00",
-      "last_seen": "2026-12-29T17:45:52+00:00",
+      "last_seen": "2026-12-29T17:59:55+00:00",
       "is_new": false
     },
     {
@@ -4554,7 +4631,7 @@
       "parking": false,
       "posted_at": "2026-12-29",
       "verified": true,
-      "verified_at": "2026-12-29T17:45:36+00:00",
+      "verified_at": "2026-12-29T17:59:45+00:00",
       "score": 42,
       "reasons": [
         "€520/mo rent",
@@ -4564,7 +4641,7 @@
         "availability date unknown"
       ],
       "first_seen": "2026-12-29T05:02:24+00:00",
-      "last_seen": "2026-12-29T17:45:52+00:00",
+      "last_seen": "2026-12-29T17:59:55+00:00",
       "is_new": false
     },
     {
@@ -4592,7 +4669,7 @@
       "parking": false,
       "posted_at": "2026-12-28",
       "verified": true,
-      "verified_at": "2026-12-29T17:45:36+00:00",
+      "verified_at": "2026-12-29T17:59:45+00:00",
       "score": 42,
       "reasons": [
         "€700/mo rent",
@@ -4602,7 +4679,7 @@
         "availability date unknown"
       ],
       "first_seen": "2026-12-29T05:02:24+00:00",
-      "last_seen": "2026-12-29T17:45:52+00:00",
+      "last_seen": "2026-12-29T17:59:55+00:00",
       "is_new": false
     },
     {
@@ -4630,7 +4707,7 @@
       "parking": false,
       "posted_at": "2026-12-28",
       "verified": true,
-      "verified_at": "2026-12-29T17:45:36+00:00",
+      "verified_at": "2026-12-29T17:59:45+00:00",
       "score": 42,
       "reasons": [
         "€700/mo rent",
@@ -4640,7 +4717,7 @@
         "availability date unknown"
       ],
       "first_seen": "2026-12-29T05:02:24+00:00",
-      "last_seen": "2026-12-29T17:45:52+00:00",
+      "last_seen": "2026-12-29T17:59:55+00:00",
       "is_new": false
     },
     {
@@ -4668,7 +4745,7 @@
       "parking": false,
       "posted_at": "2026-12-28",
       "verified": true,
-      "verified_at": "2026-12-29T17:45:36+00:00",
+      "verified_at": "2026-12-29T17:59:45+00:00",
       "score": 42,
       "reasons": [
         "€750/mo rent",
@@ -4678,7 +4755,7 @@
         "availability date unknown"
       ],
       "first_seen": "2026-12-29T05:02:24+00:00",
-      "last_seen": "2026-12-29T17:45:52+00:00",
+      "last_seen": "2026-12-29T17:59:55+00:00",
       "is_new": false
     },
     {
@@ -4744,7 +4821,7 @@
       "parking": false,
       "posted_at": "2026-12-28",
       "verified": true,
-      "verified_at": "2026-12-29T17:45:36+00:00",
+      "verified_at": "2026-12-29T17:59:45+00:00",
       "score": 42,
       "reasons": [
         "€760/mo rent",
@@ -4754,7 +4831,7 @@
         "availability date unknown"
       ],
       "first_seen": "2026-12-29T05:02:24+00:00",
-      "last_seen": "2026-12-29T17:45:52+00:00",
+      "last_seen": "2026-12-29T17:59:55+00:00",
       "is_new": false
     },
     {
@@ -4782,7 +4859,7 @@
       "parking": false,
       "posted_at": "2026-12-27",
       "verified": true,
-      "verified_at": "2026-12-29T17:45:36+00:00",
+      "verified_at": "2026-12-29T17:59:45+00:00",
       "score": 42,
       "reasons": [
         "€930/mo rent",
@@ -4792,7 +4869,7 @@
         "available now"
       ],
       "first_seen": "2026-12-29T05:02:24+00:00",
-      "last_seen": "2026-12-29T17:45:52+00:00",
+      "last_seen": "2026-12-29T17:59:55+00:00",
       "is_new": false
     },
     {
@@ -4935,7 +5012,7 @@
       "parking": false,
       "posted_at": "2026-12-28",
       "verified": true,
-      "verified_at": "2026-12-29T17:45:36+00:00",
+      "verified_at": "2026-12-29T17:59:45+00:00",
       "score": 40,
       "reasons": [
         "€800/mo rent",
@@ -4945,7 +5022,7 @@
         "availability date unknown"
       ],
       "first_seen": "2026-12-29T05:02:24+00:00",
-      "last_seen": "2026-12-29T17:45:52+00:00",
+      "last_seen": "2026-12-29T17:59:55+00:00",
       "is_new": false
     },
     {
@@ -5316,7 +5393,7 @@
       "parking": false,
       "posted_at": "2026-12-29",
       "verified": true,
-      "verified_at": "2026-12-29T17:45:36+00:00",
+      "verified_at": "2026-12-29T17:59:45+00:00",
       "score": 40,
       "reasons": [
         "€790/mo rent",
@@ -5326,7 +5403,7 @@
         "availability date unknown"
       ],
       "first_seen": "2026-12-29T17:12:11+00:00",
-      "last_seen": "2026-12-29T17:45:52+00:00",
+      "last_seen": "2026-12-29T17:59:55+00:00",
       "is_new": false
     },
     {
@@ -5354,7 +5431,7 @@
       "parking": true,
       "posted_at": "2026-12-29T14:06:11.167Z",
       "verified": true,
-      "verified_at": "2026-12-29T17:45:36+00:00",
+      "verified_at": "2026-12-29T17:59:45+00:00",
       "score": 40,
       "reasons": [
         "€950/mo rent",
@@ -5365,8 +5442,47 @@
         "48.38 m²"
       ],
       "first_seen": "2026-12-29T17:12:11+00:00",
-      "last_seen": "2026-12-29T17:45:52+00:00",
+      "last_seen": "2026-12-29T17:59:55+00:00",
       "is_new": false
+    },
+    {
+      "id": "2126655354675905",
+      "source": "facebook_group",
+      "title": "[Facebook] 🏡**NA PRENÁJOM | ŠTÝLOVÝ DOMČEK V BRATISLAVE – RAČI | 70 m² | PARKOVANIE**",
+      "url": "https://www.facebook.com/groups/byvaniebytybratislava/posts/2126655354675905/",
+      "price": 700.0,
+      "total_price": null,
+      "services": null,
+      "area": 70.0,
+      "rooms": null,
+      "layout_raw": null,
+      "layout_class": "unknown",
+      "district": "Rača",
+      "furnished": true,
+      "available_from": null,
+      "available_immediately": false,
+      "availability_unknown": true,
+      "image_url": null,
+      "category": "Facebook group",
+      "description": "🏡**NA PRENÁJOM | ŠTÝLOVÝ DOMČEK V BRATISLAVE – RAČI | 70 m² | PARKOVANIE**\n\nHľadáte pokojné bývanie s dobrou dostupnosťou do centra Bratislavy? Možno ste práve našli to pravé! 😊\n\nSo súhlasom majiteľa ponúkame na prenájom**kompletne zrekonštruovaný a zariadený domček s výmerou 70 m²**, ktorý sa nachádza na Alstrovej ulici v obľúbenej bratislavskej Rači, v pokojnom spoločnom dvore.\n\nIdeálne bývanie pre 1 až 4 osoby – jednotlivcov, študentov, pracujúcich alebo menšiu rodinu.\n\n✨**ČO VÁS ČAKÁ?**\n\n🛏️ 4 plnohodnotné lôžka na dvoch praktických vyklápacích poschodových posteliach\n\n🍽️ Samostatná, kompletne vybavená kuchyňa s jedálenským kútom\n\n🛋️ Útulná obývacia časť s rozkladacou sedačkou a TV\n\n🛁 Kúpeľňa s vaňou, WC a práčkou\n\n👗 Samostatný šatník a množstvo úložného priestoru\n\n🚗 Vlastné parkovacie miesto priamo vo dvore\n\n📍 Pokojné prostredie Rače a priame spojenie MHD do centra mesta\n\n💶**CENA: 700 € / mesiac + energie podľa počtu osôb**\n\nPri podpise nájomnej zmluvy sa hradí prvé nájomné, vratná kaucia a provízia realitnej kancelárii.\n\n📩**Zaujala vás táto ponuka? **Napíšte nám správu a radi vám poskytneme bližšie informácie alebo dohodneme osobnú obhliadku: **ZuMa Real, s.r.o., +[phone hidden] (WhatsApp)**\n\n**Príjemné bývanie, dostatok priestoru a parkovanie – to všetko na jednom mieste!**🏡",
+      "balcony": false,
+      "elevator": false,
+      "parking": true,
+      "posted_at": "2026-12-29T07:40:46+00:00",
+      "verified": null,
+      "verified_at": null,
+      "score": 40,
+      "reasons": [
+        "€700/mo rent",
+        "utilities not stated",
+        "layout unclear — check rooms",
+        "furnished",
+        "availability date unknown",
+        "70 m²"
+      ],
+      "first_seen": "2026-12-29T17:58:33+00:00",
+      "last_seen": "2026-12-29T17:58:33+00:00",
+      "is_new": true
     },
     {
       "id": "29721060884216064",
@@ -5431,7 +5547,7 @@
       "parking": false,
       "posted_at": "2026-12-29",
       "verified": true,
-      "verified_at": "2026-12-29T17:45:36+00:00",
+      "verified_at": "2026-12-29T17:59:45+00:00",
       "score": 39,
       "reasons": [
         "€850/mo rent",
@@ -5441,7 +5557,7 @@
         "availability date unknown"
       ],
       "first_seen": "2026-12-29T17:12:11+00:00",
-      "last_seen": "2026-12-29T17:45:52+00:00",
+      "last_seen": "2026-12-29T17:59:55+00:00",
       "is_new": false
     },
     {
@@ -5469,7 +5585,7 @@
       "parking": false,
       "posted_at": "2026-12-29",
       "verified": true,
-      "verified_at": "2026-12-29T17:45:36+00:00",
+      "verified_at": "2026-12-29T17:59:45+00:00",
       "score": 39,
       "reasons": [
         "€970/mo rent",
@@ -5480,7 +5596,7 @@
         "67.94 m²"
       ],
       "first_seen": "2026-12-29T17:12:11+00:00",
-      "last_seen": "2026-12-29T17:45:52+00:00",
+      "last_seen": "2026-12-29T17:59:55+00:00",
       "is_new": false
     },
     {
@@ -5508,7 +5624,7 @@
       "parking": false,
       "posted_at": "2026-12-28",
       "verified": true,
-      "verified_at": "2026-12-29T17:45:36+00:00",
+      "verified_at": "2026-12-29T17:59:45+00:00",
       "score": 37,
       "reasons": [
         "€420/mo rent",
@@ -5518,7 +5634,7 @@
         "from 2027-01-01"
       ],
       "first_seen": "2026-12-29T05:02:24+00:00",
-      "last_seen": "2026-12-29T17:45:52+00:00",
+      "last_seen": "2026-12-29T17:59:55+00:00",
       "is_new": false
     },
     {
@@ -5584,7 +5700,7 @@
       "parking": false,
       "posted_at": "2026-12-29",
       "verified": true,
-      "verified_at": "2026-12-29T17:45:36+00:00",
+      "verified_at": "2026-12-29T17:59:45+00:00",
       "score": 37,
       "reasons": [
         "€890/mo rent",
@@ -5594,7 +5710,7 @@
         "availability date unknown"
       ],
       "first_seen": "2026-12-29T17:12:11+00:00",
-      "last_seen": "2026-12-29T17:45:52+00:00",
+      "last_seen": "2026-12-29T17:59:55+00:00",
       "is_new": false
     },
     {
@@ -5853,7 +5969,7 @@
       "parking": true,
       "posted_at": "2026-12-22T23:41:19.906Z",
       "verified": true,
-      "verified_at": "2026-12-29T17:45:36+00:00",
+      "verified_at": "2026-12-29T17:59:45+00:00",
       "score": 33,
       "reasons": [
         "€930/mo rent",
@@ -5863,7 +5979,7 @@
         "availability date unknown"
       ],
       "first_seen": "2026-12-29T04:53:39+00:00",
-      "last_seen": "2026-12-29T17:45:52+00:00",
+      "last_seen": "2026-12-29T17:59:55+00:00",
       "is_new": false
     },
     {
@@ -5929,7 +6045,7 @@
       "parking": false,
       "posted_at": "2026-12-26",
       "verified": true,
-      "verified_at": "2026-12-29T17:45:36+00:00",
+      "verified_at": "2026-12-29T17:59:45+00:00",
       "score": 32,
       "reasons": [
         "€620/mo rent",
@@ -5939,7 +6055,7 @@
         "availability date unknown"
       ],
       "first_seen": "2026-12-29T05:02:24+00:00",
-      "last_seen": "2026-12-29T17:45:52+00:00",
+      "last_seen": "2026-12-29T17:59:55+00:00",
       "is_new": false
     },
     {
@@ -6005,7 +6121,7 @@
       "parking": false,
       "posted_at": "2026-12-28",
       "verified": true,
-      "verified_at": "2026-12-29T17:45:36+00:00",
+      "verified_at": "2026-12-29T17:59:45+00:00",
       "score": 32,
       "reasons": [
         "€800/mo rent",
@@ -6016,7 +6132,7 @@
         "55 m²"
       ],
       "first_seen": "2026-12-29T05:02:24+00:00",
-      "last_seen": "2026-12-29T17:45:52+00:00",
+      "last_seen": "2026-12-29T17:59:55+00:00",
       "is_new": false
     },
     {
@@ -6196,7 +6312,7 @@
       "parking": false,
       "posted_at": "2026-12-29",
       "verified": true,
-      "verified_at": "2026-12-29T17:45:36+00:00",
+      "verified_at": "2026-12-29T17:59:45+00:00",
       "score": 32,
       "reasons": [
         "€999/mo rent",
@@ -6206,8 +6322,46 @@
         "availability date unknown"
       ],
       "first_seen": "2026-12-29T17:12:11+00:00",
-      "last_seen": "2026-12-29T17:45:52+00:00",
+      "last_seen": "2026-12-29T17:59:55+00:00",
       "is_new": false
+    },
+    {
+      "id": "1475866214012832",
+      "source": "facebook_marketplace",
+      "title": "Prenájom 3 Izbovy byt",
+      "url": "https://www.facebook.com/marketplace/item/1475866214012832/",
+      "price": 1000.0,
+      "total_price": null,
+      "services": null,
+      "area": null,
+      "rooms": null,
+      "layout_raw": null,
+      "layout_class": "primary",
+      "district": null,
+      "furnished": null,
+      "available_from": null,
+      "available_immediately": false,
+      "availability_unknown": true,
+      "image_url": "https://scontent.fbts7-1.fna.fbcdn.net/v/t39.84726-6/934378619_2274619173476168_6868266064939766798_n.jpg?stp=c0.41.261.261a_dst-jpg_p261x260_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=KF_44UWDtZUQ7kNvwFIw7WI&_nc_oc=Ado2rwlvN_IW_lqKb4XyBy1BEI8H3ICqzHJkxMu5xApzcmUL_66JxDJFjz0efJZnQZw&_nc_zt=14&_nc_ht=scontent.fbts7-1.fna&_nc_gid=B6TvxuSpjfwZi-1IX6tfQg&_nc_ss=7b3a8&oh=00_AQbaAKjmVz1mFKAHp-MzFL_-oaKO8geOXZDFe1eqUAdu-Q&oe=6B39C5F2",
+      "category": "Facebook Marketplace",
+      "description": "Prenájom 3 Izbovy byt",
+      "balcony": false,
+      "elevator": false,
+      "parking": false,
+      "posted_at": "2026-12-09T06:36:19+00:00",
+      "verified": null,
+      "verified_at": null,
+      "score": 32,
+      "reasons": [
+        "€1000/mo rent",
+        "utilities not stated",
+        "layout 3+ rooms",
+        "furnished unknown",
+        "availability date unknown"
+      ],
+      "first_seen": "2026-12-29T17:58:33+00:00",
+      "last_seen": "2026-12-29T17:58:33+00:00",
+      "is_new": true
     },
     {
       "id": "198825039",
@@ -6463,7 +6617,7 @@
       "parking": false,
       "posted_at": "2026-12-29",
       "verified": true,
-      "verified_at": "2026-12-29T17:45:36+00:00",
+      "verified_at": "2026-12-29T17:59:45+00:00",
       "score": 30,
       "reasons": [
         "€125/mo rent",
@@ -6473,7 +6627,7 @@
         "availability date unknown"
       ],
       "first_seen": "2026-12-29T17:12:11+00:00",
-      "last_seen": "2026-12-29T17:45:52+00:00",
+      "last_seen": "2026-12-29T17:59:55+00:00",
       "is_new": false
     },
     {
@@ -6539,7 +6693,7 @@
       "parking": false,
       "posted_at": "2026-12-29",
       "verified": true,
-      "verified_at": "2026-12-29T17:45:36+00:00",
+      "verified_at": "2026-12-29T17:59:45+00:00",
       "score": 29,
       "reasons": [
         "€560/mo rent",
@@ -6549,7 +6703,7 @@
         "availability date unknown"
       ],
       "first_seen": "2026-12-29T05:02:24+00:00",
-      "last_seen": "2026-12-29T17:45:52+00:00",
+      "last_seen": "2026-12-29T17:59:55+00:00",
       "is_new": false
     },
     {
@@ -7186,7 +7340,7 @@
       "parking": false,
       "posted_at": "2026-12-29",
       "verified": true,
-      "verified_at": "2026-12-29T17:45:36+00:00",
+      "verified_at": "2026-12-29T17:59:45+00:00",
       "score": 27,
       "reasons": [
         "€800/mo rent",
@@ -7196,7 +7350,7 @@
         "availability date unknown"
       ],
       "first_seen": "2026-12-29T17:12:11+00:00",
-      "last_seen": "2026-12-29T17:45:52+00:00",
+      "last_seen": "2026-12-29T17:59:55+00:00",
       "is_new": false
     },
     {
@@ -7224,7 +7378,7 @@
       "parking": false,
       "posted_at": "2026-12-29",
       "verified": true,
-      "verified_at": "2026-12-29T17:45:36+00:00",
+      "verified_at": "2026-12-29T17:59:45+00:00",
       "score": 27,
       "reasons": [
         "€900/mo rent",
@@ -7235,8 +7389,84 @@
         "65 m²"
       ],
       "first_seen": "2026-12-29T17:12:11+00:00",
-      "last_seen": "2026-12-29T17:45:52+00:00",
+      "last_seen": "2026-12-29T17:59:55+00:00",
       "is_new": false
+    },
+    {
+      "id": "946389178167809",
+      "source": "facebook_marketplace",
+      "title": "2 izbovy byt v Marianke na prenájom",
+      "url": "https://www.facebook.com/marketplace/item/946389178167809/",
+      "price": 650.0,
+      "total_price": null,
+      "services": null,
+      "area": null,
+      "rooms": null,
+      "layout_raw": "2 rooms",
+      "layout_class": "fallback",
+      "district": null,
+      "furnished": null,
+      "available_from": null,
+      "available_immediately": false,
+      "availability_unknown": true,
+      "image_url": "https://scontent.fbts8-1.fna.fbcdn.net/v/t39.84726-6/855382161_1082160064436943_7164167864727332230_n.jpg?stp=c0.101.261.261a_dst-jpg_p261x260_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=y2a20npYU2cQ7kNvwHrMsMT&_nc_oc=AdrN3DCqI-lIajkUaiYkSwH1JEWwLG4ht38o7dRzDdeZHSbN2_eJ_gHELAbLOxbkK5A&_nc_zt=14&_nc_ht=scontent.fbts8-1.fna&_nc_gid=B6TvxuSpjfwZi-1IX6tfQg&_nc_ss=7b3a8&oh=00_AQYlAMyWeE3AAp-NcLAoE-jTyfdhTUdmdunt6nvvTS2oOA&oe=6B39B6E0",
+      "category": "Facebook Marketplace",
+      "description": "2 izbovy byt v Marianke na prenájom",
+      "balcony": false,
+      "elevator": false,
+      "parking": false,
+      "posted_at": "2026-10-16T17:05:24+00:00",
+      "verified": null,
+      "verified_at": null,
+      "score": 27,
+      "reasons": [
+        "€650/mo rent",
+        "utilities not stated",
+        "fallback layout 2 rooms",
+        "furnished unknown",
+        "availability date unknown"
+      ],
+      "first_seen": "2026-12-29T17:58:33+00:00",
+      "last_seen": "2026-12-29T17:58:33+00:00",
+      "is_new": true
+    },
+    {
+      "id": "1965728594868048",
+      "source": "facebook_marketplace",
+      "title": "2 Beds 1 Bath Apartment/condo",
+      "url": "https://www.facebook.com/marketplace/item/1965728594868048/",
+      "price": 700.0,
+      "total_price": null,
+      "services": null,
+      "area": null,
+      "rooms": null,
+      "layout_raw": "2 rooms",
+      "layout_class": "fallback",
+      "district": null,
+      "furnished": null,
+      "available_from": null,
+      "available_immediately": false,
+      "availability_unknown": true,
+      "image_url": "https://scontent.fbts8-1.fna.fbcdn.net/v/t39.84726-6/931699443_2561612224330893_4130545524052126780_n.jpg?stp=c43.0.260.260a_dst-jpg_p261x260_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=i34IsXmtJxwQ7kNvwEP4qgS&_nc_oc=AdqGBF4Sbor5at6caxLaTqz-t3jjR5fD5uzr4BG0JvW3hrQyFA11HP4mYM15yWbWJ90&_nc_zt=14&_nc_ht=scontent.fbts8-1.fna&_nc_gid=aynbNNlBOvsLQK4ruS_zhQ&_nc_ss=7b3a8&oh=00_AQY-mPY8Ux0Q4I7kZv0X6XJzAwQeJcWnj2H4qGrxCMtRAQ&oe=6B39B8E9",
+      "category": "Facebook Marketplace",
+      "description": "2 Beds 1 Bath Apartment/condo",
+      "balcony": false,
+      "elevator": false,
+      "parking": false,
+      "posted_at": "2026-12-03T06:15:22+00:00",
+      "verified": null,
+      "verified_at": null,
+      "score": 27,
+      "reasons": [
+        "€700/mo rent",
+        "utilities not stated",
+        "fallback layout 2 rooms",
+        "furnished unknown",
+        "availability date unknown"
+      ],
+      "first_seen": "2026-12-29T17:58:33+00:00",
+      "last_seen": "2026-12-29T17:58:33+00:00",
+      "is_new": true
     },
     {
       "id": "198852687",
@@ -7263,7 +7493,7 @@
       "parking": false,
       "posted_at": "2026-12-27",
       "verified": true,
-      "verified_at": "2026-12-29T17:45:36+00:00",
+      "verified_at": "2026-12-29T17:59:45+00:00",
       "score": 25,
       "reasons": [
         "€800/mo rent",
@@ -7273,7 +7503,7 @@
         "from 2026-11-01"
       ],
       "first_seen": "2026-12-29T05:02:24+00:00",
-      "last_seen": "2026-12-29T17:45:52+00:00",
+      "last_seen": "2026-12-29T17:59:55+00:00",
       "is_new": false
     },
     {
@@ -7377,7 +7607,7 @@
       "parking": false,
       "posted_at": "2026-12-29",
       "verified": true,
-      "verified_at": "2026-12-29T17:45:36+00:00",
+      "verified_at": "2026-12-29T17:59:45+00:00",
       "score": 24,
       "reasons": [
         "€820/mo rent",
@@ -7387,8 +7617,85 @@
         "availability date unknown"
       ],
       "first_seen": "2026-12-29T17:12:11+00:00",
-      "last_seen": "2026-12-29T17:45:52+00:00",
+      "last_seen": "2026-12-29T17:59:55+00:00",
       "is_new": false
+    },
+    {
+      "id": "4547758358834306",
+      "source": "facebook_marketplace",
+      "title": "Prenájom útulný 2 iz byt, 45m2, v centre Bratislavy",
+      "url": "https://www.facebook.com/marketplace/item/4547758358834306/",
+      "price": 890.0,
+      "total_price": null,
+      "services": null,
+      "area": 45.0,
+      "rooms": null,
+      "layout_raw": "2 rooms",
+      "layout_class": "fallback",
+      "district": null,
+      "furnished": null,
+      "available_from": null,
+      "available_immediately": false,
+      "availability_unknown": true,
+      "image_url": "https://scontent.fbts8-1.fna.fbcdn.net/v/t39.30808-6/930209816_10240213232701493_3692033674146479098_n.jpg?stp=c0.84.768.768a_dst-jpg_tt6&cstp=mx768x768&ctp=s261x260&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=454cf4&_nc_ohc=6rD66fViHhIQ7kNvwFgMWZp&_nc_oc=Adry-qd-wuTfbn2Z5JJJ3cDX2DfKKb2H6WZw4j7Mtw4DW5oAi8p8dP1j-uLnFfk49v4&_nc_zt=23&_nc_ht=scontent.fbts8-1.fna&_nc_gid=8zYt6NCkNNkjt5y7vo-yzw&_nc_ss=7b3a8&oh=00_AQZX0u-D3go06ZyBpjG0TbR4qxcFUO6H3tQjBeoxKduZ2Q&oe=6B39C90D",
+      "category": "Facebook Marketplace",
+      "description": "Prenájom útulný 2 iz byt, 45m2, v centre Bratislavy",
+      "balcony": false,
+      "elevator": false,
+      "parking": false,
+      "posted_at": "2026-10-26T11:34:57+00:00",
+      "verified": null,
+      "verified_at": null,
+      "score": 24,
+      "reasons": [
+        "€890/mo rent",
+        "utilities not stated",
+        "fallback layout 2 rooms",
+        "furnished unknown",
+        "availability date unknown",
+        "45 m²"
+      ],
+      "first_seen": "2026-12-29T16:45:54+00:00",
+      "last_seen": "2026-12-29T17:58:33+00:00",
+      "is_new": false
+    },
+    {
+      "id": "1127832810184016",
+      "source": "facebook_marketplace",
+      "title": "Ponúkame na prenájom 2-izbový byt na Plynárenskej ul. S parkovaním v garáži",
+      "url": "https://www.facebook.com/marketplace/item/1127832810184016/",
+      "price": 850.0,
+      "total_price": null,
+      "services": null,
+      "area": null,
+      "rooms": null,
+      "layout_raw": "2 rooms",
+      "layout_class": "fallback",
+      "district": null,
+      "furnished": null,
+      "available_from": null,
+      "available_immediately": false,
+      "availability_unknown": true,
+      "image_url": "https://scontent.fbts7-1.fna.fbcdn.net/v/t39.84726-6/843510234_1117955067492193_4252052204659955259_n.jpg?stp=c65.0.260.260a_dst-jpg_p261x260_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=YJ6_5V_Sh3QQ7kNvwEmolrq&_nc_oc=Adqe5miNA-Acx8CIMSb2YHHFENJSaLrWqVwFMvigJpVPlxWra6fCu4rJ6YG3fksJAWI&_nc_zt=14&_nc_ht=scontent.fbts7-1.fna&_nc_gid=efFoQ9EKQTb5_Io-vRit4Q&_nc_ss=7b3a8&oh=00_AQa_ZXrw3lcvk1NYinDHIrlMZbny3o9vd9aXzGg1dmGrpA&oe=6B39DE33",
+      "category": "Facebook Marketplace",
+      "description": "Ponúkame na prenájom 2-izbový byt na Plynárenskej ul. S parkovaním v garáži",
+      "balcony": false,
+      "elevator": false,
+      "parking": true,
+      "posted_at": "2026-10-12T04:22:16+00:00",
+      "verified": null,
+      "verified_at": null,
+      "score": 24,
+      "reasons": [
+        "€850/mo rent",
+        "utilities not stated",
+        "fallback layout 2 rooms",
+        "furnished unknown",
+        "availability date unknown"
+      ],
+      "first_seen": "2026-12-29T17:58:33+00:00",
+      "last_seen": "2026-12-29T17:58:33+00:00",
+      "is_new": true
     },
     {
       "id": "198830472",
@@ -7733,6 +8040,82 @@
       "is_new": false
     },
     {
+      "id": "26983262598022539",
+      "source": "facebook_marketplace",
+      "title": "Na prenájom 2-izbový byt v centre Bratislavy",
+      "url": "https://www.facebook.com/marketplace/item/26983262598022539/",
+      "price": 890.0,
+      "total_price": null,
+      "services": null,
+      "area": null,
+      "rooms": null,
+      "layout_raw": "2 rooms",
+      "layout_class": "fallback",
+      "district": null,
+      "furnished": null,
+      "available_from": null,
+      "available_immediately": false,
+      "availability_unknown": true,
+      "image_url": "https://scontent.fbts8-1.fna.fbcdn.net/v/t39.30808-6/745282932_4492827147621769_2406190918231160500_n.jpg?stp=c256.0.1536.1536a_dst-jpg_tt6&cstp=mx1536x1536&ctp=s261x260&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=946e27&_nc_ohc=hTL8B-36_v0Q7kNvwGBUi8D&_nc_oc=AdpfzvmzZdaaSZ8GZ9ZnrrSZDxOtWG9x9a4qmhmbCyCMeAWfuWvB36Enrmv3FqnDy-c&_nc_zt=23&_nc_ht=scontent.fbts8-1.fna&_nc_gid=g203tDytM08jFS4mHO8zkQ&_nc_ss=7b3a8&oh=00_AQZchEpzHoIZDZxKhRoIY8dJaW5u979o6TYr-ozjqOTxAQ&oe=6B39DB7B",
+      "category": "Facebook Marketplace",
+      "description": "Na prenájom 2-izbový byt v centre Bratislavy",
+      "balcony": false,
+      "elevator": false,
+      "parking": false,
+      "posted_at": "2026-07-06T09:00:12+00:00",
+      "verified": null,
+      "verified_at": null,
+      "score": 22,
+      "reasons": [
+        "€890/mo rent",
+        "utilities not stated",
+        "fallback layout 2 rooms",
+        "furnished unknown",
+        "availability date unknown"
+      ],
+      "first_seen": "2026-12-29T17:58:33+00:00",
+      "last_seen": "2026-12-29T17:58:33+00:00",
+      "is_new": true
+    },
+    {
+      "id": "1195451652820125",
+      "source": "facebook_marketplace",
+      "title": "🏡NA PRENÁJOM | 2-IZBOVÝ BYT | ČESKÁ ULICA, BRATISLAVA – NOVÉ MESTO",
+      "url": "https://www.facebook.com/marketplace/item/1195451652820125/",
+      "price": 900.0,
+      "total_price": null,
+      "services": null,
+      "area": null,
+      "rooms": null,
+      "layout_raw": "2 rooms",
+      "layout_class": "fallback",
+      "district": "Nové Mesto",
+      "furnished": null,
+      "available_from": null,
+      "available_immediately": false,
+      "availability_unknown": true,
+      "image_url": "https://scontent.fbts7-1.fna.fbcdn.net/v/t39.84726-6/933214847_911301555375217_2329693445494772803_n.jpg?stp=c54.0.260.260a_dst-jpg_p261x260_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=yBvFkTNvyAAQ7kNvwGC4NX0&_nc_oc=Adrno7Lzdwq6zf52Rlhy9ECrnXxrNFwAnMJAt0J7iFuG7kXtZrek3SIacyZrc4xSxMo&_nc_zt=14&_nc_ht=scontent.fbts7-1.fna&_nc_gid=8zYt6NCkNNkjt5y7vo-yzw&_nc_ss=7b3a8&oh=00_AQaTL9HOnYPB21GR-28x0YQqmkcFpBZYGeeslgg_Jw1BfA&oe=6B39B459",
+      "category": "Facebook Marketplace",
+      "description": "🏡NA PRENÁJOM | 2-IZBOVÝ BYT | ČESKÁ ULICA, BRATISLAVA – NOVÉ MESTO",
+      "balcony": false,
+      "elevator": false,
+      "parking": false,
+      "posted_at": "2026-12-15T07:12:38+00:00",
+      "verified": null,
+      "verified_at": null,
+      "score": 22,
+      "reasons": [
+        "€900/mo rent",
+        "utilities not stated",
+        "fallback layout 2 rooms",
+        "furnished unknown",
+        "availability date unknown"
+      ],
+      "first_seen": "2026-12-29T17:58:33+00:00",
+      "last_seen": "2026-12-29T17:58:33+00:00",
+      "is_new": true
+    },
+    {
       "id": "971235825950498",
       "source": "facebook_marketplace",
       "title": "🏡 2-izbový byt na prenájom | Eden Park, Ružinov Bratislava | Bez realitky",
@@ -7909,7 +8292,7 @@
       "parking": false,
       "posted_at": "2026-12-29",
       "verified": true,
-      "verified_at": "2026-12-29T17:45:36+00:00",
+      "verified_at": "2026-12-29T17:59:45+00:00",
       "score": 18,
       "reasons": [
         "€900/mo rent",
@@ -7920,7 +8303,7 @@
         "90 m²"
       ],
       "first_seen": "2026-12-29T05:02:24+00:00",
-      "last_seen": "2026-12-29T17:45:52+00:00",
+      "last_seen": "2026-12-29T17:59:55+00:00",
       "is_new": false
     },
     {
@@ -9558,654 +9941,6 @@
       "is_new": false
     },
     {
-      "id": "4547758358834306",
-      "source": "facebook_marketplace",
-      "title": "Prenájom útulný 2 iz byt, 45m2, v centre Bratislavy",
-      "url": "https://www.facebook.com/marketplace/item/4547758358834306/",
-      "price": 890.0,
-      "total_price": null,
-      "services": null,
-      "area": 45.0,
-      "rooms": null,
-      "layout_raw": "2 rooms",
-      "layout_class": "fallback",
-      "district": null,
-      "furnished": null,
-      "available_from": null,
-      "available_immediately": false,
-      "availability_unknown": true,
-      "image_url": "https://scontent.fbts8-1.fna.fbcdn.net/v/t39.30808-6/930209816_10240213232701493_3692033674146479098_n.jpg?stp=c0.84.768.768a_dst-jpg_tt6&cstp=mx768x768&ctp=s261x260&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=454cf4&_nc_ohc=6rD66fViHhIQ7kNvwFgMWZp&_nc_oc=Adry-qd-wuTfbn2Z5JJJ3cDX2DfKKb2H6WZw4j7Mtw4DW5oAi8p8dP1j-uLnFfk49v4&_nc_zt=23&_nc_ht=scontent.fbts8-1.fna&_nc_gid=8zYt6NCkNNkjt5y7vo-yzw&_nc_ss=7b3a8&oh=00_AQZX0u-D3go06ZyBpjG0TbR4qxcFUO6H3tQjBeoxKduZ2Q&oe=6B39C90D",
-      "category": "Facebook Marketplace",
-      "description": "Prenájom útulný 2 iz byt, 45m2, v centre Bratislavy",
-      "balcony": false,
-      "elevator": false,
-      "parking": false,
-      "posted_at": "2026-10-26T11:34:57+00:00",
-      "verified": null,
-      "verified_at": null,
-      "score": 24,
-      "reasons": [
-        "€890/mo rent",
-        "utilities not stated",
-        "fallback layout 2 rooms",
-        "furnished unknown",
-        "availability date unknown",
-        "45 m²"
-      ],
-      "first_seen": "2026-12-29T16:45:54+00:00",
-      "last_seen": "2026-12-29T17:58:33+00:00",
-      "is_new": false
-    },
-    {
-      "id": "1455127186781088",
-      "source": "facebook_marketplace",
-      "title": "2 spální 1 kúpeľňa Byt/obytný dom",
-      "url": "https://www.facebook.com/marketplace/item/1455127186781088/",
-      "price": 830.0,
-      "total_price": null,
-      "services": null,
-      "area": null,
-      "rooms": null,
-      "layout_raw": null,
-      "layout_class": "unknown",
-      "district": null,
-      "furnished": null,
-      "available_from": null,
-      "available_immediately": false,
-      "availability_unknown": true,
-      "image_url": "https://scontent.fbts8-1.fna.fbcdn.net/v/t39.84726-6/937401550_1216357230971327_7616399564698775803_n.jpg?stp=c0.43.261.261a_dst-jpg_p261x260_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=ai6Qs1m_cA8Q7kNvwGSepSp&_nc_oc=AdoY2XVJMCoyJgF3JD1dGedcvwyQMzmRZjUv0fFX7LLtl13ubFF5RivGafuB_6Ip8nw&_nc_zt=14&_nc_ht=scontent.fbts8-1.fna&_nc_gid=efFoQ9EKQTb5_Io-vRit4Q&_nc_ss=7b3a8&oh=00_AQYbJ6ZZp0YKtawhMpYrdf8JxKR6Pd_TMNeQOtOnPwoM_w&oe=6B39CA54",
-      "category": "Facebook Marketplace",
-      "description": "2 spální 1 kúpeľňa Byt/obytný dom",
-      "balcony": false,
-      "elevator": false,
-      "parking": false,
-      "posted_at": "2026-12-14T17:43:34+00:00",
-      "verified": null,
-      "verified_at": null,
-      "score": 10,
-      "reasons": [
-        "€830/mo rent",
-        "utilities not stated",
-        "layout unclear — check rooms",
-        "furnished unknown",
-        "availability date unknown"
-      ],
-      "first_seen": "2026-12-29T16:45:54+00:00",
-      "last_seen": "2026-12-29T17:58:33+00:00",
-      "is_new": false
-    },
-    {
-      "id": "1482172614088368",
-      "source": "facebook_marketplace",
-      "title": "Prenajom",
-      "url": "https://www.facebook.com/marketplace/item/1482172614088368/",
-      "price": 850.0,
-      "total_price": null,
-      "services": null,
-      "area": null,
-      "rooms": null,
-      "layout_raw": null,
-      "layout_class": "unknown",
-      "district": null,
-      "furnished": null,
-      "available_from": null,
-      "available_immediately": false,
-      "availability_unknown": true,
-      "image_url": "https://scontent.fbts8-1.fna.fbcdn.net/v/t39.84726-6/924072967_1669490397862538_958132998283954002_n.jpg?stp=c0.101.261.261a_dst-jpg_p261x260_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=EfGHby4ec2wQ7kNvwEfKPtr&_nc_oc=Adrzzt7h6-HXnShb9zLSOh92yvVlw5w3_DouN1Fu82YNqeJtpWpnmsDg57b0AR2lb4o&_nc_zt=14&_nc_ht=scontent.fbts8-1.fna&_nc_gid=8zYt6NCkNNkjt5y7vo-yzw&_nc_ss=7b3a8&oh=00_AQb07F1h2be_MYFAmnYoDkpBczSSg-ZV6bV0iC2kvShdTw&oe=6B39ACDD",
-      "category": "Facebook Marketplace",
-      "description": "Prenajom",
-      "balcony": false,
-      "elevator": false,
-      "parking": false,
-      "posted_at": "2026-11-22T15:15:27+00:00",
-      "verified": null,
-      "verified_at": null,
-      "score": 10,
-      "reasons": [
-        "€850/mo rent",
-        "utilities not stated",
-        "layout unclear — check rooms",
-        "furnished unknown",
-        "availability date unknown"
-      ],
-      "first_seen": "2026-12-29T16:45:54+00:00",
-      "last_seen": "2026-12-29T17:58:33+00:00",
-      "is_new": false
-    },
-    {
-      "id": "1641797563706086",
-      "source": "facebook_marketplace",
-      "title": "3 spální 1 kúpeľňa Byt/obytný dom",
-      "url": "https://www.facebook.com/marketplace/item/1641797563706086/",
-      "price": 900.0,
-      "total_price": null,
-      "services": null,
-      "area": null,
-      "rooms": null,
-      "layout_raw": null,
-      "layout_class": "unknown",
-      "district": null,
-      "furnished": null,
-      "available_from": null,
-      "available_immediately": false,
-      "availability_unknown": true,
-      "image_url": "https://scontent.fbts7-1.fna.fbcdn.net/v/t39.84726-6/928738403_1143154018465187_160628382108956280_n.jpg?stp=c43.0.260.260a_dst-jpg_p261x260_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=7IQfxcrecI4Q7kNvwGuB9aK&_nc_oc=AdoK9XONgawV0OG-jFMxTfhaasZ5b0JmyfR3x4DAM8sG_E0kgz0yYb3Ppoy5mG95SYk&_nc_zt=14&_nc_ht=scontent.fbts7-1.fna&_nc_gid=B6TvxuSpjfwZi-1IX6tfQg&_nc_ss=7b3a8&oh=00_AQZ0KPvGO-Ssc-kyDQ4DrqS-NkFFF-E0GeXYblOg6plEGQ&oe=6B39AF73",
-      "category": "Facebook Marketplace",
-      "description": "3 spální 1 kúpeľňa Byt/obytný dom",
-      "balcony": false,
-      "elevator": false,
-      "parking": false,
-      "posted_at": "2026-12-03T16:16:40+00:00",
-      "verified": null,
-      "verified_at": null,
-      "score": 10,
-      "reasons": [
-        "€900/mo rent",
-        "utilities not stated",
-        "layout unclear — check rooms",
-        "furnished unknown",
-        "availability date unknown"
-      ],
-      "first_seen": "2026-12-29T16:45:54+00:00",
-      "last_seen": "2026-12-29T17:58:33+00:00",
-      "is_new": false
-    },
-    {
-      "id": "1049193014383870",
-      "source": "facebook_marketplace",
-      "title": "Prenájom samostatnej časti rodinného domu Bratislava Rača - Východné nádražie",
-      "url": "https://www.facebook.com/marketplace/item/1049193014383870/",
-      "price": 900.0,
-      "total_price": null,
-      "services": null,
-      "area": null,
-      "rooms": null,
-      "layout_raw": null,
-      "layout_class": "unknown",
-      "district": "Rača",
-      "furnished": null,
-      "available_from": null,
-      "available_immediately": false,
-      "availability_unknown": true,
-      "image_url": "https://scontent.fbts7-1.fna.fbcdn.net/v/t39.30808-6/762974766_1765349828156730_2125806691722115743_n.jpg?stp=c0.169.1536.1536a_dst-jpg_tt6&cstp=mx1536x1536&ctp=s261x260&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=454cf4&_nc_ohc=usIH9qtovCEQ7kNvwF7-WP6&_nc_oc=Ado0EatX6GSNMvnxFtGl-vulAuTeiFOKNEgHIjEYG6OEsLEHivDMCvoE8Prik92sXZ0&_nc_zt=23&_nc_ht=scontent.fbts7-1.fna&_nc_gid=aynbNNlBOvsLQK4ruS_zhQ&_nc_ss=7b3a8&oh=00_AQbWDNiP1P4-9p5rCsHDeZWsrEGy5RyWWJGPpYa65T7SCQ&oe=6B39E0CF",
-      "category": "Facebook Marketplace",
-      "description": "Prenájom samostatnej časti rodinného domu Bratislava Rača - Východné nádražie",
-      "balcony": false,
-      "elevator": false,
-      "parking": false,
-      "posted_at": "2026-07-06T11:17:48+00:00",
-      "verified": null,
-      "verified_at": null,
-      "score": 10,
-      "reasons": [
-        "€900/mo rent",
-        "utilities not stated",
-        "layout unclear — check rooms",
-        "furnished unknown",
-        "availability date unknown"
-      ],
-      "first_seen": "2026-12-29T16:45:54+00:00",
-      "last_seen": "2026-12-29T17:58:33+00:00",
-      "is_new": false
-    },
-    {
-      "id": "1150472954603978",
-      "source": "facebook_marketplace",
-      "title": "Byvanie so záhradou v Bratislave !",
-      "url": "https://www.facebook.com/marketplace/item/1150472954603978/",
-      "price": 900.0,
-      "total_price": null,
-      "services": null,
-      "area": null,
-      "rooms": null,
-      "layout_raw": null,
-      "layout_class": "unknown",
-      "district": null,
-      "furnished": null,
-      "available_from": null,
-      "available_immediately": false,
-      "availability_unknown": true,
-      "image_url": "https://scontent.fbts7-1.fna.fbcdn.net/v/t39.84726-6/855454884_1856196815561705_7444589262155204428_n.jpg?stp=c0.43.261.261a_dst-jpg_p261x260_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=EUCKnQwrwioQ7kNvwFMa1zZ&_nc_oc=Adpi5Mik5ldinCripG3x7bX8jpYuB4Ox6vnfZJ4QZ72flDeD_RMs7Lu8_q_A1ufrPfk&_nc_zt=14&_nc_ht=scontent.fbts7-1.fna&_nc_gid=g203tDytM08jFS4mHO8zkQ&_nc_ss=7b3a8&oh=00_AQbZvxh-mJGXejEeh5WjRtnfFCay9PRuaASTFwgWG5XASg&oe=6B39B9A4",
-      "category": "Facebook Marketplace",
-      "description": "Byvanie so záhradou v Bratislave !",
-      "balcony": false,
-      "elevator": false,
-      "parking": false,
-      "posted_at": "2026-10-21T12:36:16+00:00",
-      "verified": null,
-      "verified_at": null,
-      "score": 10,
-      "reasons": [
-        "€900/mo rent",
-        "utilities not stated",
-        "layout unclear — check rooms",
-        "furnished unknown",
-        "availability date unknown"
-      ],
-      "first_seen": "2026-12-29T16:45:54+00:00",
-      "last_seen": "2026-12-29T17:58:33+00:00",
-      "is_new": false
-    },
-    {
-      "id": "1806531503602308",
-      "source": "facebook_marketplace",
-      "title": "Prenájom apartmánu",
-      "url": "https://www.facebook.com/marketplace/item/1806531503602308/",
-      "price": 900.0,
-      "total_price": null,
-      "services": null,
-      "area": null,
-      "rooms": null,
-      "layout_raw": null,
-      "layout_class": "unknown",
-      "district": null,
-      "furnished": null,
-      "available_from": null,
-      "available_immediately": false,
-      "availability_unknown": true,
-      "image_url": "https://scontent.fbts8-1.fna.fbcdn.net/v/t39.84726-6/855449996_2383572662413784_5715733006105859288_n.jpg?stp=c65.0.260.260a_dst-jpg_p261x260_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=zS4E0vfIPr8Q7kNvwH6WMqA&_nc_oc=AdqqK7PF5vAYqjMGjExahWPFRDJtVqT1vj_qn5o9atiQ2ZMx5nrvYld6vC7iTof2rP8&_nc_zt=14&_nc_ht=scontent.fbts8-1.fna&_nc_gid=g203tDytM08jFS4mHO8zkQ&_nc_ss=7b3a8&oh=00_AQYYb6CnDxNXnQ83NjwlSCIK5-vLAIWx86l3LI0wri34lg&oe=6B39D851",
-      "category": "Facebook Marketplace",
-      "description": "Prenájom apartmánu",
-      "balcony": false,
-      "elevator": false,
-      "parking": false,
-      "posted_at": "2026-10-19T12:15:46+00:00",
-      "verified": null,
-      "verified_at": null,
-      "score": 10,
-      "reasons": [
-        "€900/mo rent",
-        "utilities not stated",
-        "layout unclear — check rooms",
-        "furnished unknown",
-        "availability date unknown"
-      ],
-      "first_seen": "2026-12-29T16:45:54+00:00",
-      "last_seen": "2026-12-29T17:58:33+00:00",
-      "is_new": false
-    },
-    {
-      "id": "29164816943149126",
-      "source": "facebook_marketplace",
-      "title": "2 spální 1 kúpeľňa Byt/obytný dom",
-      "url": "https://www.facebook.com/marketplace/item/29164816943149126/",
-      "price": 950.0,
-      "total_price": null,
-      "services": null,
-      "area": null,
-      "rooms": null,
-      "layout_raw": null,
-      "layout_class": "unknown",
-      "district": null,
-      "furnished": null,
-      "available_from": null,
-      "available_immediately": false,
-      "availability_unknown": true,
-      "image_url": "https://scontent.fbts8-1.fna.fbcdn.net/v/t39.84726-6/891512217_1423328403117402_2422324375767061091_n.jpg?stp=c65.0.260.260a_dst-jpg_p261x260_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=g42H_vEsp1cQ7kNvwEV0xkM&_nc_oc=AdoDXbcVhHjXRlrZbO7FX0oRjKA0Ll7TOyQqu8dx3f15xN7h9V23TLt110m8igKYCEs&_nc_zt=14&_nc_ht=scontent.fbts8-1.fna&_nc_gid=hBGGPGnrc7F97kPjz6is6Q&_nc_ss=7b3a8&oh=00_AQZwL72TnHorpaMLVYmoYzHUqFHUmXuyLFOxkWqKW4YMYw&oe=6B39CB73",
-      "category": "Facebook Marketplace",
-      "description": "2 spální 1 kúpeľňa Byt/obytný dom",
-      "balcony": false,
-      "elevator": false,
-      "parking": false,
-      "posted_at": "2026-11-04T19:13:00+00:00",
-      "verified": null,
-      "verified_at": null,
-      "score": 7,
-      "reasons": [
-        "€950/mo rent",
-        "utilities not stated",
-        "layout unclear — check rooms",
-        "furnished unknown",
-        "availability date unknown"
-      ],
-      "first_seen": "2026-12-29T16:45:54+00:00",
-      "last_seen": "2026-12-29T16:45:54+00:00",
-      "is_new": true
-    },
-    {
-      "id": "2069477813658796",
-      "source": "facebook_marketplace",
-      "title": "Prenájom domu - Bratislava",
-      "url": "https://www.facebook.com/marketplace/item/2069477813658796/",
-      "price": 1000.0,
-      "total_price": null,
-      "services": null,
-      "area": null,
-      "rooms": null,
-      "layout_raw": null,
-      "layout_class": "unknown",
-      "district": null,
-      "furnished": null,
-      "available_from": null,
-      "available_immediately": false,
-      "availability_unknown": true,
-      "image_url": "https://scontent.fbts7-1.fna.fbcdn.net/v/t39.84726-6/798894688_1613655247133409_6364047775660051134_n.jpg?stp=c43.0.260.260a_dst-jpg_p261x260_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=4tG-zZp38-kQ7kNvwE3XuJ_&_nc_oc=AdomT_uDkGfwboq1BFkjagEkLhoXjSWM9xVIms-cg9vj0667Z4ILvPnYmAWMsijgNCY&_nc_zt=14&_nc_ht=scontent.fbts7-1.fna&_nc_gid=B6TvxuSpjfwZi-1IX6tfQg&_nc_ss=7b3a8&oh=00_AQYY3J9KTz5vPQAACXA5qov-4SOhwGz6segs4v4PCckc4g&oe=6B39AEC7",
-      "category": "Facebook Marketplace",
-      "description": "Prenájom domu - Bratislava",
-      "balcony": false,
-      "elevator": false,
-      "parking": false,
-      "posted_at": "2026-09-06T18:25:57+00:00",
-      "verified": null,
-      "verified_at": null,
-      "score": 7,
-      "reasons": [
-        "€1000/mo rent",
-        "utilities not stated",
-        "layout unclear — check rooms",
-        "furnished unknown",
-        "availability date unknown"
-      ],
-      "first_seen": "2026-12-29T16:45:54+00:00",
-      "last_seen": "2026-12-29T17:58:33+00:00",
-      "is_new": false
-    },
-    {
-      "id": "29737737802548372",
-      "source": "facebook_group",
-      "title": "[Facebook] Ahojte 👋",
-      "url": "https://www.facebook.com/groups/736040483144823/posts/29737737802548372/",
-      "price": 700.0,
-      "total_price": 700.0,
-      "services": null,
-      "area": null,
-      "rooms": null,
-      "layout_raw": "2 rooms",
-      "layout_class": "fallback",
-      "district": null,
-      "furnished": null,
-      "available_from": null,
-      "available_immediately": false,
-      "availability_unknown": true,
-      "image_url": null,
-      "category": "Facebook group",
-      "description": "Ahojte 👋\nOd 1. 2. hľadáme v Bratislave 1-izbový, prípadne menší 2-izbový byt pre 2 pracujúce osoby. Sme nefajčiari a bez zvieratiek ❤️\n\n• cena do 700 € vrátane energií\n\n• dostupné parkovanie\n\nAk o niečom viete, budeme radi za správu. RK, prosím, nekontaktovať ✌🏼",
-      "balcony": false,
-      "elevator": false,
-      "parking": true,
-      "posted_at": "2026-12-27T21:10:50+00:00",
-      "verified": null,
-      "verified_at": null,
-      "score": 49,
-      "reasons": [
-        "€700/mo rent",
-        "€700 all-in",
-        "fallback layout 2 rooms",
-        "furnished unknown",
-        "availability date unknown"
-      ],
-      "first_seen": "2026-12-29T17:58:33+00:00",
-      "last_seen": "2026-12-29T17:58:33+00:00",
-      "is_new": true
-    },
-    {
-      "id": "2126655354675905",
-      "source": "facebook_group",
-      "title": "[Facebook] 🏡**NA PRENÁJOM | ŠTÝLOVÝ DOMČEK V BRATISLAVE – RAČI | 70 m² | PARKOVANIE**",
-      "url": "https://www.facebook.com/groups/byvaniebytybratislava/posts/2126655354675905/",
-      "price": 700.0,
-      "total_price": null,
-      "services": null,
-      "area": 70.0,
-      "rooms": null,
-      "layout_raw": null,
-      "layout_class": "unknown",
-      "district": "Rača",
-      "furnished": true,
-      "available_from": null,
-      "available_immediately": false,
-      "availability_unknown": true,
-      "image_url": null,
-      "category": "Facebook group",
-      "description": "🏡**NA PRENÁJOM | ŠTÝLOVÝ DOMČEK V BRATISLAVE – RAČI | 70 m² | PARKOVANIE**\n\nHľadáte pokojné bývanie s dobrou dostupnosťou do centra Bratislavy? Možno ste práve našli to pravé! 😊\n\nSo súhlasom majiteľa ponúkame na prenájom**kompletne zrekonštruovaný a zariadený domček s výmerou 70 m²**, ktorý sa nachádza na Alstrovej ulici v obľúbenej bratislavskej Rači, v pokojnom spoločnom dvore.\n\nIdeálne bývanie pre 1 až 4 osoby – jednotlivcov, študentov, pracujúcich alebo menšiu rodinu.\n\n✨**ČO VÁS ČAKÁ?**\n\n🛏️ 4 plnohodnotné lôžka na dvoch praktických vyklápacích poschodových posteliach\n\n🍽️ Samostatná, kompletne vybavená kuchyňa s jedálenským kútom\n\n🛋️ Útulná obývacia časť s rozkladacou sedačkou a TV\n\n🛁 Kúpeľňa s vaňou, WC a práčkou\n\n👗 Samostatný šatník a množstvo úložného priestoru\n\n🚗 Vlastné parkovacie miesto priamo vo dvore\n\n📍 Pokojné prostredie Rače a priame spojenie MHD do centra mesta\n\n💶**CENA: 700 € / mesiac + energie podľa počtu osôb**\n\nPri podpise nájomnej zmluvy sa hradí prvé nájomné, vratná kaucia a provízia realitnej kancelárii.\n\n📩**Zaujala vás táto ponuka? **Napíšte nám správu a radi vám poskytneme bližšie informácie alebo dohodneme osobnú obhliadku: **ZuMa Real, s.r.o., +[phone hidden] (WhatsApp)**\n\n**Príjemné bývanie, dostatok priestoru a parkovanie – to všetko na jednom mieste!**🏡",
-      "balcony": false,
-      "elevator": false,
-      "parking": true,
-      "posted_at": "2026-12-29T07:40:46+00:00",
-      "verified": null,
-      "verified_at": null,
-      "score": 40,
-      "reasons": [
-        "€700/mo rent",
-        "utilities not stated",
-        "layout unclear — check rooms",
-        "furnished",
-        "availability date unknown",
-        "70 m²"
-      ],
-      "first_seen": "2026-12-29T17:58:33+00:00",
-      "last_seen": "2026-12-29T17:58:33+00:00",
-      "is_new": true
-    },
-    {
-      "id": "1475866214012832",
-      "source": "facebook_marketplace",
-      "title": "Prenájom 3 Izbovy byt",
-      "url": "https://www.facebook.com/marketplace/item/1475866214012832/",
-      "price": 1000.0,
-      "total_price": null,
-      "services": null,
-      "area": null,
-      "rooms": null,
-      "layout_raw": null,
-      "layout_class": "primary",
-      "district": null,
-      "furnished": null,
-      "available_from": null,
-      "available_immediately": false,
-      "availability_unknown": true,
-      "image_url": "https://scontent.fbts7-1.fna.fbcdn.net/v/t39.84726-6/934378619_2274619173476168_6868266064939766798_n.jpg?stp=c0.41.261.261a_dst-jpg_p261x260_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=KF_44UWDtZUQ7kNvwFIw7WI&_nc_oc=Ado2rwlvN_IW_lqKb4XyBy1BEI8H3ICqzHJkxMu5xApzcmUL_66JxDJFjz0efJZnQZw&_nc_zt=14&_nc_ht=scontent.fbts7-1.fna&_nc_gid=B6TvxuSpjfwZi-1IX6tfQg&_nc_ss=7b3a8&oh=00_AQbaAKjmVz1mFKAHp-MzFL_-oaKO8geOXZDFe1eqUAdu-Q&oe=6B39C5F2",
-      "category": "Facebook Marketplace",
-      "description": "Prenájom 3 Izbovy byt",
-      "balcony": false,
-      "elevator": false,
-      "parking": false,
-      "posted_at": "2026-12-09T06:36:19+00:00",
-      "verified": null,
-      "verified_at": null,
-      "score": 32,
-      "reasons": [
-        "€1000/mo rent",
-        "utilities not stated",
-        "layout 3+ rooms",
-        "furnished unknown",
-        "availability date unknown"
-      ],
-      "first_seen": "2026-12-29T17:58:33+00:00",
-      "last_seen": "2026-12-29T17:58:33+00:00",
-      "is_new": true
-    },
-    {
-      "id": "946389178167809",
-      "source": "facebook_marketplace",
-      "title": "2 izbovy byt v Marianke na prenájom",
-      "url": "https://www.facebook.com/marketplace/item/946389178167809/",
-      "price": 650.0,
-      "total_price": null,
-      "services": null,
-      "area": null,
-      "rooms": null,
-      "layout_raw": "2 rooms",
-      "layout_class": "fallback",
-      "district": null,
-      "furnished": null,
-      "available_from": null,
-      "available_immediately": false,
-      "availability_unknown": true,
-      "image_url": "https://scontent.fbts8-1.fna.fbcdn.net/v/t39.84726-6/855382161_1082160064436943_7164167864727332230_n.jpg?stp=c0.101.261.261a_dst-jpg_p261x260_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=y2a20npYU2cQ7kNvwHrMsMT&_nc_oc=AdrN3DCqI-lIajkUaiYkSwH1JEWwLG4ht38o7dRzDdeZHSbN2_eJ_gHELAbLOxbkK5A&_nc_zt=14&_nc_ht=scontent.fbts8-1.fna&_nc_gid=B6TvxuSpjfwZi-1IX6tfQg&_nc_ss=7b3a8&oh=00_AQYlAMyWeE3AAp-NcLAoE-jTyfdhTUdmdunt6nvvTS2oOA&oe=6B39B6E0",
-      "category": "Facebook Marketplace",
-      "description": "2 izbovy byt v Marianke na prenájom",
-      "balcony": false,
-      "elevator": false,
-      "parking": false,
-      "posted_at": "2026-10-16T17:05:24+00:00",
-      "verified": null,
-      "verified_at": null,
-      "score": 27,
-      "reasons": [
-        "€650/mo rent",
-        "utilities not stated",
-        "fallback layout 2 rooms",
-        "furnished unknown",
-        "availability date unknown"
-      ],
-      "first_seen": "2026-12-29T17:58:33+00:00",
-      "last_seen": "2026-12-29T17:58:33+00:00",
-      "is_new": true
-    },
-    {
-      "id": "1965728594868048",
-      "source": "facebook_marketplace",
-      "title": "2 Beds 1 Bath Apartment/condo",
-      "url": "https://www.facebook.com/marketplace/item/1965728594868048/",
-      "price": 700.0,
-      "total_price": null,
-      "services": null,
-      "area": null,
-      "rooms": null,
-      "layout_raw": "2 rooms",
-      "layout_class": "fallback",
-      "district": null,
-      "furnished": null,
-      "available_from": null,
-      "available_immediately": false,
-      "availability_unknown": true,
-      "image_url": "https://scontent.fbts8-1.fna.fbcdn.net/v/t39.84726-6/931699443_2561612224330893_4130545524052126780_n.jpg?stp=c43.0.260.260a_dst-jpg_p261x260_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=i34IsXmtJxwQ7kNvwEP4qgS&_nc_oc=AdqGBF4Sbor5at6caxLaTqz-t3jjR5fD5uzr4BG0JvW3hrQyFA11HP4mYM15yWbWJ90&_nc_zt=14&_nc_ht=scontent.fbts8-1.fna&_nc_gid=aynbNNlBOvsLQK4ruS_zhQ&_nc_ss=7b3a8&oh=00_AQY-mPY8Ux0Q4I7kZv0X6XJzAwQeJcWnj2H4qGrxCMtRAQ&oe=6B39B8E9",
-      "category": "Facebook Marketplace",
-      "description": "2 Beds 1 Bath Apartment/condo",
-      "balcony": false,
-      "elevator": false,
-      "parking": false,
-      "posted_at": "2026-12-03T06:15:22+00:00",
-      "verified": null,
-      "verified_at": null,
-      "score": 27,
-      "reasons": [
-        "€700/mo rent",
-        "utilities not stated",
-        "fallback layout 2 rooms",
-        "furnished unknown",
-        "availability date unknown"
-      ],
-      "first_seen": "2026-12-29T17:58:33+00:00",
-      "last_seen": "2026-12-29T17:58:33+00:00",
-      "is_new": true
-    },
-    {
-      "id": "1127832810184016",
-      "source": "facebook_marketplace",
-      "title": "Ponúkame na prenájom 2-izbový byt na Plynárenskej ul. S parkovaním v garáži",
-      "url": "https://www.facebook.com/marketplace/item/1127832810184016/",
-      "price": 850.0,
-      "total_price": null,
-      "services": null,
-      "area": null,
-      "rooms": null,
-      "layout_raw": "2 rooms",
-      "layout_class": "fallback",
-      "district": null,
-      "furnished": null,
-      "available_from": null,
-      "available_immediately": false,
-      "availability_unknown": true,
-      "image_url": "https://scontent.fbts7-1.fna.fbcdn.net/v/t39.84726-6/843510234_1117955067492193_4252052204659955259_n.jpg?stp=c65.0.260.260a_dst-jpg_p261x260_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=YJ6_5V_Sh3QQ7kNvwEmolrq&_nc_oc=Adqe5miNA-Acx8CIMSb2YHHFENJSaLrWqVwFMvigJpVPlxWra6fCu4rJ6YG3fksJAWI&_nc_zt=14&_nc_ht=scontent.fbts7-1.fna&_nc_gid=efFoQ9EKQTb5_Io-vRit4Q&_nc_ss=7b3a8&oh=00_AQa_ZXrw3lcvk1NYinDHIrlMZbny3o9vd9aXzGg1dmGrpA&oe=6B39DE33",
-      "category": "Facebook Marketplace",
-      "description": "Ponúkame na prenájom 2-izbový byt na Plynárenskej ul. S parkovaním v garáži",
-      "balcony": false,
-      "elevator": false,
-      "parking": true,
-      "posted_at": "2026-10-12T04:22:16+00:00",
-      "verified": null,
-      "verified_at": null,
-      "score": 24,
-      "reasons": [
-        "€850/mo rent",
-        "utilities not stated",
-        "fallback layout 2 rooms",
-        "furnished unknown",
-        "availability date unknown"
-      ],
-      "first_seen": "2026-12-29T17:58:33+00:00",
-      "last_seen": "2026-12-29T17:58:33+00:00",
-      "is_new": true
-    },
-    {
-      "id": "26983262598022539",
-      "source": "facebook_marketplace",
-      "title": "Na prenájom 2-izbový byt v centre Bratislavy",
-      "url": "https://www.facebook.com/marketplace/item/26983262598022539/",
-      "price": 890.0,
-      "total_price": null,
-      "services": null,
-      "area": null,
-      "rooms": null,
-      "layout_raw": "2 rooms",
-      "layout_class": "fallback",
-      "district": null,
-      "furnished": null,
-      "available_from": null,
-      "available_immediately": false,
-      "availability_unknown": true,
-      "image_url": "https://scontent.fbts8-1.fna.fbcdn.net/v/t39.30808-6/745282932_4492827147621769_2406190918231160500_n.jpg?stp=c256.0.1536.1536a_dst-jpg_tt6&cstp=mx1536x1536&ctp=s261x260&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=946e27&_nc_ohc=hTL8B-36_v0Q7kNvwGBUi8D&_nc_oc=AdpfzvmzZdaaSZ8GZ9ZnrrSZDxOtWG9x9a4qmhmbCyCMeAWfuWvB36Enrmv3FqnDy-c&_nc_zt=23&_nc_ht=scontent.fbts8-1.fna&_nc_gid=g203tDytM08jFS4mHO8zkQ&_nc_ss=7b3a8&oh=00_AQZchEpzHoIZDZxKhRoIY8dJaW5u979o6TYr-ozjqOTxAQ&oe=6B39DB7B",
-      "category": "Facebook Marketplace",
-      "description": "Na prenájom 2-izbový byt v centre Bratislavy",
-      "balcony": false,
-      "elevator": false,
-      "parking": false,
-      "posted_at": "2026-07-06T09:00:12+00:00",
-      "verified": null,
-      "verified_at": null,
-      "score": 22,
-      "reasons": [
-        "€890/mo rent",
-        "utilities not stated",
-        "fallback layout 2 rooms",
-        "furnished unknown",
-        "availability date unknown"
-      ],
-      "first_seen": "2026-12-29T17:58:33+00:00",
-      "last_seen": "2026-12-29T17:58:33+00:00",
-      "is_new": true
-    },
-    {
-      "id": "1195451652820125",
-      "source": "facebook_marketplace",
-      "title": "🏡NA PRENÁJOM | 2-IZBOVÝ BYT | ČESKÁ ULICA, BRATISLAVA – NOVÉ MESTO",
-      "url": "https://www.facebook.com/marketplace/item/1195451652820125/",
-      "price": 900.0,
-      "total_price": null,
-      "services": null,
-      "area": null,
-      "rooms": null,
-      "layout_raw": "2 rooms",
-      "layout_class": "fallback",
-      "district": "Nové Mesto",
-      "furnished": null,
-      "available_from": null,
-      "available_immediately": false,
-      "availability_unknown": true,
-      "image_url": "https://scontent.fbts7-1.fna.fbcdn.net/v/t39.84726-6/933214847_911301555375217_2329693445494772803_n.jpg?stp=c54.0.260.260a_dst-jpg_p261x260_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=yBvFkTNvyAAQ7kNvwGC4NX0&_nc_oc=Adrno7Lzdwq6zf52Rlhy9ECrnXxrNFwAnMJAt0J7iFuG7kXtZrek3SIacyZrc4xSxMo&_nc_zt=14&_nc_ht=scontent.fbts7-1.fna&_nc_gid=8zYt6NCkNNkjt5y7vo-yzw&_nc_ss=7b3a8&oh=00_AQaTL9HOnYPB21GR-28x0YQqmkcFpBZYGeeslgg_Jw1BfA&oe=6B39B459",
-      "category": "Facebook Marketplace",
-      "description": "🏡NA PRENÁJOM | 2-IZBOVÝ BYT | ČESKÁ ULICA, BRATISLAVA – NOVÉ MESTO",
-      "balcony": false,
-      "elevator": false,
-      "parking": false,
-      "posted_at": "2026-12-15T07:12:38+00:00",
-      "verified": null,
-      "verified_at": null,
-      "score": 22,
-      "reasons": [
-        "€900/mo rent",
-        "utilities not stated",
-        "fallback layout 2 rooms",
-        "furnished unknown",
-        "availability date unknown"
-      ],
-      "first_seen": "2026-12-29T17:58:33+00:00",
-      "last_seen": "2026-12-29T17:58:33+00:00",
-      "is_new": true
-    },
-    {
       "id": "1072809732231394",
       "source": "facebook_marketplace",
       "title": "Prenájom izby – Bratislava, Nové Mesto (Stará Vajnorská)",
@@ -10546,6 +10281,310 @@
       "first_seen": "2026-12-29T17:58:33+00:00",
       "last_seen": "2026-12-29T17:58:33+00:00",
       "is_new": true
+    },
+    {
+      "id": "1455127186781088",
+      "source": "facebook_marketplace",
+      "title": "2 spální 1 kúpeľňa Byt/obytný dom",
+      "url": "https://www.facebook.com/marketplace/item/1455127186781088/",
+      "price": 830.0,
+      "total_price": null,
+      "services": null,
+      "area": null,
+      "rooms": null,
+      "layout_raw": null,
+      "layout_class": "unknown",
+      "district": null,
+      "furnished": null,
+      "available_from": null,
+      "available_immediately": false,
+      "availability_unknown": true,
+      "image_url": "https://scontent.fbts8-1.fna.fbcdn.net/v/t39.84726-6/937401550_1216357230971327_7616399564698775803_n.jpg?stp=c0.43.261.261a_dst-jpg_p261x260_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=ai6Qs1m_cA8Q7kNvwGSepSp&_nc_oc=AdoY2XVJMCoyJgF3JD1dGedcvwyQMzmRZjUv0fFX7LLtl13ubFF5RivGafuB_6Ip8nw&_nc_zt=14&_nc_ht=scontent.fbts8-1.fna&_nc_gid=efFoQ9EKQTb5_Io-vRit4Q&_nc_ss=7b3a8&oh=00_AQYbJ6ZZp0YKtawhMpYrdf8JxKR6Pd_TMNeQOtOnPwoM_w&oe=6B39CA54",
+      "category": "Facebook Marketplace",
+      "description": "2 spální 1 kúpeľňa Byt/obytný dom",
+      "balcony": false,
+      "elevator": false,
+      "parking": false,
+      "posted_at": "2026-12-14T17:43:34+00:00",
+      "verified": null,
+      "verified_at": null,
+      "score": 10,
+      "reasons": [
+        "€830/mo rent",
+        "utilities not stated",
+        "layout unclear — check rooms",
+        "furnished unknown",
+        "availability date unknown"
+      ],
+      "first_seen": "2026-12-29T16:45:54+00:00",
+      "last_seen": "2026-12-29T17:58:33+00:00",
+      "is_new": false
+    },
+    {
+      "id": "1482172614088368",
+      "source": "facebook_marketplace",
+      "title": "Prenajom",
+      "url": "https://www.facebook.com/marketplace/item/1482172614088368/",
+      "price": 850.0,
+      "total_price": null,
+      "services": null,
+      "area": null,
+      "rooms": null,
+      "layout_raw": null,
+      "layout_class": "unknown",
+      "district": null,
+      "furnished": null,
+      "available_from": null,
+      "available_immediately": false,
+      "availability_unknown": true,
+      "image_url": "https://scontent.fbts8-1.fna.fbcdn.net/v/t39.84726-6/924072967_1669490397862538_958132998283954002_n.jpg?stp=c0.101.261.261a_dst-jpg_p261x260_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=EfGHby4ec2wQ7kNvwEfKPtr&_nc_oc=Adrzzt7h6-HXnShb9zLSOh92yvVlw5w3_DouN1Fu82YNqeJtpWpnmsDg57b0AR2lb4o&_nc_zt=14&_nc_ht=scontent.fbts8-1.fna&_nc_gid=8zYt6NCkNNkjt5y7vo-yzw&_nc_ss=7b3a8&oh=00_AQb07F1h2be_MYFAmnYoDkpBczSSg-ZV6bV0iC2kvShdTw&oe=6B39ACDD",
+      "category": "Facebook Marketplace",
+      "description": "Prenajom",
+      "balcony": false,
+      "elevator": false,
+      "parking": false,
+      "posted_at": "2026-11-22T15:15:27+00:00",
+      "verified": null,
+      "verified_at": null,
+      "score": 10,
+      "reasons": [
+        "€850/mo rent",
+        "utilities not stated",
+        "layout unclear — check rooms",
+        "furnished unknown",
+        "availability date unknown"
+      ],
+      "first_seen": "2026-12-29T16:45:54+00:00",
+      "last_seen": "2026-12-29T17:58:33+00:00",
+      "is_new": false
+    },
+    {
+      "id": "1641797563706086",
+      "source": "facebook_marketplace",
+      "title": "3 spální 1 kúpeľňa Byt/obytný dom",
+      "url": "https://www.facebook.com/marketplace/item/1641797563706086/",
+      "price": 900.0,
+      "total_price": null,
+      "services": null,
+      "area": null,
+      "rooms": null,
+      "layout_raw": null,
+      "layout_class": "unknown",
+      "district": null,
+      "furnished": null,
+      "available_from": null,
+      "available_immediately": false,
+      "availability_unknown": true,
+      "image_url": "https://scontent.fbts7-1.fna.fbcdn.net/v/t39.84726-6/928738403_1143154018465187_160628382108956280_n.jpg?stp=c43.0.260.260a_dst-jpg_p261x260_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=7IQfxcrecI4Q7kNvwGuB9aK&_nc_oc=AdoK9XONgawV0OG-jFMxTfhaasZ5b0JmyfR3x4DAM8sG_E0kgz0yYb3Ppoy5mG95SYk&_nc_zt=14&_nc_ht=scontent.fbts7-1.fna&_nc_gid=B6TvxuSpjfwZi-1IX6tfQg&_nc_ss=7b3a8&oh=00_AQZ0KPvGO-Ssc-kyDQ4DrqS-NkFFF-E0GeXYblOg6plEGQ&oe=6B39AF73",
+      "category": "Facebook Marketplace",
+      "description": "3 spální 1 kúpeľňa Byt/obytný dom",
+      "balcony": false,
+      "elevator": false,
+      "parking": false,
+      "posted_at": "2026-12-03T16:16:40+00:00",
+      "verified": null,
+      "verified_at": null,
+      "score": 10,
+      "reasons": [
+        "€900/mo rent",
+        "utilities not stated",
+        "layout unclear — check rooms",
+        "furnished unknown",
+        "availability date unknown"
+      ],
+      "first_seen": "2026-12-29T16:45:54+00:00",
+      "last_seen": "2026-12-29T17:58:33+00:00",
+      "is_new": false
+    },
+    {
+      "id": "1049193014383870",
+      "source": "facebook_marketplace",
+      "title": "Prenájom samostatnej časti rodinného domu Bratislava Rača - Východné nádražie",
+      "url": "https://www.facebook.com/marketplace/item/1049193014383870/",
+      "price": 900.0,
+      "total_price": null,
+      "services": null,
+      "area": null,
+      "rooms": null,
+      "layout_raw": null,
+      "layout_class": "unknown",
+      "district": "Rača",
+      "furnished": null,
+      "available_from": null,
+      "available_immediately": false,
+      "availability_unknown": true,
+      "image_url": "https://scontent.fbts7-1.fna.fbcdn.net/v/t39.30808-6/762974766_1765349828156730_2125806691722115743_n.jpg?stp=c0.169.1536.1536a_dst-jpg_tt6&cstp=mx1536x1536&ctp=s261x260&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=454cf4&_nc_ohc=usIH9qtovCEQ7kNvwF7-WP6&_nc_oc=Ado0EatX6GSNMvnxFtGl-vulAuTeiFOKNEgHIjEYG6OEsLEHivDMCvoE8Prik92sXZ0&_nc_zt=23&_nc_ht=scontent.fbts7-1.fna&_nc_gid=aynbNNlBOvsLQK4ruS_zhQ&_nc_ss=7b3a8&oh=00_AQbWDNiP1P4-9p5rCsHDeZWsrEGy5RyWWJGPpYa65T7SCQ&oe=6B39E0CF",
+      "category": "Facebook Marketplace",
+      "description": "Prenájom samostatnej časti rodinného domu Bratislava Rača - Východné nádražie",
+      "balcony": false,
+      "elevator": false,
+      "parking": false,
+      "posted_at": "2026-07-06T11:17:48+00:00",
+      "verified": null,
+      "verified_at": null,
+      "score": 10,
+      "reasons": [
+        "€900/mo rent",
+        "utilities not stated",
+        "layout unclear — check rooms",
+        "furnished unknown",
+        "availability date unknown"
+      ],
+      "first_seen": "2026-12-29T16:45:54+00:00",
+      "last_seen": "2026-12-29T17:58:33+00:00",
+      "is_new": false
+    },
+    {
+      "id": "1150472954603978",
+      "source": "facebook_marketplace",
+      "title": "Byvanie so záhradou v Bratislave !",
+      "url": "https://www.facebook.com/marketplace/item/1150472954603978/",
+      "price": 900.0,
+      "total_price": null,
+      "services": null,
+      "area": null,
+      "rooms": null,
+      "layout_raw": null,
+      "layout_class": "unknown",
+      "district": null,
+      "furnished": null,
+      "available_from": null,
+      "available_immediately": false,
+      "availability_unknown": true,
+      "image_url": "https://scontent.fbts7-1.fna.fbcdn.net/v/t39.84726-6/855454884_1856196815561705_7444589262155204428_n.jpg?stp=c0.43.261.261a_dst-jpg_p261x260_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=EUCKnQwrwioQ7kNvwFMa1zZ&_nc_oc=Adpi5Mik5ldinCripG3x7bX8jpYuB4Ox6vnfZJ4QZ72flDeD_RMs7Lu8_q_A1ufrPfk&_nc_zt=14&_nc_ht=scontent.fbts7-1.fna&_nc_gid=g203tDytM08jFS4mHO8zkQ&_nc_ss=7b3a8&oh=00_AQbZvxh-mJGXejEeh5WjRtnfFCay9PRuaASTFwgWG5XASg&oe=6B39B9A4",
+      "category": "Facebook Marketplace",
+      "description": "Byvanie so záhradou v Bratislave !",
+      "balcony": false,
+      "elevator": false,
+      "parking": false,
+      "posted_at": "2026-10-21T12:36:16+00:00",
+      "verified": null,
+      "verified_at": null,
+      "score": 10,
+      "reasons": [
+        "€900/mo rent",
+        "utilities not stated",
+        "layout unclear — check rooms",
+        "furnished unknown",
+        "availability date unknown"
+      ],
+      "first_seen": "2026-12-29T16:45:54+00:00",
+      "last_seen": "2026-12-29T17:58:33+00:00",
+      "is_new": false
+    },
+    {
+      "id": "1806531503602308",
+      "source": "facebook_marketplace",
+      "title": "Prenájom apartmánu",
+      "url": "https://www.facebook.com/marketplace/item/1806531503602308/",
+      "price": 900.0,
+      "total_price": null,
+      "services": null,
+      "area": null,
+      "rooms": null,
+      "layout_raw": null,
+      "layout_class": "unknown",
+      "district": null,
+      "furnished": null,
+      "available_from": null,
+      "available_immediately": false,
+      "availability_unknown": true,
+      "image_url": "https://scontent.fbts8-1.fna.fbcdn.net/v/t39.84726-6/855449996_2383572662413784_5715733006105859288_n.jpg?stp=c65.0.260.260a_dst-jpg_p261x260_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=zS4E0vfIPr8Q7kNvwH6WMqA&_nc_oc=AdqqK7PF5vAYqjMGjExahWPFRDJtVqT1vj_qn5o9atiQ2ZMx5nrvYld6vC7iTof2rP8&_nc_zt=14&_nc_ht=scontent.fbts8-1.fna&_nc_gid=g203tDytM08jFS4mHO8zkQ&_nc_ss=7b3a8&oh=00_AQYYb6CnDxNXnQ83NjwlSCIK5-vLAIWx86l3LI0wri34lg&oe=6B39D851",
+      "category": "Facebook Marketplace",
+      "description": "Prenájom apartmánu",
+      "balcony": false,
+      "elevator": false,
+      "parking": false,
+      "posted_at": "2026-10-19T12:15:46+00:00",
+      "verified": null,
+      "verified_at": null,
+      "score": 10,
+      "reasons": [
+        "€900/mo rent",
+        "utilities not stated",
+        "layout unclear — check rooms",
+        "furnished unknown",
+        "availability date unknown"
+      ],
+      "first_seen": "2026-12-29T16:45:54+00:00",
+      "last_seen": "2026-12-29T17:58:33+00:00",
+      "is_new": false
+    },
+    {
+      "id": "29164816943149126",
+      "source": "facebook_marketplace",
+      "title": "2 spální 1 kúpeľňa Byt/obytný dom",
+      "url": "https://www.facebook.com/marketplace/item/29164816943149126/",
+      "price": 950.0,
+      "total_price": null,
+      "services": null,
+      "area": null,
+      "rooms": null,
+      "layout_raw": null,
+      "layout_class": "unknown",
+      "district": null,
+      "furnished": null,
+      "available_from": null,
+      "available_immediately": false,
+      "availability_unknown": true,
+      "image_url": "https://scontent.fbts8-1.fna.fbcdn.net/v/t39.84726-6/891512217_1423328403117402_2422324375767061091_n.jpg?stp=c65.0.260.260a_dst-jpg_p261x260_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=g42H_vEsp1cQ7kNvwEV0xkM&_nc_oc=AdoDXbcVhHjXRlrZbO7FX0oRjKA0Ll7TOyQqu8dx3f15xN7h9V23TLt110m8igKYCEs&_nc_zt=14&_nc_ht=scontent.fbts8-1.fna&_nc_gid=hBGGPGnrc7F97kPjz6is6Q&_nc_ss=7b3a8&oh=00_AQZwL72TnHorpaMLVYmoYzHUqFHUmXuyLFOxkWqKW4YMYw&oe=6B39CB73",
+      "category": "Facebook Marketplace",
+      "description": "2 spální 1 kúpeľňa Byt/obytný dom",
+      "balcony": false,
+      "elevator": false,
+      "parking": false,
+      "posted_at": "2026-11-04T19:13:00+00:00",
+      "verified": null,
+      "verified_at": null,
+      "score": 7,
+      "reasons": [
+        "€950/mo rent",
+        "utilities not stated",
+        "layout unclear — check rooms",
+        "furnished unknown",
+        "availability date unknown"
+      ],
+      "first_seen": "2026-12-29T16:45:54+00:00",
+      "last_seen": "2026-12-29T16:45:54+00:00",
+      "is_new": true
+    },
+    {
+      "id": "2069477813658796",
+      "source": "facebook_marketplace",
+      "title": "Prenájom domu - Bratislava",
+      "url": "https://www.facebook.com/marketplace/item/2069477813658796/",
+      "price": 1000.0,
+      "total_price": null,
+      "services": null,
+      "area": null,
+      "rooms": null,
+      "layout_raw": null,
+      "layout_class": "unknown",
+      "district": null,
+      "furnished": null,
+      "available_from": null,
+      "available_immediately": false,
+      "availability_unknown": true,
+      "image_url": "https://scontent.fbts7-1.fna.fbcdn.net/v/t39.84726-6/798894688_1613655247133409_6364047775660051134_n.jpg?stp=c43.0.260.260a_dst-jpg_p261x260_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=4tG-zZp38-kQ7kNvwE3XuJ_&_nc_oc=AdomT_uDkGfwboq1BFkjagEkLhoXjSWM9xVIms-cg9vj0667Z4ILvPnYmAWMsijgNCY&_nc_zt=14&_nc_ht=scontent.fbts7-1.fna&_nc_gid=B6TvxuSpjfwZi-1IX6tfQg&_nc_ss=7b3a8&oh=00_AQYY3J9KTz5vPQAACXA5qov-4SOhwGz6segs4v4PCckc4g&oe=6B39AEC7",
+      "category": "Facebook Marketplace",
+      "description": "Prenájom domu - Bratislava",
+      "balcony": false,
+      "elevator": false,
+      "parking": false,
+      "posted_at": "2026-09-06T18:25:57+00:00",
+      "verified": null,
+      "verified_at": null,
+      "score": 7,
+      "reasons": [
+        "€1000/mo rent",
+        "utilities not stated",
+        "layout unclear — check rooms",
+        "furnished unknown",
+        "availability date unknown"
+      ],
+      "first_seen": "2026-12-29T16:45:54+00:00",
+      "last_seen": "2026-12-29T17:58:33+00:00",
+      "is_new": false
     }
   ]
 }
