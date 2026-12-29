@@ -9,8 +9,6 @@ on:
 
 permissions:
   contents: write # commit refreshed data/listings.json + docs/
-  pages: write
-  id-token: write
 
 concurrency:
   group: scrape-publish
@@ -21,8 +19,6 @@ jobs:
     # The bot's own data commits must not re-trigger the workflow.
     if: github.actor != 'github-actions[bot]'
     runs-on: ubuntu-latest
-    outputs:
-      changed: ${{ steps.commit.outputs.changed }}
     steps:
       - uses: actions/checkout@v4
 
@@ -45,31 +41,17 @@ jobs:
         run: python scripts/build_static.py
 
       - name: Commit refreshed data
-        id: commit
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/listings.json docs
           if git diff --cached --quiet; then
-            echo "changed=false" >> "$GITHUB_OUTPUT"
             echo "No changes to commit."
           else
             git commit -m "Update listings ($(date -u +%Y-%m-%dT%H:%M:%SZ))"
             git push
-            echo "changed=true" >> "$GITHUB_OUTPUT"
           fi
 
-      - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
-        with:
-          path: docs
-
-  deploy:
-    needs: scrape
-    runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-    steps:
-      - id: deployment
-        uses: actions/deploy-pages@v4
+      # Publishing: GitHub Pages serves docs/ from main (set once in
+      # Settings → Pages → Deploy from a branch → main /docs). The
+      # commit above is what triggers the Pages rebuild.
