@@ -52,7 +52,47 @@
         <option value="unknown" {% if filters.layout == 'unknown' %}selected{% endif %}>Layout unclear</option>
       </select>
     </label>
+    <label class="field">
+      <span>Source</span>
+      <select name="source">
+        <option value="all" {% if filters.source == 'all' %}selected{% endif %}>All sources</option>
+        {% for s in sources %}
+        <option value="{{ s }}" {% if filters.source == s %}selected{% endif %}>{{ s }}</option>
+        {% endfor %}
+      </select>
+    </label>
+    <label class="field">
+      <span>Max rent</span>
+      <select name="max_price">
+        <option value="" {% if not filters.max_price %}selected{% endif %}>Any</option>
+        <option value="600" {% if filters.max_price == 600 %}selected{% endif %}>≤ €600</option>
+        <option value="800" {% if filters.max_price == 800 %}selected{% endif %}>≤ €800</option>
+        <option value="900" {% if filters.max_price == 900 %}selected{% endif %}>≤ €900</option>
+        <option value="1000" {% if filters.max_price == 1000 %}selected{% endif %}>≤ €1000</option>
+      </select>
+    </label>
+    <label class="field">
+      <span>Availability</span>
+      <select name="availability">
+        <option value="any" {% if filters.availability == 'any' %}selected{% endif %}>Any date</option>
+        <option value="now" {% if filters.availability == 'now' %}selected{% endif %}>Available now</option>
+        <option value="by_feb" {% if filters.availability == 'by_feb' %}selected{% endif %}>By {% if config %}{{ config.max_available_from }}{% else %}2027-03-01{% endif %}</option>
+      </select>
+    </label>
+    <label class="field">
+      <span>Sort by</span>
+      <select name="sort">
+        <option value="score" {% if filters.sort == 'score' %}selected{% endif %}>Best score</option>
+        <option value="price_asc" {% if filters.sort == 'price_asc' %}selected{% endif %}>Rent: low → high</option>
+        <option value="price_desc" {% if filters.sort == 'price_desc' %}selected{% endif %}>Rent: high → low</option>
+        <option value="total_asc" {% if filters.sort == 'total_asc' %}selected{% endif %}>All-in: low → high</option>
+        <option value="newest" {% if filters.sort == 'newest' %}selected{% endif %}>Newest first</option>
+        <option value="oldest" {% if filters.sort == 'oldest' %}selected{% endif %}>Oldest first</option>
+      </select>
+    </label>
     <label class="check"><input type="checkbox" name="furnished_only" value="1" {% if filters.furnished_only %}checked{% endif %}> Furnished only</label>
+    <label class="check"><input type="checkbox" name="allin_only" value="1" {% if filters.allin_only %}checked{% endif %}> All-in stated</label>
+    <label class="check"><input type="checkbox" name="has_photo" value="1" {% if filters.has_photo %}checked{% endif %}> Has photo</label>
     <label class="check"><input type="checkbox" name="saved_only" value="1" {% if filters.saved_only %}checked{% endif %}> Saved only</label>
     <label class="check"><input type="checkbox" name="show_hidden" value="1" {% if filters.show_hidden %}checked{% endif %}> Show hidden</label>
     <button type="submit">Filter</button>
@@ -100,7 +140,16 @@
   data-q="{{ (item.title ~ ' ' ~ (item.district or '') ~ ' ' ~ (item.category or '')) | lower }}"
   data-district="{{ item.district or '' }}"
   data-layout="{{ item.layout_class }}"
-  data-furnished="{{ '1' if item.furnished is true else '' }}">
+  data-furnished="{{ '1' if item.furnished is true else '' }}"
+  data-source="{{ item.source or '' }}"
+  data-price="{{ item.price if item.price is not none else '' }}"
+  data-total="{{ item.total_price if item.total_price is not none else '' }}"
+  data-photo="{{ '1' if item.image_url else '' }}"
+  data-allin="{{ '1' if item.total_price is not none else '' }}"
+  data-score="{{ item.score }}"
+  data-posted="{{ item.posted_at or item.first_seen or item.last_seen or '' }}"
+  data-available-from="{{ item.available_from or '' }}"
+  data-available-immediately="{{ '1' if item.available_immediately else '' }}">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -183,26 +232,61 @@
   var cards = Array.prototype.slice.call(document.querySelectorAll(".card"));
   var total = cards.length;
 
+  var MAX_AVAILABLE_FROM = "{{ config.max_available_from if config and config.max_available_from else '2027-03-01' }}";
+  var grid = document.querySelector(".grid");
+
   function applyFilters() {
     var q = (document.querySelector('[name="q"]').value || "").toLowerCase();
     var district = document.querySelector('[name="district"]').value;
     var layout = document.querySelector('[name="layout"]').value;
+    var source = document.querySelector('[name="source"]').value;
+    var maxPriceVal = document.querySelector('[name="max_price"]').value;
+    var maxPrice = maxPriceVal === "" ? null : parseFloat(maxPriceVal);
+    var availability = document.querySelector('[name="availability"]').value;
+    var sort = document.querySelector('[name="sort"]').value;
     var furnishedOnly = document.querySelector('[name="furnished_only"]').checked;
+    var allinOnly = document.querySelector('[name="allin_only"]').checked;
+    var hasPhoto = document.querySelector('[name="has_photo"]').checked;
     var savedOnly = document.querySelector('[name="saved_only"]').checked;
     var showHidden = document.querySelector('[name="show_hidden"]').checked;
     var visible = 0;
     cards.forEach(function (card) {
       var id = card.getAttribute("data-id");
       var show = true;
+      var price = card.getAttribute("data-price");
+      var totalPrice = card.getAttribute("data-total");
       if (!showHidden && hidden.indexOf(id) !== -1) show = false;
       if (savedOnly && saved.indexOf(id) === -1) show = false;
       if (furnishedOnly && card.getAttribute("data-furnished") !== "1") show = false;
+      if (allinOnly && card.getAttribute("data-allin") !== "1") show = false;
+      if (hasPhoto && card.getAttribute("data-photo") !== "1") show = false;
       if (layout !== "all" && card.getAttribute("data-layout") !== layout) show = false;
       if (district && card.getAttribute("data-district") !== district) show = false;
+      if (source !== "all" && card.getAttribute("data-source") !== source) show = false;
+      if (maxPrice !== null && (price === "" || parseFloat(price) > maxPrice)) show = false;
+      if (availability === "now" && card.getAttribute("data-available-immediately") !== "1") show = false;
+      if (availability === "by_feb") {
+        var from = card.getAttribute("data-available-from");
+        if (card.getAttribute("data-available-immediately") !== "1" && !(from && from <= MAX_AVAILABLE_FROM)) show = false;
+      }
       if (q && card.getAttribute("data-q").indexOf(q) === -1) show = false;
       card.style.display = show ? "" : "none";
       if (show) visible++;
     });
+    var visibleCards = cards.filter(function (c) { return c.style.display !== "none"; });
+    if (sort === "price_asc" || sort === "price_desc" || sort === "total_asc" || sort === "newest" || sort === "oldest" || sort === "score") {
+      var keyAttr = sort === "total_asc" ? "data-total" : sort === "newest" || sort === "oldest" ? "data-posted" : sort === "score" ? "data-score" : "data-price";
+      visibleCards.sort(function (a, b) {
+        var av = a.getAttribute(keyAttr), bv = b.getAttribute(keyAttr);
+        var aMissing = av === "", bMissing = bv === "";
+        if (aMissing && bMissing) return 0;
+        if (aMissing) return 1;
+        if (bMissing) return -1;
+        if (sort === "price_asc" || sort === "total_asc" || sort === "oldest") return av < bv ? -1 : av > bv ? 1 : 0;
+        return av > bv ? -1 : av < bv ? 1 : 0;
+      });
+      visibleCards.forEach(function (c) { grid.appendChild(c); });
+    }
     document.getElementById("results-meta").textContent =
       "Showing " + visible + " of " + total + " stored" + (saved.length ? " • " + saved.length + " saved" : "");
   }
@@ -220,6 +304,10 @@
 
   document.getElementById("filter-form").addEventListener("submit", function (e) {
     e.preventDefault(); applyFilters();
+  });
+  document.querySelectorAll("#filter-form select, #filter-form input").forEach(function (el) {
+    el.addEventListener("change", applyFilters);
+    el.addEventListener("input", applyFilters);
   });
   document.querySelectorAll("[data-save]").forEach(function (btn) {
     btn.addEventListener("click", function () {

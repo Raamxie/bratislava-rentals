@@ -48,6 +48,12 @@ def _apply_view_filters(
     layout: str = "all",
     saved_only: bool = False,
     show_hidden: bool = False,
+    source: str = "all",
+    max_price: float | None = None,
+    availability: str = "any",
+    allin_only: bool = False,
+    has_photo: bool = False,
+    max_available_from: str | None = "2027-03-01",
     state: dict[str, list[str]] | None = None,
 ) -> list[Listing]:
     state = state or {"saved": [], "hidden": []}
@@ -63,10 +69,46 @@ def _apply_view_filters(
             continue
         if district and item.district != district:
             continue
+        if source != "all" and item.source != source:
+            continue
+        if max_price is not None and (item.price is None or item.price > max_price):
+            continue
+        if availability == "now" and not item.available_immediately:
+            continue
+        if availability == "by_feb" and not (
+            item.available_immediately
+            or (item.available_from and max_available_from and item.available_from <= max_available_from)
+        ):
+            continue
+        if allin_only and item.total_price is None:
+            continue
+        if has_photo and not item.image_url:
+            continue
         if q and q.lower() not in f"{item.title} {item.district or ''} {item.category or ''}".lower():
             continue
         result.append(item)
     return result
+
+
+def _sort_listings(listings: list[Listing], sort: str = "score") -> list[Listing]:
+    """Sort for display. Unknown prices/dates always go last."""
+
+    def _stamp(item: Listing) -> str:
+        return item.posted_at or item.first_seen or item.last_seen or ""
+
+    if sort == "price_asc":
+        return sorted(listings, key=lambda i: (i.price is None, i.price if i.price is not None else 0.0, -i.score))
+    if sort == "price_desc":
+        return sorted(listings, key=lambda i: (i.price is None, -(i.price if i.price is not None else 0.0), -i.score))
+    if sort == "total_asc":
+        return sorted(listings, key=lambda i: (i.total_price is None, i.total_price if i.total_price is not None else 0.0, -i.score))
+    if sort == "newest":
+        known = sorted((i for i in listings if _stamp(i)), key=_stamp, reverse=True)
+        return known + [i for i in listings if not _stamp(i)]
+    if sort == "oldest":
+        known = sorted((i for i in listings if _stamp(i)), key=_stamp)
+        return known + [i for i in listings if not _stamp(i)]
+    return sorted(listings, key=lambda i: -i.score)
 
 
 @app.get("/", response_class=HTMLResponse)
@@ -78,26 +120,42 @@ def dashboard(
     layout: str = Query(default="all"),
     saved_only: bool = Query(default=False),
     show_hidden: bool = Query(default=False),
+    source: str = Query(default="all"),
+    max_price: float | None = Query(default=None),
+    availability: str = Query(default="any"),
+    allin_only: bool = Query(default=False),
+    has_photo: bool = Query(default=False),
+    sort: str = Query(default="score"),
     summary: str = Query(default=""),
 ):
     listings = get_listings()
     state = load_user_state()
-    visible = _apply_view_filters(
-        listings,
-        q=q,
-        district=district,
-        furnished_only=furnished_only,
-        layout=layout,
-        saved_only=saved_only,
-        show_hidden=show_hidden,
-        state=state,
-    )
-    districts = sorted({item.district for item in listings if item.district})
-    updated_at = load_listings().get("updated_at")
     try:
         cfg = load_config().search
     except Exception:  # pragma: no cover - config always present locally
         cfg = None
+    visible = _sort_listings(
+        _apply_view_filters(
+            listings,
+            q=q,
+            district=district,
+            furnished_only=furnished_only,
+            layout=layout,
+            saved_only=saved_only,
+            show_hidden=show_hidden,
+            source=source,
+            max_price=max_price,
+            availability=availability,
+            allin_only=allin_only,
+            has_photo=has_photo,
+            max_available_from=getattr(cfg, "max_available_from", None),
+            state=state,
+        ),
+        sort,
+    )
+    districts = sorted({item.district for item in listings if item.district})
+    sources = sorted({item.source for item in listings if item.source})
+    updated_at = load_listings().get("updated_at")
     return templates.TemplateResponse(
         request,
         "index.html",
@@ -106,6 +164,7 @@ def dashboard(
             "total": len(listings),
             "new_count": sum(1 for item in listings if item.is_new),
             "districts": districts,
+            "sources": sources,
             "state": state,
             "updated_at": updated_at,
             "config": cfg,
@@ -116,6 +175,12 @@ def dashboard(
                 "layout": layout,
                 "saved_only": saved_only,
                 "show_hidden": show_hidden,
+                "source": source,
+                "max_price": max_price,
+                "availability": availability,
+                "allin_only": allin_only,
+                "has_photo": has_photo,
+                "sort": sort,
             },
             "summary": summary,
         },

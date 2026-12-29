@@ -70,7 +70,53 @@
         <option value="unknown" >Layout unclear</option>
       </select>
     </label>
+    <label class="field">
+      <span>Source</span>
+      <select name="source">
+        <option value="all" selected>All sources</option>
+        
+        <option value="bazos" >bazos</option>
+        
+        <option value="facebook_group" >facebook_group</option>
+        
+        <option value="facebook_marketplace" >facebook_marketplace</option>
+        
+        <option value="nehnutelnosti" >nehnutelnosti</option>
+        
+      </select>
+    </label>
+    <label class="field">
+      <span>Max rent</span>
+      <select name="max_price">
+        <option value="" selected>Any</option>
+        <option value="600" >≤ €600</option>
+        <option value="800" >≤ €800</option>
+        <option value="900" >≤ €900</option>
+        <option value="1000" >≤ €1000</option>
+      </select>
+    </label>
+    <label class="field">
+      <span>Availability</span>
+      <select name="availability">
+        <option value="any" selected>Any date</option>
+        <option value="now" >Available now</option>
+        <option value="by_feb" >By 2027-03-01</option>
+      </select>
+    </label>
+    <label class="field">
+      <span>Sort by</span>
+      <select name="sort">
+        <option value="score" selected>Best score</option>
+        <option value="price_asc" >Rent: low → high</option>
+        <option value="price_desc" >Rent: high → low</option>
+        <option value="total_asc" >All-in: low → high</option>
+        <option value="newest" >Newest first</option>
+        <option value="oldest" >Oldest first</option>
+      </select>
+    </label>
     <label class="check"><input type="checkbox" name="furnished_only" value="1" > Furnished only</label>
+    <label class="check"><input type="checkbox" name="allin_only" value="1" > All-in stated</label>
+    <label class="check"><input type="checkbox" name="has_photo" value="1" > Has photo</label>
     <label class="check"><input type="checkbox" name="saved_only" value="1" > Saved only</label>
     <label class="check"><input type="checkbox" name="show_hidden" value="1" > Show hidden</label>
     <button type="submit">Filter</button>
@@ -94,7 +140,16 @@
   data-q="directreal|zariadený byt s balkónom a parkovacím miestom v cene rača 3 izbový byt"
   data-district="Rača"
   data-layout="primary"
-  data-furnished="1">
+  data-furnished="1"
+  data-source="nehnutelnosti"
+  data-price="700.0"
+  data-total="970.0"
+  data-photo="1"
+  data-allin="1"
+  data-score="96"
+  data-posted="2026-12-24T11:16:35.055Z"
+  data-available-from=""
+  data-available-immediately="1">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -151,7 +206,16 @@
   data-q="prenájom 2+1 bytu, bratislava-ružinov ružinov facebook post"
   data-district="Ružinov"
   data-layout="primary"
-  data-furnished="1">
+  data-furnished="1"
+  data-source="facebook_group"
+  data-price="850.0"
+  data-total="850.0"
+  data-photo=""
+  data-allin="1"
+  data-score="89"
+  data-posted="2026-12-29T05:15:43+00:00"
+  data-available-from="2027-02-01"
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -204,7 +268,16 @@
   data-q="na prenájom 3-izbový byt s loggiou a parkovaním – devínsky dvor - opletalova ul. devínska nová ves devínska nová ves 3 izbový byt"
   data-district="Devínska Nová Ves"
   data-layout="primary"
-  data-furnished="1">
+  data-furnished="1"
+  data-source="nehnutelnosti"
+  data-price="850.0"
+  data-total="1085.0"
+  data-photo="1"
+  data-allin="1"
+  data-score="84"
+  data-posted="2026-12-23T10:41:00.905Z"
+  data-available-from=""
+  data-available-immediately="1">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -261,7 +334,16 @@
   data-q="na prenájom 2-izbový byt s parkovaním, klimatizáciou a balkónom rača facebook group"
   data-district="Rača"
   data-layout="fallback"
-  data-furnished="1">
+  data-furnished="1"
+  data-source="facebook_group"
+  data-price="790.0"
+  data-total="960.0"
+  data-photo=""
+  data-allin="1"
+  data-score="83"
+  data-posted="2026-12-29T13:25:42+00:00"
+  data-available-from="2027-02-01"
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -314,7 +396,16 @@
   data-q="prenájom 2-izb. byt s panoramatickým výhľadom a parkovaním – novostavba zlaté krídlo, rača - kadnárová ul. rača 2 izbový byt"
   data-district="Rača"
   data-layout="fallback"
-  data-furnished="1">
+  data-furnished="1"
+  data-source="nehnutelnosti"
+  data-price="790.0"
+  data-total="960.0"
+  data-photo="1"
+  data-allin="1"
+  data-score="83"
+  data-posted="2026-12-29T11:55:39.774Z"
+  data-available-from="2027-02-01"
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -371,7 +462,16 @@
   data-q="estaters | 2-izbový byt s balkónom – odbojárov, nové mesto nové mesto 2 izbový byt"
   data-district="Nové Mesto"
   data-layout="fallback"
-  data-furnished="1">
+  data-furnished="1"
+  data-source="nehnutelnosti"
+  data-price="550.0"
+  data-total="850.0"
+  data-photo="1"
+  data-allin="1"
+  data-score="81"
+  data-posted="2026-12-28T17:40:32.946Z"
+  data-available-from=""
+  data-available-immediately="1">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -428,7 +528,16 @@
   data-q="prenájom 2-izbového bytu, 60 m², odbojárov 64/8, bratislava – nové mesto nové mesto 2 izbový byt"
   data-district="Nové Mesto"
   data-layout="fallback"
-  data-furnished="1">
+  data-furnished="1"
+  data-source="nehnutelnosti"
+  data-price="550.0"
+  data-total="850.0"
+  data-photo="1"
+  data-allin="1"
+  data-score="81"
+  data-posted="2026-12-28T13:25:48.870Z"
+  data-available-from=""
+  data-available-immediately="1">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -485,7 +594,16 @@
   data-q="moderný 2i byt, novostavba, loggia, klíma, parking, jégého alej, jégého ulica ružinov 2 izbový byt"
   data-district="Ružinov"
   data-layout="fallback"
-  data-furnished="1">
+  data-furnished="1"
+  data-source="nehnutelnosti"
+  data-price="750.0"
+  data-total="950.0"
+  data-photo="1"
+  data-allin="1"
+  data-score="80"
+  data-posted="2026-12-28T13:43:21.428Z"
+  data-available-from=""
+  data-available-immediately="1">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -542,7 +660,16 @@
   data-q="byt pri dulaku po rekonštrukcií ružinov 2 izbový byt"
   data-district="Ružinov"
   data-layout="fallback"
-  data-furnished="1">
+  data-furnished="1"
+  data-source="nehnutelnosti"
+  data-price="657.4"
+  data-total="850.0"
+  data-photo="1"
+  data-allin="1"
+  data-score="78"
+  data-posted="2026-12-28T20:41:05.285Z"
+  data-available-from="2027-01-01"
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -599,7 +726,16 @@
   data-q="útulný 2-izbový byt s priestrannou lodžiou, klimatizáciou a garážovým státím – tomášikova, ružinov ružinov 2 izbový byt"
   data-district="Ružinov"
   data-layout="fallback"
-  data-furnished="1">
+  data-furnished="1"
+  data-source="nehnutelnosti"
+  data-price="650.0"
+  data-total="1000.0"
+  data-photo="1"
+  data-allin="1"
+  data-score="78"
+  data-posted="2026-12-28T21:29:10.158Z"
+  data-available-from=""
+  data-available-immediately="1">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -656,7 +792,16 @@
   data-q="prenájom 2-izbového bytu s loggiou, klimatizáciou a výhľadom do parku | bratislava – nové mesto nové mesto 2 izbový byt"
   data-district="Nové Mesto"
   data-layout="fallback"
-  data-furnished="1">
+  data-furnished="1"
+  data-source="nehnutelnosti"
+  data-price="650.0"
+  data-total="820.0"
+  data-photo="1"
+  data-allin="1"
+  data-score="78"
+  data-posted="2026-12-29T12:26:47.222Z"
+  data-available-from="2027-02-01"
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -713,7 +858,16 @@
   data-q="prenájom kompletne zariadeného 2-izbového bytu - kraskova ul. nové mesto 2 izbový byt"
   data-district="Nové Mesto"
   data-layout="fallback"
-  data-furnished="1">
+  data-furnished="1"
+  data-source="nehnutelnosti"
+  data-price="800.0"
+  data-total="800.0"
+  data-photo="1"
+  data-allin="1"
+  data-score="77"
+  data-posted="2026-12-28T13:20:47.388Z"
+  data-available-from=""
+  data-available-immediately="1">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -770,7 +924,16 @@
   data-q="šancová: atraktívny zariadený 2 - i byt s balkónom pri oc centrál  2 izbový byt"
   data-district=""
   data-layout="fallback"
-  data-furnished="1">
+  data-furnished="1"
+  data-source="nehnutelnosti"
+  data-price="650.0"
+  data-total="800.0"
+  data-photo="1"
+  data-allin="1"
+  data-score="76"
+  data-posted="2026-12-29T09:03:06.610Z"
+  data-available-from=""
+  data-available-immediately="1">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -827,7 +990,16 @@
   data-q="na prenájom 2-izbový byt s parkovaním, klimatizáciou a balkónom rača 2 izbový byt"
   data-district="Rača"
   data-layout="fallback"
-  data-furnished="1">
+  data-furnished="1"
+  data-source="nehnutelnosti"
+  data-price="960.0"
+  data-total="960.0"
+  data-photo="1"
+  data-allin="1"
+  data-score="75"
+  data-posted="2026-12-28T19:10:47.441Z"
+  data-available-from="2027-02-01"
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -884,7 +1056,16 @@
   data-q="2-izbový byt s balkónom 4,73 m² – galvaniho 25 ružinov 2 izbový byt"
   data-district="Ružinov"
   data-layout="fallback"
-  data-furnished="1">
+  data-furnished="1"
+  data-source="nehnutelnosti"
+  data-price="920.0"
+  data-total="920.0"
+  data-photo="1"
+  data-allin="1"
+  data-score="75"
+  data-posted="2026-12-22T19:28:12.162Z"
+  data-available-from="2027-01-01"
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -941,7 +1122,16 @@
   data-q="2-izbový byt s balkónom do vnútrobloku – galvaniho 25b ružinov 2 izbový byt"
   data-district="Ružinov"
   data-layout="fallback"
-  data-furnished="1">
+  data-furnished="1"
+  data-source="nehnutelnosti"
+  data-price="950.0"
+  data-total="950.0"
+  data-photo="1"
+  data-allin="1"
+  data-score="75"
+  data-posted="2026-12-22T19:28:03.895Z"
+  data-available-from="2027-01-01"
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -998,7 +1188,16 @@
   data-q="veľký 2i byt s vnútorným garážovým státím v ružinove. ružinov 2 izbový byt"
   data-district="Ružinov"
   data-layout="fallback"
-  data-furnished="1">
+  data-furnished="1"
+  data-source="nehnutelnosti"
+  data-price="660.0"
+  data-total="925.0"
+  data-photo="1"
+  data-allin="1"
+  data-score="74"
+  data-posted="2026-12-22T19:55:52.741Z"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -1054,7 +1253,16 @@
   data-q="príjemný 3i byt 57 m2, pavlač, po rekonštrukcii, skvelá lokalita  3 izbový byt"
   data-district=""
   data-layout="primary"
-  data-furnished="1">
+  data-furnished="1"
+  data-source="nehnutelnosti"
+  data-price="950.0"
+  data-total="1100.0"
+  data-photo="1"
+  data-allin="1"
+  data-score="74"
+  data-posted="2026-12-22T11:35:21.185Z"
+  data-available-from=""
+  data-available-immediately="1">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -1111,7 +1319,16 @@
   data-q="rezervované: 2-izbový byt po kompletnej rekonštrukcii s výhľadom na bratislavský hrad | medená ul., staré mesto | prenájom staré mesto 2 izbový byt"
   data-district="Staré Mesto"
   data-layout="fallback"
-  data-furnished="1">
+  data-furnished="1"
+  data-source="nehnutelnosti"
+  data-price="900.0"
+  data-total="900.0"
+  data-photo="1"
+  data-allin="1"
+  data-score="73"
+  data-posted="2026-12-22T13:02:52.250Z"
+  data-available-from="2027-01-01"
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -1168,7 +1385,16 @@
   data-q="révová, 3-i byt, 82 m2 - s balkónom a so záhradou, ihneď voľný staré mesto 3 izbový byt"
   data-district="Staré Mesto"
   data-layout="primary"
-  data-furnished="1">
+  data-furnished="1"
+  data-source="nehnutelnosti"
+  data-price="885.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="72"
+  data-posted="2026-12-28T13:02:45.547Z"
+  data-available-from=""
+  data-available-immediately="1">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -1225,7 +1451,16 @@
   data-q="príjemný 3i byt 87m2, s klimatizáciou a lodžiou ružinov 3 izbový byt"
   data-district="Ružinov"
   data-layout="primary"
-  data-furnished="1">
+  data-furnished="1"
+  data-source="nehnutelnosti"
+  data-price="950.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="71"
+  data-posted="2026-12-22T17:06:19.606Z"
+  data-available-from="2027-01-01"
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -1282,7 +1517,16 @@
   data-q="unikátny 2i byt 58m + terasa 14m2, tajovského ul., horský park, klíma, garáž  16m2 v cene, komunitná záhrada, na skok do centra, prémiová adresa,voľný  2 izbový byt"
   data-district=""
   data-layout="primary"
-  data-furnished="1">
+  data-furnished="1"
+  data-source="nehnutelnosti"
+  data-price="950.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="71"
+  data-posted="2026-12-26T08:15:03.674Z"
+  data-available-from=""
+  data-available-immediately="1">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -1339,7 +1583,16 @@
   data-q="unikátny 2i byt 58m + terasa 14m2, tajovského ul., horský park, klíma, garáž v cene, komunitná záhrada, na skok do centra, prémiová adresa,ihneď voľný  2 izbový byt"
   data-district=""
   data-layout="primary"
-  data-furnished="1">
+  data-furnished="1"
+  data-source="nehnutelnosti"
+  data-price="950.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="71"
+  data-posted="2026-12-26T07:59:06.627Z"
+  data-available-from=""
+  data-available-immediately="1">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -1396,7 +1649,16 @@
   data-q="na prenájom – priestranný 2-izbový byt s balkónom, račianska 31, bratislava nové mesto 2 izbový byt"
   data-district="Nové Mesto"
   data-layout="fallback"
-  data-furnished="1">
+  data-furnished="1"
+  data-source="nehnutelnosti"
+  data-price="690.0"
+  data-total="890.0"
+  data-photo="1"
+  data-allin="1"
+  data-score="71"
+  data-posted="2026-12-29T11:51:12.896Z"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -1452,7 +1714,16 @@
   data-q="bosen | na prenájom zariadený 2-izb mezonet s terasou, jarovce jarovce 2 izbový byt"
   data-district="Jarovce"
   data-layout="fallback"
-  data-furnished="1">
+  data-furnished="1"
+  data-source="nehnutelnosti"
+  data-price="900.0"
+  data-total="1100.0"
+  data-photo="1"
+  data-allin="1"
+  data-score="69"
+  data-posted="2026-12-29T01:33:04.644Z"
+  data-available-from=""
+  data-available-immediately="1">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -1509,7 +1780,16 @@
   data-q="realitný kancelária realadr s.r.o. staré mesto byt na prenájom"
   data-district="Staré Mesto"
   data-layout="primary"
-  data-furnished="1">
+  data-furnished="1"
+  data-source="bazos"
+  data-price="705.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="65"
+  data-posted="2026-12-27"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -1565,7 +1845,16 @@
   data-q="prenájom 3 izb. bytu, ba iii, nové mesto, bez provizie nové mesto byt na prenájom"
   data-district="Nové Mesto"
   data-layout="primary"
-  data-furnished="1">
+  data-furnished="1"
+  data-source="bazos"
+  data-price="800.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="65"
+  data-posted="2026-12-26"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -1621,7 +1910,16 @@
   data-q="realitný kancelária realadr s.r.o. staré mesto byt na prenájom"
   data-district="Staré Mesto"
   data-layout="primary"
-  data-furnished="1">
+  data-furnished="1"
+  data-source="bazos"
+  data-price="705.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="65"
+  data-posted="2026-12-29"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -1677,7 +1975,16 @@
   data-q="🏡 na prenájom – útulný a kompletne zrekonštruovaný byt v dúbravke dúbravka facebook group"
   data-district="Dúbravka"
   data-layout="unknown"
-  data-furnished="1">
+  data-furnished="1"
+  data-source="facebook_group"
+  data-price="560.0"
+  data-total="680.0"
+  data-photo=""
+  data-allin="1"
+  data-score="64"
+  data-posted="2026-12-27T22:09:13+00:00"
+  data-available-from=""
+  data-available-immediately="1">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -1730,7 +2037,16 @@
   data-q="🏡 hľadáme spoľahlivých nájomníkov do nášho 2-izbovej bytu v karlovej vsi  facebook group"
   data-district=""
   data-layout="fallback"
-  data-furnished="1">
+  data-furnished="1"
+  data-source="facebook_group"
+  data-price="640.0"
+  data-total="850.0"
+  data-photo=""
+  data-allin="1"
+  data-score="64"
+  data-posted="2026-12-29T15:30:16+00:00"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -1782,7 +2098,16 @@
   data-q="prenájom priestranného 2-izbového bytu s lodžiou a garážovým státím – drotárska cesta, ihneď k dispozícii  2 izbový byt"
   data-district=""
   data-layout="fallback"
-  data-furnished="1">
+  data-furnished="1"
+  data-source="nehnutelnosti"
+  data-price="750.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="64"
+  data-posted="2026-12-29T14:26:27.877Z"
+  data-available-from=""
+  data-available-immediately="1">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -1839,7 +2164,16 @@
   data-q="arvin & benet | zariadený byt v novostavbe s balkónom, klimatizáciou a krytým parkovaním  2 izbový byt"
   data-district=""
   data-layout="fallback"
-  data-furnished="1">
+  data-furnished="1"
+  data-source="nehnutelnosti"
+  data-price="710.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="63"
+  data-posted="2026-12-23T10:50:41.862Z"
+  data-available-from=""
+  data-available-immediately="1">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -1896,7 +2230,16 @@
   data-q="prenájom 3-izbového bytu s veľkou loggiou – bratislava, karlova ves, s karlova ves 3 izbový byt"
   data-district="Karlova Ves"
   data-layout="primary"
-  data-furnished="1">
+  data-furnished="1"
+  data-source="nehnutelnosti"
+  data-price="640.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="62"
+  data-posted="2026-12-24T11:33:32.979Z"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -1952,7 +2295,16 @@
   data-q="podnájom  byt na prenájom"
   data-district=""
   data-layout="primary"
-  data-furnished="">
+  data-furnished=""
+  data-source="bazos"
+  data-price="350.0"
+  data-total="460.0"
+  data-photo="1"
+  data-allin="1"
+  data-score="62"
+  data-posted="2026-12-29"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -2008,7 +2360,16 @@
   data-q="realitný kancelária realadr s.r.o. rača byt na prenájom"
   data-district="Rača"
   data-layout="fallback"
-  data-furnished="1">
+  data-furnished="1"
+  data-source="bazos"
+  data-price="650.0"
+  data-total="900.0"
+  data-photo="1"
+  data-allin="1"
+  data-score="62"
+  data-posted="2026-12-26"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -2064,7 +2425,16 @@
   data-q="priestranný 3 izbový byt senec sokolská, výťah + tichá lokal  byt na prenájom"
   data-district=""
   data-layout="primary"
-  data-furnished="1">
+  data-furnished="1"
+  data-source="bazos"
+  data-price="750.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="62"
+  data-posted="2026-12-28"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -2120,7 +2490,16 @@
   data-q="na prenájom krásny 3i byt bratislava ruzinov jašikova ružinov byt na prenájom"
   data-district="Ružinov"
   data-layout="primary"
-  data-furnished="1">
+  data-furnished="1"
+  data-source="bazos"
+  data-price="800.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="62"
+  data-posted="2026-12-27"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -2176,7 +2555,16 @@
   data-q="[facebook] prenájom garzonky vilova ul. bratislava zaciatok petržalky : petržalka facebook group"
   data-district="Petržalka"
   data-layout="unknown"
-  data-furnished="1">
+  data-furnished="1"
+  data-source="facebook_group"
+  data-price="400.0"
+  data-total="400.0"
+  data-photo=""
+  data-allin="1"
+  data-score="62"
+  data-posted="2026-12-29T08:31:43+00:00"
+  data-available-from="2027-01-02"
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -2229,7 +2617,16 @@
   data-q="ponúkam na prenájom 2-izbový, pet-friendly byt 🏡 podunajské biskupice facebook group"
   data-district="Podunajské Biskupice"
   data-layout="fallback"
-  data-furnished="1">
+  data-furnished="1"
+  data-source="facebook_group"
+  data-price="750.0"
+  data-total="750.0"
+  data-photo=""
+  data-allin="1"
+  data-score="62"
+  data-posted="2026-12-29T08:34:07+00:00"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -2281,7 +2678,16 @@
   data-q="realitný kancelária realadr s.r.o. rača byt na prenájom"
   data-district="Rača"
   data-layout="fallback"
-  data-furnished="1">
+  data-furnished="1"
+  data-source="bazos"
+  data-price="650.0"
+  data-total="900.0"
+  data-photo="1"
+  data-allin="1"
+  data-score="62"
+  data-posted="2026-12-29"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -2337,7 +2743,16 @@
   data-q="prenájom – zariadený 2-izbový byt v exkluzívnej lokalite priamo oproti oc central, metodova ulica, bratislava ružinov 2 izbový byt"
   data-district="Ružinov"
   data-layout="fallback"
-  data-furnished="1">
+  data-furnished="1"
+  data-source="nehnutelnosti"
+  data-price="550.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="61"
+  data-posted="2026-12-24T11:51:28.543Z"
+  data-available-from="2027-02-01"
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -2394,7 +2809,16 @@
   data-q="okamžite voľný !!!!  byt na krátkodobý nájom zatiaľ na 1 mesiac!!!! novo zariadený 2 -izbový byt v novostavbe na tomášikovej v koloseu  byt je na 4 po  2 izbový byt"
   data-district=""
   data-layout="fallback"
-  data-furnished="1">
+  data-furnished="1"
+  data-source="nehnutelnosti"
+  data-price="740.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="61"
+  data-posted="2026-12-28T18:02:29.586Z"
+  data-available-from=""
+  data-available-immediately="1">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -2451,7 +2875,16 @@
   data-q="ponúkam na prenájom kompletne zariadený 2-izb. byt s gar. miestom vo vyhľadávanej tichej lokalite v novostavbe na ulici martina granca - villa rustica dúbravka 2 izbový byt"
   data-district="Dúbravka"
   data-layout="fallback"
-  data-furnished="1">
+  data-furnished="1"
+  data-source="nehnutelnosti"
+  data-price="890.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="61"
+  data-posted="2026-12-22T10:30:11.719Z"
+  data-available-from=""
+  data-available-immediately="1">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -2508,7 +2941,16 @@
   data-q="okamžite voľný   byt na krátkodobý nájom zatiaľ na 1 mes  byt na prenájom"
   data-district=""
   data-layout="fallback"
-  data-furnished="1">
+  data-furnished="1"
+  data-source="bazos"
+  data-price="740.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="61"
+  data-posted="2026-12-28"
+  data-available-from=""
+  data-available-immediately="1">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -2565,7 +3007,16 @@
   data-q="ba/jarovce-prenájom moderného 2i bytu v novostavbe s parkovacím státím jarovce 2 izbový byt"
   data-district="Jarovce"
   data-layout="fallback"
-  data-furnished="1">
+  data-furnished="1"
+  data-source="nehnutelnosti"
+  data-price="650.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="61"
+  data-posted="2026-12-29T15:23:27.559Z"
+  data-available-from="2027-02-01"
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -2622,7 +3073,16 @@
   data-q="prenájom | úplne zariadený 1,5-izbový byt s balkónom, rusovská cesta – petržalka petržalka 1 izbový byt"
   data-district="Petržalka"
   data-layout="fallback"
-  data-furnished="1">
+  data-furnished="1"
+  data-source="nehnutelnosti"
+  data-price="695.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="60"
+  data-posted="2026-12-27T18:47:11.725Z"
+  data-available-from="2027-01-01"
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -2679,7 +3139,16 @@
   data-q="equity, realitná kancelária – vrátane internetu, tv a energií - vkusne zrekonštruovaný kompletne zariadený byt s loggiou ! dúbravka 3 izbový byt"
   data-district="Dúbravka"
   data-layout="primary"
-  data-furnished="1">
+  data-furnished="1"
+  data-source="nehnutelnosti"
+  data-price="900.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="60"
+  data-posted="2026-12-28T14:03:11.596Z"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -2735,7 +3204,16 @@
   data-q="exkluzívne | úplne zariadený 1,5-izbový byt s balkónom, rusovská cesta – petržalka petržalka 2 izbový byt"
   data-district="Petržalka"
   data-layout="fallback"
-  data-furnished="1">
+  data-furnished="1"
+  data-source="nehnutelnosti"
+  data-price="695.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="60"
+  data-posted="2026-12-27T19:08:53.620Z"
+  data-available-from="2027-01-01"
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -2792,7 +3270,16 @@
   data-q="prenájom pekného 2 izbového bytu v novostavbe rndz v rači s veľkou terasou a garážovým státím rača 2 izbový byt"
   data-district="Rača"
   data-layout="fallback"
-  data-furnished="1">
+  data-furnished="1"
+  data-source="nehnutelnosti"
+  data-price="700.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="60"
+  data-posted="2026-12-28T15:30:55.181Z"
+  data-available-from="2026-11-01"
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -2849,7 +3336,16 @@
   data-q="čerstvo vymaľovaný, komplet zariadený  2i. byt s balkónom 50m2  /  bratislava  -  ul. pekná cesta 11. rača 2 izbový byt"
   data-district="Rača"
   data-layout="fallback"
-  data-furnished="1">
+  data-furnished="1"
+  data-source="nehnutelnosti"
+  data-price="560.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="60"
+  data-posted="2026-12-25T09:40:48.540Z"
+  data-available-from=""
+  data-available-immediately="1">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -2906,7 +3402,16 @@
   data-q="na prenájom exkluzívny 2 izbový byt čerešne, bratislava-dúbravka dúbravka 2 izbový byt"
   data-district="Dúbravka"
   data-layout="fallback"
-  data-furnished="1">
+  data-furnished="1"
+  data-source="nehnutelnosti"
+  data-price="980.0"
+  data-total="980.0"
+  data-photo="1"
+  data-allin="1"
+  data-score="60"
+  data-posted="2026-12-26T10:03:46.234Z"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -2962,7 +3467,16 @@
   data-q="[facebook] prenájom garsónky – bratislava, trnavské mýto | bez provízie rk  facebook group"
   data-district=""
   data-layout="unknown"
-  data-furnished="1">
+  data-furnished="1"
+  data-source="facebook_group"
+  data-price="450.0"
+  data-total="600.0"
+  data-photo=""
+  data-allin="1"
+  data-score="60"
+  data-posted="2026-12-20T09:37:05+00:00"
+  data-available-from="2027-01-01"
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -3015,7 +3529,16 @@
   data-q="arvin & benet | štýlový, svetlý byt v projekte bory v devínskej novej vsi devínska nová ves 2 izbový byt"
   data-district="Devínska Nová Ves"
   data-layout="primary"
-  data-furnished="1">
+  data-furnished="1"
+  data-source="nehnutelnosti"
+  data-price="650.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="59"
+  data-posted="2026-12-23T09:17:38.822Z"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -3071,7 +3594,16 @@
   data-q="prenájom 2 izb. byt s balkónom, pri hrade, krátka ul., ba staré mesto expis real staré mesto 2 izbový byt"
   data-district="Staré Mesto"
   data-layout="fallback"
-  data-furnished="1">
+  data-furnished="1"
+  data-source="nehnutelnosti"
+  data-price="900.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="59"
+  data-posted="2026-12-28T11:34:25.856Z"
+  data-available-from=""
+  data-available-immediately="1">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -3128,7 +3660,16 @@
   data-q="prenájom 2 izb. byt s balkónom, pri hrade, krátka ul., ba staré mesto expis real staré mesto 2 izbový byt"
   data-district="Staré Mesto"
   data-layout="fallback"
-  data-furnished="1">
+  data-furnished="1"
+  data-source="nehnutelnosti"
+  data-price="900.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="59"
+  data-posted="2026-12-28T11:34:25.830Z"
+  data-available-from=""
+  data-available-immediately="1">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -3185,7 +3726,16 @@
   data-q="3i byt bratislava nové mesto - kramáre nové mesto byt na prenájom"
   data-district="Nové Mesto"
   data-layout="primary"
-  data-furnished="1">
+  data-furnished="1"
+  data-source="bazos"
+  data-price="980.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="59"
+  data-posted="2026-12-29"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -3241,7 +3791,16 @@
   data-q="3- izb byt blízko oc central a polus  byt na prenájom"
   data-district=""
   data-layout="primary"
-  data-furnished="1">
+  data-furnished="1"
+  data-source="bazos"
+  data-price="990.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="59"
+  data-posted="2026-12-29"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -3297,7 +3856,16 @@
   data-q="zariadený byt blízko polus a oc centrál  byt na prenájom"
   data-district=""
   data-layout="primary"
-  data-furnished="1">
+  data-furnished="1"
+  data-source="bazos"
+  data-price="990.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="59"
+  data-posted="2026-12-29"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -3353,7 +3921,16 @@
   data-q="prenájom 1,5-izbový byt s lodžiou, novostavba pri mýte nové mesto 1 izbový byt"
   data-district="Nové Mesto"
   data-layout="fallback"
-  data-furnished="1">
+  data-furnished="1"
+  data-source="nehnutelnosti"
+  data-price="720.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="58"
+  data-posted="2026-12-22T14:52:51.522Z"
+  data-available-from="2027-01-01"
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -3410,7 +3987,16 @@
   data-q="štýlový 2-izb s balkónom aj parkovaním - ihneď k nasťahovaniu! ružinov 2 izbový byt"
   data-district="Ružinov"
   data-layout="fallback"
-  data-furnished="1">
+  data-furnished="1"
+  data-source="nehnutelnosti"
+  data-price="750.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="58"
+  data-posted="2026-12-28T19:43:28.503Z"
+  data-available-from=""
+  data-available-immediately="1">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -3467,7 +4053,16 @@
   data-q="ba/staré mesto - prenájom kompletne zariadeného 2i bytu s 2 balkónmi staré mesto 2 izbový byt"
   data-district="Staré Mesto"
   data-layout="fallback"
-  data-furnished="1">
+  data-furnished="1"
+  data-source="nehnutelnosti"
+  data-price="900.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="58"
+  data-posted="2026-12-29T15:23:03.255Z"
+  data-available-from="2027-01-01"
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -3524,7 +4119,16 @@
   data-q="exkluzívne na prenájom. priestranný 4-izbový byt s tromi spálňami a výhľadom do zelene. dúbravka 4 izbový byt"
   data-district="Dúbravka"
   data-layout="primary"
-  data-furnished="1">
+  data-furnished="1"
+  data-source="nehnutelnosti"
+  data-price="950.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="57"
+  data-posted="2026-12-25T11:21:54.391Z"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -3580,7 +4184,16 @@
   data-q="na prenájom 3 izbový zariadený byt  s loggiou a klimatizáciou, záhorská bystrica záhorská bystrica 3 izbový byt"
   data-district="Záhorská Bystrica"
   data-layout="primary"
-  data-furnished="1">
+  data-furnished="1"
+  data-source="nehnutelnosti"
+  data-price="950.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="57"
+  data-posted="2026-12-22T14:15:28.908Z"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -3636,7 +4249,16 @@
   data-q="realitný kancelária realadr s.r.o. petržalka byt na prenájom"
   data-district="Petržalka"
   data-layout="fallback"
-  data-furnished="">
+  data-furnished=""
+  data-source="bazos"
+  data-price="749.0"
+  data-total="929.0"
+  data-photo="1"
+  data-allin="1"
+  data-score="57"
+  data-posted="2026-12-27"
+  data-available-from=""
+  data-available-immediately="1">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -3693,7 +4315,16 @@
   data-q="bratislava - kramáre 3 izbový byt nové mesto byt na prenájom"
   data-district="Nové Mesto"
   data-layout="primary"
-  data-furnished="1">
+  data-furnished="1"
+  data-source="bazos"
+  data-price="830.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="57"
+  data-posted="2026-12-26"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -3749,7 +4380,16 @@
   data-q="**na prenájom: 2-izbový byt na začiatku petržalky (údernícka ul.)** petržalka facebook group"
   data-district="Petržalka"
   data-layout="fallback"
-  data-furnished="1">
+  data-furnished="1"
+  data-source="facebook_group"
+  data-price="840.0"
+  data-total="840.0"
+  data-photo=""
+  data-allin="1"
+  data-score="57"
+  data-posted="2026-12-29T08:33:42+00:00"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -3801,7 +4441,16 @@
   data-q="realitný kancelária realadr s.r.o. petržalka byt na prenájom"
   data-district="Petržalka"
   data-layout="fallback"
-  data-furnished="">
+  data-furnished=""
+  data-source="bazos"
+  data-price="749.0"
+  data-total="929.0"
+  data-photo="1"
+  data-allin="1"
+  data-score="57"
+  data-posted="2026-12-29"
+  data-available-from=""
+  data-available-immediately="1">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -3858,7 +4507,16 @@
   data-q="🏠 prenájom 2-izbový byt 51,5 m² – bratislava, dúbravka (cabanova ul.) dúbravka facebook group"
   data-district="Dúbravka"
   data-layout="fallback"
-  data-furnished="1">
+  data-furnished="1"
+  data-source="facebook_group"
+  data-price="800.0"
+  data-total=""
+  data-photo=""
+  data-allin=""
+  data-score="56"
+  data-posted="2026-12-27T18:58:59+00:00"
+  data-available-from="2027-02-01"
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -3911,7 +4569,16 @@
   data-q="na prenájom | úplne nový 2i byt s balkónom v projekte čerešne  2 izbový byt"
   data-district=""
   data-layout="fallback"
-  data-furnished="1">
+  data-furnished="1"
+  data-source="nehnutelnosti"
+  data-price="850.0"
+  data-total="1100.0"
+  data-photo="1"
+  data-allin="1"
+  data-score="55"
+  data-posted="2026-12-28T15:16:46.394Z"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -3967,7 +4634,16 @@
   data-q="krásny takmer nový kompletne zariadený 3izb byt v najlepšej  byt na prenájom"
   data-district=""
   data-layout="primary"
-  data-furnished="1">
+  data-furnished="1"
+  data-source="bazos"
+  data-price="650.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="55"
+  data-posted="2026-12-29"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -4023,7 +4699,16 @@
   data-q="prenájom - 2 izbový byt v starom meste -vazovova ulica staré mesto 2 izbový byt"
   data-district="Staré Mesto"
   data-layout="primary"
-  data-furnished="">
+  data-furnished=""
+  data-source="nehnutelnosti"
+  data-price="800.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="54"
+  data-posted="2026-12-25T11:43:39.953Z"
+  data-available-from="2027-02-01"
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -4080,7 +4765,16 @@
   data-q="prenájom kompletne zariadeného 2-izbového bytu – bratislava, karlova ves karlova ves 2 izbový byt"
   data-district="Karlova Ves"
   data-layout="fallback"
-  data-furnished="1">
+  data-furnished="1"
+  data-source="nehnutelnosti"
+  data-price="680.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="54"
+  data-posted="2026-12-22T11:06:57.294Z"
+  data-available-from="2027-01-01"
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -4137,7 +4831,16 @@
   data-q="na prenájom štýlový 2-izbový byt s terasou a záhradou po kompletnej rekonštrukcii ešte neobývaný v centre mesta  2 izbový byt"
   data-district=""
   data-layout="fallback"
-  data-furnished="1">
+  data-furnished="1"
+  data-source="nehnutelnosti"
+  data-price="950.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="53"
+  data-posted="2026-12-23T20:24:33.221Z"
+  data-available-from="2027-01-01"
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -4194,7 +4897,16 @@
   data-q="**prenájom | štýlový 1,5-izbový byt s loggiou – bratislava, nivy, jarabinková**  facebook group"
   data-district=""
   data-layout="fallback"
-  data-furnished="1">
+  data-furnished="1"
+  data-source="facebook_group"
+  data-price="850.0"
+  data-total=""
+  data-photo=""
+  data-allin=""
+  data-score="53"
+  data-posted="2026-12-29T15:31:31+00:00"
+  data-available-from="2027-02-01"
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -4247,7 +4959,16 @@
   data-q="2-izb. byt s panoramatickým výhľadom a parkovaním – novostav rača byt na prenájom"
   data-district="Rača"
   data-layout="fallback"
-  data-furnished="1">
+  data-furnished="1"
+  data-source="bazos"
+  data-price="790.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="53"
+  data-posted="2026-12-29"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -4303,7 +5024,16 @@
   data-q="nádherný luxusný byt na prenájom v historickom centre mesta  2 izbový byt"
   data-district=""
   data-layout="fallback"
-  data-furnished="1">
+  data-furnished="1"
+  data-source="nehnutelnosti"
+  data-price="1000.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="52"
+  data-posted="2026-12-27T15:11:12.983Z"
+  data-available-from=""
+  data-available-immediately="1">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -4360,7 +5090,16 @@
   data-q="zariadený 2-izbový apartmán s balkónom a parkovaním | labutia 1, slnečnice  2 izbový byt"
   data-district=""
   data-layout="fallback"
-  data-furnished="1">
+  data-furnished="1"
+  data-source="nehnutelnosti"
+  data-price="849.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="51"
+  data-posted="2026-12-28T13:22:52.305Z"
+  data-available-from="2027-01-15"
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -4417,7 +5156,16 @@
   data-q="prenájom 2-izbového bytu v novostavbe v blízkosti nákupnej zóny smer rovinka  2 izbový byt"
   data-district=""
   data-layout="fallback"
-  data-furnished="">
+  data-furnished=""
+  data-source="nehnutelnosti"
+  data-price="730.0"
+  data-total="810.0"
+  data-photo="1"
+  data-allin="1"
+  data-score="51"
+  data-posted="2026-12-22T10:54:19.663Z"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -4473,7 +5221,16 @@
   data-q="byt pri zimnom štadione a oc central a blízko polus  byt na prenájom"
   data-district=""
   data-layout="fallback"
-  data-furnished="1">
+  data-furnished="1"
+  data-source="bazos"
+  data-price="550.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="51"
+  data-posted="2026-12-28"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -4529,7 +5286,16 @@
   data-q="2-izb byt blízko polus a oc central  byt na prenájom"
   data-district=""
   data-layout="fallback"
-  data-furnished="1">
+  data-furnished="1"
+  data-source="bazos"
+  data-price="550.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="51"
+  data-posted="2026-12-29"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -4585,7 +5351,16 @@
   data-q="2-izb byt blízko oc central, polus  byt na prenájom"
   data-district=""
   data-layout="fallback"
-  data-furnished="1">
+  data-furnished="1"
+  data-source="bazos"
+  data-price="550.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="51"
+  data-posted="2026-12-29"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -4641,7 +5416,16 @@
   data-q="zariadený byt pri zimnom štadióne a oc centrál  byt na prenájom"
   data-district=""
   data-layout="fallback"
-  data-furnished="1">
+  data-furnished="1"
+  data-source="bazos"
+  data-price="550.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="51"
+  data-posted="2026-12-29"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -4697,7 +5481,16 @@
   data-q="babony tre | na prenájom 2i byt s parkovacím státím – koliba  2 izbový byt"
   data-district=""
   data-layout="primary"
-  data-furnished="">
+  data-furnished=""
+  data-source="nehnutelnosti"
+  data-price="700.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="51"
+  data-posted="2026-12-29T15:08:29.083Z"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -4753,7 +5546,16 @@
   data-q="podnajom petržalka byt na prenájom"
   data-district="Petržalka"
   data-layout="primary"
-  data-furnished="">
+  data-furnished=""
+  data-source="bazos"
+  data-price="400.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="50"
+  data-posted="2026-12-26"
+  data-available-from="2027-01-01"
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -4810,7 +5612,16 @@
   data-q="[facebook] prenájom zariadenej garsónky – ružinov, bratislava ružinov facebook group"
   data-district="Ružinov"
   data-layout="unknown"
-  data-furnished="1">
+  data-furnished="1"
+  data-source="facebook_group"
+  data-price="480.0"
+  data-total="600.0"
+  data-photo=""
+  data-allin="1"
+  data-score="50"
+  data-posted="2026-12-23T12:21:48+00:00"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -4862,7 +5673,16 @@
   data-q="prenájom - 3i byt 75m2 so záhradou a garážou v marianke  facebook marketplace"
   data-district=""
   data-layout="primary"
-  data-furnished="">
+  data-furnished=""
+  data-source="facebook_marketplace"
+  data-price="700.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="50"
+  data-posted="2026-11-17T11:45:49+00:00"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -4918,7 +5738,16 @@
   data-q="3-izbový byt na prenájom pezinok 82m2  byt na prenájom"
   data-district=""
   data-layout="primary"
-  data-furnished="">
+  data-furnished=""
+  data-source="bazos"
+  data-price="650.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="50"
+  data-posted="2026-12-29"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -4974,7 +5803,16 @@
   data-q="prenájom: 2 izb. byt – novostavba perla ružinova , dom platinum,  – ul. kaštieľska , ružinov ba ii. ružinov 2 izbový byt"
   data-district="Ružinov"
   data-layout="fallback"
-  data-furnished="1">
+  data-furnished="1"
+  data-source="nehnutelnosti"
+  data-price="800.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="49"
+  data-posted="2026-12-28T14:39:50.514Z"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -5030,7 +5868,16 @@
   data-q="dám do  prenájmu 2 izb.velky  byt ba - rača + parkovanie rača byt na prenájom"
   data-district="Rača"
   data-layout="fallback"
-  data-furnished="1">
+  data-furnished="1"
+  data-source="bazos"
+  data-price="780.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="49"
+  data-posted="2026-12-29"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -5086,7 +5933,16 @@
   data-q="realitný kancelária realadr s.r.o. nové mesto byt na prenájom"
   data-district="Nové Mesto"
   data-layout="primary"
-  data-furnished="1">
+  data-furnished="1"
+  data-source="bazos"
+  data-price="990.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="49"
+  data-posted="2026-12-26"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -5142,7 +5998,16 @@
   data-q="the home i prenájom priestranný 2 izbový byt na a.gwerkovej, peržalka petržalka 2 izbový byt"
   data-district="Petržalka"
   data-layout="fallback"
-  data-furnished="1">
+  data-furnished="1"
+  data-source="nehnutelnosti"
+  data-price="570.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="48"
+  data-posted="2026-12-22T09:02:40.754Z"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -5198,7 +6063,16 @@
   data-q="malacky 2-izbový byt s garážovým parkovacím miestom na prenájom  facebook group"
   data-district=""
   data-layout="fallback"
-  data-furnished="1">
+  data-furnished="1"
+  data-source="facebook_group"
+  data-price="720.0"
+  data-total=""
+  data-photo=""
+  data-allin=""
+  data-score="48"
+  data-posted="2026-12-29T13:23:20+00:00"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -5250,7 +6124,16 @@
   data-q="short rental - ubytovanie bratislava petržalka byt na prenájom"
   data-district="Petržalka"
   data-layout="fallback"
-  data-furnished="1">
+  data-furnished="1"
+  data-source="bazos"
+  data-price="55.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="48"
+  data-posted="2026-12-29"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -5306,7 +6189,16 @@
   data-q="pekný 3 byt, rekonštrukcia, centrum, medická záhrada, janáčk  byt na prenájom"
   data-district=""
   data-layout="primary"
-  data-furnished="1">
+  data-furnished="1"
+  data-source="bazos"
+  data-price="950.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="47"
+  data-posted="2026-12-28"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -5362,7 +6254,16 @@
   data-q="dobrý deň, sme mladá rodina s 8-mesačnou dcérou, naozaj potrebujeme 2- alebo 1,5-izbový apartmán, rozpočet až 700 € spolu s niektorými služb nové mesto facebook group"
   data-district="Nové Mesto"
   data-layout="fallback"
-  data-furnished="">
+  data-furnished=""
+  data-source="facebook_group"
+  data-price="700.0"
+  data-total="700.0"
+  data-photo=""
+  data-allin="1"
+  data-score="47"
+  data-posted="2026-12-29T08:27:14+00:00"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -5414,7 +6315,16 @@
   data-q="prenajmem 2 izb byt v ba- karlova ves karlova ves byt na prenájom"
   data-district="Karlova Ves"
   data-layout="fallback"
-  data-furnished="">
+  data-furnished=""
+  data-source="bazos"
+  data-price="395.0"
+  data-total="635.0"
+  data-photo="1"
+  data-allin="1"
+  data-score="47"
+  data-posted="2026-12-29"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -5470,7 +6380,16 @@
   data-q="moderný 2i byt, novostavba čerešne, balkón, klíma, parking, dúbravka byt na prenájom"
   data-district="Dúbravka"
   data-layout="fallback"
-  data-furnished="1">
+  data-furnished="1"
+  data-source="bazos"
+  data-price="730.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="46"
+  data-posted="2026-12-28"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -5526,7 +6445,16 @@
   data-q="moderný 2i byt, novostavba, parking, balkón, vlárska ulica,  byt na prenájom"
   data-district=""
   data-layout="fallback"
-  data-furnished="1">
+  data-furnished="1"
+  data-source="bazos"
+  data-price="800.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="46"
+  data-posted="2026-12-28"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -5582,7 +6510,16 @@
   data-q="the home i prenájom priestranný 2 izbový byt na a.gwerkovej, petržalka byt na prenájom"
   data-district="Petržalka"
   data-layout="fallback"
-  data-furnished="1">
+  data-furnished="1"
+  data-source="bazos"
+  data-price="570.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="46"
+  data-posted="2026-12-29"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -5638,7 +6575,16 @@
   data-q="na prenájom 2-izbový zariadený byt v bratislave, vilova ulica  2 izbový byt"
   data-district=""
   data-layout="fallback"
-  data-furnished="1">
+  data-furnished="1"
+  data-source="nehnutelnosti"
+  data-price="700.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="46"
+  data-posted="2026-12-29T12:08:09.560Z"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -5694,7 +6640,16 @@
   data-q="2-izbovy byt v novostavbe kopcianka v ba - petrzalka petržalka byt na prenájom"
   data-district="Petržalka"
   data-layout="fallback"
-  data-furnished="1">
+  data-furnished="1"
+  data-source="bazos"
+  data-price="730.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="46"
+  data-posted="2026-12-29"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -5750,7 +6705,16 @@
   data-q="prenájom | dlhé diely | priestranná dvojgarsónka (47,99 m²) s dvoma loggiami karlova ves dvojgarsónka"
   data-district="Karlova Ves"
   data-layout="fallback"
-  data-furnished="">
+  data-furnished=""
+  data-source="nehnutelnosti"
+  data-price="750.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="45"
+  data-posted="2026-12-23T21:41:09.189Z"
+  data-available-from=""
+  data-available-immediately="1">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -5807,7 +6771,16 @@
   data-q="realitný kancelária realadr s.r.o. ružinov byt na prenájom"
   data-district="Ružinov"
   data-layout="primary"
-  data-furnished="">
+  data-furnished=""
+  data-source="bazos"
+  data-price="703.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="45"
+  data-posted="2026-12-27"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -5863,7 +6836,16 @@
   data-q="realitný kancelária realadr s.r.o.  byt na prenájom"
   data-district=""
   data-layout="primary"
-  data-furnished="">
+  data-furnished=""
+  data-source="bazos"
+  data-price="899.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="45"
+  data-posted="2026-12-27"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -5919,7 +6901,16 @@
   data-q="na prenájom 2-izbový byt s parkovaním, klimatizáciou a balkó rača byt na prenájom"
   data-district="Rača"
   data-layout="fallback"
-  data-furnished="1">
+  data-furnished="1"
+  data-source="bazos"
+  data-price="960.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="45"
+  data-posted="2026-12-28"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -5975,7 +6966,16 @@
   data-q="[facebook] podnájom v samostatnej izbe v devínskej novej vsi pre 1 osobu. dúbravka facebook group"
   data-district="Dúbravka"
   data-layout="unknown"
-  data-furnished="">
+  data-furnished=""
+  data-source="facebook_group"
+  data-price="300.0"
+  data-total="300.0"
+  data-photo=""
+  data-allin="1"
+  data-score="45"
+  data-posted="2026-12-27T21:10:34+00:00"
+  data-available-from=""
+  data-available-immediately="1">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -6028,7 +7028,16 @@
   data-q="realitný kancelária realadr s.r.o. ružinov byt na prenájom"
   data-district="Ružinov"
   data-layout="primary"
-  data-furnished="">
+  data-furnished=""
+  data-source="bazos"
+  data-price="698.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="45"
+  data-posted="2026-12-29"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -6084,7 +7093,16 @@
   data-q="realitný kancelária realadr s.r.o.  byt na prenájom"
   data-district=""
   data-layout="primary"
-  data-furnished="">
+  data-furnished=""
+  data-source="bazos"
+  data-price="899.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="45"
+  data-posted="2026-12-29"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -6140,7 +7158,16 @@
   data-q="dom-realít ponúka nadštandardný 2i byt, v ktorom budete bývať ako prví ružinov 2 izbový byt"
   data-district="Ružinov"
   data-layout="fallback"
-  data-furnished="">
+  data-furnished=""
+  data-source="nehnutelnosti"
+  data-price="900.0"
+  data-total="1070.0"
+  data-photo="1"
+  data-allin="1"
+  data-score="44"
+  data-posted="2026-12-23T09:15:43.194Z"
+  data-available-from=""
+  data-available-immediately="1">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -6197,7 +7224,16 @@
   data-q="moderný 2i byt, novostavba, loggia, klíma, parking, jégého u  byt na prenájom"
   data-district=""
   data-layout="fallback"
-  data-furnished="1">
+  data-furnished="1"
+  data-source="bazos"
+  data-price="750.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="44"
+  data-posted="2026-12-28"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -6253,7 +7289,16 @@
   data-q="realitný kancelária realadr s.r.o. staré mesto byt na prenájom"
   data-district="Staré Mesto"
   data-layout="fallback"
-  data-furnished="1">
+  data-furnished="1"
+  data-source="bazos"
+  data-price="777.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="44"
+  data-posted="2026-12-27"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -6309,7 +7354,16 @@
   data-q="realitný kancelária realadr s.r.o. staré mesto byt na prenájom"
   data-district="Staré Mesto"
   data-layout="fallback"
-  data-furnished="1">
+  data-furnished="1"
+  data-source="bazos"
+  data-price="779.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="44"
+  data-posted="2026-12-27"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -6365,7 +7419,16 @@
   data-q="prenájom 2-izbový byt 51,5 m², dúbravka – cabanova, 800 € dúbravka byt na prenájom"
   data-district="Dúbravka"
   data-layout="fallback"
-  data-furnished="1">
+  data-furnished="1"
+  data-source="bazos"
+  data-price="800.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="44"
+  data-posted="2026-12-27"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -6421,7 +7484,16 @@
   data-q="realitný kancelária realadr s.r.o. staré mesto byt na prenájom"
   data-district="Staré Mesto"
   data-layout="fallback"
-  data-furnished="1">
+  data-furnished="1"
+  data-source="bazos"
+  data-price="777.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="44"
+  data-posted="2026-12-29"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -6477,7 +7549,16 @@
   data-q="realitný kancelária realadr s.r.o. staré mesto byt na prenájom"
   data-district="Staré Mesto"
   data-layout="fallback"
-  data-furnished="1">
+  data-furnished="1"
+  data-source="bazos"
+  data-price="779.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="44"
+  data-posted="2026-12-29"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -6533,7 +7614,16 @@
   data-q="prenájom | priestranný 2-izbový byt s balkónom, klimatizácio petržalka byt na prenájom"
   data-district="Petržalka"
   data-layout="fallback"
-  data-furnished="1">
+  data-furnished="1"
+  data-source="bazos"
+  data-price="800.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="44"
+  data-posted="2026-12-29"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -6589,7 +7679,16 @@
   data-q="prenájom garzonky vilova ul. bratislava zaciatok petržalky petržalka byt na prenájom"
   data-district="Petržalka"
   data-layout="unknown"
-  data-furnished="1">
+  data-furnished="1"
+  data-source="bazos"
+  data-price="400.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="42"
+  data-posted="2026-12-28"
+  data-available-from="2027-01-02"
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -6646,7 +7745,16 @@
   data-q="priestranný 2-izb. byt s balkónom a parkovaním – šamorín  byt na prenájom"
   data-district=""
   data-layout="fallback"
-  data-furnished="1">
+  data-furnished="1"
+  data-source="bazos"
+  data-price="520.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="42"
+  data-posted="2026-12-29"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -6702,7 +7810,16 @@
   data-q="pekný 2i byt, rekonštrukcia, 2 x sam.izba, záhrebská ulica,s  byt na prenájom"
   data-district=""
   data-layout="fallback"
-  data-furnished="1">
+  data-furnished="1"
+  data-source="bazos"
+  data-price="700.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="42"
+  data-posted="2026-12-28"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -6758,7 +7875,16 @@
   data-q="dvojizbový byt v širšom centre  byt na prenájom"
   data-district=""
   data-layout="fallback"
-  data-furnished="1">
+  data-furnished="1"
+  data-source="bazos"
+  data-price="700.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="42"
+  data-posted="2026-12-28"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -6814,7 +7940,16 @@
   data-q="pekný 2 byt, rekonštrukcia, výhľad, centrum, bezručova ulica  byt na prenájom"
   data-district=""
   data-layout="fallback"
-  data-furnished="1">
+  data-furnished="1"
+  data-source="bazos"
+  data-price="750.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="42"
+  data-posted="2026-12-28"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -6870,7 +8005,16 @@
   data-q="hľadáme 1- až 2-izbový byt v bratislave pre pár ružinov byt na prenájom"
   data-district="Ružinov"
   data-layout="fallback"
-  data-furnished="1">
+  data-furnished="1"
+  data-source="bazos"
+  data-price="750.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="42"
+  data-posted="2026-12-25"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -6926,7 +8070,16 @@
   data-q="2izbovy byt v centre senca  byt na prenájom"
   data-district=""
   data-layout="fallback"
-  data-furnished="1">
+  data-furnished="1"
+  data-source="bazos"
+  data-price="760.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="42"
+  data-posted="2026-12-28"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -6982,7 +8135,16 @@
   data-q="na prenájom | 4-izbový byt | šintavská, bratislava – petr petržalka byt na prenájom"
   data-district="Petržalka"
   data-layout="primary"
-  data-furnished="">
+  data-furnished=""
+  data-source="bazos"
+  data-price="930.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="42"
+  data-posted="2026-12-27"
+  data-available-from=""
+  data-available-immediately="1">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -7039,7 +8201,16 @@
   data-q="**3-izbový byt s veľkou loggiou na prenájom – bratislava, karlova ves** karlova ves facebook group"
   data-district="Karlova Ves"
   data-layout="primary"
-  data-furnished="">
+  data-furnished=""
+  data-source="facebook_group"
+  data-price="640.0"
+  data-total=""
+  data-photo=""
+  data-allin=""
+  data-score="42"
+  data-posted="2026-12-28T09:41:16+00:00"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -7091,7 +8262,16 @@
   data-q="na prenájom zariadený 2-izbový byt – drobného 4, bratislava – dúbravka dúbravka facebook marketplace"
   data-district="Dúbravka"
   data-layout="fallback"
-  data-furnished="1">
+  data-furnished="1"
+  data-source="facebook_marketplace"
+  data-price="650.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="42"
+  data-posted="2026-11-11T08:54:08+00:00"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -7147,7 +8327,16 @@
   data-q="the home i prenájom útulný 3 izb. byt, muchovo námestie, petržalka petržalka 3 izbový byt"
   data-district="Petržalka"
   data-layout="primary"
-  data-furnished="">
+  data-furnished=""
+  data-source="nehnutelnosti"
+  data-price="970.0"
+  data-total="1300.0"
+  data-photo="1"
+  data-allin="1"
+  data-score="41"
+  data-posted="2026-12-22T11:37:44.382Z"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -7203,7 +8392,16 @@
   data-q="prenájom 3izbový byt so záhradkou miloslavov - alžbetin dvor  byt na prenájom"
   data-district=""
   data-layout="primary"
-  data-furnished="">
+  data-furnished=""
+  data-source="bazos"
+  data-price="800.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="40"
+  data-posted="2026-12-28"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -7259,7 +8457,16 @@
   data-q="[facebook] 🏡**na prenájom | štýlový domček v bratislave – rači | 70 m² | parkovanie** rača facebook group"
   data-district="Rača"
   data-layout="unknown"
-  data-furnished="1">
+  data-furnished="1"
+  data-source="facebook_group"
+  data-price="700.0"
+  data-total=""
+  data-photo=""
+  data-allin=""
+  data-score="40"
+  data-posted="2026-12-29T07:33:30+00:00"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -7311,7 +8518,16 @@
   data-q="prenajom - 3 - izbový byt s balkonom - juh iii - tolstého 12 pp  facebook marketplace"
   data-district=""
   data-layout="primary"
-  data-furnished="">
+  data-furnished=""
+  data-source="facebook_marketplace"
+  data-price="500.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="40"
+  data-posted="2026-10-29T17:13:51+00:00"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -7367,7 +8583,16 @@
   data-q="prenájom 3 - izbový byt  facebook marketplace"
   data-district=""
   data-layout="primary"
-  data-furnished="">
+  data-furnished=""
+  data-source="facebook_marketplace"
+  data-price="600.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="40"
+  data-posted="2026-11-11T07:04:21+00:00"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -7423,7 +8648,16 @@
   data-q="3 izbový byt v šali  facebook marketplace"
   data-district=""
   data-layout="primary"
-  data-furnished="">
+  data-furnished=""
+  data-source="facebook_marketplace"
+  data-price="650.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="40"
+  data-posted="2026-10-22T16:58:12+00:00"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -7479,7 +8713,16 @@
   data-q="3 izbový/ priestranný byt na prenájom  facebook marketplace"
   data-district=""
   data-layout="primary"
-  data-furnished="">
+  data-furnished=""
+  data-source="facebook_marketplace"
+  data-price="650.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="40"
+  data-posted="2026-11-10T18:47:31+00:00"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -7535,7 +8778,16 @@
   data-q="prenajmem 2,5 izb. byt  facebook marketplace"
   data-district=""
   data-layout="primary"
-  data-furnished="">
+  data-furnished=""
+  data-source="facebook_marketplace"
+  data-price="650.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="40"
+  data-posted="2026-07-02T10:50:08+00:00"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -7591,7 +8843,16 @@
   data-q="prenajmem byt 2,5 izb., sereď  facebook marketplace"
   data-district=""
   data-layout="primary"
-  data-furnished="">
+  data-furnished=""
+  data-source="facebook_marketplace"
+  data-price="650.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="40"
+  data-posted="2026-07-02T10:13:24+00:00"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -7647,7 +8908,16 @@
   data-q="prenájom 3-izbového bytu  facebook marketplace"
   data-district=""
   data-layout="primary"
-  data-furnished="">
+  data-furnished=""
+  data-source="facebook_marketplace"
+  data-price="690.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="40"
+  data-posted="2026-11-30T18:23:18+00:00"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -7703,7 +8973,16 @@
   data-q="prenájom 3- izbový byt  facebook marketplace"
   data-district=""
   data-layout="primary"
-  data-furnished="">
+  data-furnished=""
+  data-source="facebook_marketplace"
+  data-price="700.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="40"
+  data-posted="2026-10-06T19:20:48+00:00"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -7759,7 +9038,16 @@
   data-q="prenájom 2,5 izbový byt nuppu- hraničná 28/b petržalka byt na prenájom"
   data-district="Petržalka"
   data-layout="primary"
-  data-furnished="">
+  data-furnished=""
+  data-source="bazos"
+  data-price="790.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="40"
+  data-posted="2026-12-29"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -7815,7 +9103,16 @@
   data-q="prenájom 2i bytu v sky parku, veža 3 – klimatizácia, lódžia, parking staré mesto 2 izbový byt"
   data-district="Staré Mesto"
   data-layout="fallback"
-  data-furnished="1">
+  data-furnished="1"
+  data-source="nehnutelnosti"
+  data-price="950.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="40"
+  data-posted="2026-12-29T14:06:11.167Z"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -7871,7 +9168,16 @@
   data-q="🏡 2-izbový byt na prenájom –bratislava petržalka petržalka facebook group"
   data-district="Petržalka"
   data-layout="fallback"
-  data-furnished="">
+  data-furnished=""
+  data-source="facebook_group"
+  data-price="350.0"
+  data-total=""
+  data-photo=""
+  data-allin=""
+  data-score="39"
+  data-posted="2026-12-25T22:23:40+00:00"
+  data-available-from=""
+  data-available-immediately="1">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -7924,7 +9230,16 @@
   data-q="prenájom | štýlový 1,5-izbový byt s loggiou – bratislava, ni  byt na prenájom"
   data-district=""
   data-layout="fallback"
-  data-furnished="1">
+  data-furnished="1"
+  data-source="bazos"
+  data-price="850.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="39"
+  data-posted="2026-12-29"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -7980,7 +9295,16 @@
   data-q="the home i prenájom útulný 3 izb. byt, muchovo námestie, pet  byt na prenájom"
   data-district=""
   data-layout="primary"
-  data-furnished="">
+  data-furnished=""
+  data-source="bazos"
+  data-price="970.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="39"
+  data-posted="2026-12-29"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -8036,7 +9360,16 @@
   data-q="izba pre jednu osoby ba staré mesto staré mesto byt na prenájom"
   data-district="Staré Mesto"
   data-layout="fallback"
-  data-furnished="">
+  data-furnished=""
+  data-source="bazos"
+  data-price="420.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="37"
+  data-posted="2026-12-28"
+  data-available-from="2027-01-01"
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -8093,7 +9426,16 @@
   data-q="3-izbový byt, balkón, prenájom, ružová dolina, bratislava - ružinov ružinov facebook marketplace"
   data-district="Ružinov"
   data-layout="primary"
-  data-furnished="">
+  data-furnished=""
+  data-source="facebook_marketplace"
+  data-price="810.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="37"
+  data-posted="2026-11-12T13:13:16+00:00"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -8149,7 +9491,16 @@
   data-q="realitný kancelária realadr s.r.o. karlova ves byt na prenájom"
   data-district="Karlova Ves"
   data-layout="primary"
-  data-furnished="">
+  data-furnished=""
+  data-source="bazos"
+  data-price="890.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="37"
+  data-posted="2026-12-29"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -8205,7 +9556,16 @@
   data-q="koloseo - 2 izb. byt pri jazere kuchajda s parkingom a inter  byt na prenájom"
   data-district=""
   data-layout="fallback"
-  data-furnished="">
+  data-furnished=""
+  data-source="bazos"
+  data-price="639.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="36"
+  data-posted="2026-12-25"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -8261,7 +9621,16 @@
   data-q="- eurovea - oc nivy - 2-izbovy byt - terasa - páričkova ul  byt na prenájom"
   data-district=""
   data-layout="fallback"
-  data-furnished="">
+  data-furnished=""
+  data-source="bazos"
+  data-price="670.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="36"
+  data-posted="2026-12-25"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -8317,7 +9686,16 @@
   data-q="2-izbový apartmán s výhľadom na prezidentský palác – modrá g  byt na prenájom"
   data-district=""
   data-layout="fallback"
-  data-furnished="1">
+  data-furnished="1"
+  data-source="bazos"
+  data-price="1000.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="36"
+  data-posted="2026-12-25"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -8373,7 +9751,16 @@
   data-q="[facebook] 🏡 mladý pár hľadá prenájom v bratislave!  facebook group"
   data-district=""
   data-layout="unknown"
-  data-furnished="">
+  data-furnished=""
+  data-source="facebook_group"
+  data-price="650.0"
+  data-total="650.0"
+  data-photo=""
+  data-allin="1"
+  data-score="35"
+  data-posted="2026-12-27T21:10:41+00:00"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -8425,7 +9812,16 @@
   data-q="2,5 izbový byt na prenájom vajnory vajnory facebook marketplace"
   data-district="Vajnory"
   data-layout="primary"
-  data-furnished="">
+  data-furnished=""
+  data-source="facebook_marketplace"
+  data-price="900.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="35"
+  data-posted="2026-08-12T06:23:51+00:00"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -8481,7 +9877,16 @@
   data-q="avenue | slnečný a priestranný 2i byt v ideálnej lokalite pr nové mesto byt na prenájom"
   data-district="Nové Mesto"
   data-layout="fallback"
-  data-furnished="">
+  data-furnished=""
+  data-source="bazos"
+  data-price="550.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="34"
+  data-posted="2026-12-25"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -8537,7 +9942,16 @@
   data-q="arbiz | millhaus – prvý nájom – 2-izbový  byt (44 m² + loggia) mlynské nivy - ružinov ružinov 2 izbový byt"
   data-district="Ružinov"
   data-layout="fallback"
-  data-furnished="">
+  data-furnished=""
+  data-source="nehnutelnosti"
+  data-price="930.0"
+  data-total="1100.0"
+  data-photo="1"
+  data-allin="1"
+  data-score="33"
+  data-posted="2026-12-22T23:41:19.906Z"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -8593,7 +10007,16 @@
   data-q="na prenájom 2 izbový byt, novostavba, parkovanie, koliba nové mesto byt na prenájom"
   data-district="Nové Mesto"
   data-layout="fallback"
-  data-furnished="">
+  data-furnished=""
+  data-source="bazos"
+  data-price="940.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="33"
+  data-posted="2026-12-26"
+  data-available-from="2027-01-01"
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -8650,7 +10073,16 @@
   data-q="na prenájom nový apartmán na slnečných jazerách  byt na prenájom"
   data-district=""
   data-layout="unknown"
-  data-furnished="1">
+  data-furnished="1"
+  data-source="bazos"
+  data-price="620.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="32"
+  data-posted="2026-12-26"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -8706,7 +10138,16 @@
   data-q="prenájom zar. garsónky po rek. na bajkalskej ul., ružinov ružinov byt na prenájom"
   data-district="Ružinov"
   data-layout="unknown"
-  data-furnished="1">
+  data-furnished="1"
+  data-source="bazos"
+  data-price="770.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="32"
+  data-posted="2026-12-28"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -8762,7 +10203,16 @@
   data-q="2 izb. byt – novostavba perla ružinova , dom platinum ružinov byt na prenájom"
   data-district="Ružinov"
   data-layout="fallback"
-  data-furnished="">
+  data-furnished=""
+  data-source="bazos"
+  data-price="800.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="32"
+  data-posted="2026-12-28"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -8818,7 +10268,16 @@
   data-q="realitný kancelária realadr s.r.o.  byt na prenájom"
   data-district=""
   data-layout="primary"
-  data-furnished="">
+  data-furnished=""
+  data-source="bazos"
+  data-price="999.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="32"
+  data-posted="2026-12-26"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -8874,7 +10333,16 @@
   data-q="prenájom 3 izbový byt dúbravka dúbravka facebook marketplace"
   data-district="Dúbravka"
   data-layout="primary"
-  data-furnished="">
+  data-furnished=""
+  data-source="facebook_marketplace"
+  data-price="1000.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="32"
+  data-posted="2026-09-14T07:01:56+00:00"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -8930,7 +10398,16 @@
   data-q="zariadená garsónka s balkónom pri nc nivy  byt na prenájom"
   data-district=""
   data-layout="unknown"
-  data-furnished="1">
+  data-furnished="1"
+  data-source="bazos"
+  data-price="500.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="32"
+  data-posted="2026-12-29"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -8986,7 +10463,16 @@
   data-q="prenájom zar. garsónky po rek. na bajkalskej ul., ružinov ružinov byt na prenájom"
   data-district="Ružinov"
   data-layout="unknown"
-  data-furnished="1">
+  data-furnished="1"
+  data-source="bazos"
+  data-price="770.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="32"
+  data-posted="2026-12-29"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -9042,7 +10528,16 @@
   data-q="realitný kancelária realadr s.r.o.  byt na prenájom"
   data-district=""
   data-layout="primary"
-  data-furnished="">
+  data-furnished=""
+  data-source="bazos"
+  data-price="999.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="32"
+  data-posted="2026-12-29"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -9098,7 +10593,16 @@
   data-q="prenájom kanc. (23 m2), seberíniho ul., hotel bratislava ružinov byt na prenájom"
   data-district="Ružinov"
   data-layout="unknown"
-  data-furnished="1">
+  data-furnished="1"
+  data-source="bazos"
+  data-price="390.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="30"
+  data-posted="2026-12-26"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -9154,7 +10658,16 @@
   data-q="pekná garsónka, rekonštrukcia, centr.trhovisko, záhradnícka ružinov byt na prenájom"
   data-district="Ružinov"
   data-layout="unknown"
-  data-furnished="1">
+  data-furnished="1"
+  data-source="bazos"
+  data-price="500.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="30"
+  data-posted="2026-12-28"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -9210,7 +10723,16 @@
   data-q="prenajom  byt na prenájom"
   data-district=""
   data-layout="unknown"
-  data-furnished="1">
+  data-furnished="1"
+  data-source="bazos"
+  data-price="650.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="30"
+  data-posted="2026-12-25"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -9266,7 +10788,16 @@
   data-q="realitný kancelária realadr s.r.o. vajnory byt na prenájom"
   data-district="Vajnory"
   data-layout="unknown"
-  data-furnished="1">
+  data-furnished="1"
+  data-source="bazos"
+  data-price="653.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="30"
+  data-posted="2026-12-27"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -9322,7 +10853,16 @@
   data-q="krátkodobý prenajom 2-4/2027 úplne centrum  byt na prenájom"
   data-district=""
   data-layout="unknown"
-  data-furnished="1">
+  data-furnished="1"
+  data-source="bazos"
+  data-price="700.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="30"
+  data-posted="2026-12-29"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -9378,7 +10918,16 @@
   data-q="nuera | priestranný 2i byt 70 m² v rodinnom dome – prenájom nové mesto byt na prenájom"
   data-district="Nové Mesto"
   data-layout="fallback"
-  data-furnished="">
+  data-furnished=""
+  data-source="bazos"
+  data-price="900.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="30"
+  data-posted="2026-12-26"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -9434,7 +10983,16 @@
   data-q="prenechám ubyt. na internáte  mladosť (muž, študent) karlova ves byt na prenájom"
   data-district="Karlova Ves"
   data-layout="unknown"
-  data-furnished="1">
+  data-furnished="1"
+  data-source="bazos"
+  data-price="125.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="30"
+  data-posted="2026-12-29"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -9490,7 +11048,16 @@
   data-q="realitný kancelária realadr s.r.o. vajnory byt na prenájom"
   data-district="Vajnory"
   data-layout="unknown"
-  data-furnished="1">
+  data-furnished="1"
+  data-source="bazos"
+  data-price="653.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="30"
+  data-posted="2026-12-29"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -9546,7 +11113,16 @@
   data-q="exkluzívne| klimatizovaný 2i byt s loggiou pri kuchajde ružinov byt na prenájom"
   data-district="Ružinov"
   data-layout="fallback"
-  data-furnished="">
+  data-furnished=""
+  data-source="bazos"
+  data-price="560.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="29"
+  data-posted="2026-12-29"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -9602,7 +11178,16 @@
   data-q="dvojizbový byt v senci  byt na prenájom"
   data-district=""
   data-layout="fallback"
-  data-furnished="">
+  data-furnished=""
+  data-source="bazos"
+  data-price="750.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="29"
+  data-posted="2026-12-26"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -9658,7 +11243,16 @@
   data-q="realitný kancelária realadr s.r.o. ružinov byt na prenájom"
   data-district="Ružinov"
   data-layout="fallback"
-  data-furnished="">
+  data-furnished=""
+  data-source="bazos"
+  data-price="849.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="29"
+  data-posted="2026-12-27"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -9714,7 +11308,16 @@
   data-q="assenzio prenájom 2-izbový byt s klimatizáciou a parkovaním stupava  facebook marketplace"
   data-district=""
   data-layout="fallback"
-  data-furnished="">
+  data-furnished=""
+  data-source="facebook_marketplace"
+  data-price="750.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="29"
+  data-posted="2026-08-11T11:08:01+00:00"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -9770,7 +11373,16 @@
   data-q="[facebook] ahojte  facebook group"
   data-district=""
   data-layout="fallback"
-  data-furnished="">
+  data-furnished=""
+  data-source="facebook_group"
+  data-price="190.0"
+  data-total=""
+  data-photo=""
+  data-allin=""
+  data-score="27"
+  data-posted="2026-12-20T11:46:20+00:00"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -9822,7 +11434,16 @@
   data-q="izba v 2-izbovom byte pri centráli - kúsok od trnavského mýta  facebook group"
   data-district=""
   data-layout="fallback"
-  data-furnished="">
+  data-furnished=""
+  data-source="facebook_group"
+  data-price="300.0"
+  data-total=""
+  data-photo=""
+  data-allin=""
+  data-score="27"
+  data-posted="2026-12-28T10:08:48+00:00"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -9874,7 +11495,16 @@
   data-q="prenájom 2i byt prievidza sever  facebook marketplace"
   data-district=""
   data-layout="fallback"
-  data-furnished="">
+  data-furnished=""
+  data-source="facebook_marketplace"
+  data-price="460.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="27"
+  data-posted="2026-09-24T08:28:09+00:00"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -9930,7 +11560,16 @@
   data-q="prenajmem 2 izbový byt s loggiou  facebook marketplace"
   data-district=""
   data-layout="fallback"
-  data-furnished="">
+  data-furnished=""
+  data-source="facebook_marketplace"
+  data-price="490.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="27"
+  data-posted="2026-11-29T16:53:42+00:00"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -9986,7 +11625,16 @@
   data-q="prenájom 2 izb. bytu  facebook marketplace"
   data-district=""
   data-layout="fallback"
-  data-furnished="">
+  data-furnished=""
+  data-source="facebook_marketplace"
+  data-price="550.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="27"
+  data-posted="2026-10-27T05:48:27+00:00"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -10042,7 +11690,16 @@
   data-q="prenájom dvojizbového bytu  facebook marketplace"
   data-district=""
   data-layout="fallback"
-  data-furnished="">
+  data-furnished=""
+  data-source="facebook_marketplace"
+  data-price="550.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="27"
+  data-posted="2026-10-13T17:34:32+00:00"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -10098,7 +11755,16 @@
   data-q="prenájom 2izbového bytu v novostavbe v dunajskej strede, ulica ignáca gálffyho, priamo od majiteľa.  facebook marketplace"
   data-district=""
   data-layout="fallback"
-  data-furnished="">
+  data-furnished=""
+  data-source="facebook_marketplace"
+  data-price="600.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="27"
+  data-posted="2026-08-15T22:48:12+00:00"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -10154,7 +11820,16 @@
   data-q="na prenájom 2 izbový byt v centre mesta  facebook marketplace"
   data-district=""
   data-layout="fallback"
-  data-furnished="">
+  data-furnished=""
+  data-source="facebook_marketplace"
+  data-price="620.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="27"
+  data-posted="2026-10-07T08:37:59+00:00"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -10210,7 +11885,16 @@
   data-q="prenájom 2-izbového bytu – dulovo námestie, bratislava | pet-friendly 🐾  facebook marketplace"
   data-district=""
   data-layout="fallback"
-  data-furnished="">
+  data-furnished=""
+  data-source="facebook_marketplace"
+  data-price="660.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="27"
+  data-posted="2026-11-24T12:37:25+00:00"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -10266,7 +11950,16 @@
   data-q="prenajom 2 izbovy byt  facebook marketplace"
   data-district=""
   data-layout="fallback"
-  data-furnished="">
+  data-furnished=""
+  data-source="facebook_marketplace"
+  data-price="750.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="27"
+  data-posted="2026-11-22T20:22:59+00:00"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -10322,7 +12015,16 @@
   data-q="ponúkam na prenájom 2-izbový v bratislave, v mestskej časti podunajské biskupice, na ulici závodná 3 podunajské biskupice facebook marketplace"
   data-district="Podunajské Biskupice"
   data-layout="fallback"
-  data-furnished="">
+  data-furnished=""
+  data-source="facebook_marketplace"
+  data-price="780.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="27"
+  data-posted="2026-07-21T15:57:48+00:00"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -10378,7 +12080,16 @@
   data-q="2i byt na prenájom kramáre  facebook marketplace"
   data-district=""
   data-layout="fallback"
-  data-furnished="">
+  data-furnished=""
+  data-source="facebook_marketplace"
+  data-price="780.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="27"
+  data-posted="2026-10-01T19:10:00+00:00"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -10434,7 +12145,16 @@
   data-q="ba-ružinov-prenájom 2 izb.bytu ružinov facebook marketplace"
   data-district="Ružinov"
   data-layout="fallback"
-  data-furnished="">
+  data-furnished=""
+  data-source="facebook_marketplace"
+  data-price="800.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="27"
+  data-posted="2026-12-09T09:52:22+00:00"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -10490,7 +12210,16 @@
   data-q="prenájom 2.izbového priestranného bytu. mariánska ul.  byt na prenájom"
   data-district=""
   data-layout="fallback"
-  data-furnished="">
+  data-furnished=""
+  data-source="bazos"
+  data-price="800.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="27"
+  data-posted="2026-12-29"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -10546,7 +12275,16 @@
   data-q="na prenájom 2izb byt staré mesto staré mesto byt na prenájom"
   data-district="Staré Mesto"
   data-layout="fallback"
-  data-furnished="">
+  data-furnished=""
+  data-source="bazos"
+  data-price="900.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="27"
+  data-posted="2026-12-29"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -10602,7 +12340,16 @@
   data-q="hladame byt v rodinnom dome podunajské biskupice byt na prenájom"
   data-district="Podunajské Biskupice"
   data-layout="unknown"
-  data-furnished="">
+  data-furnished=""
+  data-source="bazos"
+  data-price="800.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="25"
+  data-posted="2026-12-27"
+  data-available-from="2026-11-01"
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -10659,7 +12406,16 @@
   data-q="na prenajom od 01.01.2027  facebook marketplace"
   data-district=""
   data-layout="unknown"
-  data-furnished="">
+  data-furnished=""
+  data-source="facebook_marketplace"
+  data-price="500.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="25"
+  data-posted="2026-12-08T14:59:35+00:00"
+  data-available-from="2027-01-01"
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -10716,7 +12472,16 @@
   data-q="tichý 2-izbový byt s parkovaním pri oc centrál  facebook marketplace"
   data-district=""
   data-layout="fallback"
-  data-furnished="">
+  data-furnished=""
+  data-source="facebook_marketplace"
+  data-price="840.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="24"
+  data-posted="2026-10-16T09:19:13+00:00"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -10772,7 +12537,16 @@
   data-q="prenájom kompletne zrekonštruovaného 2-izbového bytu  byt na prenájom"
   data-district=""
   data-layout="fallback"
-  data-furnished="">
+  data-furnished=""
+  data-source="bazos"
+  data-price="820.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="24"
+  data-posted="2026-12-29"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -10828,7 +12602,16 @@
   data-q="2i byt 58m + terasa 14m, garáž, horský park, tajovského ul.  byt na prenájom"
   data-district=""
   data-layout="fallback"
-  data-furnished="">
+  data-furnished=""
+  data-source="bazos"
+  data-price="950.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="23"
+  data-posted="2026-12-26"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -10884,7 +12667,16 @@
   data-q="prenájom 2 izbový byt nuppu – bratislava, ružinov ružinov facebook marketplace"
   data-district="Ružinov"
   data-layout="fallback"
-  data-furnished="">
+  data-furnished=""
+  data-source="facebook_marketplace"
+  data-price="840.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="22"
+  data-posted="2026-11-27T13:29:13+00:00"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -10940,7 +12732,16 @@
   data-q="🏠 2-izbový byt na prenájom – dúbravka dúbravka facebook marketplace"
   data-district="Dúbravka"
   data-layout="fallback"
-  data-furnished="">
+  data-furnished=""
+  data-source="facebook_marketplace"
+  data-price="850.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="22"
+  data-posted="2026-09-07T06:42:34+00:00"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -10996,7 +12797,16 @@
   data-q="prenájom 2izbovy byt  facebook marketplace"
   data-district=""
   data-layout="fallback"
-  data-furnished="">
+  data-furnished=""
+  data-source="facebook_marketplace"
+  data-price="850.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="22"
+  data-posted="2026-12-12T15:40:48+00:00"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -11052,7 +12862,16 @@
   data-q="🏡 prenájom | 2-izbový byt | tri veže | bratislava – nové mesto nové mesto facebook marketplace"
   data-district="Nové Mesto"
   data-layout="fallback"
-  data-furnished="">
+  data-furnished=""
+  data-source="facebook_marketplace"
+  data-price="900.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="22"
+  data-posted="2026-11-11T14:25:30+00:00"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -11108,7 +12927,16 @@
   data-q="prenájom 2-izb byt klincová  facebook marketplace"
   data-district=""
   data-layout="fallback"
-  data-furnished="">
+  data-furnished=""
+  data-source="facebook_marketplace"
+  data-price="900.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="22"
+  data-posted="2026-12-20T18:15:00+00:00"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -11164,7 +12992,16 @@
   data-q="prenájom 2 izbový byt v nuppu – bratislava, ružinov ružinov facebook marketplace"
   data-district="Ružinov"
   data-layout="fallback"
-  data-furnished="">
+  data-furnished=""
+  data-source="facebook_marketplace"
+  data-price="900.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="22"
+  data-posted="2026-11-27T13:29:21+00:00"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -11220,7 +13057,16 @@
   data-q="🏡na prenájom | 2-izbový byt | česká ulica, bratislava – nové mesto nové mesto facebook marketplace"
   data-district="Nové Mesto"
   data-layout="fallback"
-  data-furnished="">
+  data-furnished=""
+  data-source="facebook_marketplace"
+  data-price="900.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="22"
+  data-posted="2026-12-15T07:12:39+00:00"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -11276,7 +13122,16 @@
   data-q="prenajom 2i byt 900€ staré mesto bratislava/apartment for rent 2rooms oldtown bratislava staré mesto facebook marketplace"
   data-district="Staré Mesto"
   data-layout="fallback"
-  data-furnished="">
+  data-furnished=""
+  data-source="facebook_marketplace"
+  data-price="900.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="22"
+  data-posted="2026-08-07T09:51:16+00:00"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -11332,7 +13187,16 @@
   data-q="🏡 2-izbový byt na prenájom | eden park, ružinov bratislava | bez realitky ružinov facebook marketplace"
   data-district="Ružinov"
   data-layout="fallback"
-  data-furnished="">
+  data-furnished=""
+  data-source="facebook_marketplace"
+  data-price="930.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="19"
+  data-posted="2026-08-04T15:12:11+00:00"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -11388,7 +13252,16 @@
   data-q="prenájom 2-izbového bytu - ruzinovská ulica, bratislava  facebook marketplace"
   data-district=""
   data-layout="fallback"
-  data-furnished="">
+  data-furnished=""
+  data-source="facebook_marketplace"
+  data-price="950.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="19"
+  data-posted="2026-12-05T20:37:54+00:00"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -11444,7 +13317,16 @@
   data-q="prenajom 2-izbiceho bytu trnavska cesta  facebook marketplace"
   data-district=""
   data-layout="fallback"
-  data-furnished="">
+  data-furnished=""
+  data-source="facebook_marketplace"
+  data-price="950.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="19"
+  data-posted="2026-08-26T13:38:39+00:00"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -11500,7 +13382,16 @@
   data-q="prenajom 2-izbovy byt slnečnice  facebook marketplace"
   data-district=""
   data-layout="fallback"
-  data-furnished="">
+  data-furnished=""
+  data-source="facebook_marketplace"
+  data-price="950.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="19"
+  data-posted="2026-09-10T06:07:10+00:00"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -11556,7 +13447,16 @@
   data-q="luxusny byt  s gar. státím  a výhľadom na bratislavu.  byt na prenájom"
   data-district=""
   data-layout="unknown"
-  data-furnished="">
+  data-furnished=""
+  data-source="bazos"
+  data-price="900.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="18"
+  data-posted="2026-12-29"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -11612,7 +13512,16 @@
   data-q="prenájom nepriechodnej izby s balkónom pri cityaréne  facebook marketplace"
   data-district=""
   data-layout="unknown"
-  data-furnished="">
+  data-furnished=""
+  data-source="facebook_marketplace"
+  data-price="310.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="17"
+  data-posted="2026-07-11T13:24:55+00:00"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -11668,7 +13577,16 @@
   data-q="prenajom minidrevodomu v prostredi malych karpat. 31 m2 s terasou  facebook marketplace"
   data-district=""
   data-layout="unknown"
-  data-furnished="">
+  data-furnished=""
+  data-source="facebook_marketplace"
+  data-price="650.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="17"
+  data-posted="2026-08-27T16:51:42+00:00"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -11724,7 +13642,16 @@
   data-q="na prenájom garsónka 20 m², čmelíkova ul. ružinov, od 27.01. ružinov byt na prenájom"
   data-district="Ružinov"
   data-layout="unknown"
-  data-furnished="">
+  data-furnished=""
+  data-source="bazos"
+  data-price="490.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="15"
+  data-posted="2026-12-25"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -11780,7 +13707,16 @@
   data-q="prenajmem garzonku v ruzinove-ostredky,pre jednu osobu, bez  byt na prenájom"
   data-district=""
   data-layout="unknown"
-  data-furnished="">
+  data-furnished=""
+  data-source="bazos"
+  data-price="500.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="15"
+  data-posted="2026-12-25"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -11836,7 +13772,16 @@
   data-q="[facebook] súťaž | vy nám prianie, my vám šancu vyhrať 300 €!  facebook group"
   data-district=""
   data-layout="unknown"
-  data-furnished="">
+  data-furnished=""
+  data-source="facebook_group"
+  data-price="300.0"
+  data-total=""
+  data-photo=""
+  data-allin=""
+  data-score="15"
+  data-posted="2026-12-29T16:26:40+00:00"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -11888,7 +13833,16 @@
   data-q="[facebook] dobrý deň, hľadáme s priateľom podnájom 650€ karlovka, dúbravka , devínska , ale budem vďačná za aké kolvek ponuky 😊 dúbravka facebook group"
   data-district="Dúbravka"
   data-layout="unknown"
-  data-furnished="">
+  data-furnished=""
+  data-source="facebook_group"
+  data-price="650.0"
+  data-total=""
+  data-photo=""
+  data-allin=""
+  data-score="15"
+  data-posted="2026-12-25T13:35:22+00:00"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -11940,7 +13894,16 @@
   data-q="prenájom poschodia  facebook marketplace"
   data-district=""
   data-layout="unknown"
-  data-furnished="">
+  data-furnished=""
+  data-source="facebook_marketplace"
+  data-price="123.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="15"
+  data-posted="2026-10-08T15:16:16+00:00"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -11996,7 +13959,16 @@
   data-q="3 spální 1 kúpeľňa byt/obytný dom  facebook marketplace"
   data-district=""
   data-layout="unknown"
-  data-furnished="">
+  data-furnished=""
+  data-source="facebook_marketplace"
+  data-price="220.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="15"
+  data-posted="2026-10-04T20:36:28+00:00"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -12052,7 +14024,16 @@
   data-q="ba-nové mesto - izba pre chalana nové mesto facebook marketplace"
   data-district="Nové Mesto"
   data-layout="unknown"
-  data-furnished="">
+  data-furnished=""
+  data-source="facebook_marketplace"
+  data-price="250.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="15"
+  data-posted="2026-11-19T21:26:24+00:00"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -12108,7 +14089,16 @@
   data-q="prenájom  facebook marketplace"
   data-district=""
   data-layout="unknown"
-  data-furnished="">
+  data-furnished=""
+  data-source="facebook_marketplace"
+  data-price="260.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="15"
+  data-posted="2026-07-24T10:36:29+00:00"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -12164,7 +14154,16 @@
   data-q="2 spální 1 kúpeľňa byt/obytný dom  facebook marketplace"
   data-district=""
   data-layout="unknown"
-  data-furnished="">
+  data-furnished=""
+  data-source="facebook_marketplace"
+  data-price="300.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="15"
+  data-posted="2026-11-17T18:52:22+00:00"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -12220,7 +14219,16 @@
   data-q="prenajom garzonky  facebook marketplace"
   data-district=""
   data-layout="unknown"
-  data-furnished="">
+  data-furnished=""
+  data-source="facebook_marketplace"
+  data-price="320.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="15"
+  data-posted="2026-11-28T17:39:29+00:00"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -12276,7 +14284,16 @@
   data-q="4 beds 1 bath room only  facebook marketplace"
   data-district=""
   data-layout="unknown"
-  data-furnished="">
+  data-furnished=""
+  data-source="facebook_marketplace"
+  data-price="320.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="15"
+  data-posted="2026-10-19T16:45:49+00:00"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -12332,7 +14349,16 @@
   data-q="izba nepriechodna na prenajom  facebook marketplace"
   data-district=""
   data-layout="unknown"
-  data-furnished="">
+  data-furnished=""
+  data-source="facebook_marketplace"
+  data-price="350.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="15"
+  data-posted="2026-12-07T10:51:58+00:00"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -12388,7 +14414,16 @@
   data-q="rodinný dom na prenájom  facebook marketplace"
   data-district=""
   data-layout="unknown"
-  data-furnished="">
+  data-furnished=""
+  data-source="facebook_marketplace"
+  data-price="350.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="15"
+  data-posted="2026-07-12T04:14:40+00:00"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -12444,7 +14479,16 @@
   data-q="izba na prenajom  facebook marketplace"
   data-district=""
   data-layout="unknown"
-  data-furnished="">
+  data-furnished=""
+  data-source="facebook_marketplace"
+  data-price="400.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="15"
+  data-posted="2026-12-20T20:51:45+00:00"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -12500,7 +14544,16 @@
   data-q="veľká priestranná izba na prenájom  facebook marketplace"
   data-district=""
   data-layout="unknown"
-  data-furnished="">
+  data-furnished=""
+  data-source="facebook_marketplace"
+  data-price="400.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="15"
+  data-posted="2026-07-29T15:51:56+00:00"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -12556,7 +14609,16 @@
   data-q="2 spální 1 kúpeľňa iba miestnosť  facebook marketplace"
   data-district=""
   data-layout="unknown"
-  data-furnished="">
+  data-furnished=""
+  data-source="facebook_marketplace"
+  data-price="400.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="15"
+  data-posted="2026-12-10T18:22:24+00:00"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -12612,7 +14674,16 @@
   data-q="izba pre jednu alebo dve osoby v ruzinove  facebook marketplace"
   data-district=""
   data-layout="unknown"
-  data-furnished="">
+  data-furnished=""
+  data-source="facebook_marketplace"
+  data-price="400.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="15"
+  data-posted="2026-10-05T08:27:11+00:00"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -12668,7 +14739,16 @@
   data-q="muškátová prenájom, bez realitky  facebook marketplace"
   data-district=""
   data-layout="unknown"
-  data-furnished="">
+  data-furnished=""
+  data-source="facebook_marketplace"
+  data-price="420.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="15"
+  data-posted="2026-12-22T08:23:26+00:00"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -12724,7 +14804,16 @@
   data-q="1 spálňa 1 kúpeľňa iba miestnosť  facebook marketplace"
   data-district=""
   data-layout="unknown"
-  data-furnished="">
+  data-furnished=""
+  data-source="facebook_marketplace"
+  data-price="449.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="15"
+  data-posted="2026-10-15T07:45:06+00:00"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -12780,7 +14869,16 @@
   data-q="prenájom samostatnej izby | dievčenský študentský byt | rača – krasňany rača facebook marketplace"
   data-district="Rača"
   data-layout="unknown"
-  data-furnished="">
+  data-furnished=""
+  data-source="facebook_marketplace"
+  data-price="450.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="15"
+  data-posted="2026-12-15T14:45:59+00:00"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -12836,7 +14934,16 @@
   data-q="prenájom izby v košiciach-staré mesto staré mesto facebook marketplace"
   data-district="Staré Mesto"
   data-layout="unknown"
-  data-furnished="">
+  data-furnished=""
+  data-source="facebook_marketplace"
+  data-price="450.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="15"
+  data-posted="2026-11-28T17:30:05+00:00"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -12892,7 +14999,16 @@
   data-q="🏡 room for rent in nový ružinov (bajkalská st) – €475 all-included ružinov facebook marketplace"
   data-district="Ružinov"
   data-layout="unknown"
-  data-furnished="">
+  data-furnished=""
+  data-source="facebook_marketplace"
+  data-price="475.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="15"
+  data-posted="2026-10-05T09:42:29+00:00"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -12948,7 +15064,16 @@
   data-q="1 spálňa 1 kúpeľňa iba miestnosť  facebook marketplace"
   data-district=""
   data-layout="unknown"
-  data-furnished="">
+  data-furnished=""
+  data-source="facebook_marketplace"
+  data-price="490.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="15"
+  data-posted="2026-09-29T14:08:28+00:00"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -13004,7 +15129,16 @@
   data-q="1 spálňa 1 kúpeľňa byt/obytný dom  facebook marketplace"
   data-district=""
   data-layout="unknown"
-  data-furnished="">
+  data-furnished=""
+  data-source="facebook_marketplace"
+  data-price="500.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="15"
+  data-posted="2026-11-18T14:29:15+00:00"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -13060,7 +15194,16 @@
   data-q="apartman 520€ /mesiac vrátané energii  facebook marketplace"
   data-district=""
   data-layout="unknown"
-  data-furnished="">
+  data-furnished=""
+  data-source="facebook_marketplace"
+  data-price="520.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="15"
+  data-posted="2026-11-18T07:22:49+00:00"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -13116,7 +15259,16 @@
   data-q="🏠 prenájom izieb – bratislava, petržalka (námestie hraničiarov 33) petržalka facebook marketplace"
   data-district="Petržalka"
   data-layout="unknown"
-  data-furnished="">
+  data-furnished=""
+  data-source="facebook_marketplace"
+  data-price="550.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="15"
+  data-posted="2026-09-23T11:15:16+00:00"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -13172,7 +15324,16 @@
   data-q="prenajom  facebook marketplace"
   data-district=""
   data-layout="unknown"
-  data-furnished="">
+  data-furnished=""
+  data-source="facebook_marketplace"
+  data-price="550.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="15"
+  data-posted="2026-11-07T19:04:21+00:00"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -13228,7 +15389,16 @@
   data-q="room in ba old town  facebook marketplace"
   data-district=""
   data-layout="unknown"
-  data-furnished="">
+  data-furnished=""
+  data-source="facebook_marketplace"
+  data-price="550.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="15"
+  data-posted="2026-07-04T21:32:22+00:00"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -13284,7 +15454,16 @@
   data-q="na prenájom  facebook marketplace"
   data-district=""
   data-layout="unknown"
-  data-furnished="">
+  data-furnished=""
+  data-source="facebook_marketplace"
+  data-price="550.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="15"
+  data-posted="2026-11-01T07:48:18+00:00"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -13340,7 +15519,16 @@
   data-q="3 spální 2 kúpeľní iba miestnosť  facebook marketplace"
   data-district=""
   data-layout="unknown"
-  data-furnished="">
+  data-furnished=""
+  data-source="facebook_marketplace"
+  data-price="551.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="15"
+  data-posted="2026-07-05T14:15:21+00:00"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -13396,7 +15584,16 @@
   data-q="1 spálňa 1 kúpeľňa byt/obytný dom  facebook marketplace"
   data-district=""
   data-layout="unknown"
-  data-furnished="">
+  data-furnished=""
+  data-source="facebook_marketplace"
+  data-price="555.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="15"
+  data-posted="2026-10-13T12:24:11+00:00"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -13452,7 +15649,16 @@
   data-q="prenájom  facebook marketplace"
   data-district=""
   data-layout="unknown"
-  data-furnished="">
+  data-furnished=""
+  data-source="facebook_marketplace"
+  data-price="600.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="15"
+  data-posted="2026-11-23T10:26:13+00:00"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -13508,7 +15714,16 @@
   data-q="1 spálňa 1 kúpeľňa byt/obytný dom  facebook marketplace"
   data-district=""
   data-layout="unknown"
-  data-furnished="">
+  data-furnished=""
+  data-source="facebook_marketplace"
+  data-price="600.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="15"
+  data-posted="2026-11-08T07:00:15+00:00"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -13564,7 +15779,16 @@
   data-q="garsonka  facebook marketplace"
   data-district=""
   data-layout="unknown"
-  data-furnished="">
+  data-furnished=""
+  data-source="facebook_marketplace"
+  data-price="600.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="15"
+  data-posted="2026-11-08T08:14:43+00:00"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -13620,7 +15844,16 @@
   data-q="prenajom dom v obci medvedov  facebook marketplace"
   data-district=""
   data-layout="unknown"
-  data-furnished="">
+  data-furnished=""
+  data-source="facebook_marketplace"
+  data-price="600.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="15"
+  data-posted="2026-11-06T04:00:15+00:00"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -13676,7 +15909,16 @@
   data-q="garsónka na prenajom  facebook marketplace"
   data-district=""
   data-layout="unknown"
-  data-furnished="">
+  data-furnished=""
+  data-source="facebook_marketplace"
+  data-price="610.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="15"
+  data-posted="2026-12-01T22:19:27+00:00"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -13732,7 +15974,16 @@
   data-q="1 spálňa 1 kúpeľňa byt/obytný dom  facebook marketplace"
   data-district=""
   data-layout="unknown"
-  data-furnished="">
+  data-furnished=""
+  data-source="facebook_marketplace"
+  data-price="650.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="15"
+  data-posted="2026-12-17T11:05:30+00:00"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -13788,7 +16039,16 @@
   data-q="byt v centre mesta, vysoky standart, vysoka ul.  facebook marketplace"
   data-district=""
   data-layout="unknown"
-  data-furnished="">
+  data-furnished=""
+  data-source="facebook_marketplace"
+  data-price="700.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="15"
+  data-posted="2026-12-06T21:41:28+00:00"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -13844,7 +16104,16 @@
   data-q="1 spálňa 1 kúpeľňa byt/obytný dom  facebook marketplace"
   data-district=""
   data-layout="unknown"
-  data-furnished="">
+  data-furnished=""
+  data-source="facebook_marketplace"
+  data-price="750.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="15"
+  data-posted="2026-11-03T09:01:27+00:00"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -13900,7 +16169,16 @@
   data-q="novozrekonštruovaný byt na prenájom  facebook marketplace"
   data-district=""
   data-layout="unknown"
-  data-furnished="">
+  data-furnished=""
+  data-source="facebook_marketplace"
+  data-price="770.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="15"
+  data-posted="2026-10-27T13:34:21+00:00"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -13956,7 +16234,16 @@
   data-q="2 spální 1 kúpeľňa byt/obytný dom  facebook marketplace"
   data-district=""
   data-layout="unknown"
-  data-furnished="">
+  data-furnished=""
+  data-source="facebook_marketplace"
+  data-price="790.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="15"
+  data-posted="2026-07-23T15:32:09+00:00"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -14012,7 +16299,16 @@
   data-q="prenájom útulný 2 iz byt, 45m2, v centre bratislavy  facebook marketplace"
   data-district=""
   data-layout="unknown"
-  data-furnished="">
+  data-furnished=""
+  data-source="facebook_marketplace"
+  data-price="890.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="12"
+  data-posted="2026-10-26T11:34:57+00:00"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -14068,7 +16364,16 @@
   data-q="2 spální 1 kúpeľňa byt/obytný dom  facebook marketplace"
   data-district=""
   data-layout="unknown"
-  data-furnished="">
+  data-furnished=""
+  data-source="facebook_marketplace"
+  data-price="830.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="10"
+  data-posted="2026-12-14T17:43:34+00:00"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -14124,7 +16429,16 @@
   data-q="prenajom  facebook marketplace"
   data-district=""
   data-layout="unknown"
-  data-furnished="">
+  data-furnished=""
+  data-source="facebook_marketplace"
+  data-price="850.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="10"
+  data-posted="2026-11-22T15:15:27+00:00"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -14180,7 +16494,16 @@
   data-q="3 spální 1 kúpeľňa byt/obytný dom  facebook marketplace"
   data-district=""
   data-layout="unknown"
-  data-furnished="">
+  data-furnished=""
+  data-source="facebook_marketplace"
+  data-price="900.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="10"
+  data-posted="2026-12-03T16:16:40+00:00"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -14236,7 +16559,16 @@
   data-q="prenájom samostatnej časti rodinného domu bratislava rača - východné nádražie rača facebook marketplace"
   data-district="Rača"
   data-layout="unknown"
-  data-furnished="">
+  data-furnished=""
+  data-source="facebook_marketplace"
+  data-price="900.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="10"
+  data-posted="2026-07-06T11:17:48+00:00"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -14292,7 +16624,16 @@
   data-q="byvanie so záhradou v bratislave !  facebook marketplace"
   data-district=""
   data-layout="unknown"
-  data-furnished="">
+  data-furnished=""
+  data-source="facebook_marketplace"
+  data-price="900.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="10"
+  data-posted="2026-10-21T12:36:16+00:00"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -14348,7 +16689,16 @@
   data-q="prenájom apartmánu  facebook marketplace"
   data-district=""
   data-layout="unknown"
-  data-furnished="">
+  data-furnished=""
+  data-source="facebook_marketplace"
+  data-price="900.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="10"
+  data-posted="2026-10-19T12:15:46+00:00"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -14404,7 +16754,16 @@
   data-q="2 spální 1 kúpeľňa byt/obytný dom  facebook marketplace"
   data-district=""
   data-layout="unknown"
-  data-furnished="">
+  data-furnished=""
+  data-source="facebook_marketplace"
+  data-price="950.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="7"
+  data-posted="2026-11-04T19:13:00+00:00"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -14460,7 +16819,16 @@
   data-q="prenájom domu - bratislava  facebook marketplace"
   data-district=""
   data-layout="unknown"
-  data-furnished="">
+  data-furnished=""
+  data-source="facebook_marketplace"
+  data-price="1000.0"
+  data-total=""
+  data-photo="1"
+  data-allin=""
+  data-score="7"
+  data-posted="2026-09-06T18:25:57+00:00"
+  data-available-from=""
+  data-available-immediately="">
   <div class="card-media">
     <div class="placeholder" aria-hidden="true">
       <span class="placeholder-icon">⌂</span>
@@ -14528,26 +16896,61 @@
   var cards = Array.prototype.slice.call(document.querySelectorAll(".card"));
   var total = cards.length;
 
+  var MAX_AVAILABLE_FROM = "2027-03-01";
+  var grid = document.querySelector(".grid");
+
   function applyFilters() {
     var q = (document.querySelector('[name="q"]').value || "").toLowerCase();
     var district = document.querySelector('[name="district"]').value;
     var layout = document.querySelector('[name="layout"]').value;
+    var source = document.querySelector('[name="source"]').value;
+    var maxPriceVal = document.querySelector('[name="max_price"]').value;
+    var maxPrice = maxPriceVal === "" ? null : parseFloat(maxPriceVal);
+    var availability = document.querySelector('[name="availability"]').value;
+    var sort = document.querySelector('[name="sort"]').value;
     var furnishedOnly = document.querySelector('[name="furnished_only"]').checked;
+    var allinOnly = document.querySelector('[name="allin_only"]').checked;
+    var hasPhoto = document.querySelector('[name="has_photo"]').checked;
     var savedOnly = document.querySelector('[name="saved_only"]').checked;
     var showHidden = document.querySelector('[name="show_hidden"]').checked;
     var visible = 0;
     cards.forEach(function (card) {
       var id = card.getAttribute("data-id");
       var show = true;
+      var price = card.getAttribute("data-price");
+      var totalPrice = card.getAttribute("data-total");
       if (!showHidden && hidden.indexOf(id) !== -1) show = false;
       if (savedOnly && saved.indexOf(id) === -1) show = false;
       if (furnishedOnly && card.getAttribute("data-furnished") !== "1") show = false;
+      if (allinOnly && card.getAttribute("data-allin") !== "1") show = false;
+      if (hasPhoto && card.getAttribute("data-photo") !== "1") show = false;
       if (layout !== "all" && card.getAttribute("data-layout") !== layout) show = false;
       if (district && card.getAttribute("data-district") !== district) show = false;
+      if (source !== "all" && card.getAttribute("data-source") !== source) show = false;
+      if (maxPrice !== null && (price === "" || parseFloat(price) > maxPrice)) show = false;
+      if (availability === "now" && card.getAttribute("data-available-immediately") !== "1") show = false;
+      if (availability === "by_feb") {
+        var from = card.getAttribute("data-available-from");
+        if (card.getAttribute("data-available-immediately") !== "1" && !(from && from <= MAX_AVAILABLE_FROM)) show = false;
+      }
       if (q && card.getAttribute("data-q").indexOf(q) === -1) show = false;
       card.style.display = show ? "" : "none";
       if (show) visible++;
     });
+    var visibleCards = cards.filter(function (c) { return c.style.display !== "none"; });
+    if (sort === "price_asc" || sort === "price_desc" || sort === "total_asc" || sort === "newest" || sort === "oldest" || sort === "score") {
+      var keyAttr = sort === "total_asc" ? "data-total" : sort === "newest" || sort === "oldest" ? "data-posted" : sort === "score" ? "data-score" : "data-price";
+      visibleCards.sort(function (a, b) {
+        var av = a.getAttribute(keyAttr), bv = b.getAttribute(keyAttr);
+        var aMissing = av === "", bMissing = bv === "";
+        if (aMissing && bMissing) return 0;
+        if (aMissing) return 1;
+        if (bMissing) return -1;
+        if (sort === "price_asc" || sort === "total_asc" || sort === "oldest") return av < bv ? -1 : av > bv ? 1 : 0;
+        return av > bv ? -1 : av < bv ? 1 : 0;
+      });
+      visibleCards.forEach(function (c) { grid.appendChild(c); });
+    }
     document.getElementById("results-meta").textContent =
       "Showing " + visible + " of " + total + " stored" + (saved.length ? " • " + saved.length + " saved" : "");
   }
@@ -14565,6 +16968,10 @@
 
   document.getElementById("filter-form").addEventListener("submit", function (e) {
     e.preventDefault(); applyFilters();
+  });
+  document.querySelectorAll("#filter-form select, #filter-form input").forEach(function (el) {
+    el.addEventListener("change", applyFilters);
+    el.addEventListener("input", applyFilters);
   });
   document.querySelectorAll("[data-save]").forEach(function (btn) {
     btn.addEventListener("click", function () {
