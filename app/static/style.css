@@ -143,6 +143,15 @@ input:focus, select:focus, textarea:focus {
   grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr));
   gap: 1.1rem; margin-top: .75rem;
 }
+/* Explicit breakpoints: auto-fill alone keeps packing columns until
+   cards are unreadably narrow (e.g. "Desktop site" mode on a phone,
+   which emulates a ~980px viewport). */
+@media (max-width: 1024px) {
+  .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 600px) {
+  .grid { grid-template-columns: 1fr; }
+}
 
 /* Card: flex column so the body (and actions) line up regardless of photo. */
 .card {
@@ -240,12 +249,21 @@ input:focus, select:focus, textarea:focus {
 }
 footer { margin-top: 2rem; padding-top: 1rem; border-top: 1px solid var(--border); font-size: .9rem; }
 
+@media (max-width: 1100px) {
+  /* Reflow the filter row into ~2 columns instead of one cramped line. */
+  .field { flex: 1 1 11rem; }
+  .field.grow { flex: 1 1 100%; }
+  .field input[type="number"], .field input[type="date"] { width: 100%; }
+  .check { flex: 1 1 9rem; }
+}
 @media (max-width: 720px) {
   .filters-panel { position: static; }
 }
-@media (max-width: 480px) {
-  .meta { grid-template-columns: 1fr; }
+@media (max-width: 600px) {
   .card-media { height: 180px; flex-basis: 180px; }
+}
+@media (max-width: 560px) {
+  .meta { grid-template-columns: 1fr; }
 }
 
 @media (prefers-reduced-motion: reduce) {
