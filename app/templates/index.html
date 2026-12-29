@@ -278,8 +278,14 @@
         if (aMissing && bMissing) return 0;
         if (aMissing) return 1;
         if (bMissing) return -1;
-        if (sort === "price_asc" || sort === "total_asc" || sort === "oldest") return av < bv ? -1 : av > bv ? 1 : 0;
-        return av > bv ? -1 : av < bv ? 1 : 0;
+        // Prices/scores are numeric: "1000.0" < "850.0" as strings, so
+        // compare as numbers. Dates stay lexicographic (ISO format).
+        if (keyAttr === "data-posted") {
+          return sort === "oldest" ? (av < bv ? -1 : av > bv ? 1 : 0)
+                                   : (av > bv ? -1 : av < bv ? 1 : 0);
+        }
+        var an = parseFloat(av), bn = parseFloat(bv);
+        return (sort === "price_asc" || sort === "total_asc") ? an - bn : bn - an;
       });
       visibleCards.forEach(function (c) { grid.appendChild(c); });
     }

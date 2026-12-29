@@ -36,6 +36,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 from . import extract
+from .extract import is_seeker_post  # re-exported: tests import it from here
 from .config import AppConfig, load_config
 from .dedupe import dedupe_listings
 from .filters import filter_listings
@@ -52,16 +53,6 @@ _POST_ID_RE = re.compile(r"/(?:posts|permalink)/(\d+)")
 _PHONE_RE = re.compile(
     r"\b0\d{3}[\s.\-]?\d{3}[\s.\-]?\d{3}\b|\b\+?421[\s.\-]?\d{3}[\s.\-]?\d{3}[\s.\-]?\d{3}\b"
 )
-# "Hľadám byt / izbu / garzónku ..." and English equivalents — offers
-# *looking for tenants* ("hľadáme nájomníkov") do not match.
-_SEEKER_RE = re.compile(
-    r"\b(h[ľl]ad[áa]m|h[ľl]ad[áa]me|looking\s+for|searching\s+for)\b"
-    r"[^.\n]{0,40}?"
-    r"\b(byt|izb[uy]|izba|garz[óo]n|pren[áa]jom|najom|flat|apartment|room|studio)\b",
-    re.IGNORECASE,
-)
-
-
 class FacebookLoginError(RuntimeError):
     """Login did not complete (or a checkpoint appeared) — abort."""
 
@@ -241,12 +232,6 @@ def merge_posts(*batches: list[RawPost]) -> list[RawPost]:
             if existing is None or len(post.text) > len(existing.text):
                 found[post.post_id] = post
     return list(found.values())
-
-
-def is_seeker_post(text: str) -> bool:
-    """True for "I'm looking for a flat" posts — not offers."""
-
-    return bool(_SEEKER_RE.search(text or ""))
 
 
 def is_room_only_offer(text: str) -> bool:

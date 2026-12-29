@@ -56,6 +56,22 @@ _IMMEDIATE_RE = re.compile(
     r"\b(?:ihneď|okamžite|ihned|okamzite)\b",
     re.IGNORECASE,
 )
+# "Hľadám byt / izbu / garzónku ..." and English equivalents — offers
+# *looking for tenants* ("hľadáme nájomníkov") do not match.
+_SEEKER_RE = re.compile(
+    r"\b(h[ľl]ad[áa]m|h[ľl]ad[áa]me|looking\s+for|searching\s+for)\b"
+    r"[^.\n]{0,40}?"
+    r"\b(byt|izb[uy]|izba|garz[óo]n|pren[áa]jom|najom|flat|apartment|room|studio)\b",
+    re.IGNORECASE,
+)
+
+
+def is_seeker_post(text: str) -> bool:
+    """True for "I'm looking for a flat" ads — not offers."""
+
+    return bool(_SEEKER_RE.search(text or ""))
+
+
 # "voľný od 1. 2. 2027" / "nástup od 15. 1. 2027" / "od 01.02.2027"
 _DATE_RE = re.compile(
     r"(?:voľn[ýa]\s+od|nástup\s+(?:je\s+)?od|možn[ýy]\s+nástup\s+od|"

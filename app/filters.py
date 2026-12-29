@@ -3,12 +3,15 @@
 from __future__ import annotations
 
 from .config import SearchConfig
+from .extract import is_seeker_post
 from .models import Listing
 
 
 def passes_hard_filters(listing: Listing, config: SearchConfig) -> tuple[bool, str | None]:
     """Return (kept, reason_if_rejected)."""
 
+    if is_seeker_post(f"{listing.title}\n{listing.description or ''}"):
+        return False, "seeker post (looking for housing, not an offer)"
     if listing.price is None:
         return False, "no price"
     if listing.price > config.max_price:

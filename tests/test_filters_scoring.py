@@ -44,6 +44,22 @@ def test_availability_after_flexible_window_rejected():
     assert not kept
 
 
+def test_seeker_posts_rejected():
+    kept, reason = passes_hard_filters(
+        make_listing(title="Hľadáme 1- až 2-izbový byt v Bratislave pre pár"), SearchConfig()
+    )
+    assert not kept and "seeker" in reason
+    kept, _ = passes_hard_filters(
+        make_listing(title="Hladame byt v rodinnom dome"), SearchConfig()
+    )
+    assert not kept
+    # A landlord looking for tenants is an offer, not a seeker post.
+    kept, _ = passes_hard_filters(
+        make_listing(title="Prenájom 2+1 bytu — hľadáme spoľahlivých nájomníkov"), SearchConfig()
+    )
+    assert kept
+
+
 def test_unfurnished_kept_when_only_preferred():
     kept, _ = passes_hard_filters(make_listing(furnished=False), SearchConfig(furnished="preferred"))
     assert kept
