@@ -49,6 +49,14 @@ jobs:
             echo "No changes to commit."
           else
             git commit -m "Update listings ($(date -u +%Y-%m-%dT%H:%M:%SZ))"
+            # Rebase onto anything pushed while this run was scraping
+            # (e.g. a local Facebook collection via run_facebook.bat);
+            # a bare push would be rejected as non-fast-forward.
+            if ! git pull --rebase origin main; then
+              git rebase --abort
+              echo "::error::Rebase onto latest main failed; next run will recover."
+              exit 1
+            fi
             git push
           fi
 
