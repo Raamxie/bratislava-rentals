@@ -17,6 +17,7 @@ from __future__ import annotations
 import time
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone
+from urllib.parse import urlsplit
 
 import httpx
 
@@ -37,6 +38,22 @@ _DEAD_MARKERS = (
     "this listing is no longer available",
     "listing has been removed",
 )
+
+
+def _redirected_to_other_page(requested_url: str, final_url: str) -> bool:
+    """True when a fetch landed on a different page than requested.
+
+    reality.sk returns 200 for bogus detail IDs but redirects to the
+    ``/byty/`` index, which looks alive by status alone. Scheme and
+    trailing-slash differences are not a redirect to another page.
+    """
+
+    requested = urlsplit(requested_url)
+    final = urlsplit(final_url)
+    return (final.netloc, final.path.rstrip("/")) != (
+        requested.netloc,
+        requested.path.rstrip("/"),
+    )
 
 
 def looks_dead(status: int, body_prefix: str) -> bool:
@@ -71,6 +88,8 @@ def verify_url(url: str, *, timeout: float = 15.0) -> str:
                             time.sleep(1)
                             continue
                         return "unknown"
+                    if _redirected_to_other_page(url, str(response.url)):
+                        return "dead"
                     chunks: list[bytes] = []
                     total = 0
                     for chunk in response.iter_bytes():

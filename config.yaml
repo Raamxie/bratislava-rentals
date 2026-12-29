@@ -31,6 +31,7 @@ search:
 sources:
   nehnutelnosti: true
   bazos: true
+  reality: true
 
 # Facebook groups for the local collector (py scripts/fb_collect.py).
 # All 7 were audited on 2026-12-29: public, Bratislava rental-related,

@@ -10,14 +10,16 @@ from .filters import filter_listings
 from .models import Listing
 from .notify import notify_discord
 from .scoring import score_all
-from .scraper import BazosScraper, NehnutelnostiScraper, normalize_detail_url
+from .scraper import BazosScraper, NehnutelnostiScraper, RealityScraper, normalize_detail_url
 from .scraper.base import ScraperError
 from .store import DEFAULT_LISTINGS_PATH, load_listings, merge_listings
 from .verify import verify_listings
 
+# Reality last: agencies cross-post, so existing sources win dedupe ties.
 _SCRAPERS = {
     "nehnutelnosti": NehnutelnostiScraper,
     "bazos": BazosScraper,
+    "reality": RealityScraper,
 }
 
 

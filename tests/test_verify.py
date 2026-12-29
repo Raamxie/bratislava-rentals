@@ -1,6 +1,6 @@
 from app.models import Listing
 from app.scraper.bazos import normalize_detail_url
-from app.verify import looks_dead, verify_listings
+from app.verify import _redirected_to_other_page, looks_dead, verify_listings
 
 
 def make(source: str, id_: str, url: str) -> Listing:
@@ -55,6 +55,19 @@ def test_verify_listings_drops_dead_keeps_unknown_and_alive(monkeypatch):
     assert kept[0].verified is True and kept[0].verified_at
     assert kept[1].verified is None  # transient failure: kept, unchecked
     assert kept[2].verified is None  # Facebook imports are never checked
+
+
+def test_redirected_to_other_page_catches_reality_index_fallback():
+    detail = (
+        "https://www.reality.sk/byty/prenajom-2-izbovy-byt/JuyE22syhX3/"
+    )
+    # Bogus reality.sk IDs return 200 but redirect to the /byty/ index.
+    assert _redirected_to_other_page(detail, "https://www.reality.sk/byty/")
+    assert not _redirected_to_other_page(detail, detail)
+    assert not _redirected_to_other_page(detail, detail.rstrip("/"))
+    assert not _redirected_to_other_page(
+        "http://www.reality.sk/byty/x/AbC/", "https://www.reality.sk/byty/x/AbC/"
+    )
 
 
 def test_verify_listings_empty():

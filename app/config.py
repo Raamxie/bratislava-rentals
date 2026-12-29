@@ -35,7 +35,7 @@ class AppConfig:
     # Facebook is NOT run here: it uses the local, logged-in collector
     # (app/facebook_collector.py, scripts/fb_collect.py).
     sources: dict[str, bool] = field(
-        default_factory=lambda: {"nehnutelnosti": True, "bazos": True}
+        default_factory=lambda: {"nehnutelnosti": True, "bazos": True, "reality": True}
     )
     # Joined groups for the local Facebook collector (audited 2026-12-29).
     facebook_groups: list[str] = field(default_factory=list)
@@ -71,6 +71,7 @@ def load_config(path: str | Path = DEFAULT_CONFIG_PATH) -> AppConfig:
     sources = {
         "nehnutelnosti": bool(sources_raw.get("nehnutelnosti", True)),
         "bazos": bool(sources_raw.get("bazos", True)),
+        "reality": bool(sources_raw.get("reality", True)),
     }
     facebook_raw = raw.get("facebook", {}) or {}
     return AppConfig(
