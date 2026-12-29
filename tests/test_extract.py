@@ -37,6 +37,80 @@ def test_garsonka_is_excluded():
     assert extract.classify_layout("Zariadená garzónka", "")[0] == "excluded"
 
 
+def test_one_and_a_half_dot_decimal_is_fallback():
+    assert extract.classify_layout("1.5 izbový byt v Petržalke", "") == ("fallback", "1,5-izb")
+    assert extract.classify_layout("1,5 izbový byt", "")[0] == "fallback"
+    assert extract.classify_layout("1,5-izbová", "")[0] == "fallback"
+    assert extract.classify_layout("1½-izbový byt", "")[0] == "fallback"
+
+
+def test_two_and_a_half_is_primary():
+    assert extract.classify_layout("2,5-izbový byt", "")[0] == "primary"
+
+
+def test_two_room_casual_names_are_fallback():
+    for title in (
+        "2-izbový byt", "2 izbová", "2-izbová", "dvojizbový byt",
+        "dvojizbová", "dvojizbovy", "2 izby", "Byt s dvoma izbami",
+        "2 rooms flat", "two-bedroom apartment", "2-bedroom",
+    ):
+        assert extract.classify_layout(title, "")[0] == "fallback", title
+
+
+def test_three_room_casual_names_are_primary():
+    for title in (
+        "3-izbový byt", "trojizbový", "3 izby", "Byt s troma izbami",
+        "3 bedroom apartment", "three-bedroom flat", "Počet izieb: 3",
+    ):
+        assert extract.classify_layout(title, "")[0] == "primary", title
+
+
+def test_four_and_five_room_casual_names_are_primary():
+    for title in (
+        "4-izbový byt", "štvor-izbový", "štylizbový", "4 izby",
+        "five bedroom apartment", "5-izbový byt", "päťizbový byt",
+    ):
+        assert extract.classify_layout(title, "")[0] == "primary", title
+
+
+def test_one_room_casual_names_are_excluded():
+    for title in (
+        "1-izbový byt", "jednoizbová", "one bedroom flat", "1 bedroom",
+        "garsonka", "garzonka", "Zariadená garsónka", "studio flat",
+    ):
+        assert extract.classify_layout(title, "")[0] == "excluded", title
+
+
+def test_kk_without_plus():
+    assert extract.classify_layout("2kk byt v Ružinove", "") == ("fallback", "2+kk")
+    assert extract.classify_layout("3 kk byt", "")[0] == "primary"
+    assert extract.classify_layout("1kk byt", "")[0] == "excluded"
+
+
+def test_slash_floor_numbers_are_not_layouts():
+    # "6/6" is a floor, not a 6+6 layout; likewise date ranges.
+    assert extract.classify_layout("2-izbový byt, poschodie 6/6", "") == ("fallback", "2 rooms")
+    assert extract.classify_layout("Byt voľný 2-4/2027", "")[0] == "unknown"
+
+
+def test_czech_pokojovy_forms():
+    assert extract.classify_layout("dvoupokojový byt", "")[0] == "fallback"
+    assert extract.classify_layout("třipokojový byt", "")[0] == "primary"
+    assert extract.classify_layout("jednopokojový byt", "")[0] == "excluded"
+
+
+def test_singular_room_mention_is_not_flat_size():
+    # "jedna izba s posteľou" inside a 3-room flat's disposition.
+    desc = "DISPOZÍCIA: obývačka 29 m², izba 15 m², izba 11 m². Jedna izba s posteľou."
+    assert extract.classify_layout("Na prenájom 3 izbový byt", desc)[0] == "primary"
+    assert extract.classify_layout("Byt na prenájom", "Byt s dvoma izbami")[0] == "fallback"
+
+
+def test_explicit_plus_layout_overrides_room_count():
+    assert extract.classify_layout("2+1 byt", "", rooms=2) == ("primary", "2+1")
+    assert extract.classify_layout("1+kk byt", "", rooms=2)[0] == "excluded"
+
+
 def test_furnished_detection():
     assert extract.detect_furnished("Zariadený byt", "") is True
     assert extract.detect_furnished("Kompletne zariadený 2-izbový byt", "") is True

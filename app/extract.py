@@ -47,7 +47,11 @@ _MONTHS_SK: dict[str, int] = {
     "decembra": 12, "december": 12, "dec": 12,
 }
 
-_LAYOUT_RE = re.compile(r"(\d)\s*\+\s*(kk|1|2|3|4)", re.IGNORECASE)
+# Plus only: a slash would match floor numbers ("6/6", "8/16") and
+# date ranges ("2-4/2027"), which are far more common than "2/1" layouts.
+_LAYOUT_RE = re.compile(r"(\d)\s*\+\s*(kk|\d)", re.IGNORECASE)
+# "2kk" / "3 kk" / "1KK" written without the plus sign.
+_KK_RE = re.compile(r"\b(\d)\s*kk\b", re.IGNORECASE)
 _IMMEDIATE_RE = re.compile(
     r"\b(?:ihneď|okamžite|ihned|okamzite)\b",
     re.IGNORECASE,
@@ -94,8 +98,12 @@ def classify_layout(
 ) -> tuple[str, str | None]:
     """Return (layout_class, layout_raw).
 
-    Classes: primary (2+1, 3+1, 3+kk, or >=3 rooms), fallback (2+kk),
-    excluded (1+1, 1+kk, garsonka, 1 room), unknown (kept, flagged).
+    Classes: primary (2+1, 3+1, 3+kk, or >=3 rooms), fallback (2+kk,
+    2 rooms, 1,5-izb), excluded (1+1, 1+kk, garsonka, 1 room),
+    unknown (kept, flagged). Recognises casual Slovak names such as
+    "1,5-izbový", "1.5 izbový", "dvojizbová", "štvor-izbový",
+    "s dvoma izbami", plus English ("two-bedroom") and Czech
+    ("dvoupokojový") forms.
     """
 
     name_text = title or ""
@@ -111,7 +119,20 @@ def classify_layout(
             return "fallback", raw
         return "primary", raw
 
-    if re.search(r"\b(garzónka|garzonka|studio|1\s*i\b|1-izb|jednoizb)", full, re.IGNORECASE):
+    match = _KK_RE.search(name_text) or _KK_RE.search(full)
+    if match:
+        first = int(match.group(1))
+        if first == 1:
+            return "excluded", "1+kk"
+        if first == 2:
+            return "fallback", "2+kk"
+        return "primary", f"{first}+kk"
+
+    if re.search(r"\bgar[sz][oó]n|štúdio|studio", full, re.IGNORECASE):
+        return "excluded", None
+    # A single room in a shared flat ("room only", "izba len") is not
+    # a flat of its own, even if the house has several beds.
+    if re.search(r"\broom only\b|\bizba\s+(?:len|iba)\b", full, re.IGNORECASE):
         return "excluded", None
 
     inferred = rooms
@@ -120,14 +141,15 @@ def classify_layout(
     if inferred is not None:
         if inferred >= 3:
             return "primary", None
+        if inferred > 2:
+            # e.g. 2,5-izbový: more than two rooms, treat as primary.
+            return "primary", f"{inferred:g}".replace(".", ",") + "-izb"
         if inferred == 2:
-            if re.search(r"\b2\s*kk\b|2kk", full, re.IGNORECASE):
-                return "fallback", "2+kk"
             # A plain two-room flat (1+1 or 2+kk style): two rooms, one of
             # which doubles as living space. Fallback, per the agreed plan.
             return "fallback", "2 rooms"
-        if inferred == 1.5:
-            return "fallback", "1,5-izb"
+        if inferred > 1:
+            return "fallback", f"{inferred:g}".replace(".", ",") + "-izb"
         if inferred <= 1:
             return "excluded", None
     return "unknown", None
@@ -135,21 +157,68 @@ def classify_layout(
 
 def _infer_rooms_from_text(text: str, category: str | None) -> float | None:
     haystack = f"{text}\n{category or ''}"
-    # "1,5-izbový" first: otherwise the "5" would match the 5+ pattern.
-    if re.search(r"\b1\s*,\s*5\s*[-–]?\s*izb", haystack, re.IGNORECASE):
+    # Decimal forms first ("1,5-izbový", "1.5 izbový", "1½-izb", "2,5-izbový"):
+    # otherwise the trailing "5" would match a five-room pattern.
+    if re.search(r"\b1\s*½\s*[-–]?\s*(?:izb|pokoj)", haystack, re.IGNORECASE):
         return 1.5
+    match = re.search(r"\b(\d)\s*[.,]\s*5\s*[-–]?\s*(?:izb|pokoj)", haystack, re.IGNORECASE)
+    if match:
+        return int(match.group(1)) + 0.5
+    if re.search(r"\bjeden\s+a\s+pol\b", haystack, re.IGNORECASE):
+        return 1.5
+
+    # Word-number stems, hyphen/space tolerant and diacritic tolerant:
+    # "dvojizbový", "dvoj-izbová", "dvojizbovy", "trojizbový", "štvor-izbový",
+    # "štylizbový", "päťizbový", "jednoizbová", Czech "dvoupokojový".
     word_forms: list[tuple[str, float]] = [
-        (r"štylizb|štvorizb", 4),
-        (r"trojizb", 3),
-        (r"dvojizb", 2),
-        (r"jednoizb", 1),
+        (r"p[äaěe][ťt]i?\s*[-–]?\s*izb", 5),
+        (r"[čc]ty[řr]\s*[-–]?\s*(?:izb|pokoj)", 4),
+        (r"[šs]tv[oó]r\s*[-–]?\s*(?:izb|pokoj)", 4),
+        (r"[šs]tyr\s*[-–]?\s*(?:izb|pokoj)", 4),
+        (r"[šs]tyl\s*[-–]?\s*izb", 4),
+        (r"troj\s*[-–]?\s*(?:izb|pokoj)", 3),
+        (r"t[řr]i\s*[-–]?\s*pokoj", 3),
+        (r"dvoj\s*[-–]?\s*(?:izb|pokoj)", 2),
+        (r"dvou\s*[-–]?\s*(?:izb|pokoj)", 2),
+        (r"jedno?\s*[-–]?\s*(?:izb|pokoj)", 1),
     ]
     for pattern, value in word_forms:
         if re.search(pattern, haystack, re.IGNORECASE):
             return value
-    for number, value in ((5, 5.0), (4, 4.0), (3, 3.0), (2, 2.0), (1, 1.0)):
-        # "3-izbový", "3 izbový", "3i byt", "3 IZB"
-        if re.search(rf"\b{number}\s*[-–]?\s*(?:izb|i\b)", haystack, re.IGNORECASE):
+
+    # Plural only ("s dvoma izbami" / "tri izby"): singular mentions such
+    # as "jedna izba s posteľou" describe one room inside a larger flat,
+    # not the flat's size.
+    spoken: list[tuple[str, float]] = [
+        (r"\bpiat[ie]\w*\s+(?:izbami|izby|izbám)", 5),
+        (r"\b[šs]t[yi]r\w*\s+(?:izbami|izby|izbám)", 4),
+        (r"\b(tri|tromi|troma|troch)\s+(?:izbami|izby|izbám)", 3),
+        (r"\b(dve|dvoma|dvoch)\s+(?:izbami|izby|izbám)", 2),
+        (r"\bjedn[ai]\w*\s+(?:izbami|izby|izbám)", 1),
+    ]
+    for pattern, value in spoken:
+        if re.search(pattern, haystack, re.IGNORECASE):
+            return value
+
+    # English: "two-bedroom", "3 bedroom apartment", "2 rooms", "1 bed".
+    english_words = {"one": 1, "two": 2, "three": 3, "four": 4, "five": 5, "six": 6}
+    for word, value in english_words.items():
+        if re.search(rf"\b{word}\s*[-–]?\s*(?:bedrooms?|beds?|rooms?)\b", haystack, re.IGNORECASE):
+            return float(value)
+
+    # Reverse order: "počet izieb: 3" / "izieb: 2".
+    match = re.search(r"\b(?:izb\w*|izieb|pokoj\w*)\s*[:=]\s*(\d)", haystack, re.IGNORECASE)
+    if match:
+        return float(int(match.group(1)))
+
+    for number, value in ((6, 6.0), (5, 5.0), (4, 4.0), (3, 3.0), (2, 2.0), (1, 1.0)):
+        # "3-izbový", "3 izbový", "3 izby", "3 izieb", "3-pokojový",
+        # "3i byt", "3 iz byt", "3 rooms", "3-bed flat".
+        if re.search(
+            rf"\b{number}\s*[-–]?\s*(?:izb\w*|pokoj\w*|iz\b|i\b|rooms?|beds?)",
+            haystack,
+            re.IGNORECASE,
+        ):
             return value
     return None
 
