@@ -42,6 +42,9 @@ def main() -> int:
                  "layout": "all", "saved_only": False, "show_hidden": False},
         summary="",
         static=True,
+        # Relative path: Pages serves this site under a subpath
+        # (/bratislava-rentals/), where an absolute /static/ 404s.
+        static_base="static",
     )
     (OUT_DIR / "static").mkdir(parents=True, exist_ok=True)
     (OUT_DIR / "index.html").write_text(html, encoding="utf-8")

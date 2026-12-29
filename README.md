@@ -1,80 +1,110 @@
 # Bratislava Rental Finder
 
-Finds rental flats in Bratislava (≤ €1000, two of you, each with their
-own room, furnished preferred, flexible February 2027 move-in) and
-shows them in a local browser dashboard.
+A personal tool that collects rental listings in Bratislava, filters
+and scores them against a set of criteria, and presents them in a
+browser dashboard. The all-in price (rent + utilities) is shown first,
+and every kept listing's detail page is verified live before it is
+stored, so dead links do not accumulate.
 
-## Phase 1 (current): local MVP
+Live dashboard: https://raamxie.github.io/bratislava-rentals/
 
-Sources: nehnutelnosti.sk and bazos.sk (automated), plus Facebook
-group/Marketplace posts via manual paste-import in the dashboard
-(see "Facebook" below). Layout, furnished status, utilities,
-district and availability are extracted from listing descriptions.
-Every kept listing's detail page is verified live before storing:
-dead links (HTTP 404 / not-found pages, e.g. stale index entries) are
-dropped, while transient errors (timeouts, 5xx) keep the listing.
-Discord notifications are built but disabled until a server exists.
+## Sources
 
-### Setup
+| Source | How it runs |
+| --- | --- |
+| [nehnutelnosti.sk](https://www.nehnutelnosti.sk) | Scraped by GitHub Actions every 4 hours |
+| [bazos.sk](https://www.bazos.sk) | Scraped by GitHub Actions every 4 hours |
+| Facebook groups | Local, logged-in collector (`scripts/fb_collect.py`) |
+| Facebook Marketplace | Local, logged-in collector (`scripts/fb_collect.py --marketplace`) |
+
+Facebook has no public search API for groups or Marketplace, so the
+Facebook collector runs only on a local machine with a headed browser
+and a manually logged-in account. It harvests the JSON the page itself
+loads while scrolling, drops seller names and phone numbers, and feeds
+posts through the same filters and scoring as the other sources. The
+dashboard also accepts manual paste-imports of Facebook posts as a
+fallback.
+
+## How it works
+
+1. Scrapers fetch search results from each source.
+2. Listings are filtered by the criteria in `config.yaml` (budget,
+   layout, availability window) and de-duplicated across sources.
+3. Each kept listing's detail page is checked for liveness; HTTP
+   404/410 responses and not-found pages are dropped, while transient
+   errors (timeouts, 5xx) keep the listing.
+4. Listings are scored (all-in price weighted above base rent,
+   furnished and layout preferred) and merged into
+   `data/listings.json`, preserving first-seen timestamps.
+5. The dashboard is rebuilt from `data/listings.json` and published
+   to GitHub Pages. New matches can be sent to Discord via webhook.
+
+## Setup
 
 ```powershell
 py -m venv .venv
 .venv\Scripts\python -m pip install -r requirements.txt
+.venv\Scripts\python -m playwright install chromium   # only for the Facebook collector
 ```
 
-### Run the dashboard
+## Usage
+
+Local dashboard (includes manual search runs and Facebook paste-import):
 
 ```powershell
 .venv\Scripts\python -m app.main
 ```
 
-Open http://127.0.0.1:8000 and press **Run search now**. Results are
-stored in `data/listings.json`; saved/hidden state is kept separately
-in `data/user_state.json` (gitignored).
+Open http://127.0.0.1:8000.
 
-### Run once from the CLI
+Single search from the command line (this is what GitHub Actions runs):
 
 ```powershell
 .venv\Scripts\python scripts\run_once.py
 ```
 
-### Tests
+Facebook collection (headed browser, log in manually when prompted;
+the session is kept in the gitignored `data/fb_profile/`):
+
+```powershell
+.venv\Scripts\python scripts\fb_collect.py --marketplace
+```
+
+Build the static dashboard locally:
+
+```powershell
+.venv\Scripts\python scripts\build_static.py
+```
+
+Tests:
 
 ```powershell
 .venv\Scripts\python -m pytest
 ```
 
-## Criteria
+## Configuration
 
-Edit `config.yaml`. Current defaults: base rent ≤ €1000 (hard),
-rent + utilities ≤ €1000 preferred, all districts, available
-immediately to 2027-03-01, layout primary `2+1` / `3+`, fallback
-`2+kk`, exclude `1+1`, `1+kk` and garsonky. Furnished is preferred,
-not a hard filter.
+Criteria live in `config.yaml`: budget, layout preferences, move-in
+window, scoring weights, source toggles, and notification settings.
+Saved/hidden state in the local dashboard is stored in
+`data/user_state.json` (gitignored); the static dashboard keeps it in
+browser localStorage instead.
 
-## Roadmap
+## Deployment
 
-1. **Phase 1 (done):** local dashboard, nehnutelnosti.sk, filters/scoring.
-2. **Phase 2 (done):** bazos.sk scraper, cross-source dedupe, Facebook
-   manual paste-import (group posts + Marketplace).
-3. **Phase 3:** GitHub Actions every 4 hours + GitHub Pages static
-   dashboard + Discord webhook notifications.
-4. **Phase 4:** reality.sk, price history, polish.
+`.github/workflows/scrape.yml` runs every 4 hours (and on push to
+`main`): it scrapes the cloud sources, rebuilds the static dashboard
+into `docs/`, commits the refreshed data, and GitHub Pages serves
+`docs/` from `main`.
 
-## Facebook (groups + Marketplace)
-
-Automated Facebook scraping is not viable here: Meta removed the
-Groups API in 2024, Marketplace has no public search API, pages are
-login-walled, and the remaining third-party APIs are paid. So the
-dashboard has an **"Add from Facebook"** form: open the post in your
-own browser, copy the text (and URL if available), paste it, and it
-is parsed, filtered and scored like any other listing. Re-pasting
-the same text is a no-op (id = hash of the post text).
+Discord notifications are enabled by setting
+`notifications.discord_enabled: true` in `config.yaml` and providing
+the webhook as `DISCORD_WEBHOOK_URL` in `.env` locally or as a
+GitHub Actions secret. The webhook is never committed.
 
 ## Notes
 
-- Scraping is polite: one request per page, delay between pages,
-  browser User-Agent, no paid APIs. Listings belong to the source
-  sites — this app only links to them.
-- Never commit `DISCORD_WEBHOOK_URL`; use `.env` locally or a
-  GitHub Actions secret.
+- Requests are polite: one request per page with delays between
+  pages, a browser User-Agent, and no paid APIs or services.
+- Listings belong to their source sites; this project only links to
+  them.
