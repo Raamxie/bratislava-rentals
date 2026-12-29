@@ -6,6 +6,7 @@ Run:  py -m app.main   ->  http://127.0.0.1:8000
 from __future__ import annotations
 
 import asyncio
+from datetime import date
 from pathlib import Path
 from urllib.parse import quote
 
@@ -50,13 +51,18 @@ def _apply_view_filters(
     show_hidden: bool = False,
     source: str = "all",
     max_price: float | None = None,
-    availability: str = "any",
+    available_by: str = "",
+    available_now: bool = False,
     allin_only: bool = False,
     has_photo: bool = False,
-    max_available_from: str | None = "2027-03-01",
     state: dict[str, list[str]] | None = None,
 ) -> list[Listing]:
     state = state or {"saved": [], "hidden": []}
+    if available_by:
+        try:
+            date.fromisoformat(available_by)
+        except ValueError:
+            available_by = ""
     result = []
     for item in listings:
         if not show_hidden and item.id in state["hidden"]:
@@ -71,13 +77,13 @@ def _apply_view_filters(
             continue
         if source != "all" and item.source != source:
             continue
-        if max_price is not None and (item.price is None or item.price > max_price):
+        if max_price is not None and max_price >= 0 and (item.price is None or item.price > max_price):
             continue
-        if availability == "now" and not item.available_immediately:
+        if available_now and not item.available_immediately:
             continue
-        if availability == "by_feb" and not (
+        if available_by and not (
             item.available_immediately
-            or (item.available_from and max_available_from and item.available_from <= max_available_from)
+            or (item.available_from and item.available_from <= available_by)
         ):
             continue
         if allin_only and item.total_price is None:
@@ -122,7 +128,8 @@ def dashboard(
     show_hidden: bool = Query(default=False),
     source: str = Query(default="all"),
     max_price: float | None = Query(default=None),
-    availability: str = Query(default="any"),
+    available_by: str = Query(default=""),
+    available_now: bool = Query(default=False),
     allin_only: bool = Query(default=False),
     has_photo: bool = Query(default=False),
     sort: str = Query(default="score"),
@@ -145,10 +152,10 @@ def dashboard(
             show_hidden=show_hidden,
             source=source,
             max_price=max_price,
-            availability=availability,
+            available_by=available_by,
+            available_now=available_now,
             allin_only=allin_only,
             has_photo=has_photo,
-            max_available_from=getattr(cfg, "max_available_from", None),
             state=state,
         ),
         sort,
@@ -177,7 +184,8 @@ def dashboard(
                 "show_hidden": show_hidden,
                 "source": source,
                 "max_price": max_price,
-                "availability": availability,
+                "available_by": available_by,
+                "available_now": available_now,
                 "allin_only": allin_only,
                 "has_photo": has_photo,
                 "sort": sort,

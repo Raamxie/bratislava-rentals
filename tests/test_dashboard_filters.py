@@ -27,8 +27,10 @@ def test_availability_filters():
         make(id="apr", available_from="2027-04-01"),
         make(id="unknown"),
     ]
-    assert [i.id for i in _apply_view_filters(items, availability="now")] == ["now"]
-    assert [i.id for i in _apply_view_filters(items, availability="by_feb")] == ["now", "feb"]
+    assert [i.id for i in _apply_view_filters(items, available_now=True)] == ["now"]
+    assert [i.id for i in _apply_view_filters(items, available_by="2027-03-01")] == ["now", "feb"]
+    assert [i.id for i in _apply_view_filters(items, available_by="2027-02-01")] == ["now"]
+    assert [i.id for i in _apply_view_filters(items, available_by="not-a-date")] == ["now", "feb", "apr", "unknown"]
 
 
 def test_sort_price_total_and_dates_unknown_last():

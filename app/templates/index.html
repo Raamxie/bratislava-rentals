@@ -62,23 +62,15 @@
       </select>
     </label>
     <label class="field">
-      <span>Max rent</span>
-      <select name="max_price">
-        <option value="" {% if not filters.max_price %}selected{% endif %}>Any</option>
-        <option value="600" {% if filters.max_price == 600 %}selected{% endif %}>≤ €600</option>
-        <option value="800" {% if filters.max_price == 800 %}selected{% endif %}>≤ €800</option>
-        <option value="900" {% if filters.max_price == 900 %}selected{% endif %}>≤ €900</option>
-        <option value="1000" {% if filters.max_price == 1000 %}selected{% endif %}>≤ €1000</option>
-      </select>
+      <span>Max rent (€)</span>
+      <input type="number" name="max_price" min="0" step="1" placeholder="Any"
+             value="{{ '%g' % filters.max_price if filters.max_price else '' }}">
     </label>
     <label class="field">
-      <span>Availability</span>
-      <select name="availability">
-        <option value="any" {% if filters.availability == 'any' %}selected{% endif %}>Any date</option>
-        <option value="now" {% if filters.availability == 'now' %}selected{% endif %}>Available now</option>
-        <option value="by_feb" {% if filters.availability == 'by_feb' %}selected{% endif %}>By {% if config %}{{ config.max_available_from }}{% else %}2027-03-01{% endif %}</option>
-      </select>
+      <span>Available by</span>
+      <input type="date" name="available_by" value="{{ filters.available_by or '' }}">
     </label>
+    <label class="check"><input type="checkbox" name="available_now" value="1" {% if filters.available_now %}checked{% endif %}> Available now</label>
     <label class="field">
       <span>Sort by</span>
       <select name="sort">
@@ -232,7 +224,6 @@
   var cards = Array.prototype.slice.call(document.querySelectorAll(".card"));
   var total = cards.length;
 
-  var MAX_AVAILABLE_FROM = "{{ config.max_available_from if config and config.max_available_from else '2027-03-01' }}";
   var grid = document.querySelector(".grid");
 
   function applyFilters() {
@@ -242,7 +233,9 @@
     var source = document.querySelector('[name="source"]').value;
     var maxPriceVal = document.querySelector('[name="max_price"]').value;
     var maxPrice = maxPriceVal === "" ? null : parseFloat(maxPriceVal);
-    var availability = document.querySelector('[name="availability"]').value;
+    if (maxPrice !== null && (isNaN(maxPrice) || maxPrice < 0)) maxPrice = null;
+    var availableBy = document.querySelector('[name="available_by"]').value;
+    var availableNow = document.querySelector('[name="available_now"]').checked;
     var sort = document.querySelector('[name="sort"]').value;
     var furnishedOnly = document.querySelector('[name="furnished_only"]').checked;
     var allinOnly = document.querySelector('[name="allin_only"]').checked;
@@ -264,10 +257,10 @@
       if (district && card.getAttribute("data-district") !== district) show = false;
       if (source !== "all" && card.getAttribute("data-source") !== source) show = false;
       if (maxPrice !== null && (price === "" || parseFloat(price) > maxPrice)) show = false;
-      if (availability === "now" && card.getAttribute("data-available-immediately") !== "1") show = false;
-      if (availability === "by_feb") {
+      if (availableNow && card.getAttribute("data-available-immediately") !== "1") show = false;
+      if (availableBy) {
         var from = card.getAttribute("data-available-from");
-        if (card.getAttribute("data-available-immediately") !== "1" && !(from && from <= MAX_AVAILABLE_FROM)) show = false;
+        if (card.getAttribute("data-available-immediately") !== "1" && !(from && from <= availableBy)) show = false;
       }
       if (q && card.getAttribute("data-q").indexOf(q) === -1) show = false;
       card.style.display = show ? "" : "none";

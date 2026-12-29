@@ -86,23 +86,15 @@
       </select>
     </label>
     <label class="field">
-      <span>Max rent</span>
-      <select name="max_price">
-        <option value="" selected>Any</option>
-        <option value="600" >≤ €600</option>
-        <option value="800" >≤ €800</option>
-        <option value="900" >≤ €900</option>
-        <option value="1000" >≤ €1000</option>
-      </select>
+      <span>Max rent (€)</span>
+      <input type="number" name="max_price" min="0" step="1" placeholder="Any"
+             value="">
     </label>
     <label class="field">
-      <span>Availability</span>
-      <select name="availability">
-        <option value="any" selected>Any date</option>
-        <option value="now" >Available now</option>
-        <option value="by_feb" >By 2027-03-01</option>
-      </select>
+      <span>Available by</span>
+      <input type="date" name="available_by" value="">
     </label>
+    <label class="check"><input type="checkbox" name="available_now" value="1" > Available now</label>
     <label class="field">
       <span>Sort by</span>
       <select name="sort">
@@ -16896,7 +16888,6 @@
   var cards = Array.prototype.slice.call(document.querySelectorAll(".card"));
   var total = cards.length;
 
-  var MAX_AVAILABLE_FROM = "2027-03-01";
   var grid = document.querySelector(".grid");
 
   function applyFilters() {
@@ -16906,7 +16897,9 @@
     var source = document.querySelector('[name="source"]').value;
     var maxPriceVal = document.querySelector('[name="max_price"]').value;
     var maxPrice = maxPriceVal === "" ? null : parseFloat(maxPriceVal);
-    var availability = document.querySelector('[name="availability"]').value;
+    if (maxPrice !== null && (isNaN(maxPrice) || maxPrice < 0)) maxPrice = null;
+    var availableBy = document.querySelector('[name="available_by"]').value;
+    var availableNow = document.querySelector('[name="available_now"]').checked;
     var sort = document.querySelector('[name="sort"]').value;
     var furnishedOnly = document.querySelector('[name="furnished_only"]').checked;
     var allinOnly = document.querySelector('[name="allin_only"]').checked;
@@ -16928,10 +16921,10 @@
       if (district && card.getAttribute("data-district") !== district) show = false;
       if (source !== "all" && card.getAttribute("data-source") !== source) show = false;
       if (maxPrice !== null && (price === "" || parseFloat(price) > maxPrice)) show = false;
-      if (availability === "now" && card.getAttribute("data-available-immediately") !== "1") show = false;
-      if (availability === "by_feb") {
+      if (availableNow && card.getAttribute("data-available-immediately") !== "1") show = false;
+      if (availableBy) {
         var from = card.getAttribute("data-available-from");
-        if (card.getAttribute("data-available-immediately") !== "1" && !(from && from <= MAX_AVAILABLE_FROM)) show = false;
+        if (card.getAttribute("data-available-immediately") !== "1" && !(from && from <= availableBy)) show = false;
       }
       if (q && card.getAttribute("data-q").indexOf(q) === -1) show = false;
       card.style.display = show ? "" : "none";

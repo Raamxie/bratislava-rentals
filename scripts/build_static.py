@@ -41,7 +41,7 @@ def main() -> int:
         config=cfg,
         filters={"q": "", "district": "", "furnished_only": False,
                  "layout": "all", "saved_only": False, "show_hidden": False,
-                 "source": "all", "max_price": None, "availability": "any",
+                 "source": "all", "max_price": None, "available_by": "", "available_now": False,
                  "allin_only": False, "has_photo": False, "sort": "score"},
         summary="",
         static=True,

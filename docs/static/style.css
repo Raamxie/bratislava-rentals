@@ -93,6 +93,7 @@ input:focus, select:focus, textarea:focus, button:focus-visible, a:focus-visible
 .filters { display: flex; gap: .8rem; flex-wrap: wrap; align-items: flex-end; }
 .field { display: grid; gap: .3rem; font-size: .85rem; font-weight: 600; }
 .field input, .field select, .field textarea { min-width: 9rem; }
+.field input[type="number"], .field input[type="date"] { width: 11rem; }
 .field.grow { flex: 1 1 16rem; }
 .field.grow input { width: 100%; }
 .check { display: flex; gap: .45rem; align-items: center; padding-bottom: .55rem; font-size: .92rem; }
