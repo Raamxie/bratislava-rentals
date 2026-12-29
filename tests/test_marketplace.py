@@ -1,0 +1,114 @@
+"""Offline tests for app.marketplace parsing (no browser)."""
+
+import json
+
+from app.marketplace import (
+    RawMarketplaceItem,
+    marketplace_item_to_listing,
+    parse_marketplace_body,
+)
+
+
+def _listing_node(listing_id, title, amount, city, *, creation_time=None, photo=True):
+    node = {
+        "id": str(listing_id),
+        "marketplace_listing_title": title,
+        "listing_price": {"formatted_amount": f"€{amount:g}", "amount": f"{amount:.2f}"},
+        "location": {"reverse_geocode": {"city": city, "state": "BL"}},
+        "marketplace_listing_category_id": "1468271819871448",
+    }
+    if creation_time is not None:
+        node["creation_time"] = creation_time
+    if photo:
+        node["primary_listing_photo"] = {
+            "image": {"uri": f"https://scontent.example.com/{listing_id}.jpg?x=1"}
+        }
+    return node
+
+
+def _ndjson(*payloads):
+    return "\n".join(json.dumps(p, ensure_ascii=False) for p in payloads)
+
+
+def test_parse_dedupes_and_extracts_fields():
+    body = _ndjson(
+        {"data": {"node": {"listing": _listing_node(
+            1514326673275002,
+            "Ponúkam na prenájom 2-izbový v Bratislave, Podunajské Biskupice",
+            780.0, "Bratislava", creation_time=1784649468)}}},
+        # Same id again (second batch) — must not duplicate.
+        {"data": {"node": {"listing": _listing_node(
+            1514326673275002,
+            "Ponúkam na prenájom 2-izbový v Bratislave, Podunajské Biskupice",
+            780.0, "Bratislava")}}},
+        {"data": {"node": {"listing": _listing_node(
+            935682576143120, "3-izbový byt, prenájom, Ružová dolina, Ružinov",
+            810.0, "Bratislava")}}},
+    )
+    items = parse_marketplace_body(body)
+    assert len(items) == 2
+    first = items[0]
+    assert first.listing_id == "1514326673275002"
+    assert first.price == 780.0
+    assert first.city == "Bratislava"
+    assert first.image_url.startswith("https://scontent.example.com/")
+    assert first.posted_at == "2026-07-21T15:57:48+00:00"
+
+
+def test_parse_ignores_malformed_and_price_less_nodes():
+    body = "not json\n" + _ndjson(
+        {"data": {"node": {"listing": {"id": "1", "marketplace_listing_title": "x"}}}},
+        {"data": {"node": {"listing": _listing_node(2, "2-izbový byt", 700.0, "Bratislava")}}},
+    )
+    assert [i.listing_id for i in parse_marketplace_body(body)] == ["2"]
+
+
+def test_to_listing_keeps_bratislava_rental():
+    item = RawMarketplaceItem(
+        listing_id="935682576143120",
+        title="3-izbový byt, balkón, prenájom, Ružová dolina, Bratislava - Ružinov",
+        price=810.0,
+        city="Bratislava",
+        image_url="https://scontent.example.com/x.jpg",
+        posted_at="2026-12-29T15:31:16+00:00",
+    )
+    listing = marketplace_item_to_listing(item)
+    assert listing is not None
+    assert listing.id == "935682576143120"
+    assert listing.source == "facebook_marketplace"
+    assert listing.url == "https://www.facebook.com/marketplace/item/935682576143120/"
+    assert listing.price == 810.0
+    assert listing.district == "Ružinov"
+    assert listing.layout_class == "primary"
+    assert listing.image_url == "https://scontent.example.com/x.jpg"
+    assert listing.verified is None
+
+
+def test_to_listing_filters_non_bratislava_over_budget_and_sales():
+    base = dict(city="Bratislava", price=700.0)
+    # Feed city is always the browsing city; the title must name the town.
+    assert marketplace_item_to_listing(
+        RawMarketplaceItem(listing_id="1", title="2-izbový byt na prenájom, Žilina", **base)
+    ) is None
+    assert marketplace_item_to_listing(
+        RawMarketplaceItem(listing_id="7", title="2-izbový byt v rodinnom dome – Kittsee", **base)
+    ) is None
+    # ...unless the title also shows Bratislava evidence.
+    assert marketplace_item_to_listing(
+        RawMarketplaceItem(listing_id="8", title="2-izbový byt, Bratislava – Petržalka", **base)
+    ) is not None
+    assert marketplace_item_to_listing(
+        RawMarketplaceItem(listing_id="2", title="2-izbový byt na prenájom", **{**base, "price": 214900.0})
+    ) is None
+    assert marketplace_item_to_listing(
+        RawMarketplaceItem(listing_id="3", title="Na predaj 2-izbový byt, Bratislava", **base)
+    ) is None
+    assert marketplace_item_to_listing(
+        RawMarketplaceItem(listing_id="4", title="Prenajom izbu, Bratislava", **base)
+    ) is None
+    assert marketplace_item_to_listing(
+        RawMarketplaceItem(listing_id="5", title="Hľadám byt v Bratislave", **base)
+    ) is None
+    assert marketplace_item_to_listing(
+        RawMarketplaceItem(listing_id="6", title="2-izbový byt", **{**base, "price": None})
+    ) is None

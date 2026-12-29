@@ -1,0 +1,100 @@
+"""Orchestrate one search run: scrape -> filter -> score -> store -> notify."""
+
+from __future__ import annotations
+
+from pathlib import Path
+
+from .config import AppConfig, load_config
+from .dedupe import dedupe_listings
+from .filters import filter_listings
+from .models import Listing
+from .notify import notify_discord
+from .scoring import score_all
+from .scraper import BazosScraper, NehnutelnostiScraper, normalize_detail_url
+from .scraper.base import ScraperError
+from .store import DEFAULT_LISTINGS_PATH, load_listings, merge_listings
+from .verify import verify_listings
+
+_SCRAPERS = {
+    "nehnutelnosti": NehnutelnostiScraper,
+    "bazos": BazosScraper,
+}
+
+
+def default_scrapers(config: AppConfig) -> list:
+    """Enabled scrapers in a fixed order (nehnutelnosti first: richer data)."""
+
+    return [
+        cls()
+        for name, cls in _SCRAPERS.items()
+        if config.sources.get(name, False)
+    ]
+
+
+def run_search(
+    config: AppConfig | None = None,
+    listings_path: str | Path = DEFAULT_LISTINGS_PATH,
+    notify: bool | None = None,
+    scrapers: list | None = None,
+) -> dict:
+    """Run all scrapers, keep matches, persist them, notify on new ones.
+
+    A failing source is reported in the summary but does not abort the
+    whole run. Returns a JSON-serialisable summary dict.
+    """
+
+    config = config or load_config()
+    scrapers = scrapers if scrapers is not None else default_scrapers(config)
+    do_notify = config.discord_enabled if notify is None else notify
+
+    fetched: list[Listing] = []
+    errors: list[str] = []
+    for scraper in scrapers:
+        try:
+            fetched.extend(scraper.fetch(config.search))
+        except ScraperError as exc:
+            errors.append(f"{getattr(scraper, 'name', scraper)}: {exc}")
+
+    candidates = dedupe_listings(filter_listings(fetched, config.search))
+    checked = dead = unverified = 0
+    dead_keys: set[str] = set()
+    if config.search.verify_enabled:
+        kept, checked, dead, unverified = verify_listings(
+            candidates,
+            timeout=config.search.verify_timeout,
+            concurrency=config.search.verify_concurrency,
+        )
+        dead_keys = {
+            item.key for item in candidates if item.key not in {k.key for k in kept}
+        }
+    else:
+        kept = candidates
+
+    scored = score_all(kept, config.search, config.scoring)
+
+    existing = load_listings(listings_path)
+    # Fix legacy stored bazos links (www host 404s) even when the ad has
+    # fallen off the fetched pages; fresh copies overwrite them anyway.
+    for raw in existing.get("listings", []):
+        if isinstance(raw, dict) and raw.get("source") == "bazos" and raw.get("url"):
+            raw["url"] = normalize_detail_url(str(raw["url"]))
+    payload, new_ids = merge_listings(existing, scored, listings_path, prune_keys=dead_keys)
+    new_set = set(new_ids)
+    new_listings = [item for item in kept if item.id in new_set]
+
+    notified = 0
+    if do_notify and new_listings:
+        notified = notify_discord(new_listings, max_per_run=config.discord_max_per_run)
+
+    return {
+        "fetched": len(fetched),
+        "kept": len(scored),
+        "new": len(new_ids),
+        "notified": notified,
+        "verified": checked,
+        "dead_removed": dead,
+        "unverified": unverified,
+        "total_stored": len(payload["listings"]),
+        "updated_at": payload["updated_at"],
+        "errors": errors,
+    }

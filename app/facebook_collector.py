@@ -1,0 +1,534 @@
+"""Local, logged-in Facebook group collector.
+
+Why this exists: Meta removed the Groups API and Marketplace has no
+public search API, so the only free automated route is a headed browser
+driven by the user, logged into their own secondary account, on their
+own machine. This module therefore:
+
+- uses a persistent Playwright profile (``data/fb_profile/``) so the
+  user logs in once, manually, in the headed window;
+- never stores credentials — it only waits for the password field to
+  disappear;
+- stops immediately on a checkpoint / login wall instead of trying to
+  solve anything;
+- harvests post text from the JSON the page itself loads (embedded
+  ``application/json`` scripts on first load, ``/api/graphql/`` response
+  bodies while scrolling — Facebook virtualizes the feed DOM, so
+  scrolled-past posts vanish from the DOM but their JSON is captured);
+- drops seller names entirely and scrubs phone numbers from the text;
+- feeds results through the same extract / filters / scoring / store
+  path as the other sources. Collected posts are *not* live-verified
+  (``verified`` stays ``None`` — the detail-page verifier skips
+  ``facebook*`` sources), so they never get a "Dead link" badge.
+
+Run it manually, about once a day: ``py scripts/fb_collect.py``.
+It must never run on GitHub Actions (no login there, and automating
+Facebook from CI is exactly the pattern that gets accounts locked).
+"""
+
+from __future__ import annotations
+
+import json
+import re
+import time
+from dataclasses import dataclass
+from datetime import datetime, timezone
+from pathlib import Path
+
+from . import extract
+from .config import AppConfig, load_config
+from .dedupe import dedupe_listings
+from .filters import filter_listings
+from .models import Listing
+from .notify import notify_discord
+from .scoring import score_all
+from .store import DEFAULT_LISTINGS_PATH, load_listings, merge_listings
+
+PROJECT_ROOT = Path(__file__).resolve().parent.parent
+DEFAULT_PROFILE_DIR = PROJECT_ROOT / "data" / "fb_profile"
+
+_POST_ID_RE = re.compile(r"/(?:posts|permalink)/(\d+)")
+# Slovak numbers: 09xx xxx xxx (dashes allowed) and +421 xxx xxx xxx.
+_PHONE_RE = re.compile(
+    r"\b0\d{3}[\s.\-]?\d{3}[\s.\-]?\d{3}\b|\b\+?421[\s.\-]?\d{3}[\s.\-]?\d{3}[\s.\-]?\d{3}\b"
+)
+# "Hľadám byt / izbu / garzónku ..." and English equivalents — offers
+# *looking for tenants* ("hľadáme nájomníkov") do not match.
+_SEEKER_RE = re.compile(
+    r"\b(h[ľl]ad[áa]m|h[ľl]ad[áa]me|looking\s+for|searching\s+for)\b"
+    r"[^.\n]{0,40}?"
+    r"\b(byt|izb[uy]|izba|garz[óo]n|pren[áa]jom|najom|flat|apartment|room|studio)\b",
+    re.IGNORECASE,
+)
+
+
+class FacebookLoginError(RuntimeError):
+    """Login did not complete (or a checkpoint appeared) — abort."""
+
+
+@dataclass
+class RawPost:
+    post_id: str
+    url: str
+    text: str
+    posted_at: str | None = None
+    group_url: str = ""
+
+
+# ---------------------------------------------------------------------------
+# Parsing (pure functions — unit tested offline against captured fixtures)
+# ---------------------------------------------------------------------------
+
+def _extract_post_id(node: dict) -> str | None:
+    post_id = node.get("post_id")
+    if isinstance(post_id, (str, int)) and str(post_id).isdigit():
+        return str(post_id)
+    for key in ("permalink_url", "wwwURL", "url"):
+        value = node.get(key)
+        if isinstance(value, str):
+            match = _POST_ID_RE.search(value)
+            if match:
+                return match.group(1)
+    return None
+
+
+def _group_id_from_url(url: str) -> str | None:
+    match = re.search(r"/groups/([^/?#]+)", url or "")
+    return match.group(1) if match else None
+
+
+def _canonical_url(post_id: str, group_url: str) -> str:
+    group_id = _group_id_from_url(group_url)
+    if group_id:
+        return f"https://www.facebook.com/groups/{group_id}/posts/{post_id}/"
+    return f"https://www.facebook.com/groups/posts/{post_id}/"
+
+
+def _collect_timestamps(node: object, timestamps: dict[str, int]) -> None:
+    """First pass: map post_id -> creation_time.
+
+    ``creation_time`` lives on the feed-unit wrapper, which has no
+    direct ``message`` (the text is nested under comet_sections), so
+    message nodes alone never see it.
+    """
+
+    if isinstance(node, dict):
+        post_id = node.get("post_id")
+        creation_time = node.get("creation_time")
+        if isinstance(post_id, (str, int)) and str(post_id).isdigit() and isinstance(
+            creation_time, (int, float)
+        ):
+            timestamps.setdefault(str(post_id), int(creation_time))
+        for value in node.values():
+            _collect_timestamps(value, timestamps)
+    elif isinstance(node, list):
+        for item in node:
+            _collect_timestamps(item, timestamps)
+
+
+def _add_candidate(
+    found: dict[str, RawPost],
+    node: dict,
+    group_url: str,
+    timestamps: dict[str, int],
+) -> None:
+    message = node.get("message")
+    if not isinstance(message, dict):
+        return
+    text = message.get("text")
+    if not isinstance(text, str) or len(text.strip()) < 40:
+        return
+    post_id = _extract_post_id(node)
+    if not post_id:
+        return  # highlight units / pinned rules have no numeric post id
+    posted_at = None
+    epoch = timestamps.get(post_id, node.get("creation_time"))
+    if isinstance(epoch, (int, float)):
+        try:
+            posted_at = datetime.fromtimestamp(epoch, tz=timezone.utc).isoformat(
+                timespec="seconds"
+            )
+        except (OverflowError, OSError, ValueError):
+            posted_at = None
+    candidate = RawPost(
+        post_id=post_id,
+        url=_canonical_url(post_id, group_url),
+        text=text.strip(),
+        posted_at=posted_at,
+        group_url=group_url,
+    )
+    existing = found.get(post_id)
+    # The same story appears several times in a batch (top-level node
+    # and nested message node); keep the longest capture. Prefer a
+    # capture that carries a timestamp when lengths are close.
+    if existing is None or len(candidate.text) > len(existing.text) or (
+        len(candidate.text) == len(existing.text)
+        and candidate.posted_at
+        and not existing.posted_at
+    ):
+        found[post_id] = candidate
+
+
+def _walk(
+    node: object,
+    group_url: str,
+    found: dict[str, RawPost],
+    timestamps: dict[str, int],
+    in_translation: bool = False,
+) -> None:
+    if isinstance(node, dict):
+        if not in_translation:
+            _add_candidate(found, node, group_url, timestamps)
+        for key, value in node.items():
+            _walk(value, group_url, found, timestamps, in_translation or key == "translation")
+    elif isinstance(node, list):
+        for item in node:
+            _walk(item, group_url, found, timestamps, in_translation)
+
+
+def _parse_objects(objects: list[object], group_url: str) -> list[RawPost]:
+    timestamps: dict[str, int] = {}
+    for obj in objects:
+        _collect_timestamps(obj, timestamps)
+    found: dict[str, RawPost] = {}
+    for obj in objects:
+        _walk(obj, group_url, found, timestamps)
+    return list(found.values())
+
+
+def parse_graphql_body(body: str, group_url: str = "") -> list[RawPost]:
+    """Parse one ``/api/graphql/`` response body (NDJSON: one JSON
+    object per line) into de-duplicated posts."""
+
+    objects: list[object] = []
+    for line in (body or "").splitlines():
+        line = line.strip()
+        if not line:
+            continue
+        try:
+            objects.append(json.loads(line))
+        except json.JSONDecodeError:
+            continue
+    return _parse_objects(objects, group_url)
+
+
+def parse_embedded_json(html: str, group_url: str = "") -> list[RawPost]:
+    """Parse the ``application/json`` scripts of a group page's HTML.
+
+    Covers the server-rendered first batch of posts, which never
+    appears in a GraphQL response.
+    """
+
+    from bs4 import BeautifulSoup
+
+    objects: list[object] = []
+    soup = BeautifulSoup(html or "", "html.parser")
+    for script in soup.select("script[type='application/json']"):
+        try:
+            objects.append(json.loads(script.string or ""))
+        except (json.JSONDecodeError, TypeError):
+            continue
+    return _parse_objects(objects, group_url)
+
+
+def merge_posts(*batches: list[RawPost]) -> list[RawPost]:
+    """Merge post batches by post_id, keeping the longest text."""
+
+    found: dict[str, RawPost] = {}
+    for batch in batches:
+        for post in batch:
+            existing = found.get(post.post_id)
+            if existing is None or len(post.text) > len(existing.text):
+                found[post.post_id] = post
+    return list(found.values())
+
+
+def is_seeker_post(text: str) -> bool:
+    """True for "I'm looking for a flat" posts — not offers."""
+
+    return bool(_SEEKER_RE.search(text or ""))
+
+
+def is_room_only_offer(text: str) -> bool:
+    """True when the rental object is a single room ("izbu").
+
+    The user wants whole flats (2+1 / 3+1) so both people have their
+    own room; a room in a shared flat doesn't fit, even when the post
+    mentions the flat's room count ("izbu ... v 3-izbovom byte").
+    The accusative "izbu/izbovku" is room-offer language — whole-flat
+    posts use "izba/izby/izbový" instead.
+    """
+
+    return bool(re.search(r"\b(izbu|izbovku)\b", text or "", re.IGNORECASE))
+
+
+def is_sale_post(text: str) -> bool:
+    """True for sale-only posts ("na predaj") — not rentals."""
+
+    return bool(re.search(r"\bna predaj\b|\bna prodej\b", text or "", re.IGNORECASE))
+
+
+def _scrub(text: str) -> str:
+    return _PHONE_RE.sub("[phone hidden]", text or "")
+
+
+def post_to_listing(
+    post: RawPost,
+    *,
+    group_name: str = "",
+    max_price: float = 1000.0,
+) -> Listing | None:
+    """Turn a collected post into a Listing, or None if unusable."""
+
+    text = (post.text or "").strip()
+    if (
+        len(text) < 10
+        or is_seeker_post(text)
+        or is_room_only_offer(text)
+        or is_sale_post(text)
+    ):
+        return None
+    price = extract.detect_price_from_text(text, max_price=max_price)
+    if price is None:
+        return None  # no plausible rent -> not something we can rank
+    title = ""
+    for line in text.splitlines():
+        if line.strip():
+            title = line.strip()[:140]
+            break
+    if not title:
+        title = "Facebook listing"
+    if not re.search(r"\d\s*\+|\d-izb|2i|3i|garzónka|byt", title, re.IGNORECASE):
+        title = f"[Facebook] {title}"
+
+    layout_class, layout_raw = extract.classify_layout(title, text)
+    available_from, immediately, unknown = extract.detect_availability(title, text)
+    total_price, services = extract.detect_total_price(price, text)
+    amenities = extract.detect_amenities(text)
+
+    return Listing(
+        id=post.post_id,
+        source="facebook_group",
+        title=_scrub(title),
+        url=post.url,
+        price=price,
+        total_price=total_price,
+        services=services,
+        area=extract.detect_area(text),
+        rooms=None,
+        layout_raw=layout_raw,
+        layout_class=layout_class,
+        district=extract.detect_district(title, text),
+        furnished=extract.detect_furnished(title, text),
+        available_from=available_from,
+        available_immediately=immediately,
+        availability_unknown=unknown,
+        image_url=None,
+        category=f"Facebook group: {group_name}" if group_name else "Facebook group",
+        description=_scrub(text),
+        balcony=amenities["balcony"],
+        elevator=amenities["elevator"],
+        parking=amenities["parking"],
+        posted_at=post.posted_at,
+        verified=None,  # not live-verified; see module docstring
+    )
+
+
+# ---------------------------------------------------------------------------
+# Browser driver (headed, manual login, persistent profile)
+# ---------------------------------------------------------------------------
+
+def _is_login_page(page) -> bool:
+    if "/login" in page.url or "checkpoint" in page.url:
+        return True
+    try:
+        # Any password field in the DOM means logged out (a cookie
+        # dialog can hide it visually, so don't rely on :visible).
+        return page.locator('input[name="pass"]').count() > 0
+    except Exception:
+        return False
+
+
+def _decline_cookies(page) -> None:
+    try:
+        button = page.get_by_role("button", name="Decline optional cookies")
+        if button.count() > 0 and button.first.is_visible(timeout=2_000):
+            button.first.click()
+            time.sleep(1)
+    except Exception:
+        pass
+
+
+def wait_for_login(page, timeout: int = 300) -> None:
+    """Wait until the password field is genuinely gone. Abort on
+    checkpoint / timeout — never attempt to solve anything."""
+
+    deadline = time.time() + timeout
+    logged_out_checks = 0
+    while time.time() < deadline:
+        if "checkpoint" in page.url:
+            raise FacebookLoginError("Checkpoint page detected — stopping.")
+        if not _is_login_page(page):
+            logged_out_checks += 1
+            if logged_out_checks >= 2:
+                return
+        else:
+            logged_out_checks = 0
+            _decline_cookies(page)
+        time.sleep(3)
+    raise FacebookLoginError("Timed out waiting for login.")
+
+
+def collect_group_posts(
+    page,
+    group_url: str,
+    *,
+    scroll_steps: int = 15,
+    scroll_px: int = 900,
+    delay: float = 1.5,
+) -> list[RawPost]:
+    """Scroll one group feed, harvesting posts from the JSON the page
+    loads. Read-only: no joins, likes, or comments."""
+
+    captured_bodies: list[str] = []
+
+    def on_response(response) -> None:
+        if "/api/graphql/" not in response.url:
+            return
+        try:
+            captured_bodies.append(response.body().decode("utf-8", "replace"))
+        except Exception:
+            pass
+
+    page.on("response", on_response)
+    try:
+        page.goto(group_url, wait_until="domcontentloaded", timeout=60_000)
+        time.sleep(6)
+        _decline_cookies(page)
+        if _is_login_page(page):
+            raise FacebookLoginError("Login wall on group page — stopping.")
+        batches = [parse_embedded_json(page.content(), group_url)]
+        prev_height = 0
+        stagnant = 0
+        for _ in range(max(1, scroll_steps)):
+            time.sleep(delay)
+            page.evaluate(f"window.scrollBy(0, {scroll_px})")
+            time.sleep(delay)
+            height = page.evaluate("document.documentElement.scrollHeight")
+            if height == prev_height:
+                stagnant += 1
+                if stagnant >= 3:
+                    break
+            else:
+                stagnant = 0
+                prev_height = height
+        for body in captured_bodies:
+            batches.append(parse_graphql_body(body, group_url))
+    finally:
+        try:
+            page.remove_listener("response", on_response)
+        except Exception:
+            pass
+    return merge_posts(*batches)
+
+
+def run_collector(
+    config: AppConfig | None = None,
+    listings_path: str | Path = DEFAULT_LISTINGS_PATH,
+    *,
+    groups: list[str] | None = None,
+    notify: bool | None = None,
+    scroll_steps: int = 15,
+    headless: bool = False,
+    profile_dir: str | Path = DEFAULT_PROFILE_DIR,
+    marketplace: bool = False,
+    marketplace_query: str = "",
+) -> dict:
+    """Collect all configured groups once, then filter/score/store.
+
+    With ``marketplace=True`` also harvests the Marketplace keyword
+    search (see app/marketplace.py) in the same browser session.
+
+    Returns a JSON-serialisable summary. Raises FacebookLoginError if
+    the manual login is not completed (caller decides the exit code).
+    """
+
+    from playwright.sync_api import sync_playwright
+
+    config = config or load_config()
+    # Explicit empty list = groups skipped (e.g. Marketplace-only run).
+    group_urls = config.facebook_groups if groups is None else groups
+    if not group_urls and not marketplace:
+        return {"fetched": 0, "kept": 0, "new": 0, "notified": 0,
+                "total_stored": len(load_listings(listings_path).get("listings", [])),
+                "errors": ["No Facebook groups configured."]}
+
+    fetched: list[Listing] = []
+    errors: list[str] = []
+    with sync_playwright() as pw:
+        context = pw.chromium.launch_persistent_context(
+            str(profile_dir), headless=headless,
+            viewport={"width": 1400, "height": 900}, locale="en-US",
+        )
+        page = context.pages[0] if context.pages else context.new_page()
+        first_url = group_urls[0] if group_urls else (
+            "https://www.facebook.com/marketplace/"
+            "112464962113189/search/?query=pren%C3%A1jom%20bytu%20Bratislava"
+        )
+        page.goto(first_url, wait_until="domcontentloaded", timeout=60_000)
+        time.sleep(5)
+        _decline_cookies(page)
+        wait_for_login(page)
+        for group_url in group_urls:
+            try:
+                posts = collect_group_posts(page, group_url, scroll_steps=scroll_steps)
+            except FacebookLoginError as exc:
+                errors.append(f"{group_url}: {exc}")
+                break
+            except Exception as exc:  # one bad group must not kill the run
+                errors.append(f"{group_url}: {exc}")
+                continue
+            for post in posts:
+                listing = post_to_listing(
+                    post, max_price=config.search.max_price,
+                )
+                if listing is not None:
+                    fetched.append(listing)
+        if marketplace:
+            try:
+                from .marketplace import collect_marketplace, marketplace_item_to_listing
+
+                kwargs = {}
+                if marketplace_query:
+                    kwargs["query"] = marketplace_query
+                for item in collect_marketplace(page, **kwargs):
+                    listing = marketplace_item_to_listing(
+                        item, max_price=config.search.max_price,
+                    )
+                    if listing is not None:
+                        fetched.append(listing)
+            except FacebookLoginError as exc:
+                errors.append(f"marketplace: {exc}")
+            except Exception as exc:  # Marketplace must not kill the group run
+                errors.append(f"marketplace: {exc}")
+        context.close()
+
+    candidates = dedupe_listings(filter_listings(fetched, config.search))
+    scored = score_all(candidates, config.search, config.scoring)
+    payload, new_ids = merge_listings(load_listings(listings_path), scored, listings_path)
+    new_set = set(new_ids)
+    notified = 0
+    if (config.discord_enabled if notify is None else notify) and new_set:
+        notified = notify_discord(
+            [item for item in scored if item.id in new_set],
+            max_per_run=config.discord_max_per_run,
+        )
+    return {
+        "fetched": len(fetched),
+        "kept": len(scored),
+        "new": len(new_ids),
+        "notified": notified,
+        "total_stored": len(payload["listings"]),
+        "updated_at": payload["updated_at"],
+        "errors": errors,
+    }

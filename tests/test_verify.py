@@ -1,0 +1,61 @@
+from app.models import Listing
+from app.scraper.bazos import normalize_detail_url
+from app.verify import looks_dead, verify_listings
+
+
+def make(source: str, id_: str, url: str) -> Listing:
+    return Listing(id=id_, source=source, title=f"Byt {id_}", url=url)
+
+
+def test_normalize_detail_url_fixes_www_host():
+    assert (
+        normalize_detail_url("https://www.bazos.sk/inzerat/198864392/x.php")
+        == "https://reality.bazos.sk/inzerat/198864392/x.php"
+    )
+    assert (
+        normalize_detail_url("https://reality.bazos.sk/inzerat/1/x.php")
+        == "https://reality.bazos.sk/inzerat/1/x.php"
+    )
+    assert (
+        normalize_detail_url("https://www.nehnutelnosti.sk/detail/abc/x")
+        == "https://www.nehnutelnosti.sk/detail/abc/x"
+    )
+
+
+def test_looks_dead_by_status():
+    assert looks_dead(404, "<html>whatever</html>")
+    assert looks_dead(410, "")
+    assert not looks_dead(500, "")
+    assert not looks_dead(200, "<html><title>Real listing</title>")
+
+
+def test_looks_dead_by_bazos_404_body():
+    body = "<title>404 stránka nenájdená</title><h1>404 stránka nenájdená</h1>"
+    assert looks_dead(200, body)
+
+
+def test_verify_listings_drops_dead_keeps_unknown_and_alive(monkeypatch):
+    fake = {
+        "https://reality.bazos.sk/inzerat/1/x.php": "alive",
+        "https://reality.bazos.sk/inzerat/2/x.php": "dead",
+        "https://www.nehnutelnosti.sk/detail/abc/x": "unknown",
+    }
+    monkeypatch.setattr("app.verify.verify_url", lambda url, timeout=15.0: fake[url])
+
+    listings = [
+        make("bazos", "1", "https://reality.bazos.sk/inzerat/1/x.php"),
+        make("bazos", "2", "https://reality.bazos.sk/inzerat/2/x.php"),
+        make("nehnutelnosti", "abc", "https://www.nehnutelnosti.sk/detail/abc/x"),
+        make("facebook_group", "fb1", "(pasted from Facebook — no URL)"),
+    ]
+    kept, checked, dead, unknown = verify_listings(listings, timeout=1, concurrency=2)
+
+    assert [item.id for item in kept] == ["1", "abc", "fb1"]
+    assert (checked, dead, unknown) == (3, 1, 1)
+    assert kept[0].verified is True and kept[0].verified_at
+    assert kept[1].verified is None  # transient failure: kept, unchecked
+    assert kept[2].verified is None  # Facebook imports are never checked
+
+
+def test_verify_listings_empty():
+    assert verify_listings([], timeout=1) == ([], 0, 0, 0)

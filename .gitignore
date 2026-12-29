@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+data/user_state.json
+data/fb_profile/
+data/fb_joined_groups.json
+data/fb_group_audit.json
+data/fb_probe.json
+data/fb_debug.*
+data/fb_feed_*
+data/fb_graphql_*
+data/fb_marketplace_*
+data/fb_consent*.png
+.pytest_cache/

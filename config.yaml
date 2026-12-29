@@ -1,0 +1,77 @@
+# Bratislava rental search criteria.
+# Edit this file, then run a search from the dashboard or: py scripts/run_once.py
+
+search:
+  city: Bratislava
+  # Hard cap on the base monthly rent (utilities may be extra).
+  max_price: 1000
+  # Preferred total (rent + utilities) when utilities are stated. NOT a hard cap.
+  max_total_price: 1000
+  # Empty list = all districts.
+  districts: []
+  # Keep listings available immediately or by this date (inclusive).
+  # February move-in, flexible through early March 2027.
+  max_available_from: "2027-03-01"
+  # Optional minimum usable area in m^2 (null = no minimum).
+  min_area: null
+  # hard | preferred | any
+  furnished: preferred
+  # Pages to fetch per source (30 listings per page on nehnutelnosti.sk).
+  pages: 2
+  delay_seconds: 1.5
+  request_timeout: 30
+  # Check every kept listing's detail page is still live (drops 404s from
+  # stale index pages). Transient errors (timeouts, 5xx) keep the listing.
+  verify_enabled: true
+  verify_concurrency: 5
+  verify_timeout: 15
+
+# Automated sources to run on each search (Facebook is NOT run here — it
+# uses the local, logged-in collector: py scripts/fb_collect.py).
+sources:
+  nehnutelnosti: true
+  bazos: true
+
+# Facebook groups for the local collector (py scripts/fb_collect.py).
+# All 7 were audited on 2026-12-29: public, Bratislava rental-related,
+# member counts 22.5k–119.5k. Marketplace stays manual paste-import
+# for now (see app/facebook.py). Never run this on GitHub Actions.
+facebook:
+  groups:
+    # 119.5k members — largest, owner-direct ("bez realitky")
+    - "https://www.facebook.com/groups/724349171023932/"
+    # 109.9k members
+    - "https://www.facebook.com/groups/840822056066211/"
+    # 104.8k members
+    - "https://www.facebook.com/groups/807812386001622/"
+    # 80.6k members
+    - "https://www.facebook.com/groups/byvaniebytybratislava/"
+    # 65.4k members — sales-heavy, filters drop predaj posts
+    - "https://www.facebook.com/groups/498952127151491/"
+    # 36.7k members
+    - "https://www.facebook.com/groups/736040483144823/"
+    # 22.5k members
+    - "https://www.facebook.com/groups/prenajom.spolubyvanie.bratislava/"
+
+layout:
+  # Explicit "X+Y" layouts and room counts >= 3 count as primary
+  # (e.g. 2+1 = two living rooms + one bedroom).
+  # "2+kk" is a fallback (two rooms, no proper living room).
+  # "1+1", "1+kk" and garsonky are excluded.
+
+notifications:
+  discord_enabled: false
+  discord_max_per_run: 5
+  # Webhook URL comes from the DISCORD_WEBHOOK_URL environment variable
+  # (local .env file, or a GitHub Actions secret). Never commit it.
+
+scoring:
+  # Points are additive; see app/scoring.py. Reasons are shown in the dashboard.
+  price_max: 15
+  total_max: 20
+  layout_primary: 25
+  layout_fallback: 12
+  furnished: 15
+  available: 10
+  area_max: 8
+  amenity_max: 6

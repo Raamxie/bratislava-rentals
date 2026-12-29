@@ -1,0 +1,136 @@
+"""Verify that listing detail pages are still live before showing them.
+
+Index pages can list ads that have already been removed (bazos.sk
+returns a 703-byte "404 stránka nenájdená" page for those). Verification
+fetches only the first bytes of each detail page and classifies it:
+
+- ``"alive"``   — HTTP 200 and the body is not a not-found page.
+- ``"dead"``    — HTTP 404/410, or a 200 body that is a not-found page.
+- ``"unknown"`` — network error, timeout, 5xx, 403/429, ... Transient
+  failures never drop a listing: it stays in the store, unchecked.
+
+Facebook imports are skipped (pasted text, not a scraped page).
+"""
+
+from __future__ import annotations
+
+import time
+from concurrent.futures import ThreadPoolExecutor
+from datetime import datetime, timezone
+
+import httpx
+
+from .models import Listing
+from .scraper.base import USER_AGENT
+
+_READ_LIMIT = 16384
+_DEAD_MARKERS = (
+    "404 stránka nenájdená",
+    "stránka nenájdená",
+    "404 page not found",
+    "page not found",
+    "inzerát bol odstránený",
+    "inzerát bol zrušený",
+    "reklama bola odstránená",
+    "tento inzerát už nie je dostupný",
+    "this listing has expired",
+    "this listing is no longer available",
+    "listing has been removed",
+)
+
+
+def looks_dead(status: int, body_prefix: str) -> bool:
+    """Pure dead-page test on an HTTP status and the first bytes of a body."""
+
+    if status in (404, 410):
+        return True
+    if status != 200:
+        return False
+    lowered = (body_prefix or "").lower()
+    return any(marker in lowered for marker in _DEAD_MARKERS)
+
+
+def verify_url(url: str, *, timeout: float = 15.0) -> str:
+    """Classify one URL as ``"alive"``, ``"dead"`` or ``"unknown"``."""
+
+    headers = {
+        "User-Agent": USER_AGENT,
+        "Accept-Language": "sk-SK,sk;q=0.9,en;q=0.8",
+        "Accept": "text/html,application/xhtml+xml",
+    }
+    for attempt in range(2):
+        try:
+            with httpx.Client(
+                headers=headers, timeout=timeout, follow_redirects=True
+            ) as client:
+                with client.stream("GET", url) as response:
+                    if response.status_code in (404, 410):
+                        return "dead"
+                    if response.status_code != 200:
+                        if attempt == 0 and response.status_code >= 500:
+                            time.sleep(1)
+                            continue
+                        return "unknown"
+                    chunks: list[bytes] = []
+                    total = 0
+                    for chunk in response.iter_bytes():
+                        chunks.append(chunk)
+                        total += len(chunk)
+                        if total >= _READ_LIMIT:
+                            break
+                    prefix = b"".join(chunks).decode("utf-8", errors="replace")
+                    return "dead" if looks_dead(200, prefix) else "alive"
+        except httpx.HTTPError:
+            if attempt == 0:
+                time.sleep(1)
+                continue
+            return "unknown"
+    return "unknown"
+
+
+def _is_verifiable(listing: Listing) -> bool:
+    return listing.url.startswith(("http://", "https://")) and not listing.source.startswith(
+        "facebook"
+    )
+
+
+def verify_listings(
+    listings: list[Listing],
+    *,
+    timeout: float = 15.0,
+    concurrency: int = 5,
+) -> tuple[list[Listing], int, int, int]:
+    """Check each verifiable listing; drop dead ones, keep unknown ones.
+
+    Returns ``(kept, checked, dead, unknown)``. Kept listings keep their
+    input order; ``verified``/``verified_at`` are set on checked ones.
+    """
+
+    checked_now = datetime.now(timezone.utc).isoformat(timespec="seconds")
+    indexes = [i for i, item in enumerate(listings) if _is_verifiable(item)]
+    results: dict[int, str] = {}
+    if indexes:
+        workers = max(1, min(concurrency, len(indexes)))
+        with ThreadPoolExecutor(max_workers=workers) as pool:
+            for index, status in zip(
+                indexes, pool.map(lambda i: verify_url(listings[i].url, timeout=timeout), indexes)
+            ):
+                results[index] = status
+
+    kept: list[Listing] = []
+    dead = unknown = 0
+    for index, item in enumerate(listings):
+        status = results.get(index)
+        if status is None:
+            kept.append(item)
+            continue
+        if status == "dead":
+            dead += 1
+            continue
+        item.verified = status == "alive"
+        item.verified_at = checked_now if status == "alive" else None
+        if status == "unknown":
+            unknown += 1
+            item.verified = None
+        kept.append(item)
+    return kept, len(results), dead, unknown
