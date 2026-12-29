@@ -85,7 +85,8 @@ def score_listing(listing: Listing, config: SearchConfig, weights: dict[str, int
             score += w["area_max"] // 3
             reasons.append(f"{listing.area:g} m²")
 
-    amenities = sum([listing.balcony, listing.elevator, listing.parking])
+    # Parking deliberately excluded: the tenants do not have a car.
+    amenities = sum([listing.balcony, listing.elevator])
     if amenities:
         score += min(w["amenity_max"], amenities * 2)
 

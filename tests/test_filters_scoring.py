@@ -63,3 +63,19 @@ def test_primary_scores_above_fallback():
     assert any("layout" in r.lower() or "2+1" in r for r in primary.reasons)
     assert any("furnished" in r for r in primary.reasons)
     assert any("all-in" in r for r in primary.reasons)
+
+
+def test_parking_scores_nothing():
+    # No car: parking must not add amenity points.
+    base = score_listing(make_listing(), SearchConfig())
+    with_parking = score_listing(make_listing(parking=True), SearchConfig())
+    assert with_parking.score == base.score
+
+
+def test_balcony_and_elevator_score_but_parking_adds_nothing_more():
+    without_parking = score_listing(make_listing(balcony=True, elevator=True), SearchConfig())
+    with_parking = score_listing(
+        make_listing(balcony=True, elevator=True, parking=True), SearchConfig()
+    )
+    assert with_parking.score == without_parking.score
+    assert without_parking.score == score_listing(make_listing(), SearchConfig()).score + 4
