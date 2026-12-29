@@ -9,7 +9,7 @@
 <body>
 <header class="site-header">
   <div class="brand">
-    <h1>Bratislava Rental Finder</h1>
+    <h1><span class="brand-mark" aria-hidden="true">⌂</span>Bratislava Rental Finder</h1>
     <p class="muted">
       {% if config %}
       Rent ≤ €{{ config.max_price|int }} • all districts • available by {{ config.max_available_from }} • furnished preferred
@@ -28,7 +28,7 @@
 
 {% if summary %}<p class="banner" role="status">{{ summary }}</p>{% endif %}
 
-<section class="panel" aria-label="Filters">
+<section class="panel filters-panel" aria-label="Filters">
   <form class="filters" id="filter-form" method="get" action="/">
     <label class="field grow">
       <span>Search</span>
@@ -157,11 +157,14 @@
   <div class="card-body">
     <div class="card-top">
       <span class="source">{{ item.source }}</span>
+      {% if item.layout_class == 'primary' %}<span class="badge layout-primary">{{ item.layout_raw or 'Primary' }}</span>
+      {% elif item.layout_class == 'fallback' %}<span class="badge layout-fallback">{{ item.layout_raw or 'Fallback' }}</span>
+      {% elif item.layout_class == 'unknown' %}<span class="badge layout-unknown">Layout ?</span>{% endif %}
       {% if item.is_new %}<span class="badge new">NEW</span>{% endif %}
       <span class="score" title="Score">★ {{ item.score }}</span>
     </div>
     <h2><a href="{{ item.url }}" target="_blank" rel="noopener">{{ item.title }}</a></h2>
-    <p class="price">
+    <p class="price{% if item.total_price is not none %} allin{% endif %}">
       {% if item.total_price is not none %}
         €{{ '%g' % item.total_price }}<span class="per">/mo all-in</span>
         {% if item.price is not none %}<span class="rent">€{{ '%g' % item.price }} rent{% if item.services is not none %} + €{{ '%g' % item.services }} utilities{% endif %}</span>{% endif %}
@@ -177,10 +180,10 @@
       <div><dt>Category</dt><dd>{{ item.category or '—' }}</dd></div>
     </dl>
     <p class="badges">
-      {% if item.furnished %}<span class="badge">Furnished</span>{% elif item.furnished is false %}<span class="badge dim">Unfurnished</span>{% else %}<span class="badge dim">Furnished ?</span>{% endif %}
-      {% if item.available_immediately %}<span class="badge">Available now</span>
+      {% if item.furnished %}<span class="badge good">Furnished</span>{% elif item.furnished is false %}<span class="badge warn">Unfurnished</span>{% else %}<span class="badge warn">Furnished ?</span>{% endif %}
+      {% if item.available_immediately %}<span class="badge good">Available now</span>
       {% elif item.available_from %}<span class="badge">From {{ item.available_from }}</span>
-      {% else %}<span class="badge dim">Date ?</span>{% endif %}
+      {% else %}<span class="badge warn">Date ?</span>{% endif %}
       {% if item.balcony %}<span class="badge dim">Balcony</span>{% endif %}
       {% if item.elevator %}<span class="badge dim">Elevator</span>{% endif %}
       {% if item.parking %}<span class="badge dim">Parking</span>{% endif %}
