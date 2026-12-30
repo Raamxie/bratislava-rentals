@@ -1,6 +1,7 @@
 from app.config import AppConfig
 from app.models import Listing
 from app.pipeline import run_search
+from app.scraper.base import ScraperError
 
 
 def _make_config() -> AppConfig:
@@ -145,3 +146,48 @@ def test_gallery_enrichment_only_for_new_unitedclassifieds_listings(tmp_path, mo
     run_search(config=config, listings_path=path, notify=False,
                scrapers=[FixedScraper([make("nehnutelnosti", "A"), make("reality", "C")])])
     assert calls == ["nehnutelnosti:A", "reality:C"]
+
+
+class BrokenScraper:
+    """Raises ScraperError, as when a source's page structure changed."""
+
+    name = "broken"
+
+    def fetch(self, search):
+        raise ScraperError("No SearchResultsPage JSON-LD found in broken.sk page")
+
+
+def test_failing_scraper_alerts_and_other_sources_still_run(tmp_path, monkeypatch):
+    alerts = []
+    monkeypatch.setattr("app.pipeline.notify_discord", lambda *a, **k: 0)
+    monkeypatch.setattr(
+        "app.pipeline.notify_scraper_errors",
+        lambda errors: alerts.append(list(errors)) or True,
+    )
+    result = run_search(
+        config=_make_config(),
+        listings_path=tmp_path / "listings.json",
+        notify=True,
+        scrapers=[BrokenScraper(), FakeScraper([("bazos", "1")])],
+    )
+    assert result["errors"] == [
+        "broken: No SearchResultsPage JSON-LD found in broken.sk page"
+    ]
+    assert result["fetched"] == 1  # healthy source still processed
+    assert alerts == [result["errors"]]
+
+
+def test_scraper_error_alert_fires_even_when_listing_notify_disabled(tmp_path, monkeypatch):
+    alerts = []
+    monkeypatch.setattr("app.pipeline.notify_discord", lambda *a, **k: 0)
+    monkeypatch.setattr(
+        "app.pipeline.notify_scraper_errors",
+        lambda errors: alerts.append(list(errors)) or True,
+    )
+    run_search(
+        config=_make_config(),
+        listings_path=tmp_path / "listings.json",
+        notify=False,
+        scrapers=[BrokenScraper()],
+    )
+    assert len(alerts) == 1

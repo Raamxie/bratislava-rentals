@@ -139,3 +139,35 @@ def notify_discord(
             if _send_message(client, url, _embeds_for(item)):
                 sent += 1
     return sent
+
+
+def notify_scraper_errors(errors: list[str], webhook_url: str | None = None) -> bool:
+    """Post one alert listing every scraper error from a run.
+
+    This is an ops alert, not a listing notification: it fires
+    independently of ``discord_enabled`` whenever a webhook is
+    configured. Parse errors (``No ... found``) usually mean a source
+    changed its results-page structure; fetch errors mean the source
+    stayed unreachable after ``fetch_html``'s retries. Returns whether
+    the alert was delivered.
+    """
+
+    url = webhook_url or os.environ.get("DISCORD_WEBHOOK_URL", "").strip()
+    if not url or not errors:
+        return False
+    description = "\n".join(f"• {error}" for error in errors)[:1900]
+    if any(error.split(":", 1)[-1].strip().startswith("No ") for error in errors):
+        description += (
+            "\n\nA results-page structure may have changed upstream — "
+            "check the affected parser."
+        )
+    else:
+        description += "\n\nSource unreachable after retries — may be down or blocking requests."
+    embed = {
+        "title": "⚠️ Scraper failure — check upstream sites",
+        "description": description,
+        "color": 0xC62828,
+        "footer": {"text": "bratislava-rentals • run_search"},
+    }
+    with httpx.Client(timeout=15) as client:
+        return _send_message(client, url, [embed])

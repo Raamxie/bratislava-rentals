@@ -9,7 +9,7 @@ from .config import AppConfig, load_config
 from .dedupe import dedupe_listings, drop_duplicates_against
 from .filters import filter_listings
 from .models import Listing
-from .notify import notify_discord
+from .notify import notify_discord, notify_scraper_errors
 from .scoring import score_all
 from .scraper import BazosScraper, NehnutelnostiScraper, RealityScraper, normalize_detail_url
 from .scraper.base import ScraperError
@@ -114,6 +114,13 @@ def run_search(
     notified = 0
     if do_notify and new_listings:
         notified = notify_discord(new_listings, max_per_run=config.discord_max_per_run)
+
+    if errors:
+        # One alert per run, even though the run continues with the
+        # sources that succeeded. Parse errors usually mean a source
+        # changed its results-page structure; fetch errors mean it
+        # stayed unreachable after retries.
+        notify_scraper_errors(errors)
 
     return {
         "fetched": len(fetched),

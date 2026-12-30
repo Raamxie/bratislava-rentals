@@ -233,3 +233,54 @@ def test_config_loads_zero_max_as_unlimited():
     cfg = load_config()
     assert cfg.discord_enabled is True
     assert cfg.discord_max_per_run == 0
+
+
+def test_scraper_error_alert_suggests_upstream_structure_change(monkeypatch):
+    requests = []
+    _patch_client(monkeypatch, _ok, requests)
+    errors = [
+        "nehnutelnosti: No SearchResultsPage JSON-LD found in nehnutelnosti.sk page",
+        "bazos: Failed to fetch https://reality.bazos.sk/: ConnectError",
+    ]
+    assert notify.notify_scraper_errors(errors, webhook_url="https://discord.example/webhook") is True
+    assert len(requests) == 1
+    embed = json.loads(requests[0].content)["embeds"][0]
+    assert "Scraper failure" in embed["title"]
+    assert all(error in embed["description"] for error in errors)
+    assert "results-page structure may have changed upstream" in embed["description"]
+
+
+def test_scraper_error_alert_for_fetch_only_errors(monkeypatch):
+    requests = []
+    _patch_client(monkeypatch, _ok, requests)
+    assert notify.notify_scraper_errors(
+        ["reality: Failed to fetch https://www.reality.sk/: TimeoutException"],
+        webhook_url="https://discord.example/webhook",
+    ) is True
+    embed = json.loads(requests[0].content)["embeds"][0]
+    assert "unreachable after retries" in embed["description"]
+    assert "results-page structure" not in embed["description"]
+
+
+def test_scraper_error_alert_no_webhook_or_no_errors(monkeypatch):
+    monkeypatch.delenv("DISCORD_WEBHOOK_URL", raising=False)
+    requests = []
+    _patch_client(monkeypatch, _ok, requests)
+    assert notify.notify_scraper_errors(["bazos: boom"]) is False
+    assert notify.notify_scraper_errors([], webhook_url="https://discord.example/webhook") is False
+    assert requests == []
+
+
+def test_scraper_error_alert_retries_transient_failure(monkeypatch):
+    calls = {"n": 0}
+
+    def handler(request):
+        calls["n"] += 1
+        return httpx.Response(500) if calls["n"] == 1 else httpx.Response(204)
+
+    requests = []
+    _patch_client(monkeypatch, handler, requests)
+    assert notify.notify_scraper_errors(
+        ["bazos: boom"], webhook_url="https://discord.example/webhook"
+    ) is True
+    assert calls["n"] == 2
