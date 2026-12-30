@@ -246,10 +246,10 @@ def facebook_import(
             status_code=303,
         )
     scored = score_listing(listing, cfg.search, cfg.scoring)
-    payload, new_ids = merge_listings(
+    payload, new_keys = merge_listings(
         load_listings(DEFAULT_LISTINGS_PATH), [scored], DEFAULT_LISTINGS_PATH
     )
-    state = "new" if new_ids else "already stored"
+    state = "new" if new_keys else "already stored"
     return RedirectResponse(
         f"/?summary={quote(f'Facebook import saved ({state}), score {scored.score}.')}",
         status_code=303,

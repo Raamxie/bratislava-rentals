@@ -64,8 +64,10 @@ layout:
   # "1+1", "1+kk" and garsonky are excluded.
 
 notifications:
-  discord_enabled: false
-  discord_max_per_run: 5
+  discord_enabled: true
+  # 0 (or negative) = no cap: post every new offer, batched 10 embeds
+  # per webhook message. A positive value caps the number per run.
+  discord_max_per_run: 0
   # Webhook URL comes from the DISCORD_WEBHOOK_URL environment variable
   # (local .env file, or a GitHub Actions secret). Never commit it.
 

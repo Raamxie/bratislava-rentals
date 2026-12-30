@@ -17,7 +17,11 @@ sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(PROJECT_ROOT))
 
+from dotenv import load_dotenv  # noqa: E402
+
 from app.facebook_collector import FacebookLoginError, run_collector
+
+load_dotenv(PROJECT_ROOT / ".env")
 
 
 def main() -> int:

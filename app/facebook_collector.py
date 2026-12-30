@@ -501,12 +501,12 @@ def run_collector(
 
     candidates = dedupe_listings(filter_listings(fetched, config.search))
     scored = score_all(candidates, config.search, config.scoring)
-    payload, new_ids = merge_listings(load_listings(listings_path), scored, listings_path)
-    new_set = set(new_ids)
+    payload, new_keys = merge_listings(load_listings(listings_path), scored, listings_path)
+    new_set = set(new_keys)
     notified = 0
     if (config.discord_enabled if notify is None else notify) and new_set:
         notified = notify_discord(
-            [item for item in scored if item.id in new_set],
+            [item for item in scored if item.key in new_set],
             max_per_run=config.discord_max_per_run,
         )
     # Best-effort: post follow-up messages for saved listings that changed.
@@ -518,7 +518,7 @@ def run_collector(
     return {
         "fetched": len(fetched),
         "kept": len(scored),
-        "new": len(new_ids),
+        "new": len(new_keys),
         "notified": notified,
         "total_stored": len(payload["listings"]),
         "updated_at": payload["updated_at"],

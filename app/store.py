@@ -52,10 +52,11 @@ def merge_listings(
 ) -> tuple[dict, list[str]]:
     """Merge freshly fetched (already filtered + scored) listings.
 
-    Preserves first_seen, marks genuinely new ids, refreshes last_seen.
+    Preserves first_seen, marks genuinely new keys, refreshes last_seen.
     Keys in ``prune_keys`` (e.g. listings verified dead in this run) are
     dropped from the store even if they were stored previously.
-    Returns (new_payload, new_listing_ids).
+    Returns (new_payload, new_listing_keys). Keys (``source:id``) are
+    returned rather than bare ids, since ids can collide across sources.
     """
 
     now = _now_iso()
@@ -69,14 +70,14 @@ def merge_listings(
         if key not in prune_keys:
             by_key[key] = raw
 
-    new_ids: list[str] = []
+    new_keys: list[str] = []
     for listing in fresh:
         previous = by_key.get(listing.key)
         if previous is None:
             listing.first_seen = now
             listing.last_seen = now
             listing.is_new = True
-            new_ids.append(listing.id)
+            new_keys.append(listing.key)
         else:
             listing.first_seen = previous.get("first_seen") or now
             listing.last_seen = now
@@ -85,7 +86,7 @@ def merge_listings(
 
     payload = {"updated_at": now, "listings": sorted(by_key.values(), key=lambda item: -item.get("score", 0))}
     save_listings(path, payload)
-    return payload, new_ids
+    return payload, new_keys
 
 
 def get_listings(path: str | Path = DEFAULT_LISTINGS_PATH) -> list[Listing]:

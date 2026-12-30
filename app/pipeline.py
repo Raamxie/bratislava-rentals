@@ -80,9 +80,9 @@ def run_search(
     for raw in existing.get("listings", []):
         if isinstance(raw, dict) and raw.get("source") == "bazos" and raw.get("url"):
             raw["url"] = normalize_detail_url(str(raw["url"]))
-    payload, new_ids = merge_listings(existing, scored, listings_path, prune_keys=dead_keys)
-    new_set = set(new_ids)
-    new_listings = [item for item in kept if item.id in new_set]
+    payload, new_keys = merge_listings(existing, scored, listings_path, prune_keys=dead_keys)
+    new_set = set(new_keys)
+    new_listings = [item for item in scored if item.key in new_set]
 
     notified = 0
     if do_notify and new_listings:
@@ -91,7 +91,7 @@ def run_search(
     return {
         "fetched": len(fetched),
         "kept": len(scored),
-        "new": len(new_ids),
+        "new": len(new_keys),
         "notified": notified,
         "verified": checked,
         "dead_removed": dead,

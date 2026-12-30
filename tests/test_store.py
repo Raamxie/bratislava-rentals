@@ -14,9 +14,20 @@ def _listing(id_: str, price: float = 800.0) -> Listing:
 def test_merge_preserves_existing_by_default(tmp_path):
     path = tmp_path / "listings.json"
     existing = {"updated_at": None, "listings": [_listing("1").to_dict()]}
-    payload, new_ids = merge_listings(existing, [], path)
+    payload, new_keys = merge_listings(existing, [], path)
     assert [item["id"] for item in payload["listings"]] == ["1"]
-    assert new_ids == []
+    assert new_keys == []
+
+
+def test_merge_returns_source_qualified_keys(tmp_path):
+    # Same bare id from a different source is a different listing.
+    path = tmp_path / "listings.json"
+    existing = {"updated_at": None, "listings": [_listing("1").to_dict()]}
+    other_source = Listing(id="1", source="reality", title="Byt",
+                           url="https://www.reality.sk/1", price=700.0)
+    payload, new_keys = merge_listings(existing, [other_source], path)
+    assert new_keys == ["reality:1"]
+    assert len(payload["listings"]) == 2
 
 
 def test_merge_prunes_dead_keys(tmp_path):

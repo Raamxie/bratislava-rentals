@@ -1,0 +1,175 @@
+import json
+
+import httpx
+
+from app import notify
+from app.models import Listing
+
+
+def _listing(id_: str, title: str | None = None) -> Listing:
+    return Listing(
+        id=id_,
+        source="bazos",
+        title=title or f"Byt {id_}",
+        url=f"https://reality.bazos.sk/inzerat/{id_}/x.php",
+        price=800.0,
+        total_price=900.0,
+        district="Staré Mesto",
+        layout_raw="2+1",
+        area=55.0,
+        available_immediately=True,
+        image_url="https://example.com/photo.jpg",
+        description="Call 0900 123 456 for details.",
+        score=42,
+        reasons=["€800/mo rent", "layout 2+1"],
+    )
+
+
+# Capture the real class before _patch_client monkeypatches httpx.Client.
+_RealClient = httpx.Client
+
+
+class _FakeClient:
+    """Context-manager stand-in for httpx.Client backed by MockTransport."""
+
+    def __init__(self, transport, *args, **kwargs):
+        self._client = _RealClient(transport=transport)
+
+    def __enter__(self):
+        return self._client
+
+    def __exit__(self, *exc):
+        self._client.close()
+        return False
+
+
+def _patch_client(monkeypatch, handler, requests):
+    def factory(*args, **kwargs):
+        def record(request):
+            requests.append(request)
+            return handler(request)
+
+        return _FakeClient(httpx.MockTransport(record))
+
+    monkeypatch.setattr(notify.httpx, "Client", factory)
+    # Don't actually wait out retry backoffs.
+    monkeypatch.setattr(notify.time, "sleep", lambda *_args: None)
+
+
+def _ok(request):
+    return httpx.Response(204)
+
+
+def test_no_webhook_url_sends_nothing(monkeypatch):
+    monkeypatch.delenv("DISCORD_WEBHOOK_URL", raising=False)
+    requests = []
+    _patch_client(monkeypatch, _ok, requests)
+    assert notify.notify_discord([_listing("1")]) == 0
+    assert requests == []
+
+
+def test_empty_listings_sends_nothing(monkeypatch):
+    requests = []
+    _patch_client(monkeypatch, _ok, requests)
+    assert notify.notify_discord([], webhook_url="https://discord.example/webhook") == 0
+    assert requests == []
+
+
+def test_batches_of_ten_and_unlimited_when_max_is_zero(monkeypatch):
+    requests = []
+    _patch_client(monkeypatch, _ok, requests)
+    sent = notify.notify_discord(
+        [_listing(str(i)) for i in range(23)],
+        max_per_run=0,
+        webhook_url="https://discord.example/webhook",
+    )
+    assert sent == 23
+    assert [len(json.loads(r.content)["embeds"]) for r in requests] == [10, 10, 3]
+
+
+def test_max_per_run_caps_listings(monkeypatch):
+    requests = []
+    _patch_client(monkeypatch, _ok, requests)
+    sent = notify.notify_discord(
+        [_listing(str(i)) for i in range(5)],
+        max_per_run=2,
+        webhook_url="https://discord.example/webhook",
+    )
+    assert sent == 2
+    assert len(json.loads(requests[0].content)["embeds"]) == 2
+
+
+def test_embed_fields_and_no_description_leak(monkeypatch):
+    requests = []
+    _patch_client(monkeypatch, _ok, requests)
+    assert notify.notify_discord([_listing("7")], webhook_url="https://discord.example/webhook") == 1
+    embed = json.loads(requests[0].content)["embeds"][0]
+    assert embed["title"] == "Byt 7"
+    assert embed["url"].endswith("/7/x.php")
+    assert embed["image"] == {"url": "https://example.com/photo.jpg"}
+    assert embed["footer"]["text"] == "Score 42 • bazos"
+    field_names = {field["name"] for field in embed["fields"]}
+    assert {"Price", "All-in", "District", "Layout", "Area", "Available"} <= field_names
+    assert "0900 123 456" not in requests[0].content.decode()
+
+
+def test_retries_429_then_succeeds(monkeypatch):
+    calls = {"n": 0}
+
+    def handler(request):
+        calls["n"] += 1
+        if calls["n"] == 1:
+            return httpx.Response(429, headers={"Retry-After": "0"})
+        return httpx.Response(204)
+
+    requests = []
+    _patch_client(monkeypatch, handler, requests)
+    assert notify.notify_discord([_listing("1")], webhook_url="https://discord.example/webhook") == 1
+    assert calls["n"] == 2
+
+
+def test_failed_batch_does_not_stop_later_batches(monkeypatch):
+    def handler(request):
+        embeds = json.loads(request.content)["embeds"]
+        if embeds[0]["title"] == "Byt 0":
+            return httpx.Response(500)
+        return httpx.Response(204)
+
+    requests = []
+    _patch_client(monkeypatch, handler, requests)
+    listings = [_listing(str(i)) for i in range(12)]
+    sent = notify.notify_discord(listings, webhook_url="https://discord.example/webhook")
+    # First batch (10) exhausts retries; second batch (2) succeeds.
+    assert sent == 2
+    assert len(requests) == 3 + 1
+
+
+def test_client_error_not_retried(monkeypatch):
+    calls = {"n": 0}
+
+    def handler(request):
+        calls["n"] += 1
+        return httpx.Response(404)
+
+    requests = []
+    _patch_client(monkeypatch, handler, requests)
+    assert notify.notify_discord([_listing("1")], webhook_url="https://discord.example/webhook") == 0
+    assert calls["n"] == 1
+
+
+def test_network_error_retries_then_gives_up(monkeypatch):
+    def handler(request):
+        raise httpx.ConnectError("boom", request=request)
+
+    requests = []
+    _patch_client(monkeypatch, handler, requests)
+    assert notify.notify_discord([_listing("1")], webhook_url="https://discord.example/webhook") == 0
+    assert len(requests) == 3
+
+
+def test_config_loads_zero_max_as_unlimited():
+    from app.config import load_config
+
+    cfg = load_config()
+    assert cfg.discord_enabled is True
+    assert cfg.discord_max_per_run == 0
