@@ -6,6 +6,11 @@ key was not already stored). Embeds are batched — up to Discord's limit
 of 10 per message — and transient failures (429 / 5xx / network errors)
 are retried, so one bad batch does not drop the rest. Structured fields
 only: raw descriptions (which can contain phone numbers) are never posted.
+
+Discord embeds carry a single ``image``, so a listing with several
+photos is posted as a main embed (fields + first photo) followed by
+one image-only embed per extra photo, up to
+``_MAX_PHOTOS_PER_LISTING`` photos per listing.
 """
 
 from __future__ import annotations
@@ -20,6 +25,7 @@ from .models import Listing
 
 _MAX_EMBEDS_PER_MESSAGE = 10
 _MAX_ATTEMPTS = 3
+_MAX_PHOTOS_PER_LISTING = 3
 
 
 def _embed_for(listing: Listing) -> dict:
@@ -48,10 +54,32 @@ def _embed_for(listing: Listing) -> dict:
         "color": 0x2E7D32,
         "fields": fields,
     }
-    if listing.image_url:
-        embed["image"] = {"url": listing.image_url}
+    photos = listing.all_image_urls()
+    if photos:
+        embed["image"] = {"url": photos[0]}
     embed["footer"] = {"text": f"Score {listing.score} • {listing.source}"}
     return embed
+
+
+def _gallery_embed_for(listing: Listing, image_url: str) -> dict:
+    """Image-only continuation embed for an extra photo of a listing."""
+
+    return {
+        "title": listing.title[:250],
+        "url": listing.url,
+        "color": 0x2E7D32,
+        "image": {"url": image_url},
+        "footer": {"text": f"Score {listing.score} • {listing.source}"},
+    }
+
+
+def _embeds_for(listing: Listing) -> list[dict]:
+    """Main embed plus one image-only embed per extra photo (max 3 photos)."""
+
+    embeds = [_embed_for(listing)]
+    for url in listing.all_image_urls()[1:_MAX_PHOTOS_PER_LISTING]:
+        embeds.append(_gallery_embed_for(listing, url))
+    return embeds
 
 
 def _retry_delay(response: httpx.Response | None, attempt: int) -> float:
@@ -101,10 +129,13 @@ def notify_discord(
     if not url or not listings:
         return 0
     selected = listings if max_per_run is None or max_per_run <= 0 else listings[:max_per_run]
+    embeds: list[dict] = []
+    for item in selected:
+        embeds.extend(_embeds_for(item))
     sent = 0
     with httpx.Client(timeout=15) as client:
-        for start in range(0, len(selected), _MAX_EMBEDS_PER_MESSAGE):
-            batch = [_embed_for(item) for item in selected[start:start + _MAX_EMBEDS_PER_MESSAGE]]
+        for start in range(0, len(embeds), _MAX_EMBEDS_PER_MESSAGE):
+            batch = embeds[start:start + _MAX_EMBEDS_PER_MESSAGE]
             if _send_batch(client, url, batch):
                 sent += len(batch)
     return sent

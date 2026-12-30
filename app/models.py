@@ -24,7 +24,8 @@ class Listing:
     available_from: str | None = None  # ISO date, or None
     available_immediately: bool = False
     availability_unknown: bool = True
-    image_url: str | None = None
+    image_url: str | None = None  # primary photo (kept for older consumers)
+    image_urls: list[str] = field(default_factory=list)  # full gallery, first == image_url
     category: str | None = None
     description: str = ""
     balcony: bool = False
@@ -45,6 +46,15 @@ class Listing:
         """Deduplication key for this source."""
 
         return f"{self.source}:{self.id}"
+
+    def all_image_urls(self) -> list[str]:
+        """Deduplicated photo URLs, primary first (``image_url`` then gallery)."""
+
+        result: list[str] = []
+        for url in (self.image_url, *(self.image_urls or [])):
+            if url and url not in result:
+                result.append(url)
+        return result
 
     def to_dict(self) -> dict[str, Any]:
         return asdict(self)

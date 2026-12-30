@@ -2,16 +2,18 @@
 
 from __future__ import annotations
 
+import time
 from pathlib import Path
 
 from .config import AppConfig, load_config
-from .dedupe import dedupe_listings
+from .dedupe import dedupe_listings, drop_duplicates_against
 from .filters import filter_listings
 from .models import Listing
 from .notify import notify_discord
 from .scoring import score_all
 from .scraper import BazosScraper, NehnutelnostiScraper, RealityScraper, normalize_detail_url
 from .scraper.base import ScraperError
+from .scraper.gallery import fetch_gallery
 from .store import DEFAULT_LISTINGS_PATH, load_listings, merge_listings
 from .verify import verify_listings
 
@@ -57,7 +59,22 @@ def run_search(
         except ScraperError as exc:
             errors.append(f"{getattr(scraper, 'name', scraper)}: {exc}")
 
-    candidates = dedupe_listings(filter_listings(fetched, config.search))
+    existing = load_listings(listings_path)
+    existing_listings: list[Listing] = []
+    for raw in existing.get("listings", []):
+        if isinstance(raw, dict):
+            try:
+                existing_listings.append(Listing.from_dict(raw))
+            except (KeyError, TypeError):
+                continue
+    existing_keys = {item.key for item in existing_listings}
+
+    # Same-batch dedupe, then drop cross-posts of listings already
+    # stored (e.g. the bazos copy arriving after the nehnutelnosti one).
+    candidates = drop_duplicates_against(
+        dedupe_listings(filter_listings(fetched, config.search)),
+        existing_listings,
+    )
     checked = dead = unverified = 0
     dead_keys: set[str] = set()
     if config.search.verify_enabled:
@@ -72,9 +89,19 @@ def run_search(
     else:
         kept = candidates
 
-    scored = score_all(kept, config.search, config.scoring)
+    # Detail-page galleries (full-resolution photos) are worth one
+    # extra polite fetch only for listings that are new to the store.
+    if config.search.enrich_detail_gallery:
+        enriched: list[Listing] = []
+        for item in kept:
+            if item.source in ("nehnutelnosti", "reality") and item.key not in existing_keys:
+                if config.search.delay_seconds > 0:
+                    time.sleep(config.search.delay_seconds)
+                item = fetch_gallery(item, config.search)
+            enriched.append(item)
+        kept = enriched
 
-    existing = load_listings(listings_path)
+    scored = score_all(kept, config.search, config.scoring)
     # Fix legacy stored bazos links (www host 404s) even when the ad has
     # fallen off the fetched pages; fresh copies overwrite them anyway.
     for raw in existing.get("listings", []):

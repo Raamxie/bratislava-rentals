@@ -180,6 +180,7 @@ def _listing_from_entity(entity: dict[str, Any], posted_at: str | None = None) -
         available_immediately=immediately,
         availability_unknown=unknown,
         image_url=image_url,
+        image_urls=[image_url] if image_url else [],
         category="Byt na prenájom",
         description=description,
         balcony=balcony,

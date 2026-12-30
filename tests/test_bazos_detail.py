@@ -103,3 +103,44 @@ def test_fetch_detail_enriches_via_fetch_html(monkeypatch):
     enriched = fetch_detail(listing, SearchConfig())
     assert enriched.total_price == 875
     assert enriched.available_from == "2027-02-01"
+
+
+def _detail_page_with_gallery(full_text: str) -> str:
+    """Detail page whose gallery mixes thumbnails/full links + a related ad."""
+
+    return f"""
+<html><body>
+<div class="popisdetail">{full_text}</div>
+<img src="https://www.bazos.sk/img/1/199/198797199.jpg?t=1798450239" alt="main">
+<img src="https://www.bazos.sk/img/2t/199/198797199.jpg?t=1798450239" alt="second thumb">
+<img src="https://www.bazos.sk/img/3t/199/198797199.jpg?t=1798450239" alt="third thumb">
+<img src="https://www.bazos.sk/img/1t/707/198702707.jpg" alt="related ad">
+</body></html>"""
+
+
+def test_card_listing_image_urls_hold_the_thumbnail():
+    listing = _card_listing()
+    assert listing.image_urls == ["https://www.bazos.sk/img/1t/199/198797199.jpg"]
+
+
+def test_enrich_with_detail_upgrades_gallery_to_full_size():
+    enriched = enrich_with_detail(
+        _detail_page_with_gallery(FULL_TEXT), _card_listing()
+    )
+    assert enriched.image_urls == [
+        "https://www.bazos.sk/img/1/199/198797199.jpg?t=1798450239",
+        "https://www.bazos.sk/img/2/199/198797199.jpg?t=1798450239",
+        "https://www.bazos.sk/img/3/199/198797199.jpg?t=1798450239",
+    ]
+    assert enriched.image_url == enriched.image_urls[0]
+    assert enriched.total_price == 875  # text enrichment still happens
+
+
+def test_enrich_with_detail_gallery_without_popisdetail():
+    listing = _card_listing()
+    enriched = enrich_with_detail(
+        _detail_page_with_gallery(""), listing
+    )
+    assert enriched is not listing
+    assert len(enriched.image_urls) == 3
+    assert enriched.description == listing.description

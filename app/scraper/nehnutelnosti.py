@@ -84,6 +84,7 @@ def _listing_from_item(item: dict[str, Any]) -> Listing | None:
         available_immediately=immediately,
         availability_unknown=unknown,
         image_url=image_url,
+        image_urls=[image_url] if image_url else [],
         category=category,
         description=description,
         balcony=amenities["balcony"],

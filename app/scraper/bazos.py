@@ -12,8 +12,10 @@ utilities/availability text. When ``enrich_bazos_detail`` is on, each
 card listing is re-extracted from its detail page's full
 ``div.popisdetail`` text (price, title and posted date stay from the
 card — the detail page's first ``inzeratycena`` belongs to a related
-ad, not the listing itself). A failed detail fetch keeps the card
-listing.
+ad, not the listing itself). The same fetch also picks up the full
+photo gallery: cards only carry the 340x340 ``1t`` thumbnail, while
+the detail page links the 768x768 ``/img/<n>/`` originals. A failed
+detail fetch keeps the card listing.
 """
 
 from __future__ import annotations
@@ -44,6 +46,12 @@ def normalize_detail_url(url: str) -> str:
     return url
 _INZERAT_RE = re.compile(r"/inzerat/(\d+)/")
 _DATE_RE = re.compile(r"\[\s*(\d{1,2})\.(\d{1,2})\.?\s*(\d{4})\s*\]")
+# Gallery photos: https://www.bazos.sk/img/<n>[t]/<ddd>/<id>.jpg — the
+# "t" suffix is the thumbnail; the same path without it is the full
+# image. Related ads on the detail page use other ids, so filter on id.
+_GALLERY_RE = re.compile(
+    r"https://www\.bazos\.sk/img/(\d+)(t?)/(\d{3})/(\d+)\.jpg(\?[^\s\"'<>]*)?"
+)
 
 
 def build_url(config: SearchConfig, page: int) -> str:
@@ -117,6 +125,7 @@ def _listing_from_card(card) -> Listing | None:  # type: ignore[no-untyped-def]
         available_immediately=immediately,
         availability_unknown=unknown,
         image_url=image_url,
+        image_urls=[image_url] if image_url else [],
         category="Byt na prenájom",
         description=description,
         balcony=amenities["balcony"],
@@ -143,22 +152,41 @@ def parse_results_page(html: str) -> list[Listing]:
     return listings
 
 
+def extract_gallery_urls(html: str, listing_id: str) -> list[str]:
+    """Full-size gallery URLs for ``listing_id`` from a detail page.
+
+    Thumbnail (``<n>t``) and full (``<n>``) links are both recognised;
+    every photo is rewritten to its full-size path, sorted by photo
+    number. Photos belonging to related ads (different ids) are ignored.
+    """
+
+    by_number: dict[int, str] = {}
+    for match in _GALLERY_RE.finditer(html):
+        number, _thumb, subdir, photo_id, query = match.groups()
+        if photo_id != listing_id:
+            continue
+        by_number[int(number)] = f"https://www.bazos.sk/img/{number}/{subdir}/{photo_id}.jpg{query or ''}"
+    return [by_number[number] for number in sorted(by_number)]
+
+
 def enrich_with_detail(html: str, listing: Listing) -> Listing:
     """Re-extract a card listing from its detail page's full text.
 
-    Only the description (and the heuristics derived from it) changes;
-    id, url, price, title, image and posted date stay as parsed from
-    the results card. Returns the listing unchanged when the detail
-    page has no usable ``div.popisdetail``.
+    The description (and the heuristics derived from it) and the photo
+    gallery change; id, url, price, title and posted date stay as
+    parsed from the results card. Returns the listing unchanged when
+    the detail page has neither a usable ``div.popisdetail`` nor a
+    gallery for this listing.
     """
 
+    gallery = extract_gallery_urls(html, listing.id)
     soup = BeautifulSoup(html, "html.parser")
     detail = soup.select_one("div.popisdetail")
-    if detail is None:
-        return listing
-    description = detail.get_text("\n", strip=True)
+    description = detail.get_text("\n", strip=True) if detail is not None else ""
     if not description or description == listing.description:
-        return listing
+        if not gallery:
+            return listing
+        return replace(listing, image_url=gallery[0], image_urls=gallery)
     layout_class, layout_raw = extract.classify_layout(listing.title, description)
     available_from, immediately, unknown = extract.detect_availability(
         listing.title, description
@@ -181,6 +209,8 @@ def enrich_with_detail(html: str, listing: Listing) -> Listing:
         balcony=amenities["balcony"],
         elevator=amenities["elevator"],
         parking=amenities["parking"],
+        image_url=gallery[0] if gallery else listing.image_url,
+        image_urls=gallery or listing.image_urls,
     )
 
 

@@ -113,6 +113,37 @@ def test_embed_fields_and_no_description_leak(monkeypatch):
     assert "0900 123 456" not in requests[0].content.decode()
 
 
+def test_gallery_posts_up_to_three_photos(monkeypatch):
+    requests = []
+    _patch_client(monkeypatch, _ok, requests)
+    listing = _listing("9")
+    listing.image_urls = [
+        "https://example.com/photo.jpg",  # duplicate of image_url
+        "https://example.com/photo2.jpg",
+        "https://example.com/photo3.jpg",
+        "https://example.com/photo4.jpg",  # over the cap
+    ]
+    assert notify.notify_discord([listing], webhook_url="https://discord.example/webhook") == 3
+    embeds = json.loads(requests[0].content)["embeds"]
+    assert embeds[0]["image"] == {"url": "https://example.com/photo.jpg"}
+    assert embeds[0]["fields"]  # main embed keeps the structured fields
+    assert embeds[1]["image"] == {"url": "https://example.com/photo2.jpg"}
+    assert embeds[2]["image"] == {"url": "https://example.com/photo3.jpg"}
+    assert "photo4.jpg" not in requests[0].content.decode()
+
+
+def test_gallery_only_image_urls_without_primary(monkeypatch):
+    requests = []
+    _patch_client(monkeypatch, _ok, requests)
+    listing = _listing("10")
+    listing.image_url = None
+    listing.image_urls = ["https://example.com/a.jpg", "https://example.com/b.jpg"]
+    assert notify.notify_discord([listing], webhook_url="https://discord.example/webhook") == 2
+    embeds = json.loads(requests[0].content)["embeds"]
+    assert embeds[0]["image"] == {"url": "https://example.com/a.jpg"}
+    assert embeds[1]["image"] == {"url": "https://example.com/b.jpg"}
+
+
 def test_retries_429_then_succeeds(monkeypatch):
     calls = {"n": 0}
 
