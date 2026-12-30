@@ -20,6 +20,9 @@ search:
   pages: 2
   delay_seconds: 1.5
   request_timeout: 30
+  # Re-extract bazos listings from detail pages' full text instead of
+  # the truncated card snippets (one extra polite fetch per listing).
+  enrich_bazos_detail: true
   # Check every kept listing's detail page is still live (drops 404s from
   # stale index pages). Transient errors (timeouts, 5xx) keep the listing.
   verify_enabled: true

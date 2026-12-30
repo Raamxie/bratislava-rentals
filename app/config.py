@@ -22,6 +22,9 @@ class SearchConfig:
     pages: int = 2
     delay_seconds: float = 1.5
     request_timeout: int = 30
+    # Re-extract bazos listings from their detail pages' full text
+    # instead of the truncated card snippets (one extra fetch each).
+    enrich_bazos_detail: bool = True
     # Verify each kept listing's detail page is still live before storing.
     verify_enabled: bool = True
     verify_concurrency: int = 5
@@ -62,6 +65,7 @@ def load_config(path: str | Path = DEFAULT_CONFIG_PATH) -> AppConfig:
         pages=int(search_raw.get("pages", 2)),
         delay_seconds=float(search_raw.get("delay_seconds", 1.5)),
         request_timeout=int(search_raw.get("request_timeout", 30)),
+        enrich_bazos_detail=bool(search_raw.get("enrich_bazos_detail", True)),
         verify_enabled=bool(search_raw.get("verify_enabled", True)),
         verify_concurrency=max(1, int(search_raw.get("verify_concurrency", 5))),
         verify_timeout=int(search_raw.get("verify_timeout", 15)),
