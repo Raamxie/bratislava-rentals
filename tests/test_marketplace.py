@@ -4,13 +4,15 @@ import json
 
 from app.marketplace import (
     RawMarketplaceItem,
+    apply_gallery,
+    galleries_from_html,
     marketplace_item_to_listing,
     parse_marketplace_body,
 )
 
 
 def _listing_node(listing_id, title, amount, city, *, state="BL", detailed=False,
-                  creation_time=None, photo=True):
+                  creation_time=None, photo=True, listing_photos=()):
     geocode = {"city": city, "state": state}
     node = {
         "id": str(listing_id),
@@ -26,6 +28,12 @@ def _listing_node(listing_id, title, amount, city, *, state="BL", detailed=False
         node["primary_listing_photo"] = {
             "image": {"uri": f"https://scontent.example.com/{listing_id}.jpg?x=1"}
         }
+    if listing_photos:
+        node["listing_photos"] = [
+            {"__typename": "ProductImage",
+             "image": {"uri": uri, "width": 960, "height": 720}}
+            for uri in listing_photos
+        ]
     return node
 
 
@@ -56,6 +64,100 @@ def test_parse_dedupes_and_extracts_fields():
     assert first.city == "Bratislava"
     assert first.image_url.startswith("https://scontent.example.com/")
     assert first.posted_at == "2026-07-21T15:57:48+00:00"
+
+
+def test_parse_collects_listing_photos_on_node():
+    body = _ndjson({"data": {"node": {"listing": _listing_node(
+        555, "2-izbový byt, prenájom, Ružinov, Bratislava", 700.0, "Bratislava",
+        listing_photos=[
+            "https://scontent.example.com/555.jpg?x=1",  # primary again
+            "https://scontent.example.com/555_2.jpg",
+            "https://scontent.example.com/555_3.jpg",
+        ])}}})
+    (item,) = parse_marketplace_body(body)
+    assert item.image_url == "https://scontent.example.com/555.jpg?x=1"
+    assert item.image_urls == [
+        "https://scontent.example.com/555.jpg?x=1",
+        "https://scontent.example.com/555_2.jpg",
+        "https://scontent.example.com/555_3.jpg",
+    ]
+
+
+def test_parse_attaches_separate_listing_photos_node():
+    # Detail-page shape (captured from item 4304683253089888): the full
+    # gallery sits on a bare node with the same id, no title/price.
+    gallery_node = {
+        "__typename": "GroupCommerceProductItem", "id": "666", "is_hidden": False,
+        "listing_photos": [
+            {"__typename": "ProductImage",
+             "image": {"uri": f"https://scontent.example.com/666_{n}.jpg",
+                       "width": 960, "height": 720}}
+            for n in range(1, 6)
+        ],
+        "pre_recorded_videos": [],
+    }
+    body = _ndjson(
+        {"data": {"node": {"listing": _listing_node(
+            666, "3-izbový byt, prenájom, Ružinov, Bratislava", 750.0, "Bratislava")}}},
+        {"data": {"node": gallery_node}},
+    )
+    (item,) = parse_marketplace_body(body)
+    assert item.image_urls[0] == "https://scontent.example.com/666.jpg?x=1"  # primary first
+    assert item.image_urls[1:] == [
+        f"https://scontent.example.com/666_{n}.jpg" for n in range(1, 6)
+    ]
+
+
+def test_to_listing_carries_photo_gallery():
+    item = RawMarketplaceItem(
+        listing_id="935682576143120",
+        title="3-izbový byt, balkón, prenájom, Ružová dolina, Bratislava - Ružinov",
+        price=810.0, city="Bratislava",
+        image_url="https://scontent.example.com/x.jpg",
+        image_urls=["https://scontent.example.com/x.jpg",
+                    "https://scontent.example.com/y.jpg"],
+    )
+    listing = marketplace_item_to_listing(item)
+    assert listing is not None
+    assert listing.image_urls == ["https://scontent.example.com/x.jpg",
+                                 "https://scontent.example.com/y.jpg"]
+
+
+def test_galleries_from_html_reads_detail_page():
+    payload = {"data": {"viewer": {"target": {
+        "__typename": "GroupCommerceProductItem", "id": "888", "is_hidden": False,
+        "listing_photos": [
+            {"__typename": "ProductImage",
+             "image": {"uri": f"https://scontent.example.com/888_{n}.jpg",
+                       "width": 960, "height": 720}}
+            for n in range(1, 4)
+        ],
+    }}}}
+    html = (
+        '<html><head><script type="application/json">'
+        + json.dumps(payload)
+        + "</script></head></html>"
+    )
+    assert galleries_from_html(html) == {
+        "888": [f"https://scontent.example.com/888_{n}.jpg" for n in range(1, 4)]
+    }
+
+
+def test_apply_gallery_unions_and_keeps_primary_first():
+    item = RawMarketplaceItem(
+        listing_id="888", title="2-izbový byt, prenájom, Bratislava",
+        price=700.0, image_url="https://scontent.example.com/primary.jpg",
+        image_urls=["https://scontent.example.com/primary.jpg"],
+    )
+    apply_gallery(item, {"888": [
+        "https://scontent.example.com/primary.jpg",
+        "https://scontent.example.com/888_2.jpg",
+    ]})
+    assert item.image_urls == [
+        "https://scontent.example.com/primary.jpg",
+        "https://scontent.example.com/888_2.jpg",
+    ]
+    assert item.image_url == "https://scontent.example.com/primary.jpg"
 
 
 def test_parse_ignores_malformed_and_price_less_nodes():

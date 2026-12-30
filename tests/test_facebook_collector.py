@@ -30,7 +30,14 @@ SEEKER = (
 )
 
 
-def _story(post_id, text, *, creation_time=None, with_permalink=True):
+def _attachments(*uris):
+    return [
+        {"__typename": "GraphImage", "media": {"image": {"uri": uri, "width": 1080, "height": 1080}}}
+        for uri in uris
+    ]
+
+
+def _story(post_id, text, *, creation_time=None, with_permalink=True, attachments=()):
     inner = {
         "id": "Uzpf_fake",
         "message": {"text": text},
@@ -45,7 +52,7 @@ def _story(post_id, text, *, creation_time=None, with_permalink=True):
         "post_id": str(post_id),
         "message": {"text": text},
         "comet_sections": {"message": {"story": inner}},
-        "attachments": [],
+        "attachments": _attachments(*attachments),
     }
     if creation_time is not None:
         node["creation_time"] = creation_time
@@ -73,6 +80,52 @@ def test_graphql_dedupes_and_keeps_timestamp():
     )
     assert posts[0].posted_at == "2026-12-29T15:31:16+00:00"
     assert posts[0].text == OFFER
+
+
+def test_graphql_extracts_attachment_photo_uris():
+    body = _ndjson({"data": {"node": _story(
+        42, OFFER, attachments=(
+            "https://scontent.example.com/1.jpg",
+            "https://scontent.example.com/2.jpg",
+            "https://scontent.example.com/1.jpg",  # duplicate
+        ))}})
+    (post,) = parse_graphql_body(body, GROUP)
+    assert post.image_urls == [
+        "https://scontent.example.com/1.jpg",
+        "https://scontent.example.com/2.jpg",
+    ]
+
+
+def test_graphql_extracts_nested_story_attachments_dict_shape():
+    # Attachments may sit on the nested story as {"nodes": [...]} with
+    # the photo under media.photo.image instead of media.image.
+    story = {
+        "message": {"text": OFFER},
+        "url": "https://www.facebook.com/groups/724349171023932/posts/43/",
+        "attachments": {"nodes": [
+            {"__typename": "PhotoAttachment",
+             "media": {"photo": {"image": {"uri": "https://scontent.example.com/a.jpg"}}}},
+        ]},
+    }
+    body = _ndjson({"data": {"node": {
+        "post_id": "43",
+        "comet_sections": {"message": {"story": story}},
+    }}})
+    (post,) = parse_graphql_body(body, GROUP)
+    assert post.image_urls == ["https://scontent.example.com/a.jpg"]
+
+
+def test_post_to_listing_carries_photo_gallery():
+    from app.facebook_collector import RawPost
+
+    post = RawPost("77", GROUP, OFFER, group_url=GROUP,
+                   image_urls=["https://scontent.example.com/1.jpg",
+                               "https://scontent.example.com/2.jpg"])
+    item = post_to_listing(post)
+    assert item is not None
+    assert item.image_url == "https://scontent.example.com/1.jpg"
+    assert item.image_urls == ["https://scontent.example.com/1.jpg",
+                              "https://scontent.example.com/2.jpg"]
 
 
 def test_graphql_skips_translations_and_idless_nodes():

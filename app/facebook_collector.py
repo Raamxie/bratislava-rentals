@@ -31,7 +31,7 @@ from __future__ import annotations
 import json
 import re
 import time
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -65,6 +65,7 @@ class RawPost:
     text: str
     posted_at: str | None = None
     group_url: str = ""
+    image_urls: list[str] = field(default_factory=list)
 
 
 # ---------------------------------------------------------------------------
@@ -118,6 +119,54 @@ def _collect_timestamps(node: object, timestamps: dict[str, int]) -> None:
             _collect_timestamps(item, timestamps)
 
 
+def _collect_image_uris(value: object, out: list[str]) -> None:
+    """Collect ``image.uri`` strings from a photo-attachment subtree."""
+
+    if isinstance(value, dict):
+        image = value.get("image")
+        if isinstance(image, dict) and isinstance(image.get("uri"), str) and image["uri"]:
+            if image["uri"] not in out:
+                out.append(image["uri"])
+            return
+        if isinstance(value.get("uri"), str) and value["uri"].startswith("https://"):
+            typename = str(value.get("__typename") or "")
+            if "Photo" in typename or "Image" in typename:
+                if value["uri"] not in out:
+                    out.append(value["uri"])
+                return
+        for item in value.values():
+            _collect_image_uris(item, out)
+    elif isinstance(value, list):
+        for item in value:
+            _collect_image_uris(item, out)
+
+
+def _extract_attachment_image_urls(node: object) -> list[str]:
+    """Photo URIs from every ``attachments`` subtree of a post node.
+
+    Feed JSON carries photos as ``attachments`` (list or ``{"nodes": …}``)
+    on the feed-unit / story node, with each photo under ``media.image``
+    (or ``photo.image``). Scoped to ``attachments`` so actor profile
+    pictures and other incidental images are never picked up.
+    """
+
+    found: list[str] = []
+
+    def walk(value: object) -> None:
+        if isinstance(value, dict):
+            for key, item in value.items():
+                if key == "attachments":
+                    _collect_image_uris(item, found)
+                else:
+                    walk(item)
+        elif isinstance(value, list):
+            for item in value:
+                walk(item)
+
+    walk(node)
+    return found
+
+
 def _add_candidate(
     found: dict[str, RawPost],
     node: dict,
@@ -148,17 +197,25 @@ def _add_candidate(
         text=text.strip(),
         posted_at=posted_at,
         group_url=group_url,
+        image_urls=_extract_attachment_image_urls(node),
     )
     existing = found.get(post_id)
     # The same story appears several times in a batch (top-level node
     # and nested message node); keep the longest capture. Prefer a
-    # capture that carries a timestamp when lengths are close.
+    # capture that carries a timestamp when lengths are close. Photos
+    # are unioned: one capture may carry the attachments the other lacks.
     if existing is None or len(candidate.text) > len(existing.text) or (
         len(candidate.text) == len(existing.text)
         and candidate.posted_at
         and not existing.posted_at
     ):
+        if existing is not None:
+            candidate.image_urls += [
+                url for url in existing.image_urls if url not in candidate.image_urls
+            ]
         found[post_id] = candidate
+    elif candidate.image_urls and not existing.image_urls:
+        existing.image_urls = candidate.image_urls
 
 
 def _walk(
@@ -231,7 +288,13 @@ def merge_posts(*batches: list[RawPost]) -> list[RawPost]:
         for post in batch:
             existing = found.get(post.post_id)
             if existing is None or len(post.text) > len(existing.text):
+                if existing is not None:
+                    post.image_urls += [
+                        url for url in existing.image_urls if url not in post.image_urls
+                    ]
                 found[post.post_id] = post
+            elif post.image_urls and not existing.image_urls:
+                existing.image_urls = post.image_urls
     return list(found.values())
 
 
@@ -309,7 +372,8 @@ def post_to_listing(
         available_from=available_from,
         available_immediately=immediately,
         availability_unknown=unknown,
-        image_url=None,
+        image_url=post.image_urls[0] if post.image_urls else None,
+        image_urls=list(post.image_urls),
         category=f"Facebook group: {group_name}" if group_name else "Facebook group",
         description=_scrub(text),
         balcony=amenities["balcony"],
@@ -482,12 +546,25 @@ def run_collector(
                     fetched.append(listing)
         if marketplace:
             try:
-                from .marketplace import collect_marketplace, marketplace_item_to_listing
+                from .marketplace import (
+                    collect_marketplace,
+                    enrich_item_gallery,
+                    marketplace_item_to_listing,
+                )
 
                 kwargs = {}
                 if marketplace_query:
                     kwargs["query"] = marketplace_query
+                stored_keys = {
+                    f"{raw.get('source')}:{raw.get('id')}"
+                    for raw in load_listings(listings_path).get("listings", [])
+                    if isinstance(raw, dict)
+                }
                 for item in collect_marketplace(page, **kwargs):
+                    # Full galleries live on detail pages: one extra
+                    # polite visit per new-to-store item only.
+                    if f"facebook_marketplace:{item.listing_id}" not in stored_keys:
+                        item = enrich_item_gallery(page, item)
                     listing = marketplace_item_to_listing(
                         item, max_price=config.search.max_price,
                     )
