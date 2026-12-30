@@ -7,10 +7,11 @@ listing nodes carry the title, price amount, city, photo and
 ``creation_time`` directly, so no detail-page visits are needed.
 
 The keyword search is geography-blind (it returns Nitra, Žilina, ...),
-so ``marketplace_item_to_listing`` requires ``reverse_geocode.city``
-to be exactly Bratislava and the price to be within budget, then
-reuses the same Slovak-text heuristics and text guards as the group
-collector. Items are *not* live-verified (``verified`` stays ``None``).
+so ``marketplace_item_to_listing`` gates on the feed node's location:
+the region code (``state``) must be ``BL`` (Bratislava region, which
+keeps the suburbs) when known, falling back to a title blacklist when
+the node carries no usable location. Items are *not* live-verified
+(``verified`` stays ``None``).
 
 Requires the one-time EU DMA consent interstitial to have been clicked
 through by the user; the collector stops on a login/consent wall.
@@ -35,11 +36,16 @@ from .models import Listing
 BRATISLAVA_CITY_ID = "112464962113189"
 DEFAULT_QUERY = "prenájom bytu Bratislava"
 
-# The feed's ``reverse_geocode.city`` is the browsing city (always
-# "Bratislava"), not the listing's location, so geography must come
-# from the title. Drop titles naming a clearly foreign town unless
+# Verified against a logged-in capture of item 4304683253089888 (see
+# scripts/fb_capture_item.py): the listing node carries its real
+# location as ``location.reverse_geocode_detailed`` (city/state/postal
+# code) plus coordinates, and search-feed nodes use
+# ``location.reverse_geocode`` with the same city/state shape. The
+# ``state`` code is authoritative when present; ``BL`` is the
+# Bratislava region, so suburbs (Senec, Pezinok, Stupava, ...) stay
+# in. When a node has no location at all, fall back to the title
+# blacklist below: drop titles naming a clearly foreign town unless
 # they also show Bratislava evidence (the city word or a district).
-# Suburbs (Senec, Pezinok, Stupava, ...) are deliberately not listed.
 _NON_BRATISLAVA_RE = re.compile(
     r"\b(košice|žilina|martin|nitra|trnava|prešov|banská\s+bystrica|"
     r"poprad|trenčín|piešťany|komárno|levice|dunajská\s+stred[ane]?|"
@@ -57,6 +63,7 @@ class RawMarketplaceItem:
     title: str
     price: float | None = None
     city: str | None = None
+    state: str | None = None  # region code, e.g. "BL" (Bratislava), "TA" (Trnava)
     image_url: str | None = None
     posted_at: str | None = None
     category_id: str | None = None
@@ -90,10 +97,21 @@ def _node_to_item(node: dict) -> RawMarketplaceItem | None:
         price = float(amount)
     except (TypeError, ValueError):
         price = None
-    city = None
-    reverse = ((node.get("location") or {}).get("reverse_geocode") or {})
-    if isinstance(reverse.get("city"), str):
-        city = reverse["city"]
+    city = state = None
+    location = node.get("location") or {}
+    if not isinstance(location, dict):
+        location = {}
+    # Detail pages use reverse_geocode_detailed; search-feed nodes use
+    # reverse_geocode. Both carry city/state; prefer the detailed one.
+    for key in ("reverse_geocode_detailed", "reverse_geocode"):
+        reverse = location.get(key)
+        if isinstance(reverse, dict):
+            if isinstance(reverse.get("city"), str):
+                city = reverse["city"]
+            if isinstance(reverse.get("state"), str):
+                state = reverse["state"]
+            if city and state:
+                break
     image_url = None
     photo = node.get("primary_listing_photo") or {}
     if isinstance(photo.get("image"), dict) and isinstance(photo["image"].get("uri"), str):
@@ -112,6 +130,7 @@ def _node_to_item(node: dict) -> RawMarketplaceItem | None:
         title=title.strip(),
         price=price,
         city=city,
+        state=state,
         image_url=image_url,
         posted_at=posted_at,
         category_id=str(node["marketplace_listing_category_id"])
@@ -152,6 +171,8 @@ def marketplace_item_to_listing(
 
     if not item.title or len(item.title) < 5:
         return None
+    if item.state and item.state.upper() != "BL":
+        return None  # known region is not Bratislava — no title rescue
     if _NON_BRATISLAVA_RE.search(item.title) and not (
         re.search(r"\bbratislava\b", item.title, re.IGNORECASE)
         or extract.detect_district(item.title, item.title) is not None

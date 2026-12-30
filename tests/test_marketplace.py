@@ -9,12 +9,15 @@ from app.marketplace import (
 )
 
 
-def _listing_node(listing_id, title, amount, city, *, creation_time=None, photo=True):
+def _listing_node(listing_id, title, amount, city, *, state="BL", detailed=False,
+                  creation_time=None, photo=True):
+    geocode = {"city": city, "state": state}
     node = {
         "id": str(listing_id),
         "marketplace_listing_title": title,
         "listing_price": {"formatted_amount": f"€{amount:g}", "amount": f"{amount:.2f}"},
-        "location": {"reverse_geocode": {"city": city, "state": "BL"}},
+        "location": {"reverse_geocode_detailed": geocode} if detailed
+        else {"reverse_geocode": geocode},
         "marketplace_listing_category_id": "1468271819871448",
     }
     if creation_time is not None:
@@ -63,6 +66,17 @@ def test_parse_ignores_malformed_and_price_less_nodes():
     assert [i.listing_id for i in parse_marketplace_body(body)] == ["2"]
 
 
+def test_parse_reads_reverse_geocode_detailed_and_state():
+    # Shape captured from the live detail page of item 4304683253089888.
+    body = _ndjson({"data": {"node": _listing_node(
+        4304683253089888, "3 spální 1 kúpeľňa Byt/obytný dom", 220.0,
+        "Trnava", state="TA", detailed=True)}})
+    (item,) = parse_marketplace_body(body)
+    assert item.city == "Trnava"
+    assert item.state == "TA"
+    assert item.price == 220.0
+
+
 def test_to_listing_keeps_bratislava_rental():
     item = RawMarketplaceItem(
         listing_id="935682576143120",
@@ -84,9 +98,30 @@ def test_to_listing_keeps_bratislava_rental():
     assert listing.verified is None
 
 
+def test_to_listing_drops_foreign_state_even_with_clean_title():
+    # The captured Trnava listing: clean title, no town named, state TA.
+    assert marketplace_item_to_listing(RawMarketplaceItem(
+        listing_id="4304683253089888",
+        title="3 spální 1 kúpeľňa Byt/obytný dom", price=220.0,
+        city="Trnava", state="TA",
+    )) is None
+
+
+def test_to_listing_state_gate_beats_title_rescue():
+    assert marketplace_item_to_listing(RawMarketplaceItem(
+        listing_id="1", title="2-izbový byt, Bratislava – Petržalka",
+        price=700.0, city="Košice", state="KI",
+    )) is None
+    # BL (Bratislava region) keeps suburbs even with a clean title.
+    assert marketplace_item_to_listing(RawMarketplaceItem(
+        listing_id="2", title="2-izbový byt na prenájom",
+        price=700.0, city="Senec", state="BL",
+    )) is not None
+
+
 def test_to_listing_filters_non_bratislava_over_budget_and_sales():
     base = dict(city="Bratislava", price=700.0)
-    # Feed city is always the browsing city; the title must name the town.
+    # No state on the node: fall back to the title blacklist.
     assert marketplace_item_to_listing(
         RawMarketplaceItem(listing_id="1", title="2-izbový byt na prenájom, Žilina", **base)
     ) is None
