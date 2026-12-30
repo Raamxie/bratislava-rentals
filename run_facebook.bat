@@ -59,15 +59,46 @@ if errorlevel 1 (
     exit /b 1
 )
 
+REM Capture the pre-rebase HEAD and merge-base first: during a conflicted
+REM rebase HEAD points at origin/main, but these refs still exist.
+set "LOCAL_HEAD="
+for /f %%H in ('git rev-parse HEAD') do set "LOCAL_HEAD=%%H"
+set "MERGE_BASE="
+for /f %%H in ('git merge-base HEAD origin/main') do set "MERGE_BASE=%%H"
+
 git pull --rebase origin main
 if errorlevel 1 (
-    git rebase --abort
-    echo.
-    echo A conflict appeared while pushing - the bot probably committed
-    echo fresh data in the meantime. Nothing was pushed. Just run this
-    echo file again.
-    pause
-    exit /b 1
+    set "PULL_FAILED=1"
+    REM data/listings.json + docs/index.html are generated files, so a
+    REM textual conflict usually means the bot only refreshed timestamps
+    REM while this run added Facebook listings. Merge semantically and
+    REM regenerate the dashboard instead of losing one side.
+    if exist ".git\rebase-merge" if defined LOCAL_HEAD if defined MERGE_BASE (
+        echo.
+        echo Rebase conflict - auto-merging generated data...
+        "%PY%" scripts\merge_listings.py %MERGE_BASE% %LOCAL_HEAD% origin/main data\listings.json
+        if not errorlevel 1 (
+            "%PY%" scripts\build_static.py
+            if not errorlevel 1 (
+                git add data\listings.json docs
+                set "GIT_EDITOR=true"
+                git rebase --continue
+                if not errorlevel 1 set "REBASE_OK=1"
+            )
+        )
+    )
+)
+
+if defined PULL_FAILED (
+    if not defined REBASE_OK (
+        git rebase --abort
+        echo.
+        echo A conflict appeared while pushing - the bot probably committed
+        echo fresh data in the meantime. Nothing was pushed. Just run this
+        echo file again.
+        pause
+        exit /b 1
+    )
 )
 
 git push origin main
