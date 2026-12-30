@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T14:10:19+00:00",
+  "updated_at": "2026-12-30T14:17:44+00:00",
   "listings": [
     {
       "id": "198923632",
@@ -238,7 +238,7 @@
       "parking": true,
       "posted_at": "2026-12-30",
       "verified": true,
-      "verified_at": "2026-12-30T14:09:49+00:00",
+      "verified_at": "2026-12-30T14:17:27+00:00",
       "score": 85,
       "reasons": [
         "€800/mo rent",
@@ -249,8 +249,8 @@
         "110 m²"
       ],
       "first_seen": "2026-12-30T14:10:19+00:00",
-      "last_seen": "2026-12-30T14:10:19+00:00",
-      "is_new": true
+      "last_seen": "2026-12-30T14:17:44+00:00",
+      "is_new": false
     },
     {
       "id": "JuRrktf5it4",
@@ -436,7 +436,7 @@
       "parking": true,
       "posted_at": "2026-12-29T11:55:39.774Z",
       "verified": true,
-      "verified_at": "2026-12-30T14:09:49+00:00",
+      "verified_at": "2026-12-30T14:17:27+00:00",
       "score": 81,
       "reasons": [
         "€790/mo rent",
@@ -447,7 +447,7 @@
         "58 m²"
       ],
       "first_seen": "2026-12-29T17:12:11+00:00",
-      "last_seen": "2026-12-30T14:10:19+00:00",
+      "last_seen": "2026-12-30T14:17:44+00:00",
       "is_new": false
     },
     {
@@ -571,7 +571,7 @@
       "parking": true,
       "posted_at": "2026-12-30",
       "verified": true,
-      "verified_at": "2026-12-30T14:09:49+00:00",
+      "verified_at": "2026-12-30T14:17:27+00:00",
       "score": 81,
       "reasons": [
         "€560/mo rent",
@@ -582,7 +582,7 @@
         "55 m²"
       ],
       "first_seen": "2026-12-29T05:02:24+00:00",
-      "last_seen": "2026-12-30T14:10:19+00:00",
+      "last_seen": "2026-12-30T14:17:44+00:00",
       "is_new": false
     },
     {
@@ -613,7 +613,7 @@
       "parking": true,
       "posted_at": "2026-12-03",
       "verified": true,
-      "verified_at": "2026-12-30T14:09:49+00:00",
+      "verified_at": "2026-12-30T14:17:27+00:00",
       "score": 80,
       "reasons": [
         "€850/mo rent",
@@ -624,7 +624,7 @@
         "75.37 m²"
       ],
       "first_seen": "2026-12-29T23:21:47+00:00",
-      "last_seen": "2026-12-30T14:10:19+00:00",
+      "last_seen": "2026-12-30T14:17:44+00:00",
       "is_new": false
     },
     {
@@ -694,7 +694,7 @@
       "parking": true,
       "posted_at": "2026-12-28T17:40:32.946Z",
       "verified": true,
-      "verified_at": "2026-12-30T14:09:49+00:00",
+      "verified_at": "2026-12-30T14:17:27+00:00",
       "score": 79,
       "reasons": [
         "€550/mo rent",
@@ -705,7 +705,7 @@
         "60 m²"
       ],
       "first_seen": "2026-12-29T04:53:39+00:00",
-      "last_seen": "2026-12-30T14:10:19+00:00",
+      "last_seen": "2026-12-30T14:17:44+00:00",
       "is_new": false
     },
     {
@@ -736,7 +736,7 @@
       "parking": true,
       "posted_at": "2026-12-28T13:25:48.870Z",
       "verified": true,
-      "verified_at": "2026-12-30T14:09:49+00:00",
+      "verified_at": "2026-12-30T14:17:27+00:00",
       "score": 79,
       "reasons": [
         "€550/mo rent",
@@ -747,7 +747,7 @@
         "60 m²"
       ],
       "first_seen": "2026-12-29T04:53:39+00:00",
-      "last_seen": "2026-12-30T14:10:19+00:00",
+      "last_seen": "2026-12-30T14:17:44+00:00",
       "is_new": false
     },
     {
@@ -856,7 +856,7 @@
       "parking": true,
       "posted_at": "2026-12-28T13:43:21.428Z",
       "verified": true,
-      "verified_at": "2026-12-30T14:09:49+00:00",
+      "verified_at": "2026-12-30T14:17:27+00:00",
       "score": 78,
       "reasons": [
         "€750/mo rent",
@@ -867,7 +867,7 @@
         "54 m²"
       ],
       "first_seen": "2026-12-29T04:53:39+00:00",
-      "last_seen": "2026-12-30T14:10:19+00:00",
+      "last_seen": "2026-12-30T14:17:44+00:00",
       "is_new": false
     },
     {
@@ -937,7 +937,7 @@
       "parking": true,
       "posted_at": "2026-12-16",
       "verified": true,
-      "verified_at": "2026-12-30T14:09:49+00:00",
+      "verified_at": "2026-12-30T14:17:27+00:00",
       "score": 78,
       "reasons": [
         "€700/mo rent",
@@ -948,7 +948,7 @@
         "52 m²"
       ],
       "first_seen": "2026-12-29T23:21:47+00:00",
-      "last_seen": "2026-12-30T14:10:19+00:00",
+      "last_seen": "2026-12-30T14:17:44+00:00",
       "is_new": false
     },
     {
@@ -1057,7 +1057,7 @@
       "parking": false,
       "posted_at": "2026-12-28T13:20:47.388Z",
       "verified": true,
-      "verified_at": "2026-12-30T14:09:49+00:00",
+      "verified_at": "2026-12-30T14:17:27+00:00",
       "score": 77,
       "reasons": [
         "€800/mo rent",
@@ -1068,7 +1068,7 @@
         "59 m²"
       ],
       "first_seen": "2026-12-29T04:53:39+00:00",
-      "last_seen": "2026-12-30T14:10:19+00:00",
+      "last_seen": "2026-12-30T14:17:44+00:00",
       "is_new": false
     },
     {
@@ -1099,7 +1099,7 @@
       "parking": true,
       "posted_at": "2026-12-28T20:41:05.285Z",
       "verified": true,
-      "verified_at": "2026-12-30T14:09:49+00:00",
+      "verified_at": "2026-12-30T14:17:27+00:00",
       "score": 76,
       "reasons": [
         "€657.4/mo rent",
@@ -1110,7 +1110,7 @@
         "45 m²"
       ],
       "first_seen": "2026-12-29T04:53:39+00:00",
-      "last_seen": "2026-12-30T14:10:19+00:00",
+      "last_seen": "2026-12-30T14:17:44+00:00",
       "is_new": false
     },
     {
@@ -1141,7 +1141,7 @@
       "parking": true,
       "posted_at": "2026-12-28T21:29:10.158Z",
       "verified": true,
-      "verified_at": "2026-12-30T14:09:49+00:00",
+      "verified_at": "2026-12-30T14:17:27+00:00",
       "score": 76,
       "reasons": [
         "€650/mo rent",
@@ -1152,7 +1152,7 @@
         "50 m²"
       ],
       "first_seen": "2026-12-29T04:53:39+00:00",
-      "last_seen": "2026-12-30T14:10:19+00:00",
+      "last_seen": "2026-12-30T14:17:44+00:00",
       "is_new": false
     },
     {
@@ -1183,7 +1183,7 @@
       "parking": false,
       "posted_at": "2026-12-29T09:03:06.610Z",
       "verified": true,
-      "verified_at": "2026-12-30T14:09:49+00:00",
+      "verified_at": "2026-12-30T14:17:27+00:00",
       "score": 76,
       "reasons": [
         "€650/mo rent",
@@ -1194,7 +1194,7 @@
         "50 m²"
       ],
       "first_seen": "2026-12-29T17:12:11+00:00",
-      "last_seen": "2026-12-30T14:10:19+00:00",
+      "last_seen": "2026-12-30T14:17:44+00:00",
       "is_new": false
     },
     {
@@ -1312,7 +1312,7 @@
       "parking": true,
       "posted_at": "2026-12-30",
       "verified": true,
-      "verified_at": "2026-12-30T14:09:49+00:00",
+      "verified_at": "2026-12-30T14:17:27+00:00",
       "score": 76,
       "reasons": [
         "€730/mo rent",
@@ -1323,7 +1323,7 @@
         "45 m²"
       ],
       "first_seen": "2026-12-29T17:12:11+00:00",
-      "last_seen": "2026-12-30T14:10:19+00:00",
+      "last_seen": "2026-12-30T14:17:44+00:00",
       "is_new": false
     },
     {
@@ -1443,7 +1443,7 @@
       "parking": true,
       "posted_at": "2026-12-30",
       "verified": true,
-      "verified_at": "2026-12-30T14:09:49+00:00",
+      "verified_at": "2026-12-30T14:17:27+00:00",
       "score": 75,
       "reasons": [
         "€850/mo rent",
@@ -1454,7 +1454,7 @@
         "70 m²"
       ],
       "first_seen": "2026-12-30T11:41:51+00:00",
-      "last_seen": "2026-12-30T14:10:19+00:00",
+      "last_seen": "2026-12-30T14:17:44+00:00",
       "is_new": false
     },
     {
@@ -1718,7 +1718,7 @@
       "parking": true,
       "posted_at": "2026-12-28T19:10:47.441Z",
       "verified": true,
-      "verified_at": "2026-12-30T14:09:49+00:00",
+      "verified_at": "2026-12-30T14:17:27+00:00",
       "score": 73,
       "reasons": [
         "€960/mo rent",
@@ -1729,7 +1729,7 @@
         "55 m²"
       ],
       "first_seen": "2026-12-29T04:53:39+00:00",
-      "last_seen": "2026-12-30T14:10:19+00:00",
+      "last_seen": "2026-12-30T14:17:44+00:00",
       "is_new": false
     },
     {
@@ -1954,7 +1954,7 @@
       "parking": false,
       "posted_at": "2026-12-30",
       "verified": true,
-      "verified_at": "2026-12-30T14:09:49+00:00",
+      "verified_at": "2026-12-30T14:17:27+00:00",
       "score": 72,
       "reasons": [
         "€680/mo rent",
@@ -1964,8 +1964,8 @@
         "from 2027-01-01"
       ],
       "first_seen": "2026-12-30T14:10:19+00:00",
-      "last_seen": "2026-12-30T14:10:19+00:00",
-      "is_new": true
+      "last_seen": "2026-12-30T14:17:44+00:00",
+      "is_new": false
     },
     {
       "id": "Jui7hhxRURY",
@@ -2033,7 +2033,7 @@
       "parking": false,
       "posted_at": "2026-12-29T11:51:12.896Z",
       "verified": true,
-      "verified_at": "2026-12-30T14:09:49+00:00",
+      "verified_at": "2026-12-30T14:17:27+00:00",
       "score": 71,
       "reasons": [
         "€690/mo rent",
@@ -2044,7 +2044,7 @@
         "56 m²"
       ],
       "first_seen": "2026-12-29T17:12:11+00:00",
-      "last_seen": "2026-12-30T14:10:19+00:00",
+      "last_seen": "2026-12-30T14:17:44+00:00",
       "is_new": false
     },
     {
@@ -2075,7 +2075,7 @@
       "parking": true,
       "posted_at": "2026-12-09",
       "verified": true,
-      "verified_at": "2026-12-30T14:09:49+00:00",
+      "verified_at": "2026-12-30T14:17:27+00:00",
       "score": 71,
       "reasons": [
         "€700/mo rent",
@@ -2086,7 +2086,7 @@
         "57 m²"
       ],
       "first_seen": "2026-12-29T23:21:47+00:00",
-      "last_seen": "2026-12-30T14:10:19+00:00",
+      "last_seen": "2026-12-30T14:17:44+00:00",
       "is_new": false
     },
     {
@@ -2117,7 +2117,7 @@
       "parking": true,
       "posted_at": "2026-12-28T13:02:45.547Z",
       "verified": true,
-      "verified_at": "2026-12-30T14:09:49+00:00",
+      "verified_at": "2026-12-30T14:17:27+00:00",
       "score": 70,
       "reasons": [
         "€885/mo rent",
@@ -2128,7 +2128,7 @@
         "81 m²"
       ],
       "first_seen": "2026-12-29T04:53:39+00:00",
-      "last_seen": "2026-12-30T14:10:19+00:00",
+      "last_seen": "2026-12-30T14:17:44+00:00",
       "is_new": false
     },
     {
@@ -2313,7 +2313,7 @@
       "parking": false,
       "posted_at": "2026-12-30T08:49:24.839Z",
       "verified": true,
-      "verified_at": "2026-12-30T14:09:49+00:00",
+      "verified_at": "2026-12-30T14:17:27+00:00",
       "score": 69,
       "reasons": [
         "€1000/mo rent",
@@ -2324,7 +2324,7 @@
         "74 m²"
       ],
       "first_seen": "2026-12-30T11:41:51+00:00",
-      "last_seen": "2026-12-30T14:10:19+00:00",
+      "last_seen": "2026-12-30T14:17:44+00:00",
       "is_new": false
     },
     {
@@ -2344,23 +2344,9 @@
       "available_from": "2027-02-01",
       "available_immediately": false,
       "availability_unknown": false,
-      "image_url": "https://s.unitedclassifieds.sk/jul/7MqLb23qG_fss?st=X5LvADjFZrVr8U5ZokjVwBVdJJ23LqXzh2gznyIb4Io&ts=1796742971&e=0",
+      "image_url": "https://img.unitedclassifieds.sk/foto/MjY4eDIwNi9maWx0ZXJzOnF1YWxpdHkoODApL2p1bA==/7MqLb23qG_fss?st=iINjz1AO_qEvG5PKwlEBUuVnUhwz4OAoSzJGRWr3zUc&ts=1796742971&e=0",
       "image_urls": [
-        "https://s.unitedclassifieds.sk/jul/7MqLb23qG_fss?st=X5LvADjFZrVr8U5ZokjVwBVdJJ23LqXzh2gznyIb4Io&ts=1796742971&e=0",
-        "https://s.unitedclassifieds.sk/jul/LMBd-CyPg_fss?st=pAmiA7k2EhhpRU_L7PI2IO3kHNf5CDn9iA7h9_A19NE&ts=1796742972&e=0",
-        "https://s.unitedclassifieds.sk/jul/4WKt_Mbx__fss?st=GBc0BbUlE9Y3Sh56y1S6cDDvXXEq4jQ7hrmIHsO8V5Y&ts=1796742973&e=0",
-        "https://s.unitedclassifieds.sk/jul/wuClT3oIZ4_fss?st=XHRmeWP2zPZgcUPTykRRk3b86IxPD9A-1Ht09dLMHRE&ts=1796742973&e=0",
-        "https://s.unitedclassifieds.sk/jul/wHqF0FWdr_fss?st=PJxY_H9lH8WA9yRS5E8AQqEkUB1WPyCVPm9VOQUewUs&ts=1796742974&e=0",
-        "https://s.unitedclassifieds.sk/jul/ofHQhU3ft_fss?st=IISkpwjHmJFaY1JLYdBHSEKlAyhwNR26HZZjhQzB40A&ts=1796742975&e=0",
-        "https://s.unitedclassifieds.sk/jul/E5knT0ZVV_fss?st=79RZgrS0Be4Ec8zqRmEbCLCQzGCQGxMecc0-9ByFoSA&ts=1796742977&e=0",
-        "https://s.unitedclassifieds.sk/jul/rEZ3l3A-T_fss?st=NL2S8WkUNOJIp_4B8KTK2vV7vqVk3m4IHzpD0D3g_3Y&ts=1796742977&e=0",
-        "https://s.unitedclassifieds.sk/jul/RTIzuogvm_fss?st=neid2MoUFXaMJuV9DKj_Xd99cqzA5s8_ylexSJCU1G0&ts=1796742978&e=0",
-        "https://s.unitedclassifieds.sk/jul/Hi7Yl7Tv7_fss?st=aY_r2uA2jaZywB5txyIE4jjFLgCY1eU7iptP2Y2smNg&ts=1796742978&e=0",
-        "https://s.unitedclassifieds.sk/jul/t9wJht_xg_fss?st=QFi_mtiiXPgTHF0SOkkjCFcbzR5QNLSQ4TeGhC8rkE8&ts=1796742979&e=0",
-        "https://s.unitedclassifieds.sk/jul/xaxkrtMHa_fss?st=raDB42yQ6Mi5InynoPyqlEt74c9488kivVbfhc9b8mQ&ts=1796742980&e=0",
-        "https://s.unitedclassifieds.sk/jul/OnIkHEuOV6_fss?st=pL56vVXQhEI641kbh12WMsTisdoKWjqt_iU_nszeRW8&ts=1796742981&e=0",
-        "https://s.unitedclassifieds.sk/jul/qBd_6i3kQ_fss?st=5cfkGL1UhhHoWMz5slBQB5gFD2V1rKVYTiPc6Wolf6s&ts=1796742981&e=0",
-        "https://s.unitedclassifieds.sk/jul/VO8uejMEM_fss?st=tf4lZaG-fHYq6FqqlC09YydJDgmXZJC2fhnSgxqHDcE&ts=1796742982&e=0"
+        "https://img.unitedclassifieds.sk/foto/MjY4eDIwNi9maWx0ZXJzOnF1YWxpdHkoODApL2p1bA==/7MqLb23qG_fss?st=iINjz1AO_qEvG5PKwlEBUuVnUhwz4OAoSzJGRWr3zUc&ts=1796742971&e=0"
       ],
       "category": "Byt na prenájom",
       "description": "Realitná kancelária PERGO Vám ponúka na prenájom priestranný 3-izbový byt s rozlohou 76,2 m2 a terasou, ktorý sa nachádza na ulici Pod Vachmajstrom v novostavbe na Kolibe.\n\nDISPOZÍCIA\n\nByt sa nachádza na 2. poschodí zo 4-och s výťahom. Pri vstupe do bytu vchádzate cez vstupnú chodbu do obývacej izby prepojenej s novou modernou kuchyňou a so vstupom na terasu (5,42m2). V byte sa ďalej nachádza hlavná spáľňa, izba, ktorá môže slúžiť ako pracovňa, hosťovská alebo detská izba, kúpeľňa so sprchovacím kútom a samostatné WC.\n\nVYBAVENIE\n\nByt sa ponúka na prenájom kompletne zariadený vrátane kuchynských spotrebičov (plynový sporák, chladnička s mrazničkou, elektrická rúra, umývačka riadu) a práčky so sušičkou v kúpeľni. Vďaka vstavaným skriniam na chodbe a v hlavnej spálni, byt poskytuje množstvo úložného priestoru. Výhodou je aj klimatizácia či zriadený internet.\n\nLOKALITA\n\nBývanie na Kolibe poskytuje tiché bývanie, blízkosť centra mesta, množstvo zelene a možnosť relaxu v prírode. V blízkosti sa nachádzajú potraviny, lekáreň, pošta, reštaurácie a zastávka MHD.\n\nCENA A DOPLŇUJÚCE INFO\n\nCena nájmu nezahŕňa energie v sume 200 EUR/mesiac. K bytu prislúcha parkovacie miesto v podzemnej garáži, ktoré je výnimočné svojou nadštandardnou veľkosťou až 16,13m2 vďaka čomu aj majitelia väčších áut nebudú mať problém s parkovaním a pivnica s rozlohou 3,7 m2. Byt je voľný od februára 2027.\n\nText a fotografie sú autorským dielom a majetkom realitnej kancelárie Pergo.\nAktuálne informácie o našej ponuke nájdete na www.pergo.sk.",
@@ -2369,7 +2355,7 @@
       "parking": true,
       "posted_at": "2026-12-08",
       "verified": true,
-      "verified_at": "2026-12-30T14:09:49+00:00",
+      "verified_at": "2026-12-30T14:17:27+00:00",
       "score": 69,
       "reasons": [
         "€1000/mo rent",
@@ -2380,8 +2366,8 @@
         "85 m²"
       ],
       "first_seen": "2026-12-30T14:10:19+00:00",
-      "last_seen": "2026-12-30T14:10:19+00:00",
-      "is_new": true
+      "last_seen": "2026-12-30T14:17:44+00:00",
+      "is_new": false
     },
     {
       "id": "198932321",
@@ -2420,7 +2406,7 @@
       "parking": true,
       "posted_at": "2026-12-29",
       "verified": true,
-      "verified_at": "2026-12-30T14:09:49+00:00",
+      "verified_at": "2026-12-30T14:17:27+00:00",
       "score": 68,
       "reasons": [
         "€850/mo rent",
@@ -2431,7 +2417,7 @@
         "80 m²"
       ],
       "first_seen": "2026-12-29T22:50:41+00:00",
-      "last_seen": "2026-12-30T14:10:19+00:00",
+      "last_seen": "2026-12-30T14:17:44+00:00",
       "is_new": false
     },
     {
@@ -2462,7 +2448,7 @@
       "parking": true,
       "posted_at": "2026-12-29T01:33:04.644Z",
       "verified": true,
-      "verified_at": "2026-12-30T14:09:49+00:00",
+      "verified_at": "2026-12-30T14:17:27+00:00",
       "score": 67,
       "reasons": [
         "€900/mo rent",
@@ -2473,7 +2459,7 @@
         "105 m²"
       ],
       "first_seen": "2026-12-29T04:53:39+00:00",
-      "last_seen": "2026-12-30T14:10:19+00:00",
+      "last_seen": "2026-12-30T14:17:44+00:00",
       "is_new": false
     },
     {
@@ -2523,7 +2509,7 @@
       "parking": true,
       "posted_at": "2026-12-30",
       "verified": true,
-      "verified_at": "2026-12-30T14:09:49+00:00",
+      "verified_at": "2026-12-30T14:17:27+00:00",
       "score": 67,
       "reasons": [
         "€650/mo rent",
@@ -2534,7 +2520,7 @@
         "54.13 m²"
       ],
       "first_seen": "2026-12-29T05:02:24+00:00",
-      "last_seen": "2026-12-30T14:10:19+00:00",
+      "last_seen": "2026-12-30T14:17:44+00:00",
       "is_new": false
     },
     {
@@ -2643,7 +2629,7 @@
       "parking": true,
       "posted_at": "2026-12-02",
       "verified": true,
-      "verified_at": "2026-12-30T14:09:49+00:00",
+      "verified_at": "2026-12-30T14:17:27+00:00",
       "score": 66,
       "reasons": [
         "€750/mo rent",
@@ -2654,7 +2640,7 @@
         "54.7 m²"
       ],
       "first_seen": "2026-12-29T23:21:47+00:00",
-      "last_seen": "2026-12-30T14:10:19+00:00",
+      "last_seen": "2026-12-30T14:17:44+00:00",
       "is_new": false
     },
     {
@@ -2691,7 +2677,7 @@
       "parking": true,
       "posted_at": "2026-12-29",
       "verified": true,
-      "verified_at": "2026-12-30T14:09:49+00:00",
+      "verified_at": "2026-12-30T14:17:27+00:00",
       "score": 66,
       "reasons": [
         "€750/mo rent",
@@ -2701,7 +2687,7 @@
         "availability date unknown"
       ],
       "first_seen": "2026-12-29T22:50:41+00:00",
-      "last_seen": "2026-12-30T14:10:19+00:00",
+      "last_seen": "2026-12-30T14:17:44+00:00",
       "is_new": false
     },
     {
@@ -2771,7 +2757,7 @@
       "parking": false,
       "posted_at": "2026-12-29T14:24:53.755Z",
       "verified": true,
-      "verified_at": "2026-12-30T14:09:49+00:00",
+      "verified_at": "2026-12-30T14:17:27+00:00",
       "score": 66,
       "reasons": [
         "€625/mo rent",
@@ -2781,7 +2767,7 @@
         "availability date unknown"
       ],
       "first_seen": "2026-12-30T11:41:51+00:00",
-      "last_seen": "2026-12-30T14:10:19+00:00",
+      "last_seen": "2026-12-30T14:17:44+00:00",
       "is_new": false
     },
     {
@@ -2812,7 +2798,7 @@
       "parking": true,
       "posted_at": "2026-11-28",
       "verified": true,
-      "verified_at": "2026-12-30T14:09:49+00:00",
+      "verified_at": "2026-12-30T14:17:27+00:00",
       "score": 66,
       "reasons": [
         "€760/mo rent",
@@ -2822,7 +2808,7 @@
         "availability date unknown"
       ],
       "first_seen": "2026-12-30T11:41:51+00:00",
-      "last_seen": "2026-12-30T14:10:19+00:00",
+      "last_seen": "2026-12-30T14:17:44+00:00",
       "is_new": false
     },
     {
@@ -3175,7 +3161,7 @@
       "parking": false,
       "posted_at": "2026-12-30",
       "verified": true,
-      "verified_at": "2026-12-30T14:09:49+00:00",
+      "verified_at": "2026-12-30T14:17:27+00:00",
       "score": 64,
       "reasons": [
         "€640/mo rent",
@@ -3186,7 +3172,7 @@
         "54 m²"
       ],
       "first_seen": "2026-12-30T11:41:51+00:00",
-      "last_seen": "2026-12-30T14:10:19+00:00",
+      "last_seen": "2026-12-30T14:17:44+00:00",
       "is_new": false
     },
     {
@@ -3333,7 +3319,7 @@
       "parking": true,
       "posted_at": "2026-12-29T14:26:27.877Z",
       "verified": true,
-      "verified_at": "2026-12-30T14:09:49+00:00",
+      "verified_at": "2026-12-30T14:17:27+00:00",
       "score": 62,
       "reasons": [
         "€750/mo rent",
@@ -3344,7 +3330,7 @@
         "78 m²"
       ],
       "first_seen": "2026-12-29T17:12:11+00:00",
-      "last_seen": "2026-12-30T14:10:19+00:00",
+      "last_seen": "2026-12-30T14:17:44+00:00",
       "is_new": false
     },
     {
@@ -3421,7 +3407,7 @@
       "parking": false,
       "posted_at": "2026-12-30",
       "verified": true,
-      "verified_at": "2026-12-30T14:09:49+00:00",
+      "verified_at": "2026-12-30T14:17:27+00:00",
       "score": 62,
       "reasons": [
         "€350/mo rent",
@@ -3431,7 +3417,7 @@
         "availability date unknown"
       ],
       "first_seen": "2026-12-29T05:02:24+00:00",
-      "last_seen": "2026-12-30T14:10:19+00:00",
+      "last_seen": "2026-12-30T14:17:44+00:00",
       "is_new": false
     },
     {
@@ -3626,7 +3612,7 @@
       "parking": false,
       "posted_at": "2026-12-29",
       "verified": true,
-      "verified_at": "2026-12-30T14:09:49+00:00",
+      "verified_at": "2026-12-30T14:17:27+00:00",
       "score": 62,
       "reasons": [
         "€650/mo rent",
@@ -3637,7 +3623,7 @@
         "82 m²"
       ],
       "first_seen": "2026-12-29T17:12:11+00:00",
-      "last_seen": "2026-12-30T14:10:19+00:00",
+      "last_seen": "2026-12-30T14:17:44+00:00",
       "is_new": false
     },
     {
@@ -3914,7 +3900,7 @@
       "parking": true,
       "posted_at": "2026-12-14",
       "verified": true,
-      "verified_at": "2026-12-30T14:09:49+00:00",
+      "verified_at": "2026-12-30T14:17:27+00:00",
       "score": 61,
       "reasons": [
         "€900/mo rent",
@@ -3925,7 +3911,7 @@
         "46.47 m²"
       ],
       "first_seen": "2026-12-29T23:21:47+00:00",
-      "last_seen": "2026-12-30T14:10:19+00:00",
+      "last_seen": "2026-12-30T14:17:44+00:00",
       "is_new": false
     },
     {
@@ -3956,7 +3942,7 @@
       "parking": true,
       "posted_at": "2026-12-16",
       "verified": true,
-      "verified_at": "2026-12-30T14:09:49+00:00",
+      "verified_at": "2026-12-30T14:17:27+00:00",
       "score": 61,
       "reasons": [
         "€950/mo rent",
@@ -3967,7 +3953,7 @@
         "55 m²"
       ],
       "first_seen": "2026-12-29T23:21:47+00:00",
-      "last_seen": "2026-12-30T14:10:19+00:00",
+      "last_seen": "2026-12-30T14:17:44+00:00",
       "is_new": false
     },
     {
@@ -4114,7 +4100,7 @@
       "parking": false,
       "posted_at": "2026-12-28T14:03:11.596Z",
       "verified": true,
-      "verified_at": "2026-12-30T14:09:49+00:00",
+      "verified_at": "2026-12-30T14:17:27+00:00",
       "score": 60,
       "reasons": [
         "€900/mo rent",
@@ -4125,7 +4111,7 @@
         "73 m²"
       ],
       "first_seen": "2026-12-29T04:53:39+00:00",
-      "last_seen": "2026-12-30T14:10:19+00:00",
+      "last_seen": "2026-12-30T14:17:44+00:00",
       "is_new": false
     },
     {
@@ -4311,7 +4297,7 @@
       "parking": true,
       "posted_at": "2026-12-29T15:23:27.559Z",
       "verified": true,
-      "verified_at": "2026-12-30T14:09:49+00:00",
+      "verified_at": "2026-12-30T14:17:27+00:00",
       "score": 59,
       "reasons": [
         "€650/mo rent",
@@ -4322,7 +4308,7 @@
         "60.5 m²"
       ],
       "first_seen": "2026-12-29T17:12:11+00:00",
-      "last_seen": "2026-12-30T14:10:19+00:00",
+      "last_seen": "2026-12-30T14:17:44+00:00",
       "is_new": false
     },
     {
@@ -4361,7 +4347,7 @@
       "parking": false,
       "posted_at": "2026-12-29",
       "verified": true,
-      "verified_at": "2026-12-30T14:09:49+00:00",
+      "verified_at": "2026-12-30T14:17:27+00:00",
       "score": 59,
       "reasons": [
         "€990/mo rent",
@@ -4372,7 +4358,7 @@
         "88 m²"
       ],
       "first_seen": "2026-12-29T17:12:11+00:00",
-      "last_seen": "2026-12-30T14:10:19+00:00",
+      "last_seen": "2026-12-30T14:17:44+00:00",
       "is_new": false
     },
     {
@@ -4529,7 +4515,7 @@
       "parking": true,
       "posted_at": "2026-12-30",
       "verified": true,
-      "verified_at": "2026-12-30T14:09:49+00:00",
+      "verified_at": "2026-12-30T14:17:27+00:00",
       "score": 59,
       "reasons": [
         "€980/mo rent",
@@ -4540,7 +4526,7 @@
         "79 m²"
       ],
       "first_seen": "2026-12-29T05:02:24+00:00",
-      "last_seen": "2026-12-30T14:10:19+00:00",
+      "last_seen": "2026-12-30T14:17:44+00:00",
       "is_new": false
     },
     {
@@ -4584,7 +4570,7 @@
       "parking": false,
       "posted_at": "2026-12-29",
       "verified": true,
-      "verified_at": "2026-12-30T14:09:49+00:00",
+      "verified_at": "2026-12-30T14:17:27+00:00",
       "score": 59,
       "reasons": [
         "€690/mo rent",
@@ -4595,7 +4581,7 @@
         "56 m²"
       ],
       "first_seen": "2026-12-29T22:50:41+00:00",
-      "last_seen": "2026-12-30T14:10:19+00:00",
+      "last_seen": "2026-12-30T14:17:44+00:00",
       "is_new": false
     },
     {
@@ -4626,7 +4612,7 @@
       "parking": true,
       "posted_at": "2026-12-30T09:18:26.832Z",
       "verified": true,
-      "verified_at": "2026-12-30T14:09:49+00:00",
+      "verified_at": "2026-12-30T14:17:27+00:00",
       "score": 59,
       "reasons": [
         "€513/mo rent",
@@ -4637,7 +4623,7 @@
         "56 m²"
       ],
       "first_seen": "2026-12-30T11:41:51+00:00",
-      "last_seen": "2026-12-30T14:10:19+00:00",
+      "last_seen": "2026-12-30T14:17:44+00:00",
       "is_new": false
     },
     {
@@ -4861,7 +4847,7 @@
       "parking": true,
       "posted_at": "2026-12-26T10:03:46.234Z",
       "verified": true,
-      "verified_at": "2026-12-30T14:09:49+00:00",
+      "verified_at": "2026-12-30T14:17:27+00:00",
       "score": 58,
       "reasons": [
         "€980/mo rent",
@@ -4872,7 +4858,7 @@
         "49.22 m²"
       ],
       "first_seen": "2026-12-29T04:53:39+00:00",
-      "last_seen": "2026-12-30T14:10:19+00:00",
+      "last_seen": "2026-12-30T14:17:44+00:00",
       "is_new": false
     },
     {
@@ -4961,7 +4947,7 @@
       "parking": true,
       "posted_at": "2026-12-29",
       "verified": true,
-      "verified_at": "2026-12-30T14:09:49+00:00",
+      "verified_at": "2026-12-30T14:17:27+00:00",
       "score": 58,
       "reasons": [
         "€560/mo rent",
@@ -4972,7 +4958,7 @@
         "50 m²"
       ],
       "first_seen": "2026-12-29T18:18:26+00:00",
-      "last_seen": "2026-12-30T14:10:19+00:00",
+      "last_seen": "2026-12-30T14:17:44+00:00",
       "is_new": false
     },
     {
@@ -5011,7 +4997,7 @@
       "parking": true,
       "posted_at": "2026-12-29",
       "verified": true,
-      "verified_at": "2026-12-30T14:09:49+00:00",
+      "verified_at": "2026-12-30T14:17:27+00:00",
       "score": 58,
       "reasons": [
         "€550/mo rent",
@@ -5022,7 +5008,7 @@
         "50 m²"
       ],
       "first_seen": "2026-12-29T18:48:33+00:00",
-      "last_seen": "2026-12-30T14:10:19+00:00",
+      "last_seen": "2026-12-30T14:17:44+00:00",
       "is_new": false
     },
     {
@@ -5066,7 +5052,7 @@
       "parking": true,
       "posted_at": "2026-12-30",
       "verified": true,
-      "verified_at": "2026-12-30T14:09:49+00:00",
+      "verified_at": "2026-12-30T14:17:27+00:00",
       "score": 58,
       "reasons": [
         "€990/mo rent",
@@ -5077,7 +5063,7 @@
         "50 m²"
       ],
       "first_seen": "2026-12-30T11:41:51+00:00",
-      "last_seen": "2026-12-30T14:10:19+00:00",
+      "last_seen": "2026-12-30T14:17:44+00:00",
       "is_new": false
     },
     {
@@ -5222,7 +5208,7 @@
       "parking": false,
       "posted_at": "2026-12-25T11:21:54.391Z",
       "verified": true,
-      "verified_at": "2026-12-30T14:09:49+00:00",
+      "verified_at": "2026-12-30T14:17:27+00:00",
       "score": 57,
       "reasons": [
         "€950/mo rent",
@@ -5233,7 +5219,7 @@
         "77 m²"
       ],
       "first_seen": "2026-12-29T04:53:39+00:00",
-      "last_seen": "2026-12-30T14:10:19+00:00",
+      "last_seen": "2026-12-30T14:17:44+00:00",
       "is_new": false
     },
     {
@@ -5582,7 +5568,7 @@
       "parking": false,
       "posted_at": "2026-12-30",
       "verified": true,
-      "verified_at": "2026-12-30T14:09:49+00:00",
+      "verified_at": "2026-12-30T14:17:27+00:00",
       "score": 57,
       "reasons": [
         "€900/mo rent",
@@ -5593,8 +5579,8 @@
         "79 m²"
       ],
       "first_seen": "2026-12-30T14:10:19+00:00",
-      "last_seen": "2026-12-30T14:10:19+00:00",
-      "is_new": true
+      "last_seen": "2026-12-30T14:17:44+00:00",
+      "is_new": false
     },
     {
       "id": "JuvK8_G6Tbc",
@@ -5663,7 +5649,7 @@
       "parking": true,
       "posted_at": "2026-12-28T19:43:28.503Z",
       "verified": true,
-      "verified_at": "2026-12-30T14:09:49+00:00",
+      "verified_at": "2026-12-30T14:17:27+00:00",
       "score": 56,
       "reasons": [
         "€750/mo rent",
@@ -5673,7 +5659,7 @@
         "available now"
       ],
       "first_seen": "2026-12-29T04:53:39+00:00",
-      "last_seen": "2026-12-30T14:10:19+00:00",
+      "last_seen": "2026-12-30T14:17:44+00:00",
       "is_new": false
     },
     {
@@ -5704,7 +5690,7 @@
       "parking": true,
       "posted_at": "2026-12-29T15:23:03.255Z",
       "verified": true,
-      "verified_at": "2026-12-30T14:09:49+00:00",
+      "verified_at": "2026-12-30T14:17:27+00:00",
       "score": 56,
       "reasons": [
         "€900/mo rent",
@@ -5715,7 +5701,7 @@
         "66.2 m²"
       ],
       "first_seen": "2026-12-29T17:12:11+00:00",
-      "last_seen": "2026-12-30T14:10:19+00:00",
+      "last_seen": "2026-12-30T14:17:44+00:00",
       "is_new": false
     },
     {
@@ -5790,7 +5776,7 @@
       "parking": false,
       "posted_at": "2026-12-29",
       "verified": true,
-      "verified_at": "2026-12-30T14:09:49+00:00",
+      "verified_at": "2026-12-30T14:17:27+00:00",
       "score": 56,
       "reasons": [
         "€580/mo rent",
@@ -5801,7 +5787,7 @@
         "45 m²"
       ],
       "first_seen": "2026-12-29T22:50:41+00:00",
-      "last_seen": "2026-12-30T14:10:19+00:00",
+      "last_seen": "2026-12-30T14:17:44+00:00",
       "is_new": false
     },
     {
@@ -5960,7 +5946,7 @@
       "parking": true,
       "posted_at": "2026-12-30",
       "verified": true,
-      "verified_at": "2026-12-30T14:09:49+00:00",
+      "verified_at": "2026-12-30T14:17:27+00:00",
       "score": 56,
       "reasons": [
         "€600/mo rent",
@@ -5971,7 +5957,7 @@
         "52 m²"
       ],
       "first_seen": "2026-12-30T11:41:51+00:00",
-      "last_seen": "2026-12-30T14:10:19+00:00",
+      "last_seen": "2026-12-30T14:17:44+00:00",
       "is_new": false
     },
     {
@@ -6079,7 +6065,7 @@
       "parking": false,
       "posted_at": "2026-12-25T11:43:39.953Z",
       "verified": true,
-      "verified_at": "2026-12-30T14:09:49+00:00",
+      "verified_at": "2026-12-30T14:17:27+00:00",
       "score": 54,
       "reasons": [
         "€800/mo rent",
@@ -6090,7 +6076,7 @@
         "48 m²"
       ],
       "first_seen": "2026-12-29T04:53:39+00:00",
-      "last_seen": "2026-12-30T14:10:19+00:00",
+      "last_seen": "2026-12-30T14:17:44+00:00",
       "is_new": false
     },
     {
@@ -6169,7 +6155,7 @@
       "parking": false,
       "posted_at": "2026-12-29",
       "verified": true,
-      "verified_at": "2026-12-30T14:09:49+00:00",
+      "verified_at": "2026-12-30T14:17:27+00:00",
       "score": 54,
       "reasons": [
         "€820/mo rent",
@@ -6179,7 +6165,7 @@
         "from 2027-02-01"
       ],
       "first_seen": "2026-12-29T17:12:11+00:00",
-      "last_seen": "2026-12-30T14:10:19+00:00",
+      "last_seen": "2026-12-30T14:17:44+00:00",
       "is_new": false
     },
     {
@@ -6217,7 +6203,7 @@
       "parking": true,
       "posted_at": "2026-12-30",
       "verified": true,
-      "verified_at": "2026-12-30T14:09:49+00:00",
+      "verified_at": "2026-12-30T14:17:27+00:00",
       "score": 54,
       "reasons": [
         "€700/mo rent",
@@ -6227,7 +6213,7 @@
         "from 2026-01-04"
       ],
       "first_seen": "2026-12-30T11:41:51+00:00",
-      "last_seen": "2026-12-30T14:10:19+00:00",
+      "last_seen": "2026-12-30T14:17:44+00:00",
       "is_new": false
     },
     {
@@ -6325,34 +6311,9 @@
       "available_from": "2027-02-01",
       "available_immediately": false,
       "availability_unknown": false,
-      "image_url": "https://s.unitedclassifieds.sk/jul/nl_U80Ok__fss?st=smkzUjeWCfmRXoJV3rn-SClPlIST9-PWm8sjoxyZnL4&ts=1764586159&e=0",
+      "image_url": "https://img.unitedclassifieds.sk/foto/MjY4eDIwNi9maWx0ZXJzOnF1YWxpdHkoODApL2p1bA==/nl_U80Ok__fss?st=zhAZQri8Pk2850Nj3qg7dcpR0I7-zOoL01RhhFmgigo&ts=1764586159&e=0",
       "image_urls": [
-        "https://s.unitedclassifieds.sk/jul/nl_U80Ok__fss?st=smkzUjeWCfmRXoJV3rn-SClPlIST9-PWm8sjoxyZnL4&ts=1764586159&e=0",
-        "https://s.unitedclassifieds.sk/jul/trZyLVz4X_fss?st=mzdXB2y88EkcEIKCpkU5DuPqCT9ydPwl2bVk_40ht-0&ts=1764586160&e=0",
-        "https://s.unitedclassifieds.sk/jul/o6sB67jJQ_fss?st=AbLJFWThCAVNk92jZwscOwrTOWkEPjUcFgZx_bLmCy0&ts=1764586161&e=0",
-        "https://s.unitedclassifieds.sk/jul/NWY_BZ_FH_fss?st=CkvYootIVw1caZ5sLpf2d6cV3r9lY3eyMMTuo5GK-t4&ts=1764586161&e=0",
-        "https://s.unitedclassifieds.sk/jul/mB_hNJwgG_fss?st=UdWRme4flku2CGrjjFhTvHTLcuaJJN6SPvWSLwnyJjE&ts=1764586162&e=0",
-        "https://s.unitedclassifieds.sk/jul/uDplp0DFX_fss?st=RvJpqNl_lr1LZFmqG1jZZTUpJyOqIL6mF8QKiEPEaYI&ts=1764586163&e=0",
-        "https://s.unitedclassifieds.sk/jul/y6dqzOuWU_fss?st=_bkvT43sKU8lJSCknx25y9psi93KP7mnSdZtvp-7Mt4&ts=1764586163&e=0",
-        "https://s.unitedclassifieds.sk/jul/eafaS9uMi_fss?st=mwW_4GSmRrY_LY0f0DHqklJpczEKvYOd_V9orsSvJPA&ts=1764586164&e=0",
-        "https://s.unitedclassifieds.sk/jul/r7xx2T59b_fss?st=KGWSbTgekLGm6BgNFfhFABzNcqPDxIUpFvpbsQWK0-Y&ts=1764586164&e=0",
-        "https://s.unitedclassifieds.sk/jul/p0JlOdwvE_fss?st=Ebuu7E21SQAyzZNT7Kfst3PScjgmMst3Lc5o6zgKt04&ts=1764586165&e=0",
-        "https://s.unitedclassifieds.sk/jul/uCfyW28N2_fss?st=-ubg4jzJyM3g0MRnNGPJrn6vF17LWY2p1coMc50_vQk&ts=1764586166&e=0",
-        "https://s.unitedclassifieds.sk/jul/DnRgKemWB_fss?st=1THdADAyApWLA0Ln6yqI__rOfBXX-BsZ2-EFjB94PXo&ts=1764586167&e=0",
-        "https://s.unitedclassifieds.sk/jul/rOFx9FGlM_fss?st=Q06Bg7agyL-9NsImQyWSzsI5nvT0y__qfPFOSulsgq4&ts=1764586167&e=0",
-        "https://s.unitedclassifieds.sk/jul/90jh66Fdm_fss?st=EpQdwShAzeGWoIoMCdgYi5XTyJvQ-JxWWKsxGp4duWE&ts=1764586168&e=0",
-        "https://s.unitedclassifieds.sk/jul/Gb1ckSF5e_fss?st=OV1jrUFGP9RDB8agVMRr2wPdF4E_xOxJLJzGVW5Y8Mc&ts=1768832930&e=0",
-        "https://s.unitedclassifieds.sk/jul/q6SdOIor0_fss?st=u6VE5Ln9DdELX90aHY_hyqByNbPVDYb11yokiPZsEwU&ts=1768832930&e=0",
-        "https://s.unitedclassifieds.sk/jul/3F9d_h4Mt_fss?st=MrJqA2QqqvC1Cfr3Eo4vE1SdWlvb7lq8FQfWS6-G-KI&ts=1764586169&e=0",
-        "https://s.unitedclassifieds.sk/jul/7gs9oS2koH_fss?st=NlyK1c9n5pxHaMrdBzlMry902_BGTI0a8eiWkEE0YZA&ts=1764586170&e=0",
-        "https://s.unitedclassifieds.sk/jul/9n4qvyMgq_fss?st=JjboqTE-I5wupkUFeQs5MnWmp0ISqwPxWSdCoCkkHAc&ts=1768581425&e=0",
-        "https://s.unitedclassifieds.sk/jul/umB6fCLfA_fss?st=k_gXPzLCtEDY-nTdEChxRBgJ5pplOvc_ueOeuwb7IAU&ts=1768581426&e=0",
-        "https://s.unitedclassifieds.sk/jul/oapnti9hT_fss?st=pNVdh2_dTSayCN4xs-DU5Jl-DF6C1PjxeZg6fqr4uVM&ts=1768581426&e=0",
-        "https://s.unitedclassifieds.sk/jul/0GyyZNFYF_fss?st=OKgbKGYRlv9dU16yJvs1JFnfX2T86tluDzO1L8O3nM0&ts=1768581427&e=0",
-        "https://s.unitedclassifieds.sk/jul/fZts0zsjo_fss?st=LQVUF-bfwBtf6hkYRjUMowqkhbUBSji2vS4B30eEBpM&ts=1768581428&e=0",
-        "https://s.unitedclassifieds.sk/jul/FVfYjt9Nw1_fss?st=1GOxfr63MqVi75ss8oB0mV2Xa5Z4CzGq3Nzy8gmYUvo&ts=1768581427&e=0",
-        "https://s.unitedclassifieds.sk/jul/2-75DKFGz_fss?st=kgkaZCOEhBZxOQ6lNFegmfx5GUJjgH_WrbarUdbZnzo&ts=1768581429&e=0",
-        "https://s.unitedclassifieds.sk/jul/LKIx_WH5i_fss?st=n1DQOgXFvNH_WsJWU-3lDAISP0xugEpiLi6PCBz0ASk&ts=1768581429&e=0"
+        "https://img.unitedclassifieds.sk/foto/MjY4eDIwNi9maWx0ZXJzOnF1YWxpdHkoODApL2p1bA==/nl_U80Ok__fss?st=zhAZQri8Pk2850Nj3qg7dcpR0I7-zOoL01RhhFmgigo&ts=1764586159&e=0"
       ],
       "category": "Byt na prenájom",
       "description": "Realitná kancelária PERGO Vám ponúka na prenájom slnečný 2-izbový byt s množstvom úložného priestoru, ktorý sa nachádza v projekte Rozadol v Ružovej doline.\n\nDispozícia\n\nByt o rozlohe 60 m2 sa nachádza na 15. poschodí z 24. Dispozícia bytu pozostáva zo vstupnej chodby s walk-in šatníkom, kúpeľne s WC a sprchovacím kútom, samostatnej spálne s ďalším šatníkom a priestrannej obývačky prepojenej s kuchyňou. K bytu patrí tiež balkón, ktorý je prístupný z obývacej izby.\n\nVybavenie\n\nTento klimatizovný byt sa prenajíma kompletne zariadený a vybavený vrátane elektrospotrebičov ako práčka a vstavané kuchynské spotrebiče ako chladnička s mrazničkou, el. rúra, digestor, el. varná platňa, mikrovlnná rúra a umývačka riadu. K vybaveniu patrí klimatiázia, dva šatníky, drevené parkety, dreho-hlinníkové okná Internorm a i.\n\nLokalita\n\nLokalita Ružová dolina v projekte Rozadol ponúka moderné mestské bývanie v atraktívnej časti Ružinova. V pešej dostupnosti sa nachádza kompletná občianska vybavenosť, obchody, reštaurácie, kaviarne, lekáreň, pošta aj MHD. Rezidenčný komplex disponuje súkromným vnútroblokom s parkom, recepciou, kamerovým systémom a garážovým státím, čo zaručuje pohodlie aj bezpečie. Vo výškovej budove, v ktorej sa byt nachádza, je k dispozícii aj bazén prístupný len pre rezidentov. Rozadol spája pokojnú atmosféru s vynikajúcou dostupnosťou do centra mesta.\n\nCena a doplňujúce info\n\nCena nájmu nezahŕňa energie v sume 350 EUR/mesiac. K bytu prislúcha parkovacie miesto v podzemnej garáži za sumu 150 EUR/mesiac.\nByt je k dispozícii od 1.2.2027.\n\nText a fotografie sú autorským dielom a majetkom realitnej kancelárie Pergo.\nAktuálne informácie o našej ponuke nájdete na www.pergo.sk.",
@@ -6361,7 +6322,7 @@
       "parking": true,
       "posted_at": "2025-12-01",
       "verified": true,
-      "verified_at": "2026-12-30T14:09:49+00:00",
+      "verified_at": "2026-12-30T14:17:27+00:00",
       "score": 54,
       "reasons": [
         "€890/mo rent",
@@ -6372,8 +6333,8 @@
         "60 m²"
       ],
       "first_seen": "2026-12-30T14:10:19+00:00",
-      "last_seen": "2026-12-30T14:10:19+00:00",
-      "is_new": true
+      "last_seen": "2026-12-30T14:17:44+00:00",
+      "is_new": false
     },
     {
       "id": "JuUth0qv226",
@@ -6481,7 +6442,7 @@
       "parking": false,
       "posted_at": "2026-12-27T15:11:12.983Z",
       "verified": true,
-      "verified_at": "2026-12-30T14:09:49+00:00",
+      "verified_at": "2026-12-30T14:17:27+00:00",
       "score": 52,
       "reasons": [
         "€1000/mo rent",
@@ -6492,7 +6453,7 @@
         "80 m²"
       ],
       "first_seen": "2026-12-29T04:53:39+00:00",
-      "last_seen": "2026-12-30T14:10:19+00:00",
+      "last_seen": "2026-12-30T14:17:44+00:00",
       "is_new": false
     },
     {
@@ -6566,7 +6527,7 @@
       "parking": false,
       "posted_at": "2026-12-29",
       "verified": true,
-      "verified_at": "2026-12-30T14:09:49+00:00",
+      "verified_at": "2026-12-30T14:17:27+00:00",
       "score": 52,
       "reasons": [
         "€800/mo rent",
@@ -6576,7 +6537,7 @@
         "available now"
       ],
       "first_seen": "2026-12-29T17:12:11+00:00",
-      "last_seen": "2026-12-30T14:10:19+00:00",
+      "last_seen": "2026-12-30T14:17:44+00:00",
       "is_new": false
     },
     {
@@ -6845,7 +6806,7 @@
       "parking": false,
       "posted_at": "2026-12-29",
       "verified": true,
-      "verified_at": "2026-12-30T14:09:49+00:00",
+      "verified_at": "2026-12-30T14:17:27+00:00",
       "score": 51,
       "reasons": [
         "€550/mo rent",
@@ -6856,7 +6817,7 @@
         "60 m²"
       ],
       "first_seen": "2026-12-29T22:50:41+00:00",
-      "last_seen": "2026-12-30T14:10:19+00:00",
+      "last_seen": "2026-12-30T14:17:44+00:00",
       "is_new": false
     },
     {
@@ -6936,7 +6897,7 @@
       "parking": true,
       "posted_at": "2026-12-30",
       "verified": true,
-      "verified_at": "2026-12-30T14:09:49+00:00",
+      "verified_at": "2026-12-30T14:17:27+00:00",
       "score": 51,
       "reasons": [
         "€520/mo rent",
@@ -6947,7 +6908,7 @@
         "61 m²"
       ],
       "first_seen": "2026-12-29T05:02:24+00:00",
-      "last_seen": "2026-12-30T14:10:19+00:00",
+      "last_seen": "2026-12-30T14:17:44+00:00",
       "is_new": false
     },
     {
@@ -7069,7 +7030,7 @@
       "parking": false,
       "posted_at": "2026-12-30",
       "verified": true,
-      "verified_at": "2026-12-30T14:09:49+00:00",
+      "verified_at": "2026-12-30T14:17:27+00:00",
       "score": 51,
       "reasons": [
         "€625/mo rent",
@@ -7079,7 +7040,7 @@
         "availability date unknown"
       ],
       "first_seen": "2026-12-30T11:41:51+00:00",
-      "last_seen": "2026-12-30T14:10:19+00:00",
+      "last_seen": "2026-12-30T14:17:44+00:00",
       "is_new": false
     },
     {
@@ -7129,7 +7090,7 @@
       "parking": true,
       "posted_at": "2026-12-30",
       "verified": true,
-      "verified_at": "2026-12-30T14:09:49+00:00",
+      "verified_at": "2026-12-30T14:17:27+00:00",
       "score": 51,
       "reasons": [
         "€680/mo rent",
@@ -7140,7 +7101,7 @@
         "68 m²"
       ],
       "first_seen": "2026-12-30T11:41:51+00:00",
-      "last_seen": "2026-12-30T14:10:19+00:00",
+      "last_seen": "2026-12-30T14:17:44+00:00",
       "is_new": false
     },
     {
@@ -7216,7 +7177,7 @@
       "parking": false,
       "posted_at": "2026-12-30",
       "verified": true,
-      "verified_at": "2026-12-30T14:09:49+00:00",
+      "verified_at": "2026-12-30T14:17:27+00:00",
       "score": 51,
       "reasons": [
         "€690/mo rent",
@@ -7227,8 +7188,8 @@
         "56 m²"
       ],
       "first_seen": "2026-12-30T14:10:19+00:00",
-      "last_seen": "2026-12-30T14:10:19+00:00",
-      "is_new": true
+      "last_seen": "2026-12-30T14:17:44+00:00",
+      "is_new": false
     },
     {
       "id": "198949329",
@@ -7268,7 +7229,7 @@
       "parking": false,
       "posted_at": "2026-12-30",
       "verified": true,
-      "verified_at": "2026-12-30T14:09:49+00:00",
+      "verified_at": "2026-12-30T14:17:27+00:00",
       "score": 51,
       "reasons": [
         "€691/mo rent",
@@ -7279,8 +7240,8 @@
         "56 m²"
       ],
       "first_seen": "2026-12-30T14:10:19+00:00",
-      "last_seen": "2026-12-30T14:10:19+00:00",
-      "is_new": true
+      "last_seen": "2026-12-30T14:17:44+00:00",
+      "is_new": false
     },
     {
       "id": "198672378",
@@ -7386,7 +7347,7 @@
       "parking": true,
       "posted_at": "2026-12-28T13:22:52.305Z",
       "verified": true,
-      "verified_at": "2026-12-30T14:09:49+00:00",
+      "verified_at": "2026-12-30T14:17:27+00:00",
       "score": 49,
       "reasons": [
         "€849/mo rent",
@@ -7396,7 +7357,7 @@
         "from 2027-01-15"
       ],
       "first_seen": "2026-12-29T04:53:39+00:00",
-      "last_seen": "2026-12-30T14:10:19+00:00",
+      "last_seen": "2026-12-30T14:17:44+00:00",
       "is_new": false
     },
     {
@@ -7466,7 +7427,7 @@
       "parking": true,
       "posted_at": "2026-12-29T15:08:29.083Z",
       "verified": true,
-      "verified_at": "2026-12-30T14:09:49+00:00",
+      "verified_at": "2026-12-30T14:17:27+00:00",
       "score": 49,
       "reasons": [
         "€700/mo rent",
@@ -7477,7 +7438,7 @@
         "64 m²"
       ],
       "first_seen": "2026-12-29T17:12:11+00:00",
-      "last_seen": "2026-12-30T14:10:19+00:00",
+      "last_seen": "2026-12-30T14:17:44+00:00",
       "is_new": false
     },
     {
@@ -7730,25 +7691,9 @@
       "available_from": "2027-02-01",
       "available_immediately": false,
       "availability_unknown": false,
-      "image_url": "https://s.unitedclassifieds.sk/jul/iiAMuKSP1_fss?st=tIvqHefMGWO2dqr61Ee3Y4vP4V5YzV1MS1whc1lOjwY&ts=1796406169&e=0",
+      "image_url": "https://img.unitedclassifieds.sk/foto/MjY4eDIwNi9maWx0ZXJzOnF1YWxpdHkoODApL2p1bA==/iiAMuKSP1_fss?st=IpoFfy_DKELJIE1d5JXtt67ANsFySEFqYFEwh3rEtT8&ts=1796406169&e=0",
       "image_urls": [
-        "https://s.unitedclassifieds.sk/jul/iiAMuKSP1_fss?st=tIvqHefMGWO2dqr61Ee3Y4vP4V5YzV1MS1whc1lOjwY&ts=1796406169&e=0",
-        "https://s.unitedclassifieds.sk/jul/FG8-Zvk3X_fss?st=61VrOci-3_uZA4-pmEXMRddu1zIc1uklsoD-fBJjarI&ts=1796406170&e=0",
-        "https://s.unitedclassifieds.sk/jul/Sl_hkm0Xbi_fss?st=cEgACO72rZEsUQu2IW1P9K73vrf24aJfRQMfIa9GHTM&ts=1796406170&e=0",
-        "https://s.unitedclassifieds.sk/jul/3Lih4eK1D_fss?st=p-4wnoC94pRuvWDv8zlmwsZLc_4L5DCPKzylbF1uxVY&ts=1796406171&e=0",
-        "https://s.unitedclassifieds.sk/jul/qZ_EoTWvjv_fss?st=i79TU9GJpLQJPspaSG1j12Y1cdtLarwmQPnAQd6XLJY&ts=1796406171&e=0",
-        "https://s.unitedclassifieds.sk/jul/cXNlTtBMi_fss?st=XnlGw7rt5-f-QLJf824mp6TzyI7m7F83zrQ_4p1PBbg&ts=1796406171&e=0",
-        "https://s.unitedclassifieds.sk/jul/rzaT7EN9JX_fss?st=wSQjzn6UcSwuUs6jQe7VWOEF2jOkFxIR781weNiWQUY&ts=1796406172&e=0",
-        "https://s.unitedclassifieds.sk/jul/RxSn95yWI_fss?st=0PibRVcI7jcC0NPcKSIyot0CHmkWvmj-2ds9snSVX1I&ts=1796406173&e=0",
-        "https://s.unitedclassifieds.sk/jul/xUb9_QZsig_fss?st=eLIcNjJ3KsWCmSPeHDERNSO28Fi50FPibSrI3z_dl6U&ts=1796406173&e=0",
-        "https://s.unitedclassifieds.sk/jul/knA0sL8Ns_fss?st=NtCA01dqoVKJiE5pMWJctAfYmgy9r5OBfV_g00R_teU&ts=1796406174&e=0",
-        "https://s.unitedclassifieds.sk/jul/QWO1Y8Y8VU_fss?st=u2zJ7gtpvIA--mGKDtLwxJFg6HXyRZ5G_BqcgPS4_gY&ts=1796406174&e=0",
-        "https://s.unitedclassifieds.sk/jul/o5H9G_I-i_fss?st=Q5fZvMZsBVZNDrC_FIlWTIdOuvgCSV84bit1Laqsr3U&ts=1796406175&e=0",
-        "https://s.unitedclassifieds.sk/jul/Q2wRa1OpHE_fss?st=ZHlB0lZE_TxkV4_dUbzApIZQfWuYl2mWSys1Z2_eBJ0&ts=1796406175&e=0",
-        "https://s.unitedclassifieds.sk/jul/hNLpAaGFu_fss?st=SuMQ2uyZet_F5TrXAMm19LCcw4bsVxq0Hj7yJEMztlk&ts=1796406176&e=0",
-        "https://s.unitedclassifieds.sk/jul/cW2DG_hX0T_fss?st=74pSDShNfGTWhIRbvF9HvQAqdhaJ0lWoTqA4oALBbRw&ts=1796406176&e=0",
-        "https://s.unitedclassifieds.sk/jul/YQjH3MYCg_fss?st=zgADAPHMxgFGiel6gWWZMyWb-jC0jXiraZTrtTrlGeU&ts=1796406177&e=0",
-        "https://s.unitedclassifieds.sk/jul/pWzoHR2c19_fss?st=nTpEW5Yl7Pcn_LF6CBBYX19u2uVEMYdprt9xtUeeguE&ts=1796406177&e=0"
+        "https://img.unitedclassifieds.sk/foto/MjY4eDIwNi9maWx0ZXJzOnF1YWxpdHkoODApL2p1bA==/iiAMuKSP1_fss?st=IpoFfy_DKELJIE1d5JXtt67ANsFySEFqYFEwh3rEtT8&ts=1796406169&e=0"
       ],
       "category": "Byt na prenájom",
       "description": "Realitná kancelária PERGO ponúka na prenájom vkusne zariadený 2-izbový byt s rozlohou 50 m2, ktorý sa nachádza na Laurínskej ulici v historickom centre Bratislavy.\n\nDISPOZÍCIA\n\nByt sa nachádza na 3. poschodí bytového domu s výťahom v tichom vnútrobloku. Dispozícia bytu pozostáva zo vstupnej haly s úložným priestorom, kúpeľne s WC, umývadlom a vaňou so sklenenou sprchovou zástenou, samostatnej spálne a obývačky prepojenej s kuchyňou a jedálenským kútom.\n\nVYBAVENIE\n\nByt sa prenajíma kompletne zariadený a vybavený vo vyššom štandarde vrátane elektrospotrebičov ako práčka, TV a vstavané kuchynské spotrebiče ako chladnička s mrazničkou, el. rúra, digestor, plynová varná doska, mikrovlnná rúra a umývačka riadu. Kuchyňa je kompletne vybavená vrátane riadu a kuchynského príslušenstva. Súčasťou zariadenia obývacej izby je sedacia súprava, komoda, jedálenský stôl so stoličkami a klimatizácia. Byt disponuje dostatkom úložného priestoru vo forme vstavaných skríň v spálni.\n\nLOKALITA\n\nLokalita v historickom centre mesta na pešej zóne poskytuje kvalitné bývanie, dobrú dopravnú infraštruktúru a kompletnú občiansku vybavenosť v pešej dostupnosti. V blízkosti sa nachádzajú potraviny, reštaurácie, kaviarne, lekáreň, divadlá a zastávky MHD. Výhodou bytu je jeho umiestnenie v tichom vnútrobloku so zeleňou a príjemnou kaviarňou s vonkajším posedením, ktorý poskytuje pokojné bývanie aj napriek polohe v samotnom centre mesta.\n\nCENA A DOPLŇUJÚCE INFO\n\nCena nájmu nezahŕňa energie v sume 300 EUR/mesiac. Byt je voľný od 1.2.2027.\n\nText a fotografie sú autorským dielom a majetkom realitnej kancelárie Pergo.\nAktuálne informácie o našej ponuke nájdete na www.pergo.sk.",
@@ -7757,7 +7702,7 @@
       "parking": false,
       "posted_at": "2026-12-04",
       "verified": true,
-      "verified_at": "2026-12-30T14:09:49+00:00",
+      "verified_at": "2026-12-30T14:17:27+00:00",
       "score": 48,
       "reasons": [
         "€990/mo rent",
@@ -7768,8 +7713,8 @@
         "50 m²"
       ],
       "first_seen": "2026-12-30T14:10:19+00:00",
-      "last_seen": "2026-12-30T14:10:19+00:00",
-      "is_new": true
+      "last_seen": "2026-12-30T14:17:44+00:00",
+      "is_new": false
     },
     {
       "id": "JuvNBgv_Ggr",
@@ -7799,7 +7744,7 @@
       "parking": true,
       "posted_at": "2026-12-28T14:39:50.514Z",
       "verified": true,
-      "verified_at": "2026-12-30T14:09:49+00:00",
+      "verified_at": "2026-12-30T14:17:27+00:00",
       "score": 47,
       "reasons": [
         "€800/mo rent",
@@ -7810,7 +7755,7 @@
         "55 m²"
       ],
       "first_seen": "2026-12-29T04:53:39+00:00",
-      "last_seen": "2026-12-30T14:10:19+00:00",
+      "last_seen": "2026-12-30T14:17:44+00:00",
       "is_new": false
     },
     {
@@ -7850,7 +7795,7 @@
       "parking": true,
       "posted_at": "2026-12-29",
       "verified": true,
-      "verified_at": "2026-12-30T14:09:49+00:00",
+      "verified_at": "2026-12-30T14:17:27+00:00",
       "score": 47,
       "reasons": [
         "€780/mo rent",
@@ -7861,7 +7806,7 @@
         "63 m²"
       ],
       "first_seen": "2026-12-29T05:02:24+00:00",
-      "last_seen": "2026-12-30T14:10:19+00:00",
+      "last_seen": "2026-12-30T14:17:44+00:00",
       "is_new": false
     },
     {
@@ -8103,7 +8048,7 @@
       "parking": true,
       "posted_at": "2026-12-30",
       "verified": true,
-      "verified_at": "2026-12-30T14:09:49+00:00",
+      "verified_at": "2026-12-30T14:17:27+00:00",
       "score": 47,
       "reasons": [
         "€900/mo rent",
@@ -8113,8 +8058,8 @@
         "from 2027-01-01"
       ],
       "first_seen": "2026-12-30T14:10:19+00:00",
-      "last_seen": "2026-12-30T14:10:19+00:00",
-      "is_new": true
+      "last_seen": "2026-12-30T14:17:44+00:00",
+      "is_new": false
     },
     {
       "id": "JuDyljnMcba",
@@ -8232,7 +8177,7 @@
       "parking": true,
       "posted_at": "2026-12-30",
       "verified": true,
-      "verified_at": "2026-12-30T14:09:49+00:00",
+      "verified_at": "2026-12-30T14:17:27+00:00",
       "score": 46,
       "reasons": [
         "€55/mo rent",
@@ -8243,7 +8188,7 @@
         "45 m²"
       ],
       "first_seen": "2026-12-29T17:12:11+00:00",
-      "last_seen": "2026-12-30T14:10:19+00:00",
+      "last_seen": "2026-12-30T14:17:44+00:00",
       "is_new": false
     },
     {
@@ -8274,7 +8219,7 @@
       "parking": false,
       "posted_at": "2026-12-29T12:08:09.560Z",
       "verified": true,
-      "verified_at": "2026-12-30T14:09:49+00:00",
+      "verified_at": "2026-12-30T14:17:27+00:00",
       "score": 46,
       "reasons": [
         "€700/mo rent",
@@ -8285,7 +8230,7 @@
         "50 m²"
       ],
       "first_seen": "2026-12-29T17:12:11+00:00",
-      "last_seen": "2026-12-30T14:10:19+00:00",
+      "last_seen": "2026-12-30T14:17:44+00:00",
       "is_new": false
     },
     {
@@ -8596,7 +8541,7 @@
       "parking": false,
       "posted_at": "2026-12-29",
       "verified": true,
-      "verified_at": "2026-12-30T14:09:49+00:00",
+      "verified_at": "2026-12-30T14:17:27+00:00",
       "score": 44,
       "reasons": [
         "€680/mo rent",
@@ -8606,7 +8551,7 @@
         "availability date unknown"
       ],
       "first_seen": "2026-12-29T18:48:33+00:00",
-      "last_seen": "2026-12-30T14:10:19+00:00",
+      "last_seen": "2026-12-30T14:17:44+00:00",
       "is_new": false
     },
     {
@@ -8637,7 +8582,7 @@
       "parking": true,
       "posted_at": "2026-12-29T20:51:04.397Z",
       "verified": true,
-      "verified_at": "2026-12-30T14:09:49+00:00",
+      "verified_at": "2026-12-30T14:17:27+00:00",
       "score": 44,
       "reasons": [
         "€900/mo rent",
@@ -8648,7 +8593,7 @@
         "61 m²"
       ],
       "first_seen": "2026-12-29T22:50:41+00:00",
-      "last_seen": "2026-12-30T14:10:19+00:00",
+      "last_seen": "2026-12-30T14:17:44+00:00",
       "is_new": false
     },
     {
@@ -8718,7 +8663,7 @@
       "parking": true,
       "posted_at": "2025-06-17",
       "verified": true,
-      "verified_at": "2026-12-30T14:09:49+00:00",
+      "verified_at": "2026-12-30T14:17:27+00:00",
       "score": 43,
       "reasons": [
         "€950/mo rent",
@@ -8729,7 +8674,7 @@
         "55 m²"
       ],
       "first_seen": "2026-12-29T23:21:47+00:00",
-      "last_seen": "2026-12-30T14:10:19+00:00",
+      "last_seen": "2026-12-30T14:17:44+00:00",
       "is_new": false
     },
     {
@@ -9560,7 +9505,7 @@
       "parking": true,
       "posted_at": "2026-12-30T11:33:10.571Z",
       "verified": true,
-      "verified_at": "2026-12-30T14:09:49+00:00",
+      "verified_at": "2026-12-30T14:17:27+00:00",
       "score": 40,
       "reasons": [
         "€950/mo rent",
@@ -9571,7 +9516,7 @@
         "48 m²"
       ],
       "first_seen": "2026-12-30T11:41:51+00:00",
-      "last_seen": "2026-12-30T14:10:19+00:00",
+      "last_seen": "2026-12-30T14:17:44+00:00",
       "is_new": false
     },
     {
@@ -9610,7 +9555,7 @@
       "parking": true,
       "posted_at": "2026-12-30",
       "verified": true,
-      "verified_at": "2026-12-30T14:09:49+00:00",
+      "verified_at": "2026-12-30T14:17:27+00:00",
       "score": 40,
       "reasons": [
         "€950/mo rent",
@@ -9621,7 +9566,7 @@
         "48 m²"
       ],
       "first_seen": "2026-12-30T11:41:51+00:00",
-      "last_seen": "2026-12-30T14:10:19+00:00",
+      "last_seen": "2026-12-30T14:17:44+00:00",
       "is_new": false
     },
     {
@@ -9641,20 +9586,9 @@
       "available_from": null,
       "available_immediately": false,
       "availability_unknown": true,
-      "image_url": "https://s.unitedclassifieds.sk/jul/9-132hiK-_fss?st=vC_Hoxz3dQEvHydmFY6RPs7brGDif2rzxmOQkFSmOrc&ts=1796137985&e=0",
+      "image_url": "https://img.unitedclassifieds.sk/foto/MjY4eDIwNi9maWx0ZXJzOnF1YWxpdHkoODApL2p1bA==/9-132hiK-_fss?st=VqNkCFgzMOdk9pIT_3bCkbfCrFB9f1iz-5sAlg4eg6c&ts=1796137985&e=0",
       "image_urls": [
-        "https://s.unitedclassifieds.sk/jul/9-132hiK-_fss?st=vC_Hoxz3dQEvHydmFY6RPs7brGDif2rzxmOQkFSmOrc&ts=1796137985&e=0",
-        "https://s.unitedclassifieds.sk/jul/6grl1u7Lf_fss?st=FuCKGdxCPnWnCzqrOS_NlRMaJcvOmx5mKXeMiqL9cdg&ts=1796137986&e=0",
-        "https://s.unitedclassifieds.sk/jul/0c2qV8KDGF_fss?st=ZlIMVUNtEyDTvkOuDTTUrEAfXESkqvZ5lwjEkYkdr1s&ts=1796137986&e=0",
-        "https://s.unitedclassifieds.sk/jul/WRCp420EH_fss?st=I6wLyo5voTEDzaN4S568Q1kdnQneM7NT6jAnFgv7vek&ts=1796137987&e=0",
-        "https://s.unitedclassifieds.sk/jul/94vKwFO0G8_fss?st=QbYOaWM6n8eQXQJmvX4JJszx55FVCqnq5dQUASvU5X4&ts=1796137987&e=0",
-        "https://s.unitedclassifieds.sk/jul/ANe-a04vog_fss?st=KxiY84lxLkIyGe8YPNd5PXgjMTjwVc5kvFD-MaYDQR8&ts=1796137987&e=0",
-        "https://s.unitedclassifieds.sk/jul/k3_NjIOJW_fss?st=uGQaUPFnpzF-D-HJPQfEvHua3j8l7tKWQKJjXBuU4xk&ts=1796137987&e=0",
-        "https://s.unitedclassifieds.sk/jul/bufrpMnTW4_fss?st=Qm4s6VDYQEaTS3Y9cTpslOPktzm9aTbCa3AvTPMJjq4&ts=1796137988&e=0",
-        "https://s.unitedclassifieds.sk/jul/OnMC-W7YLY_fss?st=MVQjLWYejYfC0AcVlVcrpwW2wrjmjuKCpLwsNv6zhWs&ts=1796137989&e=0",
-        "https://s.unitedclassifieds.sk/jul/HpQYKUSrB_fss?st=BWJWL6YCnQNA493AkYOuEUsYgYxiOO1ltwF5UUE3mQw&ts=1796137988&e=0",
-        "https://s.unitedclassifieds.sk/jul/_AlTvh9dqg_fss?st=hz2EXIlhROw15D6feGKW_2YflwN4wovg61OZirn6-qA&ts=1796137989&e=0",
-        "https://s.unitedclassifieds.sk/jul/Xip0kkWwC_fss?st=GauCR7LfiOXK8d9eJRKWpmb0q3qNYA63i7rb5OF4wAs&ts=1796137990&e=0"
+        "https://img.unitedclassifieds.sk/foto/MjY4eDIwNi9maWx0ZXJzOnF1YWxpdHkoODApL2p1bA==/9-132hiK-_fss?st=VqNkCFgzMOdk9pIT_3bCkbfCrFB9f1iz-5sAlg4eg6c&ts=1796137985&e=0"
       ],
       "category": "Byt na prenájom",
       "description": "Realitná kancelária PERGO Vám ponúka na prenájom 2-izbový apartmán s rozlohou 51,17 m2 a loggiou 6,56 m2, ktorý sa nachádza v projekte River Park.\n\nDISPOZÍCIA\n\nApartmán sa nachádza na 3. poschodí zo 7-mich. Dispozícia apartmánu pozostáva zo vstupnej chodby so vstavanými skriňami, kúpeľne s WC, samostatnej spálne a priestrannej obývačky prepojenej s kuchyňou. K apartmánu patrí tiež loggia, ktorá je prístupná z obývacej izby aj spálne.\n\nVYBAVENIE\n\nApartmán sa prenajíma kompletne zariadený a vybavený vrátane elektrospotrebičov ako TV a vstavané kuchynské spotrebiče ako chladnička s mrazničkou, el. rúra, digestor, el. varná platňa, mikrovlná rúra a umývačka riadu. V apartmáne sa nachádza podlahové kúrenie a klimatizácia.\n\nLOKALITA\n\nKomplex River Park sa nachádza v blízkosti historického centra mesta a ponúka výbornú občiansku vybavenosť; priamo v komplexe sa nachádzajú kaviarne, reštaurácie, obchody, banka, pošta, Kempinski Hotel s wellness a fitnes centrom a promenáda popri rieke Dunaj.\n\nCENA A DOPLŇUJÚCE INFO\n\nCena nájmu nezahŕňa energie v sume 300 EUR/mesiac. K apartmánu prislúcha parkovacie miesto v podzemnej garáži.\n\nText a fotografie sú autorským dielom a majetkom realitnej kancelárie Pergo.\nAktuálne informácie o našej ponuke nájdete na www.pergo.sk.",
@@ -9663,7 +9597,7 @@
       "parking": true,
       "posted_at": "2022-06-23",
       "verified": true,
-      "verified_at": "2026-12-30T14:09:49+00:00",
+      "verified_at": "2026-12-30T14:17:27+00:00",
       "score": 40,
       "reasons": [
         "€1000/mo rent",
@@ -9674,8 +9608,8 @@
         "51 m²"
       ],
       "first_seen": "2026-12-30T14:10:19+00:00",
-      "last_seen": "2026-12-30T14:10:19+00:00",
-      "is_new": true
+      "last_seen": "2026-12-30T14:17:44+00:00",
+      "is_new": false
     },
     {
       "id": "JuLbQbeIsaJ",
@@ -9821,7 +9755,7 @@
       "parking": true,
       "posted_at": "2026-12-29T14:06:11.167Z",
       "verified": true,
-      "verified_at": "2026-12-30T14:09:49+00:00",
+      "verified_at": "2026-12-30T14:17:27+00:00",
       "score": 38,
       "reasons": [
         "€950/mo rent",
@@ -9832,7 +9766,7 @@
         "48.38 m²"
       ],
       "first_seen": "2026-12-29T17:12:11+00:00",
-      "last_seen": "2026-12-30T14:10:19+00:00",
+      "last_seen": "2026-12-30T14:17:44+00:00",
       "is_new": false
     },
     {
@@ -10785,7 +10719,7 @@
       "parking": false,
       "posted_at": "2026-12-29",
       "verified": true,
-      "verified_at": "2026-12-30T14:09:49+00:00",
+      "verified_at": "2026-12-30T14:17:27+00:00",
       "score": 30,
       "reasons": [
         "€125/mo rent",
@@ -10795,7 +10729,7 @@
         "availability date unknown"
       ],
       "first_seen": "2026-12-29T17:12:11+00:00",
-      "last_seen": "2026-12-30T14:10:19+00:00",
+      "last_seen": "2026-12-30T14:17:44+00:00",
       "is_new": false
     },
     {
@@ -10879,7 +10813,7 @@
       "source": "bazos",
       "title": "SILVESTRA – BRATISLAVA 🥂 Apartmán",
       "url": "https://reality.bazos.sk/inzerat/198944572/silvestra-bratislava-apartman-n.php",
-      "price": 160.0,
+      "price": 100.0,
       "total_price": null,
       "services": null,
       "area": null,
@@ -10891,9 +10825,9 @@
       "available_from": null,
       "available_immediately": false,
       "availability_unknown": true,
-      "image_url": "https://www.bazos.sk/img/1/572/198944572.jpg",
+      "image_url": "https://www.bazos.sk/img/1/572/198944572.jpg?t=1798640086",
       "image_urls": [
-        "https://www.bazos.sk/img/1/572/198944572.jpg"
+        "https://www.bazos.sk/img/1/572/198944572.jpg?t=1798640086"
       ],
       "category": "Byt na prenájom",
       "description": "🎆 POSLEDNÉ APARTMÁNY NA SILVESTRA – BRATISLAVA! 🥂\nPonúkame posledné voľné apartmány na prenájom v Bratislave na silvestrovské oslavy a privítanie Nového roka! 🥳\n🏠 Komfortné a zariadené apartmány\n📍 Výborná lokalita – Bratislava\n📅 Termín podľa dohody\n🔑 Obmedzený počet voľných apartmánov!\n📩 Rezervácie cez SMS, WhatsApp alebo e-mail.\nNeváhajte, posledné apartmány sa rýchlo obsadzujú! 🎇",
@@ -10902,17 +10836,17 @@
       "parking": false,
       "posted_at": "2026-12-30",
       "verified": true,
-      "verified_at": "2026-12-30T14:09:49+00:00",
+      "verified_at": "2026-12-30T14:17:27+00:00",
       "score": 30,
       "reasons": [
-        "€160/mo rent",
+        "€100/mo rent",
         "utilities not stated",
         "layout unclear — check rooms",
         "furnished",
         "availability date unknown"
       ],
       "first_seen": "2026-12-30T11:41:51+00:00",
-      "last_seen": "2026-12-30T14:10:19+00:00",
+      "last_seen": "2026-12-30T14:17:44+00:00",
       "is_new": false
     },
     {
@@ -11062,7 +10996,7 @@
       "parking": true,
       "posted_at": "2026-12-30",
       "verified": true,
-      "verified_at": "2026-12-30T14:09:49+00:00",
+      "verified_at": "2026-12-30T14:17:27+00:00",
       "score": 29,
       "reasons": [
         "€600/mo rent",
@@ -11072,7 +11006,7 @@
         "availability date unknown"
       ],
       "first_seen": "2026-12-29T23:21:47+00:00",
-      "last_seen": "2026-12-30T14:10:19+00:00",
+      "last_seen": "2026-12-30T14:17:44+00:00",
       "is_new": false
     },
     {
@@ -11111,7 +11045,7 @@
       "parking": false,
       "posted_at": "2026-12-29",
       "verified": true,
-      "verified_at": "2026-12-30T14:09:49+00:00",
+      "verified_at": "2026-12-30T14:17:27+00:00",
       "score": 29,
       "reasons": [
         "€900/mo rent",
@@ -11122,7 +11056,7 @@
         "65 m²"
       ],
       "first_seen": "2026-12-29T17:12:11+00:00",
-      "last_seen": "2026-12-30T14:10:19+00:00",
+      "last_seen": "2026-12-30T14:17:44+00:00",
       "is_new": false
     },
     {
@@ -12422,7 +12356,7 @@
       "parking": true,
       "posted_at": "2026-12-29",
       "verified": true,
-      "verified_at": "2026-12-30T14:09:49+00:00",
+      "verified_at": "2026-12-30T14:17:27+00:00",
       "score": 20,
       "reasons": [
         "€900/mo rent",
@@ -12433,7 +12367,7 @@
         "93 m²"
       ],
       "first_seen": "2026-12-29T05:02:24+00:00",
-      "last_seen": "2026-12-30T14:10:19+00:00",
+      "last_seen": "2026-12-30T14:17:44+00:00",
       "is_new": false
     },
     {
@@ -14934,7 +14868,7 @@
       "parking": false,
       "posted_at": "2026-12-30",
       "verified": true,
-      "verified_at": "2026-12-30T14:09:49+00:00",
+      "verified_at": "2026-12-30T14:17:27+00:00",
       "score": 15,
       "reasons": [
         "€370/mo rent",
@@ -14944,8 +14878,8 @@
         "availability date unknown"
       ],
       "first_seen": "2026-12-30T14:10:19+00:00",
-      "last_seen": "2026-12-30T14:10:19+00:00",
-      "is_new": true
+      "last_seen": "2026-12-30T14:17:44+00:00",
+      "is_new": false
     },
     {
       "id": "1455127186781088",
