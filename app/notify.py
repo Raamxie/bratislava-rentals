@@ -2,15 +2,17 @@
 
 Set DISCORD_WEBHOOK_URL in .env (local) or as a GitHub Actions secret.
 Only new matches are sent (callers pass only listings whose source:id
-key was not already stored). Embeds are batched — up to Discord's limit
-of 10 per message — and transient failures (429 / 5xx / network errors)
-are retried, so one bad batch does not drop the rest. Structured fields
-only: raw descriptions (which can contain phone numbers) are never posted.
+key was not already stored). Each offer is sent as its own message, so
+it can be replied to individually, and transient failures (429 / 5xx /
+network errors) are retried, so one bad message does not drop the
+rest. Structured fields only: raw descriptions (which can contain
+phone numbers) are never posted.
 
 Discord embeds carry a single ``image``, so a listing with several
 photos is posted as a main embed (fields + first photo) followed by
 one image-only embed per extra photo, up to
-``_MAX_PHOTOS_PER_LISTING`` photos per listing.
+``_MAX_PHOTOS_PER_LISTING`` photos per listing — all within that
+offer's single message.
 """
 
 from __future__ import annotations
@@ -23,7 +25,6 @@ import httpx
 
 from .models import Listing
 
-_MAX_EMBEDS_PER_MESSAGE = 10
 _MAX_ATTEMPTS = 3
 _MAX_PHOTOS_PER_LISTING = 3
 
@@ -91,8 +92,11 @@ def _retry_delay(response: httpx.Response | None, attempt: int) -> float:
     return float(2**attempt)
 
 
-def _send_batch(client: httpx.Client, url: str, embeds: list[dict]) -> bool:
-    """POST one batch; retry 429/5xx and network errors. Returns success."""
+def _send_message(client: httpx.Client, url: str, embeds: list[dict]) -> bool:
+    """POST one message (one offer's embeds); retry 429/5xx/network errors.
+
+    Returns success.
+    """
 
     for attempt in range(_MAX_ATTEMPTS):
         try:
@@ -109,7 +113,7 @@ def _send_batch(client: httpx.Client, url: str, embeds: list[dict]) -> bool:
             if attempt + 1 < _MAX_ATTEMPTS:
                 time.sleep(_retry_delay(response, attempt))
                 continue
-        print(f"Discord webhook rejected batch (HTTP {response.status_code}).", file=sys.stderr)
+        print(f"Discord webhook rejected message (HTTP {response.status_code}).", file=sys.stderr)
         return False
     return False
 
@@ -119,7 +123,7 @@ def notify_discord(
     max_per_run: int | None = None,
     webhook_url: str | None = None,
 ) -> int:
-    """Send embeds for listings, in batches of up to 10. Returns embeds sent.
+    """Send one message per listing. Returns the number of messages sent.
 
     ``max_per_run`` caps how many listings are posted; ``None`` or a value
     <= 0 means no cap (all new offers).
@@ -129,13 +133,9 @@ def notify_discord(
     if not url or not listings:
         return 0
     selected = listings if max_per_run is None or max_per_run <= 0 else listings[:max_per_run]
-    embeds: list[dict] = []
-    for item in selected:
-        embeds.extend(_embeds_for(item))
     sent = 0
     with httpx.Client(timeout=15) as client:
-        for start in range(0, len(embeds), _MAX_EMBEDS_PER_MESSAGE):
-            batch = embeds[start:start + _MAX_EMBEDS_PER_MESSAGE]
-            if _send_batch(client, url, batch):
-                sent += len(batch)
+        for item in selected:
+            if _send_message(client, url, _embeds_for(item)):
+                sent += 1
     return sent

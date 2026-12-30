@@ -75,7 +75,7 @@ def test_empty_listings_sends_nothing(monkeypatch):
     assert requests == []
 
 
-def test_batches_of_ten_and_unlimited_when_max_is_zero(monkeypatch):
+def test_one_message_per_offer_and_unlimited_when_max_is_zero(monkeypatch):
     requests = []
     _patch_client(monkeypatch, _ok, requests)
     sent = notify.notify_discord(
@@ -84,7 +84,12 @@ def test_batches_of_ten_and_unlimited_when_max_is_zero(monkeypatch):
         webhook_url="https://discord.example/webhook",
     )
     assert sent == 23
-    assert [len(json.loads(r.content)["embeds"]) for r in requests] == [10, 10, 3]
+    assert len(requests) == 23
+    # Each message carries only its own offer's embed(s).
+    assert [len(json.loads(r.content)["embeds"]) for r in requests] == [1] * 23
+    assert [json.loads(r.content)["embeds"][0]["title"] for r in requests] == [
+        f"Byt {i}" for i in range(23)
+    ]
 
 
 def test_max_per_run_caps_listings(monkeypatch):
@@ -96,7 +101,8 @@ def test_max_per_run_caps_listings(monkeypatch):
         webhook_url="https://discord.example/webhook",
     )
     assert sent == 2
-    assert len(json.loads(requests[0].content)["embeds"]) == 2
+    assert len(requests) == 2
+    assert [len(json.loads(r.content)["embeds"]) for r in requests] == [1, 1]
 
 
 def test_embed_fields_and_no_description_leak(monkeypatch):
@@ -123,7 +129,9 @@ def test_gallery_posts_up_to_three_photos(monkeypatch):
         "https://example.com/photo3.jpg",
         "https://example.com/photo4.jpg",  # over the cap
     ]
-    assert notify.notify_discord([listing], webhook_url="https://discord.example/webhook") == 3
+    # One message for the offer, carrying up to 3 photo embeds.
+    assert notify.notify_discord([listing], webhook_url="https://discord.example/webhook") == 1
+    assert len(requests) == 1
     embeds = json.loads(requests[0].content)["embeds"]
     assert embeds[0]["image"] == {"url": "https://example.com/photo.jpg"}
     assert embeds[0]["fields"]  # main embed keeps the structured fields
@@ -132,13 +140,34 @@ def test_gallery_posts_up_to_three_photos(monkeypatch):
     assert "photo4.jpg" not in requests[0].content.decode()
 
 
+def test_galleries_stay_within_their_own_offer_message(monkeypatch):
+    requests = []
+    _patch_client(monkeypatch, _ok, requests)
+    first = _listing("21")
+    first.image_url = "https://example.com/first.jpg"
+    first.image_urls = ["https://example.com/first.jpg", "https://example.com/first2.jpg"]
+    second = _listing("22")
+    assert notify.notify_discord(
+        [first, second], webhook_url="https://discord.example/webhook"
+    ) == 2
+    assert len(requests) == 2
+    first_embeds = json.loads(requests[0].content)["embeds"]
+    second_embeds = json.loads(requests[1].content)["embeds"]
+    assert [e["title"] for e in first_embeds] == ["Byt 21", "Byt 21"]
+    assert [e["image"]["url"] for e in first_embeds] == [
+        "https://example.com/first.jpg", "https://example.com/first2.jpg",
+    ]
+    assert [e["title"] for e in second_embeds] == ["Byt 22"]
+
+
 def test_gallery_only_image_urls_without_primary(monkeypatch):
     requests = []
     _patch_client(monkeypatch, _ok, requests)
     listing = _listing("10")
     listing.image_url = None
     listing.image_urls = ["https://example.com/a.jpg", "https://example.com/b.jpg"]
-    assert notify.notify_discord([listing], webhook_url="https://discord.example/webhook") == 2
+    assert notify.notify_discord([listing], webhook_url="https://discord.example/webhook") == 1
+    assert len(requests) == 1
     embeds = json.loads(requests[0].content)["embeds"]
     assert embeds[0]["image"] == {"url": "https://example.com/a.jpg"}
     assert embeds[1]["image"] == {"url": "https://example.com/b.jpg"}
@@ -159,7 +188,7 @@ def test_retries_429_then_succeeds(monkeypatch):
     assert calls["n"] == 2
 
 
-def test_failed_batch_does_not_stop_later_batches(monkeypatch):
+def test_failed_message_does_not_stop_later_messages(monkeypatch):
     def handler(request):
         embeds = json.loads(request.content)["embeds"]
         if embeds[0]["title"] == "Byt 0":
@@ -170,9 +199,9 @@ def test_failed_batch_does_not_stop_later_batches(monkeypatch):
     _patch_client(monkeypatch, handler, requests)
     listings = [_listing(str(i)) for i in range(12)]
     sent = notify.notify_discord(listings, webhook_url="https://discord.example/webhook")
-    # First batch (10) exhausts retries; second batch (2) succeeds.
-    assert sent == 2
-    assert len(requests) == 3 + 1
+    # First message exhausts retries; the other 11 succeed.
+    assert sent == 11
+    assert len(requests) == 3 + 11
 
 
 def test_client_error_not_retried(monkeypatch):
