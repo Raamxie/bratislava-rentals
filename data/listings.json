@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T05:13:33+00:00",
+  "updated_at": "2026-12-30T11:41:51+00:00",
   "listings": [
     {
       "id": "198923632",
@@ -26,7 +26,7 @@
       "parking": false,
       "posted_at": "2026-12-29",
       "verified": true,
-      "verified_at": "2026-12-30T05:13:15+00:00",
+      "verified_at": "2026-12-30T11:41:22+00:00",
       "score": 95,
       "reasons": [
         "€705/mo rent",
@@ -37,7 +37,7 @@
         "70 m²"
       ],
       "first_seen": "2026-12-29T17:12:11+00:00",
-      "last_seen": "2026-12-30T05:13:33+00:00",
+      "last_seen": "2026-12-30T11:41:51+00:00",
       "is_new": false
     },
     {
@@ -104,7 +104,7 @@
       "parking": false,
       "posted_at": "2026-12-29",
       "verified": true,
-      "verified_at": "2026-12-30T05:13:15+00:00",
+      "verified_at": "2026-12-30T11:41:22+00:00",
       "score": 92,
       "reasons": [
         "€698/mo rent",
@@ -115,7 +115,7 @@
         "68 m²"
       ],
       "first_seen": "2026-12-29T17:12:11+00:00",
-      "last_seen": "2026-12-30T05:13:33+00:00",
+      "last_seen": "2026-12-30T11:41:51+00:00",
       "is_new": false
     },
     {
@@ -182,7 +182,7 @@
       "parking": true,
       "posted_at": "2026-11-27",
       "verified": true,
-      "verified_at": "2026-12-30T05:13:15+00:00",
+      "verified_at": "2026-12-30T11:41:22+00:00",
       "score": 87,
       "reasons": [
         "€800/mo rent",
@@ -192,7 +192,7 @@
         "available now"
       ],
       "first_seen": "2026-12-29T23:21:47+00:00",
-      "last_seen": "2026-12-30T05:13:33+00:00",
+      "last_seen": "2026-12-30T11:41:51+00:00",
       "is_new": false
     },
     {
@@ -376,7 +376,7 @@
       "parking": true,
       "posted_at": "2026-12-29T11:55:39.774Z",
       "verified": true,
-      "verified_at": "2026-12-30T05:13:15+00:00",
+      "verified_at": "2026-12-30T11:41:22+00:00",
       "score": 81,
       "reasons": [
         "€790/mo rent",
@@ -387,7 +387,7 @@
         "58 m²"
       ],
       "first_seen": "2026-12-29T17:12:11+00:00",
-      "last_seen": "2026-12-30T05:13:33+00:00",
+      "last_seen": "2026-12-30T11:41:51+00:00",
       "is_new": false
     },
     {
@@ -415,7 +415,7 @@
       "parking": true,
       "posted_at": "2026-12-29",
       "verified": true,
-      "verified_at": "2026-12-30T05:13:15+00:00",
+      "verified_at": "2026-12-30T11:41:22+00:00",
       "score": 81,
       "reasons": [
         "€790/mo rent",
@@ -426,7 +426,7 @@
         "55 m²"
       ],
       "first_seen": "2026-12-29T17:12:11+00:00",
-      "last_seen": "2026-12-30T05:13:33+00:00",
+      "last_seen": "2026-12-30T11:41:51+00:00",
       "is_new": false
     },
     {
@@ -493,7 +493,7 @@
       "parking": true,
       "posted_at": "2026-12-30",
       "verified": true,
-      "verified_at": "2026-12-30T05:13:15+00:00",
+      "verified_at": "2026-12-30T11:41:22+00:00",
       "score": 81,
       "reasons": [
         "€560/mo rent",
@@ -504,7 +504,7 @@
         "55 m²"
       ],
       "first_seen": "2026-12-29T05:02:24+00:00",
-      "last_seen": "2026-12-30T05:13:33+00:00",
+      "last_seen": "2026-12-30T11:41:51+00:00",
       "is_new": false
     },
     {
@@ -532,7 +532,7 @@
       "parking": true,
       "posted_at": "2026-12-03",
       "verified": true,
-      "verified_at": "2026-12-30T05:13:15+00:00",
+      "verified_at": "2026-12-30T11:41:22+00:00",
       "score": 80,
       "reasons": [
         "€850/mo rent",
@@ -543,7 +543,7 @@
         "75.37 m²"
       ],
       "first_seen": "2026-12-29T23:21:47+00:00",
-      "last_seen": "2026-12-30T05:13:33+00:00",
+      "last_seen": "2026-12-30T11:41:51+00:00",
       "is_new": false
     },
     {
@@ -571,7 +571,7 @@
       "parking": true,
       "posted_at": "2026-11-19",
       "verified": true,
-      "verified_at": "2026-12-30T05:13:15+00:00",
+      "verified_at": "2026-12-30T11:41:22+00:00",
       "score": 80,
       "reasons": [
         "€900/mo rent",
@@ -582,7 +582,7 @@
         "102 m²"
       ],
       "first_seen": "2026-12-29T23:21:47+00:00",
-      "last_seen": "2026-12-30T05:13:33+00:00",
+      "last_seen": "2026-12-30T11:41:51+00:00",
       "is_new": false
     },
     {
@@ -610,7 +610,7 @@
       "parking": true,
       "posted_at": "2026-12-28T17:40:32.946Z",
       "verified": true,
-      "verified_at": "2026-12-30T05:13:15+00:00",
+      "verified_at": "2026-12-30T11:41:22+00:00",
       "score": 79,
       "reasons": [
         "€550/mo rent",
@@ -621,7 +621,7 @@
         "60 m²"
       ],
       "first_seen": "2026-12-29T04:53:39+00:00",
-      "last_seen": "2026-12-30T05:13:33+00:00",
+      "last_seen": "2026-12-30T11:41:51+00:00",
       "is_new": false
     },
     {
@@ -649,7 +649,7 @@
       "parking": true,
       "posted_at": "2026-12-28T13:25:48.870Z",
       "verified": true,
-      "verified_at": "2026-12-30T05:13:15+00:00",
+      "verified_at": "2026-12-30T11:41:22+00:00",
       "score": 79,
       "reasons": [
         "€550/mo rent",
@@ -660,7 +660,7 @@
         "60 m²"
       ],
       "first_seen": "2026-12-29T04:53:39+00:00",
-      "last_seen": "2026-12-30T05:13:33+00:00",
+      "last_seen": "2026-12-30T11:41:51+00:00",
       "is_new": false
     },
     {
@@ -688,7 +688,7 @@
       "parking": true,
       "posted_at": "2022-10-12",
       "verified": true,
-      "verified_at": "2026-12-30T05:13:15+00:00",
+      "verified_at": "2026-12-30T11:41:22+00:00",
       "score": 79,
       "reasons": [
         "€900/mo rent",
@@ -699,7 +699,7 @@
         "64 m²"
       ],
       "first_seen": "2026-12-29T23:21:47+00:00",
-      "last_seen": "2026-12-30T05:13:33+00:00",
+      "last_seen": "2026-12-30T11:41:51+00:00",
       "is_new": false
     },
     {
@@ -727,7 +727,7 @@
       "parking": true,
       "posted_at": "2022-03-22",
       "verified": true,
-      "verified_at": "2026-12-30T05:13:15+00:00",
+      "verified_at": "2026-12-30T11:41:22+00:00",
       "score": 79,
       "reasons": [
         "€920/mo rent",
@@ -738,7 +738,7 @@
         "80 m²"
       ],
       "first_seen": "2026-12-29T23:21:47+00:00",
-      "last_seen": "2026-12-30T05:13:33+00:00",
+      "last_seen": "2026-12-30T11:41:51+00:00",
       "is_new": false
     },
     {
@@ -766,7 +766,7 @@
       "parking": true,
       "posted_at": "2026-12-28T13:43:21.428Z",
       "verified": true,
-      "verified_at": "2026-12-30T05:13:15+00:00",
+      "verified_at": "2026-12-30T11:41:22+00:00",
       "score": 78,
       "reasons": [
         "€750/mo rent",
@@ -777,7 +777,7 @@
         "54 m²"
       ],
       "first_seen": "2026-12-29T04:53:39+00:00",
-      "last_seen": "2026-12-30T05:13:33+00:00",
+      "last_seen": "2026-12-30T11:41:51+00:00",
       "is_new": false
     },
     {
@@ -805,7 +805,7 @@
       "parking": false,
       "posted_at": "2026-12-29T12:26:47.222Z",
       "verified": true,
-      "verified_at": "2026-12-30T05:13:15+00:00",
+      "verified_at": "2026-12-30T11:41:22+00:00",
       "score": 78,
       "reasons": [
         "€650/mo rent",
@@ -816,7 +816,7 @@
         "45 m²"
       ],
       "first_seen": "2026-12-29T17:12:11+00:00",
-      "last_seen": "2026-12-30T05:13:33+00:00",
+      "last_seen": "2026-12-30T11:41:51+00:00",
       "is_new": false
     },
     {
@@ -844,7 +844,7 @@
       "parking": true,
       "posted_at": "2026-12-16",
       "verified": true,
-      "verified_at": "2026-12-30T05:13:15+00:00",
+      "verified_at": "2026-12-30T11:41:22+00:00",
       "score": 78,
       "reasons": [
         "€700/mo rent",
@@ -855,7 +855,7 @@
         "52 m²"
       ],
       "first_seen": "2026-12-29T23:21:47+00:00",
-      "last_seen": "2026-12-30T05:13:33+00:00",
+      "last_seen": "2026-12-30T11:41:51+00:00",
       "is_new": false
     },
     {
@@ -883,7 +883,7 @@
       "parking": true,
       "posted_at": "2026-12-29",
       "verified": true,
-      "verified_at": "2026-12-30T05:13:15+00:00",
+      "verified_at": "2026-12-30T11:41:22+00:00",
       "score": 78,
       "reasons": [
         "€650/mo rent",
@@ -894,7 +894,7 @@
         "50 m²"
       ],
       "first_seen": "2026-12-29T17:12:11+00:00",
-      "last_seen": "2026-12-30T05:13:33+00:00",
+      "last_seen": "2026-12-30T11:41:51+00:00",
       "is_new": false
     },
     {
@@ -961,7 +961,7 @@
       "parking": false,
       "posted_at": "2026-12-28T13:20:47.388Z",
       "verified": true,
-      "verified_at": "2026-12-30T05:13:15+00:00",
+      "verified_at": "2026-12-30T11:41:22+00:00",
       "score": 77,
       "reasons": [
         "€800/mo rent",
@@ -972,7 +972,7 @@
         "59 m²"
       ],
       "first_seen": "2026-12-29T04:53:39+00:00",
-      "last_seen": "2026-12-30T05:13:33+00:00",
+      "last_seen": "2026-12-30T11:41:51+00:00",
       "is_new": false
     },
     {
@@ -1000,7 +1000,7 @@
       "parking": true,
       "posted_at": "2026-12-28T20:41:05.285Z",
       "verified": true,
-      "verified_at": "2026-12-30T05:13:15+00:00",
+      "verified_at": "2026-12-30T11:41:22+00:00",
       "score": 76,
       "reasons": [
         "€657.4/mo rent",
@@ -1011,7 +1011,7 @@
         "45 m²"
       ],
       "first_seen": "2026-12-29T04:53:39+00:00",
-      "last_seen": "2026-12-30T05:13:33+00:00",
+      "last_seen": "2026-12-30T11:41:51+00:00",
       "is_new": false
     },
     {
@@ -1039,7 +1039,7 @@
       "parking": true,
       "posted_at": "2026-12-28T21:29:10.158Z",
       "verified": true,
-      "verified_at": "2026-12-30T05:13:15+00:00",
+      "verified_at": "2026-12-30T11:41:22+00:00",
       "score": 76,
       "reasons": [
         "€650/mo rent",
@@ -1050,7 +1050,7 @@
         "50 m²"
       ],
       "first_seen": "2026-12-29T04:53:39+00:00",
-      "last_seen": "2026-12-30T05:13:33+00:00",
+      "last_seen": "2026-12-30T11:41:51+00:00",
       "is_new": false
     },
     {
@@ -1078,7 +1078,7 @@
       "parking": false,
       "posted_at": "2026-12-29T09:03:06.610Z",
       "verified": true,
-      "verified_at": "2026-12-30T05:13:15+00:00",
+      "verified_at": "2026-12-30T11:41:22+00:00",
       "score": 76,
       "reasons": [
         "€650/mo rent",
@@ -1089,7 +1089,7 @@
         "50 m²"
       ],
       "first_seen": "2026-12-29T17:12:11+00:00",
-      "last_seen": "2026-12-30T05:13:33+00:00",
+      "last_seen": "2026-12-30T11:41:51+00:00",
       "is_new": false
     },
     {
@@ -1193,7 +1193,7 @@
       "parking": true,
       "posted_at": "2026-12-30",
       "verified": true,
-      "verified_at": "2026-12-30T05:13:15+00:00",
+      "verified_at": "2026-12-30T11:41:22+00:00",
       "score": 76,
       "reasons": [
         "€730/mo rent",
@@ -1204,7 +1204,7 @@
         "45 m²"
       ],
       "first_seen": "2026-12-29T17:12:11+00:00",
-      "last_seen": "2026-12-30T05:13:33+00:00",
+      "last_seen": "2026-12-30T11:41:51+00:00",
       "is_new": false
     },
     {
@@ -1283,6 +1283,45 @@
       ],
       "first_seen": "2026-12-30T05:05:38+00:00",
       "last_seen": "2026-12-30T05:05:38+00:00",
+      "is_new": true
+    },
+    {
+      "id": "198948336",
+      "source": "bazos",
+      "title": "Prenájom 2izbovy byt Miloslavov",
+      "url": "https://reality.bazos.sk/inzerat/198948336/prenajom-2izbovy-byt-miloslavov.php",
+      "price": 850.0,
+      "total_price": 850.0,
+      "services": null,
+      "area": 70.0,
+      "rooms": null,
+      "layout_raw": "2 rooms",
+      "layout_class": "fallback",
+      "district": null,
+      "furnished": true,
+      "available_from": null,
+      "available_immediately": true,
+      "availability_unknown": false,
+      "image_url": "https://www.bazos.sk/img/1t/336/198948336.jpg",
+      "category": "Byt na prenájom",
+      "description": "KOMPLETNE ZARIADENÝ A VYBAVENÝ 2-IZBOVÝ BYT SO SÚKROMNOU ZÁHRADOU 70 m² A KRYTOU PERGOLOU – MILOSLAVOV\nPET-FRIENDLY 🐾 | DIEŤA VÍTANÉ | 2 PARKOVACIE MIESTA\nPRENÁJOM PRIAMO OD MAJITEĽA\nPonúkam na prenájom nadštandardne zariadený a kompletne vybavený 2-izbový byt s výmerou 50 m² a súkromnou, oplotenou záhradou s výmerou 70 m² v pokojnej lokalite Miloslavova, hneď vedľa parku a len 5 minút pešo od obchodu Biedronka.\nSúčasťou záhrady je krytá pergola s rozlohou 21 m², záhradné sedenie a osvetlenie.\nByt je PET-FRIENDLY – domáce zvieratko je vítané. Vhodný je aj pre pár alebo rodinu s jedným dieťaťom.\nPrenajíma sa kompletne zariadený a vybavený. Stačí si priniesť osobné veci a môžete bývať. Dostupný je ihneď.\nVYBAVENIE BYTU\nZÁHRADA A PERGOLA\n* Súkromná, oplotená záhrada 70 m².\n* Krytá pergola 21 m² so sedením a osvetlením.\n* Udržiavaný trávnik.\n* Záhradný domček s náradím vrátane kosačky.\nOBÝVACIA IZBA A KUCHYŇA\n* Kuchynská linka na mieru.\n* Vstavané spotrebiče: chladnička, rúra, mikrovlnná rúra, indukčná varná doska a umývačka riadu.\n* Kávovar, hriankovač, toastovač a kompletný riad.\n* Gauč, jedálenský stôl, komoda a nová Smart TV LG.\nSPÁLŇA A CHODBA\n* Manželská posteľ 160 × 200 cm.\n* Priestranné vstavané skrine so zrkadlami.\nKÚPEĽŇA A DOMÁCNOSŤ\n* Vaňa so sprchovou zástenou.\n* Skrinky na mieru.\n* Práčka a sušička.\n* Vysávač, mop a sušiak na bielizeň.\nTECHNOLÓGIE A KOMFORT\n* Podlahové kúrenie aj chladenie.\n* Exteriérové aj interiérové žalúzie.\n* Záclony a závesy.\nLOKALITA\nPokojná lokalita v Miloslavove, hneď vedľa parku. Biedronka približne 5 minút pešo.\nCENA A PODMIENKY PRENÁJMU\nCena od 850 € / mesiac vrátane energií, optického internetu a TV.\nZákladná cena zahŕňa prenájom bytu a jedno parkovacie miesto.\nOstatné podmienky a prípadné doplnkové služby, ako druhé parkovacie miesto, pivničná kobka či prenájom s domácim zvieratkom, budú dohodnuté individuálne.\nUprednostňujem dlhodobý prenájom. Kratší prenájom je možný po dohode, minimálne na 3 mesiace, s individuálne stanovenou cenou.\nPLATOBNÉ PODMIENKY:\n* Prvý mesačný nájom vopred.\n* Vratný depozit minimálne vo výške dvoch mesačných nájmov, s možnosťou individuálnej dohody podľa podmienok prenájmu.\nBYT JE VOĽNÝ IHNEĎ.\nAk hľadáte príjemné a kompletne zariadené bývanie so súkromnou záhradou a pergolou, tento byt môže byť pre vás ideálnou voľbou.",
+      "balcony": false,
+      "elevator": false,
+      "parking": true,
+      "posted_at": "2026-12-30",
+      "verified": true,
+      "verified_at": "2026-12-30T11:41:22+00:00",
+      "score": 75,
+      "reasons": [
+        "€850/mo rent",
+        "€850 all-in",
+        "fallback layout 2 rooms",
+        "furnished",
+        "available now",
+        "70 m²"
+      ],
+      "first_seen": "2026-12-30T11:41:51+00:00",
+      "last_seen": "2026-12-30T11:41:51+00:00",
       "is_new": true
     },
     {
@@ -1442,6 +1481,83 @@
       "is_new": false
     },
     {
+      "id": "JulrF6hBMFJ",
+      "source": "reality",
+      "title": "Prenájom kompletne zariadeného 2-izbového bytu – Bratislava, Karlova Ves",
+      "url": "https://www.reality.sk/byty/prenajom-kompletne-zariadeneho-2-izboveho-bytu-bratislava-karlova-ves/JulrF6hBMFJ/",
+      "price": 680.0,
+      "total_price": 780.0,
+      "services": 100.0,
+      "area": 38.0,
+      "rooms": null,
+      "layout_raw": "2 rooms",
+      "layout_class": "fallback",
+      "district": "Karlova Ves",
+      "furnished": true,
+      "available_from": "2027-01-01",
+      "available_immediately": false,
+      "availability_unknown": false,
+      "image_url": "https://img.unitedclassifieds.sk/foto/MjY4eDIwNi9maWx0ZXJzOnF1YWxpdHkoODApOndhdGVybWFyayhwdXMvTDlJVzhNVTZEX2ZzcyxjZW50ZXIsY2VudGVyLDAsMzAsMzApL2p1bA==/mSys9q3yG_fss?st=3_gCLKvL9DzhZNOP6XO_7QSu-IAZ0c9PAHbGABwDceM&ts=1797937584&e=0",
+      "category": "Byt na prenájom",
+      "description": "Ponúkame na prenájom príjemný, kompletne zariadený 2-izbový byt na Hodálovej ulici v Bratislave – Karlovej Vsi.\n\nByt sa nachádza na 10. poschodí bytového domu a má výmeru 38 m².\n\nDispozične pozostáva z:\n\ndvoch obytných miestností,\nvstupnej haly,\nsamostatného šatníka,\nkúpeľne,\nsamostatného WC.\n\nByt je plne zariadený a v roku 2024 prešiel kompletnou rekonštrukciou. Ponúka komfortné bývanie bez potreby ďalších investícií.\n\nByt je bez balkóna.\n\nVoľný od 1. 1. 2027.\n\nV prípade záujmu o bližšie informácie alebo obhliadku ma neváhajte kontaktovať.\n\nCena prenájmu: 680,-€ plus 100,-€ energie\nPri podpise zmluvy sa hradí 1 mesačné nájomné, kaucia a provízia pre RK vo výške mesačného nájmu.\n\nKontakt: 0905 338 888, 0905 491 888",
+      "balcony": true,
+      "elevator": false,
+      "parking": true,
+      "posted_at": "2026-12-22",
+      "verified": true,
+      "verified_at": "2026-12-30T11:41:22+00:00",
+      "score": 74,
+      "reasons": [
+        "€680/mo rent",
+        "€780 all-in",
+        "fallback layout 2 rooms",
+        "furnished",
+        "from 2027-01-01"
+      ],
+      "first_seen": "2026-12-30T11:41:51+00:00",
+      "last_seen": "2026-12-30T11:41:51+00:00",
+      "is_new": true
+    },
+    {
+      "id": "JuNJXbGhJ8m",
+      "source": "reality",
+      "title": "IBA U NÁS !!! PEKNÝ 3 byt, REKONŠTRUKCIA, CENTRUM, MEDICKÁ ZÁHRADA, Janáčkova ulica, Staré Mesto",
+      "url": "https://www.reality.sk/byty/iba-u-nas-pekny-3-byt-rekonstrukcia-centrum-medicka-zahrada-janackova-ulica-stare-mesto/JuNJXbGhJ8m/",
+      "price": 950.0,
+      "total_price": 1100.0,
+      "services": 150.0,
+      "area": 57.0,
+      "rooms": null,
+      "layout_raw": null,
+      "layout_class": "primary",
+      "district": "Staré Mesto",
+      "furnished": true,
+      "available_from": null,
+      "available_immediately": true,
+      "availability_unknown": false,
+      "image_url": "https://img.unitedclassifieds.sk/foto/MjY4eDIwNi9maWx0ZXJzOnF1YWxpdHkoODApOndhdGVybWFyayhqdWwvc1pzMDZjel9oX2ZzcyxjZW50ZXIsY2VudGVyLDgwLDMwLDMwKS9qdWw=/JSlpcNHgJ_fss?st=Zs0jr2mcVDlX1ATfilfLRL8raPLUpjEJGahxsVgEP50&ts=1797502929&e=0",
+      "category": "Byt na prenájom",
+      "description": "Realitná kancelária PrimeReality ponúka na prenájom pekný 3 izbový byt, po rekonštrukcii, kompletne moderne zariadený s dvomi samostatnými izbami, samostatnou kuchyňou na Janáčkovej ulici v blízkosti OC NIVY, Medickej záhrady priamo v centre Starého Mesta v mestskej časti Bratislava.\n\nByt sa nachádza v zateplenom tehlovom bytovom dome na 2/5 bez výťahu. Výmera bytu prestavuje 57 m2.\n\nVýhody:\n - zateplený tehlový bytový dom\n - tichá časť\n - rekonštrukcia\n - kompletne moderne zariadený s kuchynskou linkou na mieru a so zabudovanými spotrebičmi ( plynový sporák, elektrická rúra na pečenie, práčka, chladnička s mrazničkou, mikrovlnná rúra ), so šatníkovými skriňami v oboch spálňach)\n - 2 x samostatná izba, samostatná kuchyňa\n - uzamykateľná pavlač \n - internet v cene nájmu\n - byt je voľný ihneď\n\nDISPOPZÍCIA:\nvstupná chodba, kuchyňa, obývačka, 2 x spálňa, kúpeľňa s toaletou.\n\nPOPIS BYTU:\nBytový dom sa nachádza vo vyhľadávanej miestnej časti Staré Mesto. V blízkosti bytového domu sa nachádza nákupné centrum OC NIVY, Lekárska fakulta, Medická záhrada, reštaurácie, kaviarne, potraviny, obchody a služby rôzneho zamerania a taktiež zástavky MHD  - \n\nVeľmi pekné a príjemné bývanie.\n\nMožnosť prenájmu aj krátkodobo (2–6 mesiacov).\n\nByt je voľný ihneď a je vhodný pre 2 alebo 3 dospelé osoby bez domácich miláčikov.\n\nMesačný prenájom predstavuje 950 € + 150 € energie.\n\nKontakt: 0948 902 505\nEmail: kiss@primereality.sk",
+      "balcony": false,
+      "elevator": true,
+      "parking": false,
+      "posted_at": "2026-12-17",
+      "verified": true,
+      "verified_at": "2026-12-30T11:41:22+00:00",
+      "score": 74,
+      "reasons": [
+        "€950/mo rent",
+        "€1100 all-in (over €1000)",
+        "layout 3+ rooms",
+        "furnished",
+        "available now",
+        "57 m²"
+      ],
+      "first_seen": "2026-12-30T11:41:51+00:00",
+      "last_seen": "2026-12-30T11:41:51+00:00",
+      "is_new": true
+    },
+    {
       "id": "JubL6FDysty",
       "source": "nehnutelnosti",
       "title": "Na prenájom 2-izbový byt s parkovaním, klimatizáciou a balkónom",
@@ -1466,7 +1582,7 @@
       "parking": true,
       "posted_at": "2026-12-28T19:10:47.441Z",
       "verified": true,
-      "verified_at": "2026-12-30T05:13:15+00:00",
+      "verified_at": "2026-12-30T11:41:22+00:00",
       "score": 73,
       "reasons": [
         "€960/mo rent",
@@ -1477,7 +1593,7 @@
         "55 m²"
       ],
       "first_seen": "2026-12-29T04:53:39+00:00",
-      "last_seen": "2026-12-30T05:13:33+00:00",
+      "last_seen": "2026-12-30T11:41:51+00:00",
       "is_new": false
     },
     {
@@ -1661,7 +1777,7 @@
       "parking": false,
       "posted_at": "2026-12-29",
       "verified": true,
-      "verified_at": "2026-12-30T05:13:15+00:00",
+      "verified_at": "2026-12-30T11:41:22+00:00",
       "score": 72,
       "reasons": [
         "€749/mo rent",
@@ -1671,7 +1787,7 @@
         "available now"
       ],
       "first_seen": "2026-12-29T17:12:11+00:00",
-      "last_seen": "2026-12-30T05:13:33+00:00",
+      "last_seen": "2026-12-30T11:41:51+00:00",
       "is_new": false
     },
     {
@@ -1737,7 +1853,7 @@
       "parking": false,
       "posted_at": "2026-12-29T11:51:12.896Z",
       "verified": true,
-      "verified_at": "2026-12-30T05:13:15+00:00",
+      "verified_at": "2026-12-30T11:41:22+00:00",
       "score": 71,
       "reasons": [
         "€690/mo rent",
@@ -1748,7 +1864,7 @@
         "56 m²"
       ],
       "first_seen": "2026-12-29T17:12:11+00:00",
-      "last_seen": "2026-12-30T05:13:33+00:00",
+      "last_seen": "2026-12-30T11:41:51+00:00",
       "is_new": false
     },
     {
@@ -1776,7 +1892,7 @@
       "parking": true,
       "posted_at": "2026-12-09",
       "verified": true,
-      "verified_at": "2026-12-30T05:13:15+00:00",
+      "verified_at": "2026-12-30T11:41:22+00:00",
       "score": 71,
       "reasons": [
         "€700/mo rent",
@@ -1787,7 +1903,7 @@
         "57 m²"
       ],
       "first_seen": "2026-12-29T23:21:47+00:00",
-      "last_seen": "2026-12-30T05:13:33+00:00",
+      "last_seen": "2026-12-30T11:41:51+00:00",
       "is_new": false
     },
     {
@@ -1815,7 +1931,7 @@
       "parking": true,
       "posted_at": "2026-12-28T13:02:45.547Z",
       "verified": true,
-      "verified_at": "2026-12-30T05:13:15+00:00",
+      "verified_at": "2026-12-30T11:41:22+00:00",
       "score": 70,
       "reasons": [
         "€885/mo rent",
@@ -1826,7 +1942,7 @@
         "81 m²"
       ],
       "first_seen": "2026-12-29T04:53:39+00:00",
-      "last_seen": "2026-12-30T05:13:33+00:00",
+      "last_seen": "2026-12-30T11:41:51+00:00",
       "is_new": false
     },
     {
@@ -1854,7 +1970,7 @@
       "parking": true,
       "posted_at": "2026-12-01",
       "verified": true,
-      "verified_at": "2026-12-30T05:13:15+00:00",
+      "verified_at": "2026-12-30T11:41:22+00:00",
       "score": 70,
       "reasons": [
         "€800/mo rent",
@@ -1865,7 +1981,7 @@
         "76 m²"
       ],
       "first_seen": "2026-12-29T23:21:47+00:00",
-      "last_seen": "2026-12-30T05:13:33+00:00",
+      "last_seen": "2026-12-30T11:41:51+00:00",
       "is_new": false
     },
     {
@@ -1932,7 +2048,7 @@
       "parking": true,
       "posted_at": "2026-12-26T08:15:03.674Z",
       "verified": true,
-      "verified_at": "2026-12-30T05:13:15+00:00",
+      "verified_at": "2026-12-30T11:41:22+00:00",
       "score": 69,
       "reasons": [
         "€950/mo rent",
@@ -1943,7 +2059,7 @@
         "72 m²"
       ],
       "first_seen": "2026-12-29T04:53:39+00:00",
-      "last_seen": "2026-12-30T05:13:33+00:00",
+      "last_seen": "2026-12-30T11:41:51+00:00",
       "is_new": false
     },
     {
@@ -1984,6 +2100,45 @@
       "is_new": false
     },
     {
+      "id": "JuSyDe6KHNo",
+      "source": "nehnutelnosti",
+      "title": "Pekný, zariadený 4i byt, 74 m2, s balóknom v príjemnom prostredí",
+      "url": "https://www.nehnutelnosti.sk/detail/JuSyDe6KHNo/pekny-zariadeny-4i-byt-74-m2-s-baloknom-v-prijemnom-prostredi",
+      "price": 1000.0,
+      "total_price": null,
+      "services": null,
+      "area": 74.0,
+      "rooms": null,
+      "layout_raw": null,
+      "layout_class": "primary",
+      "district": "Dúbravka",
+      "furnished": true,
+      "available_from": null,
+      "available_immediately": true,
+      "availability_unknown": false,
+      "image_url": "https://img.unitedclassifieds.sk/foto/Zml0LWluLzgwMHgyMDAwL2ZpbHRlcnM6cXVhbGl0eSg4MCk6Zm9ybWF0KHdlYnApL2p1bA==/QZ0L79Rhu_fss?st=YYpFpiUAYvFnHOxc2Bv78TjltJzUUVCplFzLk29q2Hg&ts=1798620238&e=0",
+      "category": "4 izbový byt",
+      "description": "Ponúkame na prenájom pekný, slnečný, zariadený 4-izbový byt s preskleným balkónom na ulici Karola Adlera v Dúbravke. Byt je kompletne zariadený, má výmeru 74m² a nachádza na 3. poschodí 8 poschodového zatepleného bytového domu s novým výťahom. Byt sa nachádza 3 minúty od British school a 1 minútu od Elektrotecnikej priemyslovky. V byte sa nachádza okrem 4 izieb aj samostatná kuchyňa. Tri izby sú samostatné, rozložené na každej strane bytu čiže je zabezpečené maximálne súkromie a z obývačky (štvrtej  izby) sa prechádza do jednej z nich. Kúpeľňa s vaňou a toaleta sú oddelené. Vstupná hala je priestranná. V byte sú aj vstavané skrine čo poskytuje veľa úložného priestoru. Len 2 minúty od domu sa nachádza MHD - autobusy aj električky a dobrá dostupnosť všade. Blízko domu sú obchody, školy, škôlky, zdravotné služby. O ulicu ďalej sa nachádza športový areál Pekníkova a športový areál Adlerka. Do 10 minút ste v lese kde je možné príjemne zrelaxovať. V byte nie je možné ubytovávať zvieratá. V dome sú dlhodobo dobré susedské vzťahy. Depozit je vo výške 1600 eur.\n\nByt je k dispozícii ihneď. ",
+      "balcony": true,
+      "elevator": true,
+      "parking": false,
+      "posted_at": "2026-12-30T08:49:24.839Z",
+      "verified": true,
+      "verified_at": "2026-12-30T11:41:22+00:00",
+      "score": 69,
+      "reasons": [
+        "€1000/mo rent",
+        "utilities not stated",
+        "layout 3+ rooms",
+        "furnished",
+        "available now",
+        "74 m²"
+      ],
+      "first_seen": "2026-12-30T11:41:51+00:00",
+      "last_seen": "2026-12-30T11:41:51+00:00",
+      "is_new": true
+    },
+    {
       "id": "198932321",
       "source": "bazos",
       "title": "Prenájom 3 izbový byt BEZ PROVÍZIE BA - Ružinov VOLNÝ IHNEĎ",
@@ -2008,7 +2163,7 @@
       "parking": true,
       "posted_at": "2026-12-29",
       "verified": true,
-      "verified_at": "2026-12-30T05:13:15+00:00",
+      "verified_at": "2026-12-30T11:41:22+00:00",
       "score": 68,
       "reasons": [
         "€850/mo rent",
@@ -2019,7 +2174,7 @@
         "80 m²"
       ],
       "first_seen": "2026-12-29T22:50:41+00:00",
-      "last_seen": "2026-12-30T05:13:33+00:00",
+      "last_seen": "2026-12-30T11:41:51+00:00",
       "is_new": false
     },
     {
@@ -2047,7 +2202,7 @@
       "parking": true,
       "posted_at": "2026-12-29T01:33:04.644Z",
       "verified": true,
-      "verified_at": "2026-12-30T05:13:15+00:00",
+      "verified_at": "2026-12-30T11:41:22+00:00",
       "score": 67,
       "reasons": [
         "€900/mo rent",
@@ -2058,7 +2213,7 @@
         "105 m²"
       ],
       "first_seen": "2026-12-29T04:53:39+00:00",
-      "last_seen": "2026-12-30T05:13:33+00:00",
+      "last_seen": "2026-12-30T11:41:51+00:00",
       "is_new": false
     },
     {
@@ -2086,7 +2241,7 @@
       "parking": true,
       "posted_at": "2026-12-30",
       "verified": true,
-      "verified_at": "2026-12-30T05:13:15+00:00",
+      "verified_at": "2026-12-30T11:41:22+00:00",
       "score": 67,
       "reasons": [
         "€650/mo rent",
@@ -2097,7 +2252,7 @@
         "54.13 m²"
       ],
       "first_seen": "2026-12-29T05:02:24+00:00",
-      "last_seen": "2026-12-30T05:13:33+00:00",
+      "last_seen": "2026-12-30T11:41:51+00:00",
       "is_new": false
     },
     {
@@ -2125,7 +2280,7 @@
       "parking": true,
       "posted_at": "2026-12-29",
       "verified": true,
-      "verified_at": "2026-12-30T05:13:15+00:00",
+      "verified_at": "2026-12-30T11:41:22+00:00",
       "score": 67,
       "reasons": [
         "€900/mo rent",
@@ -2136,7 +2291,7 @@
         "70 m²"
       ],
       "first_seen": "2026-12-30T02:15:20+00:00",
-      "last_seen": "2026-12-30T05:13:33+00:00",
+      "last_seen": "2026-12-30T11:41:51+00:00",
       "is_new": false
     },
     {
@@ -2203,7 +2358,7 @@
       "parking": true,
       "posted_at": "2026-12-02",
       "verified": true,
-      "verified_at": "2026-12-30T05:13:15+00:00",
+      "verified_at": "2026-12-30T11:41:22+00:00",
       "score": 66,
       "reasons": [
         "€750/mo rent",
@@ -2214,7 +2369,7 @@
         "54.7 m²"
       ],
       "first_seen": "2026-12-29T23:21:47+00:00",
-      "last_seen": "2026-12-30T05:13:33+00:00",
+      "last_seen": "2026-12-30T11:41:51+00:00",
       "is_new": false
     },
     {
@@ -2234,7 +2389,7 @@
       "available_from": null,
       "available_immediately": false,
       "availability_unknown": true,
-      "image_url": "https://www.bazos.sk/img/1t/995/198933995.jpg",
+      "image_url": "https://www.bazos.sk/img/1t/995/198933995.jpg?t=1798622347",
       "category": "Byt na prenájom",
       "description": "Prenájom 2izb. bytu\nPonúkam na prenájom 2-izbový byt o výmere 38 m² + terasa 23 m², nachádzajúci sa v tehlovej bytovke nového projektu Anna Park v obci Miloslavov.\nByt sa nachádza sa na 3. poschodí z 3 s výťahom. Byt sa prenajíma zariadený, tak ako je zobrazené na fotografiách. Plus je v byte klimatizácia.\nK bytu prislúcha vlastné parkovacie miesto.\nCena nájmu:\n650€ / mesiac + 100 € energie\nPri podpise zmluvy sa hradí nájom za aktuálny mesiac, a vratná kaucia vo výške mesačného nájmu.\nByt je vhodný pre 1–2 osoby.\nByt je voľný od 2. februára 2027.",
       "balcony": true,
@@ -2242,7 +2397,7 @@
       "parking": true,
       "posted_at": "2026-12-29",
       "verified": true,
-      "verified_at": "2026-12-30T05:13:15+00:00",
+      "verified_at": "2026-12-30T11:41:22+00:00",
       "score": 66,
       "reasons": [
         "€750/mo rent",
@@ -2252,7 +2407,7 @@
         "availability date unknown"
       ],
       "first_seen": "2026-12-29T22:50:41+00:00",
-      "last_seen": "2026-12-30T05:13:33+00:00",
+      "last_seen": "2026-12-30T11:41:51+00:00",
       "is_new": false
     },
     {
@@ -2280,7 +2435,7 @@
       "parking": true,
       "posted_at": "2026-12-29",
       "verified": true,
-      "verified_at": "2026-12-30T05:13:15+00:00",
+      "verified_at": "2026-12-30T11:41:22+00:00",
       "score": 66,
       "reasons": [
         "€800/mo rent",
@@ -2291,8 +2446,84 @@
         "51 m²"
       ],
       "first_seen": "2026-12-29T17:12:11+00:00",
-      "last_seen": "2026-12-30T05:13:33+00:00",
+      "last_seen": "2026-12-30T11:41:51+00:00",
       "is_new": false
+    },
+    {
+      "id": "Juj7ekO3UT_",
+      "source": "nehnutelnosti",
+      "title": "Šikovná zariadená novostavba pri pešej zóne",
+      "url": "https://www.nehnutelnosti.sk/detail/Juj7ekO3UT_/sikovna-zariadena-novostavba-pri-pesej-zone",
+      "price": 625.0,
+      "total_price": 785.0,
+      "services": null,
+      "area": 30.0,
+      "rooms": null,
+      "layout_raw": "2 rooms",
+      "layout_class": "fallback",
+      "district": "Staré Mesto",
+      "furnished": true,
+      "available_from": null,
+      "available_immediately": false,
+      "availability_unknown": true,
+      "image_url": "https://img.unitedclassifieds.sk/foto/Zml0LWluLzgwMHgyMDAwL2ZpbHRlcnM6cXVhbGl0eSg4MCk6Zm9ybWF0KHdlYnApL2p1bA==/W-ULfg1E7_fss?st=VFU9SpXNrxiWCGHPQpvZuAdDwc1CSnbUzinZM9DQB5c&ts=1798554118&e=0",
+      "category": "2 izbový byt",
+      "description": "Prenajmem šikovne riešenú, svetlú dvojgarzónku (30 m²) v modernej novostavbe priamo v centre Bratislavy pri pešej zóne, s výhľadom smerom na Hodžovo námestie a Prezidentský palác. Byt sa nachádza na 3. poschodí zo 6 s výťahom a je určený výhradne pre 1 osobu (jednotlivca), ktorá hľadá dlhodobé bývanie s kompletnou mestskou vybavenosťou priamo pod domom.  \n\n​Dispozícia a vybavenie bytu:\n​Predsieň: \nbezpečnostné vchodové dvere a veľká zrkadlová vstavaná skriňa (1. z 2).\n\n​Obývacia časť s kuchyňou: \nfrancúzsky balkón so záclonami a zatemňovacími závesmi, sedačka, kreslo, konferenčný stolík, TV stena, LCD TV a praktický barový pult s jedálenským stolíkom.\n\n​Kuchynská linka: \npodsvietená pracovná doska, chladnička s mrazničkou, sklokeramická varná doska, vstavaná elektrická rúra a digestor.\n\n​Samostatná spálňa: \ndvojposteľ a druhá vstavaná skriňa.\n​Kúpeľňa s WC: \nsprchový kút so sklenenými dverami, umývadlo so zrkadlom s integrovaným LED osvetlením, rebríkový radiátor a práčka.\n\n​Príslušenstvo: pivnica.  \n\n​Základné informácie:\n​Lokalita: Suché mýto 4, Bratislava – Staré Mesto (pešia zóna, MHD, obchody, kaviarne a služby v bezprostrednom okolí).\n​Typ a stav: dvojgarzónka (samostatná spálňa + denná časť s kuchyňou), novostavba.\n​Výmera: 30 m².\n​Poschodie: 3 / 6 (s výťahom).\n​Voľný od: dohodou (obhliadky od 6.1.)\n\n​Cena a podmienky nájmu:\n​Mesačné nájomné: 625 € + 160 € energie (vyúčtovanie podľa skutočnej spotreby); spolu 785 € / mesiac \n\n​Obsadenosť: maximálne 1 osoba.\n​Doba nájmu: minimálne 1 rok.\n​Podmienky: iba nefajčiar, bez domácich zvierat. Zákaz podnájmu a krátkodobého prenájmu (žiadne Airbnb).\n​Upozornenie: prenájom priamo od majiteľa – realitné kancelárie a makléri, prosím, nekontaktovať.\n​Kontakt: Martin, +421 948 931 696, prosím volať po 18h\n\n\n​English version\n​Fully Furnished 1-Bedroom Apartment for Rent in City Centre – Suché mýto 4, Bratislava (New Building)\n​For rent: a cleverly laid-out, bright 1-bedroom apartment (30 m²) in a modern residential building right in the centre of Bratislava next to the pedestrian zone, with views toward Hodžovo námestie and the Presidential Palace. Situated on the 3rd floor out of 6 with an elevator, the apartment is strictly for 1 person (single occupancy) seeking a long-term home with full urban amenities at the doorstep.  \n\n​Layout & Equipment:\n\n​Entrance hall: \nsecurity entrance door and a spacious mirrored built-in wardrobe (1 of 2).\n\n​Living area & kitchenette: \nFrench balcony with sheer curtains and blackout drapes, sofa, armchair, coffee table, TV wall unit, LCD TV, plus a practical breakfast bar and a compact dining table.\n\n​Kitchen: \nunder-cabinet lighting, fridge with freezer, glass-ceramic cooktop, built-in oven, and extractor hood.\n​Separate bedroom: double bed and a second built-in wardrobe.\n\n​Bathroom with WC: \nshower enclosure with glass doors, washbasin with an LED-lit mirror, heated towel rail, and washing machine.\n​Storage: cellar unit included.  \n\n​Key Details:\n​Location: Suché mýto 4, Bratislava – Old Town (steps from the pedestrian zone, public transport, shops, cafés, and services).\n​Type & Building: 1-bedroom apartment (separate bedroom + living area with kitchen), new building.\n​Area: 30 m².\n​Floor: 3 / 6 (elevator available).\n​Available from: tbd (viewings from 6th jan)\n\n​Price & Lease Terms:\n​Monthly rent: €625 + €160 utilities (reconciled based on actual consumption); total €785 / month \n\n​Occupancy: maximum 1 person.\n​Lease term: minimum 1 year.\n​House rules: non-smoker only, no pets allowed. No subletting or short-term rentals (no Airbnb).\n​Notice: rented directly by the owner – no real estate agents or agencies, please.\n​Contact: Martin, +421 948 931 696",
+      "balcony": true,
+      "elevator": true,
+      "parking": false,
+      "posted_at": "2026-12-29T14:24:53.755Z",
+      "verified": true,
+      "verified_at": "2026-12-30T11:41:22+00:00",
+      "score": 66,
+      "reasons": [
+        "€625/mo rent",
+        "€785 all-in",
+        "fallback layout 2 rooms",
+        "furnished",
+        "availability date unknown"
+      ],
+      "first_seen": "2026-12-30T11:41:51+00:00",
+      "last_seen": "2026-12-30T11:41:51+00:00",
+      "is_new": true
+    },
+    {
+      "id": "JurQi3wB21N",
+      "source": "reality",
+      "title": "Na prenájom | Moderné bývanie v kompletne zariadenom 2-izbovom byte na Nobelovej",
+      "url": "https://www.reality.sk/byty/na-prenajom-moderne-byvanie-v-kompletne-zariadenom-2-izbovom-byte-na-nobelovej/JurQi3wB21N/",
+      "price": 760.0,
+      "total_price": 880.0,
+      "services": null,
+      "area": 40.0,
+      "rooms": null,
+      "layout_raw": "2 rooms",
+      "layout_class": "fallback",
+      "district": "Nové Mesto",
+      "furnished": true,
+      "available_from": null,
+      "available_immediately": false,
+      "availability_unknown": true,
+      "image_url": "https://img.unitedclassifieds.sk/foto/MjY4eDIwNi9maWx0ZXJzOnF1YWxpdHkoODApOndhdGVybWFyayhqdWwvejYyY1VHQW41X2ZzcywtNSwtNSw1MCwzMCwzMCkvanVs/OiYV6BAVf_fss?st=YtMmDYgVH952TwlOKsMv4y853lcZrjuJ5oGV5jGfqZQ&ts=1795890787&e=0",
+      "category": "Byt na prenájom",
+      "description": "Ponúkame na prenájom moderný a kompletne zariadený 2-izbový byt po celkovej rekonštrukcii, ktorý sa nachádza na Nobelovej ulici v Bratislave – Novom Meste.\n\nZákladné informácie:\nvýmera bytu: 40 m²\nvýmera balkóna: 5 m²\nposchodie: 4/5\nvýťah\nzápadná orientácia\nplastové okná\nústredné kúrenie\nmožnosť vlastného parkovacieho státia\n\nDispozícia:\nvstupná chodba\nmoderne vybavená kuchyňa\nobývacia izba\nsamostatná spálňa\nkúpeľňa spojená s WC\nbalkón\n\nVybavenie:\nklimatizácia s funkciou vykurovania\nSmart TV + internet v cene nájmu\nautomatický kávovar\npráčka so sušičkou\nvstavaná rúra\nvstavaná mikrovlnná rúra\numývačka riadu\nvstavaná skriňa typu rolldor\nkompletné zariadenie bytu\n\nLokalita:\nByt poskytuje komfortné bývanie v lokalite s dobrou občianskou vybavenosťou a výbornou dostupnosťou do centra Bratislavy. V okolí sa nachádzajú potraviny, obchody, reštaurácie, školy, materské školy a zastávky MHD.\n\nŽelezničné stanice Bratislava-Vinohrady a Bratislava predmestie sú vzdialené len 7 minút chôdze. V blízkosti sa nachádza aj železničná stanica Bratislava-Nové Mesto. Bonusom lokality je množstvo zelene a príležitostí na športové a rekreačné vyžitie.\n\nCena:\nnájomné: 760 € + 120 € energie\ncelková mesačná cena: 880 €\ndepozit vo výške jednomesačného nájmu\nprovízia RK\n\nV prípade záujmu o obhliadku alebo bližšie informácie nás neváhajte kontaktovať.",
+      "balcony": true,
+      "elevator": true,
+      "parking": true,
+      "posted_at": "2026-11-28",
+      "verified": true,
+      "verified_at": "2026-12-30T11:41:22+00:00",
+      "score": 66,
+      "reasons": [
+        "€760/mo rent",
+        "€880 all-in",
+        "fallback layout 2 rooms",
+        "furnished",
+        "availability date unknown"
+      ],
+      "first_seen": "2026-12-30T11:41:51+00:00",
+      "last_seen": "2026-12-30T11:41:51+00:00",
+      "is_new": true
     },
     {
       "id": "198864392",
@@ -2436,7 +2667,7 @@
       "parking": true,
       "posted_at": "2023-04-04",
       "verified": true,
-      "verified_at": "2026-12-30T05:13:15+00:00",
+      "verified_at": "2026-12-30T11:41:22+00:00",
       "score": 64,
       "reasons": [
         "€840/mo rent",
@@ -2447,7 +2678,7 @@
         "61.18 m²"
       ],
       "first_seen": "2026-12-29T23:21:47+00:00",
-      "last_seen": "2026-12-30T05:13:33+00:00",
+      "last_seen": "2026-12-30T11:41:51+00:00",
       "is_new": false
     },
     {
@@ -2475,7 +2706,7 @@
       "parking": false,
       "posted_at": "2026-12-29",
       "verified": true,
-      "verified_at": "2026-12-30T05:13:15+00:00",
+      "verified_at": "2026-12-30T11:41:22+00:00",
       "score": 64,
       "reasons": [
         "€777/mo rent",
@@ -2486,7 +2717,7 @@
         "53 m²"
       ],
       "first_seen": "2026-12-29T17:12:11+00:00",
-      "last_seen": "2026-12-30T05:13:33+00:00",
+      "last_seen": "2026-12-30T11:41:51+00:00",
       "is_new": false
     },
     {
@@ -2514,7 +2745,7 @@
       "parking": false,
       "posted_at": "2026-12-29",
       "verified": true,
-      "verified_at": "2026-12-30T05:13:15+00:00",
+      "verified_at": "2026-12-30T11:41:22+00:00",
       "score": 64,
       "reasons": [
         "€779/mo rent",
@@ -2525,7 +2756,7 @@
         "53 m²"
       ],
       "first_seen": "2026-12-29T17:12:11+00:00",
-      "last_seen": "2026-12-30T05:13:33+00:00",
+      "last_seen": "2026-12-30T11:41:51+00:00",
       "is_new": false
     },
     {
@@ -2565,6 +2796,162 @@
       ],
       "first_seen": "2026-12-30T05:05:38+00:00",
       "last_seen": "2026-12-30T05:05:38+00:00",
+      "is_new": true
+    },
+    {
+      "id": "198797199",
+      "source": "bazos",
+      "title": "Prenájom 3-izbového bytu s veľkou loggiou – Bratislava, Karl",
+      "url": "https://reality.bazos.sk/inzerat/198797199/prenajom-3-izboveho-bytu-s-velkou-loggiou-bratislava-karl.php",
+      "price": 640.0,
+      "total_price": null,
+      "services": null,
+      "area": 65.0,
+      "rooms": null,
+      "layout_raw": null,
+      "layout_class": "primary",
+      "district": "Karlova Ves",
+      "furnished": true,
+      "available_from": null,
+      "available_immediately": false,
+      "availability_unknown": true,
+      "image_url": "https://www.bazos.sk/img/1t/199/198797199.jpg?t=1798450239",
+      "category": "Byt na prenájom",
+      "description": "Prenájom 3-izbového bytu s veľkou loggiou – Bratislava, Karlova Ves, Segnerova\nPonúkame na prenájom priestranný a svetlý 3-izbový byt na ulici Segnerova v obľúbenej lokalite Bratislava – Karlova Ves.\nByt sa nachádza na 11. poschodí z 13 a disponuje praktickým dispozičným riešením, tromi samostatnými nepriechodnými izbami a veľkou loggiou, ktorá poskytuje ideálny priestor na oddych.\nVýhody bytu:\n3 samostatné nepriechodné izby\nVeľká loggia\nposchodie z 13\nPraktická dispozícia\nSvetlý a udržiavaný interiér\nMožnosť doplnenia zariadenia podľa dohody\nLokalita – Karlova Ves:\nVýborná občianska vybavenosť v okolí:\nMaterské a základné školy\nObchody a supermarkety\nZastávky MHD s dobrým spojením do centra\nDetské ihriská a športoviská\nParky a zelené plochy\nCena prenájmu:\nNájomné: 640 € / mesiac\nEnergie a správa bytového domu: cca 250 – 290 € / mesiac (v závislosti od počtu osôb)\nPodmienky prenájmu:\nByt je vhodný pre rodinu alebo dlhodobých nájomcov\nBez domácich zvierat\nDepozit vo výške jednomesačného nájomného\nProvízia realitnej kancelárii\nKontakt:\nRoman Oliinyk | Babony TRE\nTel.: +421 949 181 077\nWhatsApp: +421 949 181 077\nDodatok k cene: , +energie\nObytná plocha: 65m²\nÚžitková plocha: 65m²\nStav: pôvodný\nOdvoz odpadu: áno\nPlyn: áno\nKúpeľňa: áno\nLódžia: áno\nPivnica: áno\nVýťah: áno\nPostavené z: iné\nEnergetický certifikát: áno\nOkná: plastové",
+      "balcony": true,
+      "elevator": true,
+      "parking": false,
+      "posted_at": "2026-12-30",
+      "verified": true,
+      "verified_at": "2026-12-30T11:41:22+00:00",
+      "score": 64,
+      "reasons": [
+        "€640/mo rent",
+        "utilities not stated",
+        "layout 3+ rooms",
+        "furnished",
+        "availability date unknown",
+        "65 m²"
+      ],
+      "first_seen": "2026-12-30T11:41:51+00:00",
+      "last_seen": "2026-12-30T11:41:51+00:00",
+      "is_new": true
+    },
+    {
+      "id": "198949041",
+      "source": "bazos",
+      "title": "Prenajmem 2 izbový zariadený byt",
+      "url": "https://reality.bazos.sk/inzerat/198949041/prenajmem-2-izbovy-zariadeny-byt.php",
+      "price": 640.0,
+      "total_price": 640.0,
+      "services": null,
+      "area": 54.0,
+      "rooms": null,
+      "layout_raw": "2 rooms",
+      "layout_class": "fallback",
+      "district": null,
+      "furnished": true,
+      "available_from": null,
+      "available_immediately": false,
+      "availability_unknown": true,
+      "image_url": "https://www.bazos.sk/img/1t/041/198949041.jpg",
+      "category": "Byt na prenájom",
+      "description": "🏡 Hľadáme spoľahlivých nájomníkov do nášho 2-izbovej bytu v Karlovej Vsi\nPonúkame ako majitelia na dlhodobý prenájom kompletne zariadený, plne klimatizovaný 2-izbový byt na Dlhých Dieloch. Ak hľadáte pokojné bývanie blízko prírody ale zároveň s dobrou dostupnosťou do centra, toto môže byť tá správna voľba!\n🏠 O byte\n• 📐 54 m², 1. poschodie (nie prízemie)\n• ❄️ klimatizácia v oboch izbách\n• ☀️ orientácia na západ\n• 🍽️ umývačka riadu\n• 👗 vstavané skrine\n📍Okolie (Pribišova 6)\n• do 250 m: autobus, potraviny, drogéria, pošta, bankomaty, reštaurácie a kaviarne\n• do 700 m: električka a les\n💶 Cena\n• nájom: 640 €\n• energie a internet v cene\n• spolu: 640 € mesačne\n• depozit: 350€  možné rozdeliť na dve splátky\n• bez provízie\n🗓️ Voľný od: 1. 2. 2027\n👥 Pre koho: ideálny pre jednotlivca alebo pár. Malé vychované zvieratko dohodou.\nV pripade zaujmu kontakt 0907966347",
+      "balcony": false,
+      "elevator": false,
+      "parking": false,
+      "posted_at": "2026-12-30",
+      "verified": true,
+      "verified_at": "2026-12-30T11:41:22+00:00",
+      "score": 64,
+      "reasons": [
+        "€640/mo rent",
+        "€640 all-in",
+        "fallback layout 2 rooms",
+        "furnished",
+        "availability date unknown",
+        "54 m²"
+      ],
+      "first_seen": "2026-12-30T11:41:51+00:00",
+      "last_seen": "2026-12-30T11:41:51+00:00",
+      "is_new": true
+    },
+    {
+      "id": "JuRLl-91Dc0",
+      "source": "nehnutelnosti",
+      "title": "Veľkometrážny 2-izbový byt po rekonštrukcii s klimatizáciou a balkónom na Kresánkovej ulici",
+      "url": "https://www.nehnutelnosti.sk/detail/JuRLl-91Dc0/velkometrazny-2-izbovy-byt-po-rekonstrukcii-s-klimatizaciou-a-balkonom-na-kresankovej-ulici",
+      "price": 760.0,
+      "total_price": null,
+      "services": null,
+      "area": 71.6,
+      "rooms": 2,
+      "layout_raw": "2 rooms",
+      "layout_class": "fallback",
+      "district": null,
+      "furnished": true,
+      "available_from": null,
+      "available_immediately": true,
+      "availability_unknown": false,
+      "image_url": "https://img.unitedclassifieds.sk/foto/Zml0LWluLzgwMHgyMDAwL2ZpbHRlcnM6cXVhbGl0eSg4MCk6Zm9ybWF0KHdlYnApL2p1bA==/DPt8do8Dp_fss?st=NV0ehhKfg2HSDA9QWGGAIeCpnKgsBPEvyonZH12PhGM&ts=1798616235&e=0",
+      "category": "2 izbový byt",
+      "description": "VÝHĽAD NA RAKÚSKO | KLIMATIZÁCIA | BALKÓN | JUŽNÁ ORIENTÁCIA\n\nHľadáte priestranné a komfortné bývanie, kde máte všetko pripravené na okamžité nasťahovanie? Tento dvojizbový byt na Kresánkovej ulici vás osloví veľkorysou výmerou, kompletnou rekonštrukciou a praktickým zariadením. Klimatizácia v obývacej izbe aj spálni, množstvo úložného priestoru a plne vybavená kuchyňa vytvárajú príjemné zázemie pre pohodlné každodenné bývanie.\n\nPonúkame na prenájom zrekonštruovaný a zariadený 2-izbový byt na Kresánkovej ulici.\n\nByt\n\nByt sa nachádza na 5. poschodí bytového domu s dvoma výťahmi. Disponuje celkovou výmerou 71,60 m² a balkónom s výmerou 2 m². Vďaka južnej orientácii je byt príjemne presvetlený počas dňa.\n\nDispozične pozostáva zo vstupnej chodby, priestrannej kúpeľne, samostatnej toalety, kompletne zariadenej kuchyne s jedálenskou časťou, samostatnej spálne a obývacej izby s výstupom na balkón.\n\nHneď pri vstupe vás privíta priestranná chodba s veľkým vstavaným rolldoorom a vešiakom na kabáty, ktoré poskytujú dostatok úložného priestoru.\n\nKúpeľňa ponúka komfort v podobe vane s masážnymi hlavicami a samostatného sprchového kúta. Toaleta je riešená samostatne.\n\nKuchyňa je kompletne vybavená všetkými potrebnými spotrebičmi – umývačkou riadu, chladničkou s mrazničkou, sporákom, rúrou a digestorom napojeným do komína. Súčasťou je aj jedálenská časť.\n\nSpálňa disponuje dostatkom úložného priestoru a klimatizáciou. Klimatizácia sa nachádza aj v obývacej izbe, čo zabezpečuje komfort počas horúcich letných dní.\n\nPraktickým benefitom je samostatná regulácia teploty v miestnostiach prostredníctvom termostatu.\n\nByt sa prenajíma kompletne zariadený a vybavený vrátane kuchynského riadu, vysávača a sušiaka na bielizeň. Nový nájomca tak má k dispozícii všetko potrebné pre pohodlné fungovanie od prvého dňa.\n\nBytový dom\n\nByt sa nachádza na 5. poschodí bytového domu, ktorý disponuje dvoma výťahmi.\n\nLokalita\n\nKresánkova ulica ponúka príjemné mestské bývanie s dobrou dostupnosťou každodennej občianskej vybavenosti.\n\nV bezprostrednom okolí nájdete kaviarne, vináreň a obchody Tesco a Terno, vďaka čomu máte bežné nákupy aj možnosti na oddych či posedenie na dosah.\n\nVeľkou výhodou je zastávka MHD vzdialená približne 150 metrov od bytového domu.\n\nPríjemným benefitom je aj možnosť voľného parkovania v okolí bez regulácie systému PAAS.\n\nSilné stránky tohto bytu sú najmä:\n\n- veľkorysá výmera 71,60 m² + balkón 2 m²,\n- kompletná rekonštrukcia,\n- kompletné zariadenie a vybavenie bytu,\n- klimatizácia v obývacej izbe aj spálni,\n- južná orientácia,\n- termostat na reguláciu teploty v miestnostiach,\n- priestranná kúpeľňa s vaňou a sprchovým kútom,\n- dostatok úložného priestoru,\n- bytový dom s dvoma výťahmi,\n- zastávka MHD len 150 m od domu,\n- obchody, kaviarne a vináreň v blízkom okolí,\n- voľné parkovanie bez systému PAAS.\n\nByt je voľný ihneď.\n\nCena: 760,-EUR + energie 210,-EUR + internet a TV 20,-EUR\n\nSpolu: 990,- EUR\n\nProvíziu RK nehradíte.\n\nFotografie a text sú autorským dielom spoločnosti KARIN & PARTNERS.\n\nV prípade záujmu o obhliadku alebo bližšie informácie ma neváhajte kontaktovať.\n\nKontakt:\nJUDr. Marcel Korec\ncertifikovaný realitný maklér\nčlen Realitnej Únie Slovenskej republiky \nkorec@karinpartners.sk | 0908 763 329\n",
+      "balcony": true,
+      "elevator": true,
+      "parking": true,
+      "posted_at": "2026-12-30T07:37:22.921Z",
+      "verified": true,
+      "verified_at": "2026-12-30T11:41:22+00:00",
+      "score": 64,
+      "reasons": [
+        "€760/mo rent",
+        "utilities not stated",
+        "fallback layout 2 rooms",
+        "furnished",
+        "available now",
+        "71.6 m²"
+      ],
+      "first_seen": "2026-12-30T11:41:51+00:00",
+      "last_seen": "2026-12-30T11:41:51+00:00",
+      "is_new": true
+    },
+    {
+      "id": "198938817",
+      "source": "bazos",
+      "title": "VEĽKOMETRÁŽNY 2-IZBOVÝ BYT PO REKONŠTRUKCII S KLIMATIZÁCIOU",
+      "url": "https://reality.bazos.sk/inzerat/198938817/velkometrazny-2-izbovy-byt-po-rekonstrukcii-s-klimatizaciou.php",
+      "price": 760.0,
+      "total_price": null,
+      "services": null,
+      "area": 71.6,
+      "rooms": null,
+      "layout_raw": "2 rooms",
+      "layout_class": "fallback",
+      "district": null,
+      "furnished": true,
+      "available_from": null,
+      "available_immediately": true,
+      "availability_unknown": false,
+      "image_url": "https://www.bazos.sk/img/1t/817/198938817.jpg",
+      "category": "Byt na prenájom",
+      "description": "Ponúkame na prenájom priestranný, kompletne zrekonštruovaný a zariadený 2-izbový byt na Kresánkovej ulici. Byt sa nachádza na 5. poschodí bytového domu s dvoma výťahmi a disponuje výmerou 71,60 m² + balkón 2 m². Vďaka južnej orientácii je príjemne presvetlený počas celého dňa.\nDispozične pozostáva zo vstupnej chodby s veľkým vstavaným rolldoorom a vešiakom, priestrannej kúpeľne s vaňou s masážnymi hlavicami a sprchovým kútom, samostatného WC, kompletne zariadenej kuchyne s jedálenskou časťou, spálne s dostatkom úložného priestoru a obývacej izby s výstupom na balkón.\nByt je kompletne zariadený a pripravený na nasťahovanie. Kuchyňa disponuje umývačkou riadu, chladničkou s mrazničkou, sporákom, rúrou a digestorom. Samozrejmosťou je kuchynský riad, vysávač a sušiak na bielizeň. Komfort počas celého roka zabezpečuje klimatizácia v obývacej izbe aj spálni a termostat na reguláciu teploty v miestnostiach.\nLokalita ponúka výbornú občiansku vybavenosť. V blízkom okolí sa nachádzajú kaviarne, vináreň, obchody Tesco a Terno. Zastávka MHD je vzdialená približne 150 metrov. Výhodou je aj možnosť voľného parkovania v okolí bez regulácie PAAS.\nByt je voľný ihneď.\nCena: 760,-EUR + energie 210,-EUR + internet a TV 20,-EUR\nSpolu: 990,- EUR\nProvíziu RK nehradíte.\nV prípade záujmu o obhliadku ma neváhajte kontaktovať.",
+      "balcony": true,
+      "elevator": true,
+      "parking": true,
+      "posted_at": "2026-12-30",
+      "verified": true,
+      "verified_at": "2026-12-30T11:41:22+00:00",
+      "score": 64,
+      "reasons": [
+        "€760/mo rent",
+        "utilities not stated",
+        "fallback layout 2 rooms",
+        "furnished",
+        "available now",
+        "71.6 m²"
+      ],
+      "first_seen": "2026-12-30T11:41:51+00:00",
+      "last_seen": "2026-12-30T11:41:51+00:00",
       "is_new": true
     },
     {
@@ -2630,7 +3017,7 @@
       "parking": true,
       "posted_at": "2026-12-29T14:26:27.877Z",
       "verified": true,
-      "verified_at": "2026-12-30T05:13:15+00:00",
+      "verified_at": "2026-12-30T11:41:22+00:00",
       "score": 62,
       "reasons": [
         "€750/mo rent",
@@ -2641,7 +3028,7 @@
         "78 m²"
       ],
       "first_seen": "2026-12-29T17:12:11+00:00",
-      "last_seen": "2026-12-30T05:13:33+00:00",
+      "last_seen": "2026-12-30T11:41:51+00:00",
       "is_new": false
     },
     {
@@ -2708,7 +3095,7 @@
       "parking": false,
       "posted_at": "2026-12-30",
       "verified": true,
-      "verified_at": "2026-12-30T05:13:15+00:00",
+      "verified_at": "2026-12-30T11:41:22+00:00",
       "score": 62,
       "reasons": [
         "€350/mo rent",
@@ -2718,7 +3105,7 @@
         "availability date unknown"
       ],
       "first_seen": "2026-12-29T05:02:24+00:00",
-      "last_seen": "2026-12-30T05:13:33+00:00",
+      "last_seen": "2026-12-30T11:41:51+00:00",
       "is_new": false
     },
     {
@@ -2900,7 +3287,7 @@
       "parking": false,
       "posted_at": "2026-12-29",
       "verified": true,
-      "verified_at": "2026-12-30T05:13:15+00:00",
+      "verified_at": "2026-12-30T11:41:22+00:00",
       "score": 62,
       "reasons": [
         "€650/mo rent",
@@ -2911,7 +3298,7 @@
         "82 m²"
       ],
       "first_seen": "2026-12-29T17:12:11+00:00",
-      "last_seen": "2026-12-30T05:13:33+00:00",
+      "last_seen": "2026-12-30T11:41:51+00:00",
       "is_new": false
     },
     {
@@ -2978,7 +3365,7 @@
       "parking": false,
       "posted_at": "2026-12-24T11:51:28.543Z",
       "verified": true,
-      "verified_at": "2026-12-30T05:13:15+00:00",
+      "verified_at": "2026-12-30T11:41:22+00:00",
       "score": 61,
       "reasons": [
         "€550/mo rent",
@@ -2989,7 +3376,7 @@
         "60 m²"
       ],
       "first_seen": "2026-12-29T04:53:39+00:00",
-      "last_seen": "2026-12-30T05:13:33+00:00",
+      "last_seen": "2026-12-30T11:41:51+00:00",
       "is_new": false
     },
     {
@@ -3134,7 +3521,7 @@
       "parking": true,
       "posted_at": "2026-12-14",
       "verified": true,
-      "verified_at": "2026-12-30T05:13:15+00:00",
+      "verified_at": "2026-12-30T11:41:22+00:00",
       "score": 61,
       "reasons": [
         "€900/mo rent",
@@ -3145,7 +3532,7 @@
         "46.47 m²"
       ],
       "first_seen": "2026-12-29T23:21:47+00:00",
-      "last_seen": "2026-12-30T05:13:33+00:00",
+      "last_seen": "2026-12-30T11:41:51+00:00",
       "is_new": false
     },
     {
@@ -3173,7 +3560,7 @@
       "parking": true,
       "posted_at": "2026-12-16",
       "verified": true,
-      "verified_at": "2026-12-30T05:13:15+00:00",
+      "verified_at": "2026-12-30T11:41:22+00:00",
       "score": 61,
       "reasons": [
         "€950/mo rent",
@@ -3184,8 +3571,86 @@
         "55 m²"
       ],
       "first_seen": "2026-12-29T23:21:47+00:00",
-      "last_seen": "2026-12-30T05:13:33+00:00",
+      "last_seen": "2026-12-30T11:41:51+00:00",
       "is_new": false
+    },
+    {
+      "id": "Ju7vaTtkKsX",
+      "source": "nehnutelnosti",
+      "title": "Okamžite voľný !!!! BYT na Krátkodobý nájom zatiaľ na 1 Mesiac!!!! Príde vám návšteve? Najlacnejšie riešenie!!!!",
+      "url": "https://www.nehnutelnosti.sk/detail/Ju7vaTtkKsX/okamzite-volny-byt-na-kratkodoby-najom-zatial-na-1-mesiac-pride-vam-navsteve-najlacnejsie-riesenie",
+      "price": 740.0,
+      "total_price": null,
+      "services": null,
+      "area": 60.0,
+      "rooms": 2,
+      "layout_raw": "2 rooms",
+      "layout_class": "fallback",
+      "district": null,
+      "furnished": true,
+      "available_from": null,
+      "available_immediately": true,
+      "availability_unknown": false,
+      "image_url": "https://img.unitedclassifieds.sk/foto/Zml0LWluLzgwMHgyMDAwL2ZpbHRlcnM6cXVhbGl0eSg4MCk6Zm9ybWF0KHdlYnApL2p1bA==/Hiql1jrCL_fss?st=yRnjP9XwU6mtbK1T6YXGPCaGrTIsotTpiIZ88c40uak&ts=1798621524&e=0",
+      "category": "2 izbový byt",
+      "description": "Okamžite voľný !!!! BYT na Krátkodobý nájom zatiaľ na 1 Mesiac!!!!Príde vám návšteve? Najlacnejšie riešenie!!!!\n NOVO zariadený 2 -izbový byt v NOVOSTAVBE na Tomášikovej v Koloseu, možnosť aj týždenne (400 eur ) na noc len 75 EUR \nbyt je na 4 posch. s výťahom, otočený do dvora s klimatizáciou\n- byt má 60 m2 a balkón\n- interNET a Netlflix v cene, Byt je kompletne NOVO zariadený a vybavený\nnová kuchynská linka so vstavanými spotrebičmi, chladnička, práčka, mikrovlnka, TV\n\n- sedačka, komoda, manželská posteľ, skriňa\n\nMesačný nájom 740.-€ plus mes. správc. popl. a energie 260.-€\nPrenájom pre MAX. 2 -3 OSOBY ,NIE - domáce zvieratá, Platí nájom a kaucia 1000 EUR",
+      "balcony": true,
+      "elevator": true,
+      "parking": false,
+      "posted_at": "2026-12-30T09:07:52.575Z",
+      "verified": true,
+      "verified_at": "2026-12-30T11:41:22+00:00",
+      "score": 61,
+      "reasons": [
+        "€740/mo rent",
+        "utilities not stated",
+        "fallback layout 2 rooms",
+        "furnished",
+        "available now",
+        "60 m²"
+      ],
+      "first_seen": "2026-12-30T11:41:51+00:00",
+      "last_seen": "2026-12-30T11:41:51+00:00",
+      "is_new": true
+    },
+    {
+      "id": "198944665",
+      "source": "bazos",
+      "title": "Okamžite voľný  BYT na Krátkodobý nájom zatiaľ na 1 Mesi",
+      "url": "https://reality.bazos.sk/inzerat/198944665/okamzite-volny-byt-na-kratkodoby-najom-zatial-na-1-mesi.php",
+      "price": 740.0,
+      "total_price": null,
+      "services": null,
+      "area": 60.0,
+      "rooms": null,
+      "layout_raw": "2 rooms",
+      "layout_class": "fallback",
+      "district": null,
+      "furnished": true,
+      "available_from": null,
+      "available_immediately": true,
+      "availability_unknown": false,
+      "image_url": "https://www.bazos.sk/img/1t/665/198944665.jpg",
+      "category": "Byt na prenájom",
+      "description": "Okamžite voľný !!!! BYT na Krátkodobý nájom zatiaľ na 1 Mesiac!!!!Príde vám návšteve? Najlacnejšie riešenie!!!!\nNOVO zariadený 2 -izbový byt v NOVOSTAVBE na Tomášikovej v Koloseu, možnosť aj týždenne (400 eur ) na noc len 75 EUR\nbyt je na 4 posch. s výťahom, otočený do dvora s klimatizáciou\n- byt má 60 m2 a balkón\n- interNET a Netlflix v cene, Byt je kompletne NOVO zariadený a vybavený\nnová kuchynská linka so vstavanými spotrebičmi, chladnička, práčka, mikrovlnka, TV\n- sedačka, komoda, manželská posteľ, skriňa\nMesačný nájom 740.-€ plus mes. správc. popl. a energie 260.-€\nPrenájom pre MAX. 2 -3 OSOBY ,NIE - domáce zvieratá, Platí nájom a kaucia 1000 EUR",
+      "balcony": true,
+      "elevator": true,
+      "parking": false,
+      "posted_at": "2026-12-30",
+      "verified": true,
+      "verified_at": "2026-12-30T11:41:22+00:00",
+      "score": 61,
+      "reasons": [
+        "€740/mo rent",
+        "utilities not stated",
+        "fallback layout 2 rooms",
+        "furnished",
+        "available now",
+        "60 m²"
+      ],
+      "first_seen": "2026-12-30T11:41:51+00:00",
+      "last_seen": "2026-12-30T11:41:51+00:00",
+      "is_new": true
     },
     {
       "id": "29311714061860728",
@@ -3250,7 +3715,7 @@
       "parking": false,
       "posted_at": "2026-12-28T14:03:11.596Z",
       "verified": true,
-      "verified_at": "2026-12-30T05:13:15+00:00",
+      "verified_at": "2026-12-30T11:41:22+00:00",
       "score": 60,
       "reasons": [
         "€900/mo rent",
@@ -3261,7 +3726,7 @@
         "73 m²"
       ],
       "first_seen": "2026-12-29T04:53:39+00:00",
-      "last_seen": "2026-12-30T05:13:33+00:00",
+      "last_seen": "2026-12-30T11:41:51+00:00",
       "is_new": false
     },
     {
@@ -3327,7 +3792,7 @@
       "parking": false,
       "posted_at": "2025-01-15",
       "verified": true,
-      "verified_at": "2026-12-30T05:13:15+00:00",
+      "verified_at": "2026-12-30T11:41:22+00:00",
       "score": 60,
       "reasons": [
         "€1000/mo rent",
@@ -3338,7 +3803,7 @@
         "51.83 m²"
       ],
       "first_seen": "2026-12-29T23:21:47+00:00",
-      "last_seen": "2026-12-30T05:13:33+00:00",
+      "last_seen": "2026-12-30T11:41:51+00:00",
       "is_new": false
     },
     {
@@ -3366,7 +3831,7 @@
       "parking": false,
       "posted_at": "2026-12-29",
       "verified": true,
-      "verified_at": "2026-12-30T05:13:15+00:00",
+      "verified_at": "2026-12-30T11:41:22+00:00",
       "score": 60,
       "reasons": [
         "€899/mo rent",
@@ -3377,7 +3842,7 @@
         "100 m²"
       ],
       "first_seen": "2026-12-29T17:12:11+00:00",
-      "last_seen": "2026-12-30T05:13:33+00:00",
+      "last_seen": "2026-12-30T11:41:51+00:00",
       "is_new": false
     },
     {
@@ -3444,7 +3909,7 @@
       "parking": true,
       "posted_at": "2026-12-29T15:23:27.559Z",
       "verified": true,
-      "verified_at": "2026-12-30T05:13:15+00:00",
+      "verified_at": "2026-12-30T11:41:22+00:00",
       "score": 59,
       "reasons": [
         "€650/mo rent",
@@ -3455,7 +3920,7 @@
         "60.5 m²"
       ],
       "first_seen": "2026-12-29T17:12:11+00:00",
-      "last_seen": "2026-12-30T05:13:33+00:00",
+      "last_seen": "2026-12-30T11:41:51+00:00",
       "is_new": false
     },
     {
@@ -3483,7 +3948,7 @@
       "parking": false,
       "posted_at": "2026-12-29",
       "verified": true,
-      "verified_at": "2026-12-30T05:13:15+00:00",
+      "verified_at": "2026-12-30T11:41:22+00:00",
       "score": 59,
       "reasons": [
         "€990/mo rent",
@@ -3494,7 +3959,7 @@
         "88 m²"
       ],
       "first_seen": "2026-12-29T17:12:11+00:00",
-      "last_seen": "2026-12-30T05:13:33+00:00",
+      "last_seen": "2026-12-30T11:41:51+00:00",
       "is_new": false
     },
     {
@@ -3553,7 +4018,7 @@
       "available_from": null,
       "available_immediately": false,
       "availability_unknown": true,
-      "image_url": "https://www.bazos.sk/img/1t/823/198935823.jpg",
+      "image_url": "https://www.bazos.sk/img/1t/823/198935823.jpg?t=1798621922",
       "category": "Byt na prenájom",
       "description": "Realitná kancelária ponúka na prenájom\nzariadený a vybavený 3- izb byt\nulica ROBOTNÍCKA blízko pri OC CENTRÁL a POLUS\n- byt má 88m2, balkón a aj lóggia\n- byt na 6/6 posch. s  výťahom\n- v byte aj komora\n- v cene aj interNET\nByt je zariadený s kuchyn. linkou a spotrebiče\nsporák, chladnička, umývačka riadu, práčka, tv\nBlízko pri dome obchody, potraviny, kaviarne a atď.\nBlízko Trnavské mýto, OC CENTRÁL, zimný a futbalový štadión, POLUS, AT6T, Nár. tenis centrum NTC\nMesačný nájom 990.-€ plus mes. správc. popl. a energie\nRK TEL.: 0948 315 513, 0903 599 600",
       "balcony": true,
@@ -3561,7 +4026,7 @@
       "parking": false,
       "posted_at": "2026-12-29",
       "verified": true,
-      "verified_at": "2026-12-30T05:13:15+00:00",
+      "verified_at": "2026-12-30T11:41:22+00:00",
       "score": 59,
       "reasons": [
         "€990/mo rent",
@@ -3572,7 +4037,7 @@
         "88 m²"
       ],
       "first_seen": "2026-12-29T22:50:41+00:00",
-      "last_seen": "2026-12-30T05:13:33+00:00",
+      "last_seen": "2026-12-30T11:41:51+00:00",
       "is_new": false
     },
     {
@@ -3639,7 +4104,7 @@
       "parking": true,
       "posted_at": "2026-12-30",
       "verified": true,
-      "verified_at": "2026-12-30T05:13:15+00:00",
+      "verified_at": "2026-12-30T11:41:22+00:00",
       "score": 59,
       "reasons": [
         "€980/mo rent",
@@ -3650,7 +4115,7 @@
         "79 m²"
       ],
       "first_seen": "2026-12-29T05:02:24+00:00",
-      "last_seen": "2026-12-30T05:13:33+00:00",
+      "last_seen": "2026-12-30T11:41:51+00:00",
       "is_new": false
     },
     {
@@ -3678,7 +4143,7 @@
       "parking": false,
       "posted_at": "2026-12-29",
       "verified": true,
-      "verified_at": "2026-12-30T05:13:15+00:00",
+      "verified_at": "2026-12-30T11:41:22+00:00",
       "score": 59,
       "reasons": [
         "€690/mo rent",
@@ -3689,8 +4154,86 @@
         "56 m²"
       ],
       "first_seen": "2026-12-29T22:50:41+00:00",
-      "last_seen": "2026-12-30T05:13:33+00:00",
+      "last_seen": "2026-12-30T11:41:51+00:00",
       "is_new": false
+    },
+    {
+      "id": "Ju7fQWLjcba",
+      "source": "nehnutelnosti",
+      "title": "PRENÁJOM – 2-izbový byt, Doležalova ul., Bratislava II – Trnávka",
+      "url": "https://www.nehnutelnosti.sk/detail/Ju7fQWLjcba/prenajom-2-izbovy-byt-dolezalova-ul-bratislava-ii-trnavka",
+      "price": 513.0,
+      "total_price": null,
+      "services": null,
+      "area": 56.0,
+      "rooms": null,
+      "layout_raw": "2 rooms",
+      "layout_class": "fallback",
+      "district": "Ružinov",
+      "furnished": true,
+      "available_from": null,
+      "available_immediately": true,
+      "availability_unknown": false,
+      "image_url": "https://img.unitedclassifieds.sk/foto/Zml0LWluLzgwMHgyMDAwL2ZpbHRlcnM6cXVhbGl0eSg4MCk6Zm9ybWF0KHdlYnApL2p1bA==/Z-wPnsLkY_fss?st=5FTEmuW7ebwHRDRHDaYaGjJB9uEJFOi7yaWgOXc9mOU&ts=1798622095&e=0",
+      "category": "2 izbový byt",
+      "description": "Ponúkame na prenájom príjemný, kompletne zariadený 2-izbový byt na Doležalovej ulici v Bratislave, v mestskej časti Ružinov – Trnávka.\n\n Byt s celkovou výmerou 56 m² disponuje dvoma francúzskymi oknami a nachádza sa na 1/4 poschodí v zateplenom bytovom dome bez výťahu.\n\n Byt prešiel rekonštrukciou a prenajíma sa kompletne zariadený vrátane elektrospotrebičov.\n\n Dispozičné riešenie:\n\n- vstupná chodba,\n- samostatná kuchyňa,\n- obývacia izba,\n- spálňa,\n- kúpeľňa,\n- samostatné WC,\n - komora.\n\n Veľkou výhodou bytu je praktické dispozičné riešenie, pričom všetky miestnosti sú nepriechodné.\n\n Parkovanie je možné pred bytovým domom.\n\n Byt je vhodný maximálne pre 2 osoby, nefajčiarov, bez domácich zvierat.\n\n BYT JE VOĽNÝ IHNEĎ. \n\nCENA PRENÁJMU:\n\n- nájomné: 513 €/mesiac,\n- energie a služby: 267 €/mesiac vrátane internetu a káblovej televízie.\n INF:0918 797 709",
+      "balcony": false,
+      "elevator": true,
+      "parking": true,
+      "posted_at": "2026-12-30T09:18:26.832Z",
+      "verified": true,
+      "verified_at": "2026-12-30T11:41:22+00:00",
+      "score": 59,
+      "reasons": [
+        "€513/mo rent",
+        "utilities not stated",
+        "fallback layout 2 rooms",
+        "furnished",
+        "available now",
+        "56 m²"
+      ],
+      "first_seen": "2026-12-30T11:41:51+00:00",
+      "last_seen": "2026-12-30T11:41:51+00:00",
+      "is_new": true
+    },
+    {
+      "id": "198944806",
+      "source": "bazos",
+      "title": "3 -izb byt blízko POLUS a OC CENTRÁL",
+      "url": "https://reality.bazos.sk/inzerat/198944806/3-izb-byt-blizko-polus-a-oc-central.php",
+      "price": 990.0,
+      "total_price": null,
+      "services": null,
+      "area": 88.0,
+      "rooms": null,
+      "layout_raw": null,
+      "layout_class": "primary",
+      "district": null,
+      "furnished": true,
+      "available_from": null,
+      "available_immediately": false,
+      "availability_unknown": true,
+      "image_url": "https://www.bazos.sk/img/1t/806/198944806.jpg",
+      "category": "Byt na prenájom",
+      "description": "Realitná kancelária ponúka na prenájom\nzariadený a vybavený 3- izb byt\nulica ROBOTNÍCKA blízko pri OC CENTRÁL a POLUS\n- byt má 88m2, balkón a aj lóggia\n- byt na 6/6 posch. s  výťahom\n- v byte aj komora\n- v cene aj interNET\nByt je zariadený s kuchyn. linkou a spotrebiče\nsporák, chladnička, umývačka riadu, práčka, tv\nBlízko pri dome obchody, potraviny, kaviarne a atď.\nBlízko Trnavské mýto, OC CENTRÁL, zimný a futbalový štadión, POLUS, AT6T, Nár. tenis centrum NTC\nMesačný nájom 990.-€ plus mes. správc. popl. a energie\nRK TEL.: 0948 315 513, 0903 599 600",
+      "balcony": true,
+      "elevator": true,
+      "parking": false,
+      "posted_at": "2026-12-30",
+      "verified": true,
+      "verified_at": "2026-12-30T11:41:22+00:00",
+      "score": 59,
+      "reasons": [
+        "€990/mo rent",
+        "utilities not stated",
+        "layout 3+ rooms",
+        "furnished",
+        "availability date unknown",
+        "88 m²"
+      ],
+      "first_seen": "2026-12-30T11:41:51+00:00",
+      "last_seen": "2026-12-30T11:41:51+00:00",
+      "is_new": true
     },
     {
       "id": "Juz1pQciTpe",
@@ -3754,7 +4297,7 @@
       "parking": true,
       "posted_at": "2026-12-27T19:08:53.620Z",
       "verified": true,
-      "verified_at": "2026-12-30T05:13:15+00:00",
+      "verified_at": "2026-12-30T11:41:22+00:00",
       "score": 58,
       "reasons": [
         "€695/mo rent",
@@ -3765,7 +4308,7 @@
         "50 m²"
       ],
       "first_seen": "2026-12-29T04:53:39+00:00",
-      "last_seen": "2026-12-30T05:13:33+00:00",
+      "last_seen": "2026-12-30T11:41:51+00:00",
       "is_new": false
     },
     {
@@ -3832,7 +4375,7 @@
       "parking": true,
       "posted_at": "2026-12-25T09:40:48.540Z",
       "verified": true,
-      "verified_at": "2026-12-30T05:13:15+00:00",
+      "verified_at": "2026-12-30T11:41:22+00:00",
       "score": 58,
       "reasons": [
         "€560/mo rent",
@@ -3843,7 +4386,7 @@
         "50 m²"
       ],
       "first_seen": "2026-12-29T04:53:39+00:00",
-      "last_seen": "2026-12-30T05:13:33+00:00",
+      "last_seen": "2026-12-30T11:41:51+00:00",
       "is_new": false
     },
     {
@@ -3871,7 +4414,7 @@
       "parking": true,
       "posted_at": "2026-12-26T10:03:46.234Z",
       "verified": true,
-      "verified_at": "2026-12-30T05:13:15+00:00",
+      "verified_at": "2026-12-30T11:41:22+00:00",
       "score": 58,
       "reasons": [
         "€980/mo rent",
@@ -3882,7 +4425,7 @@
         "49.22 m²"
       ],
       "first_seen": "2026-12-29T04:53:39+00:00",
-      "last_seen": "2026-12-30T05:13:33+00:00",
+      "last_seen": "2026-12-30T11:41:51+00:00",
       "is_new": false
     },
     {
@@ -3910,7 +4453,7 @@
       "parking": true,
       "posted_at": "2026-12-29T17:42:18.419Z",
       "verified": true,
-      "verified_at": "2026-12-30T05:13:15+00:00",
+      "verified_at": "2026-12-30T11:41:22+00:00",
       "score": 58,
       "reasons": [
         "€700/mo rent",
@@ -3921,7 +4464,7 @@
         "52 m²"
       ],
       "first_seen": "2026-12-29T17:59:55+00:00",
-      "last_seen": "2026-12-30T05:13:33+00:00",
+      "last_seen": "2026-12-30T11:41:51+00:00",
       "is_new": false
     },
     {
@@ -3949,7 +4492,7 @@
       "parking": true,
       "posted_at": "2026-12-29",
       "verified": true,
-      "verified_at": "2026-12-30T05:13:15+00:00",
+      "verified_at": "2026-12-30T11:41:22+00:00",
       "score": 58,
       "reasons": [
         "€560/mo rent",
@@ -3960,7 +4503,7 @@
         "50 m²"
       ],
       "first_seen": "2026-12-29T18:18:26+00:00",
-      "last_seen": "2026-12-30T05:13:33+00:00",
+      "last_seen": "2026-12-30T11:41:51+00:00",
       "is_new": false
     },
     {
@@ -3988,7 +4531,7 @@
       "parking": true,
       "posted_at": "2026-12-29",
       "verified": true,
-      "verified_at": "2026-12-30T05:13:15+00:00",
+      "verified_at": "2026-12-30T11:41:22+00:00",
       "score": 58,
       "reasons": [
         "€550/mo rent",
@@ -3999,8 +4542,47 @@
         "50 m²"
       ],
       "first_seen": "2026-12-29T18:48:33+00:00",
-      "last_seen": "2026-12-30T05:13:33+00:00",
+      "last_seen": "2026-12-30T11:41:51+00:00",
       "is_new": false
+    },
+    {
+      "id": "198940085",
+      "source": "bazos",
+      "title": "ENZO I Prenájom 2i byt SKYPARK 4 s parkovaním",
+      "url": "https://reality.bazos.sk/inzerat/198940085/enzo-i-prenajom-2i-byt-skypark-4-s-parkovanim.php",
+      "price": 990.0,
+      "total_price": 990.0,
+      "services": null,
+      "area": 50.0,
+      "rooms": null,
+      "layout_raw": "2 rooms",
+      "layout_class": "fallback",
+      "district": "Staré Mesto",
+      "furnished": true,
+      "available_from": null,
+      "available_immediately": false,
+      "availability_unknown": true,
+      "image_url": "https://www.bazos.sk/img/1t/085/198940085.jpg",
+      "category": "Byt na prenájom",
+      "description": "Typ: 2-izbový byt\nUlica: Bottova\nObec: Bratislava-Staré Mesto\nENZO REAL ESTATE ponúka na prenájom\n2-izbový byt v novom rezidenčnom komplexe SKY PARK 4 , v blízkosti historického centra mesta a nábrežia Dunaja. Populárny obytný komplex sa nachádza v modernom novovznikajúcom centre mesta - downtowne.\nKomletne moderne zariadený designový 2-izbový byt s plochou 50 m2 ,  loggia 5 m2 , kobka a parkovacie miesto . Byt sa nachádza  na  4. poschodí s krásnym výhľadom.\nO Váš komfort sa postará 24/7 hodinová recepcia, SBS, kamerový systém. Štyri rýchlovýťahy.\nDISPOZÍCIA:\n- vstupná chodba\n- veľká obývacia izba prepojená s otvorenou  kuchyňou  a  jedálenskou časťou\n- samostatná vzdušná spálňa\n- priestranná kúpeľňa s  toaletou\n- veľká loggia so vstupom tak z obývacej izby ako aj spálne poteší asi každého milovníka nadčasových výhľadov na modernú architektúru\nVYBAVENIE:\nKompletne štýlovo zariadený byt, kuchynská linka so zabudovanými spotrebičmi ,  jedálenské sedenie so stoličkami,  sedačka . V byte je dostatok úložných priestorov.\nParkovanie je vnútorné . V garáži Sky Park 4 sa nachádza aj umývačka bicyklov. Verejná top moderná E.ON Drive nabíjacia stanica pre elektromobily hneď vedľa.\nLOKALITA:\nByt sa nachádza v TOP modernom rezidenčnom komplexe SKY PARK 4 s rozsiahlym mestským parkom (športoviská, oddychové zóny, detské ihriská). Komplex je v blízkosti historického centra mesta s množstvom kultúrnych a spoločenských podujatí, ako aj nákupného centra EUROVEA (obchody, služby, kiná, kaviarne, reštaurácie, posilňovne), MHD (kvalitná dostupnosť na verejnú dopravu, NIVY), SND - Slovenské národné divadlo. Blizko Dunaja s množstvom športových možností na hrádzi a cez prekrásne bratislavské mosty (beh, bicykel, korčule, workouty, atď...).\nCENA  PRENÁJMU :       1.370,- €  vrátane  energií,  službieb a parkovacieho miesta\nPrenájom                990 €\nZálohové predpisy 280 € / bez internetu/\nParking                   100 €\nPri podpise  zmluvy sa platí 1x prenájom, 1x depozit  , 1x provízia RK.\nKontaktná osoba: Ing. Ľubomíra Šimková, 📞 00421 905612848 ✉️ lubomira(at)enzoreal. sk\n©Text a fotografie sú autorským dielom a majetkom realitnej kancelárie Enzo Real Estate FR, s.r.o.\nStatus: aktívne\nVlastníctvo: osobné\nÚžitková plocha: 50 m2\nStav: novostavba\nPočet izieb: 2\nLoggia: áno\nSklad: áno\nPoschodie: 4\nCelková plocha: 50 m2\nPočet logií: 1",
+      "balcony": true,
+      "elevator": false,
+      "parking": true,
+      "posted_at": "2026-12-30",
+      "verified": true,
+      "verified_at": "2026-12-30T11:41:22+00:00",
+      "score": 58,
+      "reasons": [
+        "€990/mo rent",
+        "€990 all-in",
+        "fallback layout 2 rooms",
+        "furnished",
+        "availability date unknown",
+        "50 m²"
+      ],
+      "first_seen": "2026-12-30T11:41:51+00:00",
+      "last_seen": "2026-12-30T11:41:51+00:00",
+      "is_new": true
     },
     {
       "id": "JuRTtlMCX97",
@@ -4065,7 +4647,7 @@
       "parking": true,
       "posted_at": "2026-12-28T11:34:25.856Z",
       "verified": true,
-      "verified_at": "2026-12-30T05:13:15+00:00",
+      "verified_at": "2026-12-30T11:41:22+00:00",
       "score": 57,
       "reasons": [
         "€900/mo rent",
@@ -4076,7 +4658,7 @@
         "80 m²"
       ],
       "first_seen": "2026-12-29T04:53:39+00:00",
-      "last_seen": "2026-12-30T05:13:33+00:00",
+      "last_seen": "2026-12-30T11:41:51+00:00",
       "is_new": false
     },
     {
@@ -4141,7 +4723,7 @@
       "parking": false,
       "posted_at": "2026-12-25T11:21:54.391Z",
       "verified": true,
-      "verified_at": "2026-12-30T05:13:15+00:00",
+      "verified_at": "2026-12-30T11:41:22+00:00",
       "score": 57,
       "reasons": [
         "€950/mo rent",
@@ -4152,7 +4734,7 @@
         "77 m²"
       ],
       "first_seen": "2026-12-29T04:53:39+00:00",
-      "last_seen": "2026-12-30T05:13:33+00:00",
+      "last_seen": "2026-12-30T11:41:51+00:00",
       "is_new": false
     },
     {
@@ -4526,7 +5108,7 @@
       "parking": true,
       "posted_at": "2026-12-28T19:43:28.503Z",
       "verified": true,
-      "verified_at": "2026-12-30T05:13:15+00:00",
+      "verified_at": "2026-12-30T11:41:22+00:00",
       "score": 56,
       "reasons": [
         "€750/mo rent",
@@ -4536,7 +5118,7 @@
         "available now"
       ],
       "first_seen": "2026-12-29T04:53:39+00:00",
-      "last_seen": "2026-12-30T05:13:33+00:00",
+      "last_seen": "2026-12-30T11:41:51+00:00",
       "is_new": false
     },
     {
@@ -4564,7 +5146,7 @@
       "parking": true,
       "posted_at": "2026-12-29T15:23:03.255Z",
       "verified": true,
-      "verified_at": "2026-12-30T05:13:15+00:00",
+      "verified_at": "2026-12-30T11:41:22+00:00",
       "score": 56,
       "reasons": [
         "€900/mo rent",
@@ -4575,7 +5157,7 @@
         "66.2 m²"
       ],
       "first_seen": "2026-12-29T17:12:11+00:00",
-      "last_seen": "2026-12-30T05:13:33+00:00",
+      "last_seen": "2026-12-30T11:41:51+00:00",
       "is_new": false
     },
     {
@@ -4642,7 +5224,7 @@
       "parking": false,
       "posted_at": "2026-12-29",
       "verified": true,
-      "verified_at": "2026-12-30T05:13:15+00:00",
+      "verified_at": "2026-12-30T11:41:22+00:00",
       "score": 56,
       "reasons": [
         "€580/mo rent",
@@ -4653,7 +5235,7 @@
         "45 m²"
       ],
       "first_seen": "2026-12-29T22:50:41+00:00",
-      "last_seen": "2026-12-30T05:13:33+00:00",
+      "last_seen": "2026-12-30T11:41:51+00:00",
       "is_new": false
     },
     {
@@ -4758,7 +5340,7 @@
       "parking": true,
       "posted_at": "2026-12-29",
       "verified": true,
-      "verified_at": "2026-12-30T05:13:15+00:00",
+      "verified_at": "2026-12-30T11:41:22+00:00",
       "score": 56,
       "reasons": [
         "€970/mo rent",
@@ -4769,8 +5351,124 @@
         "67.94 m²"
       ],
       "first_seen": "2026-12-29T17:12:11+00:00",
-      "last_seen": "2026-12-30T05:13:33+00:00",
+      "last_seen": "2026-12-30T11:41:51+00:00",
       "is_new": false
+    },
+    {
+      "id": "198943936",
+      "source": "bazos",
+      "title": "Ponúkam moderné zariadený 2-izbovy byt",
+      "url": "https://reality.bazos.sk/inzerat/198943936/ponukam-moderne-zariadeny-2-izbovy-byt.php",
+      "price": 600.0,
+      "total_price": null,
+      "services": null,
+      "area": 52.0,
+      "rooms": null,
+      "layout_raw": "2 rooms",
+      "layout_class": "fallback",
+      "district": "Rača",
+      "furnished": true,
+      "available_from": null,
+      "available_immediately": true,
+      "availability_unknown": false,
+      "image_url": "https://www.bazos.sk/img/1t/936/198943936.jpg",
+      "category": "Byt na prenájom",
+      "description": "BEZ PROVÍZIE REALITKY – prenajíma priamo majiteľ\nHľadáte byt, do ktorého si prinesiete len kufor? 2-izbový byt (52 m²) na Račianskej ulici 24K je po kompletnej rekonštrukcii, čerstvo vymaľovaný a plne zariadený. Nemusíte kupovať nič – ani hrnce, ani pračku, ani televízor.\nV byte nájdete:\n- obývačku prepojenú s kuchyňou na mieru (chladnička, umývačka, rúra, mikrovlnka, sklokeramická doska)\n- samostatnú spálňu s vstavanými skriňami\n- kúpeľňu so sprchovým kútom a WC\n- práčku, TV, internet\n- kompletný riad, príbor, hrnce, kanvicu\n- klimatizáciu – v lete k nezaplateniu\n- balkón a 2 pivnice\nLokalita:\nBratislava Račianska ulica 24K\ntehlový dom so 6 bytmi vo vchode, 4. poschodie\nBlízko školy, MHD, park aj nákupné centrá pešo. Parkovanie pri dome vždy voľné.\nCena: 600€/mesiac VŠETKO V CENE – energie, správa aj internet\nDepozit: 400€\nVoľné ihneď. Ideálne pre jednotlivca alebo pár.\nAk máš záujem o obhliadku alebo rezervovať si chceš bytik neváhaj má kontaktovať na WhatsApp 0952795055",
+      "balcony": true,
+      "elevator": false,
+      "parking": true,
+      "posted_at": "2026-12-30",
+      "verified": true,
+      "verified_at": "2026-12-30T11:41:22+00:00",
+      "score": 56,
+      "reasons": [
+        "€600/mo rent",
+        "utilities not stated",
+        "fallback layout 2 rooms",
+        "furnished",
+        "available now",
+        "52 m²"
+      ],
+      "first_seen": "2026-12-30T11:41:51+00:00",
+      "last_seen": "2026-12-30T11:41:51+00:00",
+      "is_new": true
+    },
+    {
+      "id": "198943535",
+      "source": "bazos",
+      "title": "BA/RUŽINOV-Prenájom prerobeného 2i bytu s balkónom v super l",
+      "url": "https://reality.bazos.sk/inzerat/198943535/baruzinov-prenajom-prerobeneho-2i-bytu-s-balkonom-v-super-l.php",
+      "price": 650.0,
+      "total_price": null,
+      "services": null,
+      "area": 42.0,
+      "rooms": null,
+      "layout_raw": "2 rooms",
+      "layout_class": "fallback",
+      "district": "Ružinov",
+      "furnished": true,
+      "available_from": null,
+      "available_immediately": true,
+      "availability_unknown": false,
+      "image_url": "https://www.bazos.sk/img/1t/535/198943535.jpg",
+      "category": "Byt na prenájom",
+      "description": "Exkluzívne ponúkame na  dlhodobý prenájom slnečný, vkusne a kompletne zrekonštruovaný menší 2-izbový byt vo vyhľadávanej lokalite Ružinova na Trenčianskej ulici. Byt prešiel v roku 2026 úplnou rekonštrukciou – nový nájomca bude mať možnosť užívať si čistý, moderný priestor v stave novostavby.\nZákladné parametre:\n* Lokalita: Bratislava – Ružinov, Trenčianska ulica\n* Dispozícia: menší 2-izbový byt (samostatná spálňa + obývačka spojená s kuchyňou)\n* Výmera: 42 m² + balkón 2,8 m²\n* Stav: Kompletná rekonštrukcia (2026)\nDispozičné riešenie a vybavenie:\n* Obývacia izba s kuchyňou: Priestranná a presvetlená denná časť s priamym vstupom na balkón. Súčasťou je veľká kuchynská linka vybavená novými vstavanými spotrebičmi vrátane chladničky a umývačky riadu.\n* Spálňa: Samostatná, útulná spálňa vybavená šatníkovou skriňou, ideálna na nerušený oddych po práci.\n* Kúpeľňa: Väčšia, moderná kúpeľňa so sprchovacím kútom a toaletou.\n* Chodba: Praktická vstupná chodba s úložným priestorom (skriňa).\nLokalita a občianska vybavenosť:\nTrenčianska ulica ponúka skvelú kombináciu pokojného bývania a výbornej dostupnosti do centra mesta aj na hlavné dopravné ťahy. V bezprostrednej pešej dostupnosti sa nachádza kompletná občianska vybavenosť – potraviny Lidl, obľúbené kaviarne, reštaurácie, lekárne,  či zastávky MHD.\nByt sa prenajíma kompletne zariadený a je k dispozícii ihneď. Je výborným riešením bývania pre jednotlivca, prípadne pracujúcich pár bez zvierat.\nByt je určený pre nefajčiarov.\nCena mesačného nájmu je vo výške 650€ + 200€ je cena energii vrátane internetu . V prípade 2 osôb sa cena energii navýši o 50 €.\nPri podpise nájomnej zmluvy sa skladá kaucia vo výške jednomesačného nájmu s energiami, ktorá je vratná po uplynutí nájomnej zmluvy a provízia realitnej kancelárie vo výške 800 €.\nV prípade záujmu o obhliadky ma neváhajte kontaktovať na tel. čísle +421 908 665 074.\nDodatok k cene: K cene nájmu budú prirátané energie, +energie\nObytná plocha: 44.52m²\nCelková rozloha: 41.76m²\nÚžitková plocha: 44.52m²\nVlastníctvo: osobné\nStav: úplne prerobený\nOdvoz odpadu: áno - separovaný\nPlyn: nie\nInternet: optika\nKúpeľňa: sprchovací kút\nBalkón: áno\nLódžia: nie\nTerasa: nie\nPivnica: áno\nGaráž: nie\nVýťah: áno\nParkovanie: verejné\nPostavené z: tehla\nZariadenie: zariadený\nZateplený objekt: áno\nKrb: nie\nKlimatizácia: nie\nKáblová televízia: áno\nEnergetický certifikát: áno\nPredzáhradka: nie\nBezbariérový prístup : áno\nOkná: plastové\nOrientácia: východná",
+      "balcony": true,
+      "elevator": true,
+      "parking": true,
+      "posted_at": "2026-12-30",
+      "verified": true,
+      "verified_at": "2026-12-30T11:41:22+00:00",
+      "score": 56,
+      "reasons": [
+        "€650/mo rent",
+        "utilities not stated",
+        "fallback layout 2 rooms",
+        "furnished",
+        "available now"
+      ],
+      "first_seen": "2026-12-30T11:41:51+00:00",
+      "last_seen": "2026-12-30T11:41:51+00:00",
+      "is_new": true
+    },
+    {
+      "id": "Ju-dYDHmfSQ",
+      "source": "reality",
+      "title": "Koliba Stráže - 2i byt s predzáhradkou a výhľadom",
+      "url": "https://www.reality.sk/byty/koliba-straze-2i-byt-s-predzahradkou-a-vyhladom/Ju-dYDHmfSQ/",
+      "price": 990.0,
+      "total_price": 990.0,
+      "services": null,
+      "area": 52.0,
+      "rooms": null,
+      "layout_raw": "2 rooms",
+      "layout_class": "fallback",
+      "district": "Nové Mesto",
+      "furnished": true,
+      "available_from": null,
+      "available_immediately": false,
+      "availability_unknown": true,
+      "image_url": "https://img.unitedclassifieds.sk/foto/MjY4eDIwNi9maWx0ZXJzOnF1YWxpdHkoODApL2p1bA==/b2QR0zXrt_fss?st=QmVblua_unxNBRmgTFTWmsU6VZ3t7wFRz3BSgbhkVpg&ts=1738944542&e=0",
+      "category": "Byt na prenájom",
+      "description": "Prvá Realitná Kancelária Vám ponúka na prenájom jedinečný, moderný a extrémne tichý 2 izbový byt s udržiavanou predzáhradkou v 10 ročnej novostavbe s dychberúcim výhľadom na monumenty Bratislavy v komornej atmosfére Koliba - Stráže na Jaskovom Rade. \n \nByt sa nachádza v uzatvorenom areáli s vyhrievanou prístupovou komunikáciou v druhej veži od cesty, veža B (len 9 bytov) s krásnou vnútornou záhradou a detským ihriskom, o ktoré sa stará celoročne záhradník.\nSamotný byt má rozlohu 52m2 plus 90m2 predzáhradka, ktorá sa tiahne okolo celého bytu.\nOrientovaná je na juho-východ takže predzáhradka je využiteľná takmer celý deň, aj počas tých najväčších horúčau keďže ak svieti slnko na východe juh je v chládku a nopak. \n \nVýhľad z predzáhradky je na takmer všetky monumenty mesta Bratislava a to hlavne: Bratislavský hrad, Slavín, Dóm sv. Martina, UFO a Hradný kopec - Horský park.\nPredzáhradka je udržiavaná, trávu netreba kosiť, hnojiť či polievať nakoľko je umelá (dvojvrstvová - najdôverihodnejšia imitácia reálnej trávy, zelená po celý rok).\n \nNeodmysliteľnou súčasťou a dotvorenia celku bytu, prostredia, jedinečnosti a exkluzívneho výhladu je aj murovaná podesta, z ktorej si viete užiť jedinečný výhľad na Bratislavu či už s rannou kávou alebo s pohárom vína v noci na  osvetlený Hrad či Slavín.\n \n Byt sa prenajíma kompletne zariadený tak ako je na fotkách.\n \nCena prenájmu vrátane energií: 990e \nCena prenájmu parkovacieho státia: 80e \n \n Bez zvierat. Bez detí.\n \n V prípade ak Vás naša ponuka oslovila, neváhajte nás kontaktovať ohladom obhliadky\n \n Ing. Filip Jamriška\n 0905 38 55 33\n",
+      "balcony": false,
+      "elevator": false,
+      "parking": true,
+      "posted_at": "2025-02-07",
+      "verified": true,
+      "verified_at": "2026-12-30T11:41:22+00:00",
+      "score": 56,
+      "reasons": [
+        "€990/mo rent",
+        "€990 all-in",
+        "fallback layout 2 rooms",
+        "furnished",
+        "availability date unknown",
+        "52 m²"
+      ],
+      "first_seen": "2026-12-30T11:41:51+00:00",
+      "last_seen": "2026-12-30T11:41:51+00:00",
+      "is_new": true
     },
     {
       "id": "Juc2mKu8F3T",
@@ -4797,7 +5495,7 @@
       "parking": false,
       "posted_at": "2026-12-25T11:43:39.953Z",
       "verified": true,
-      "verified_at": "2026-12-30T05:13:15+00:00",
+      "verified_at": "2026-12-30T11:41:22+00:00",
       "score": 54,
       "reasons": [
         "€800/mo rent",
@@ -4808,7 +5506,7 @@
         "48 m²"
       ],
       "first_seen": "2026-12-29T04:53:39+00:00",
-      "last_seen": "2026-12-30T05:13:33+00:00",
+      "last_seen": "2026-12-30T11:41:51+00:00",
       "is_new": false
     },
     {
@@ -4874,7 +5572,7 @@
       "parking": false,
       "posted_at": "2026-12-29",
       "verified": true,
-      "verified_at": "2026-12-30T05:13:15+00:00",
+      "verified_at": "2026-12-30T11:41:22+00:00",
       "score": 54,
       "reasons": [
         "€820/mo rent",
@@ -4884,8 +5582,124 @@
         "from 2027-02-01"
       ],
       "first_seen": "2026-12-29T17:12:11+00:00",
-      "last_seen": "2026-12-30T05:13:33+00:00",
+      "last_seen": "2026-12-30T11:41:51+00:00",
       "is_new": false
+    },
+    {
+      "id": "198948300",
+      "source": "bazos",
+      "title": "NA PRENÁJOM 2-izbový  zariadený  byt  OVOCNE SADY, BA",
+      "url": "https://reality.bazos.sk/inzerat/198948300/na-prenajom-2-izbovy-zariadeny-byt-ovocne-sady-ba.php",
+      "price": 700.0,
+      "total_price": null,
+      "services": null,
+      "area": 42.0,
+      "rooms": null,
+      "layout_raw": "2 rooms",
+      "layout_class": "fallback",
+      "district": null,
+      "furnished": true,
+      "available_from": "2026-01-04",
+      "available_immediately": false,
+      "availability_unknown": false,
+      "image_url": "https://www.bazos.sk/img/1t/300/198948300.jpg",
+      "category": "Byt na prenájom",
+      "description": "NA PRENÁJOM 2-izbový  zariadený  byt   s balkonom a KLIMATIZACIOU  , na 3. poschodí   rezidenčného komplexu Ovocné Sady   , Ivánska cesta 32K , Bratislava.\nDispozíciu tvorí vstupná chodba, obývačka s kuchynou , spálňa , kúpeľna s vaňou a WC .\nKuchynská linka so spotrebičmi – vstavaná chladnička, umývačka , varná doska  a elektrická rura , mikrovlnka .  K dispozícii pračka s integrovanou sušičkou.\nCelková výmera bytu je 42m2\nV cene vnútorné parkovacie miesto v podzemnej  Garáži je priamo v budove , dostupné výťahom ,\ncena 700€  + 150 energie a internet + 50 podzemne parkovanie  = 900€  .   možny prenajom aj bez parkingu.\nDepozit 900€ je  podmienkou,\nByt je vhodný pre maximálne 2 osoby nefajčiarov. Domáce zvieratá nie sú povolené.\nByt je k prenájmu od 4.1.2026  do 31.3.2026 to znamená na 2,5 mesiaca , max 3 mesiace\nneplatíte proviziu RK\nhttps://www.avireal.sk/nehnutelnost/na-prenajom-2-izbovy-byt-podzemny-parking-ovocne-sady/",
+      "balcony": false,
+      "elevator": true,
+      "parking": true,
+      "posted_at": "2026-12-30",
+      "verified": true,
+      "verified_at": "2026-12-30T11:41:22+00:00",
+      "score": 54,
+      "reasons": [
+        "€700/mo rent",
+        "utilities not stated",
+        "fallback layout 2 rooms",
+        "furnished",
+        "from 2026-01-04"
+      ],
+      "first_seen": "2026-12-30T11:41:51+00:00",
+      "last_seen": "2026-12-30T11:41:51+00:00",
+      "is_new": true
+    },
+    {
+      "id": "JueBdW-Nzw2",
+      "source": "nehnutelnosti",
+      "title": "2 izbový byt po rekonštrukcii, Mozartova ul., Bratislava - Staré Mesto",
+      "url": "https://www.nehnutelnosti.sk/detail/JueBdW-Nzw2/2-izbovy-byt-po-rekonstrukcii-mozartova-ul-bratislava-stare-mesto",
+      "price": 740.0,
+      "total_price": null,
+      "services": null,
+      "area": 50.0,
+      "rooms": 2,
+      "layout_raw": "2 rooms",
+      "layout_class": "fallback",
+      "district": "Staré Mesto",
+      "furnished": true,
+      "available_from": null,
+      "available_immediately": true,
+      "availability_unknown": false,
+      "image_url": "https://img.unitedclassifieds.sk/foto/Zml0LWluLzgwMHgyMDAwL2ZpbHRlcnM6cXVhbGl0eSg4MCk6Zm9ybWF0KHdlYnApL2p1bA==/wBhHgCFwi_fss?st=O1-LxfON-xmOVlrXsTcWEOj5mu4XUFogbgJjsDhl424&ts=1798622357&e=0",
+      "category": "2 izbový byt",
+      "description": "Popis:\nPonúkame Vám  na dlhodobý prenájom  2-izbový byt na 4/5 p. na vyhľadávanej Mozartovej ulici v Starom Meste, v tesnej blízkosti Horského parku. Byt má výmeru 50 m2 a prenajíma sa kompletne zariadený. Byt je voľný ihneď, ideálny pre jednotlivca alebo pár. \n\nPodmienky prenájmu\n\n- Vhodný pre max. 2 osoby, bez zvierat, bez detí.\n- Cena za prenájom 740,- Eur + 200,- EUR energie (bez internetu)\n- Dostupnosť: voľný ihneď\n- Platby pri podpise Nájomnej zmluvy: \n1x mesačné nájomé vrátane energií 940,- €\n1x depozit\nProvízia pre realitnú kanceláriu \n\n\nLokalita\n\nByt sa nacháda len pár krokov od Horského parku na ranný beh či víkendové prechádzky, a zároveň s rýchym napojením do centra Bratislavy. \n\nParkovanie bez starostí: \n\nUlica nepatrí do spoplatnenej zóny PAAS. Na verených miestach v okolí zaparkujete bezplatne a bez problémov\n\n\nZaujala Vás táto ponuka? Ozvite sa nám a dohodneme si obhliadku:\n\nKontakt na  makléra:\nMgr. Veronika Hrehová\nDumbo real\nTel. kontakt: 0949 020 701\nE-mail: hrehova@dumboreal.sk\n\nDispozícia a stav:\nkompletná rekonštrukcia\n\nLokalita:\nBratislava - Staré Mesto",
+      "balcony": false,
+      "elevator": false,
+      "parking": true,
+      "posted_at": "2026-12-30T09:31:25.980Z",
+      "verified": true,
+      "verified_at": "2026-12-30T11:41:22+00:00",
+      "score": 54,
+      "reasons": [
+        "€740/mo rent",
+        "utilities not stated",
+        "fallback layout 2 rooms",
+        "furnished",
+        "available now",
+        "50 m²"
+      ],
+      "first_seen": "2026-12-30T11:41:51+00:00",
+      "last_seen": "2026-12-30T11:41:51+00:00",
+      "is_new": true
+    },
+    {
+      "id": "198944424",
+      "source": "bazos",
+      "title": "2 izbový byt po rekonštrukcii, Mozartova ul., Bratislava",
+      "url": "https://reality.bazos.sk/inzerat/198944424/2-izbovy-byt-po-rekonstrukcii-mozartova-ul-bratislava.php",
+      "price": 740.0,
+      "total_price": null,
+      "services": null,
+      "area": 50.0,
+      "rooms": null,
+      "layout_raw": "2 rooms",
+      "layout_class": "fallback",
+      "district": "Staré Mesto",
+      "furnished": true,
+      "available_from": null,
+      "available_immediately": true,
+      "availability_unknown": false,
+      "image_url": "https://www.bazos.sk/img/1t/424/198944424.jpg",
+      "category": "Byt na prenájom",
+      "description": "Popis:\nPonúkame Vám na dlhodobý prenájom 2-izbový byt na 4/5 p. na vyhľadávanej Mozartovej ulici v Starom Meste, v tesnej blízkosti Horského parku. Byt má výmeru 50 m2 a prenajíma sa kompletne zariadený. Byt je voľný ihneď, ideálny pre jednotlivca alebo pár.\nPodmienky prenájmu\n- Vhodný pre max. 2 osoby, bez zvierat, bez detí.\n- Cena za prenájom 740,- Eur + 200,- EUR energie (bez internetu)\n- Dostupnosť: voľný ihneď\n- Platby pri podpise Nájomnej zmluvy:\n1x mesačné nájomé vrátane energií 940,- €\n1x depozit\nProvízia pre realitnú kanceláriu\nLokalita\nByt sa nacháda len pár krokov od Horského parku na ranný beh či víkendové prechádzky, a zároveň s rýchym napojením do centra Bratislavy.\nParkovanie bez starostí:\nUlica nepatrí do spoplatnenej zóny PAAS. Na verených miestach v okolí zaparkujete bezplatne a bez problémov\nZaujala Vás táto ponuka? Ozvite sa nám a dohodneme si obhliadku:\nKontakt na makléra:\nMgr. Veronika Hrehová\nDumbo real\nTel. kontakt: 0949 020 701\nE-mail:\nDispozícia a stav:\nkompletná rekonštrukcia\nLokalita:\nBratislava - Staré Mesto\nÚžitková plocha: 50 m²\nZastavaná plocha: 0 m²\nPlocha pozemku: 0 m²\nPočet izieb: 2\nPoschodie: 4\nPočet nadzemných podlaží: 5\nRok výstavby: 1990\nStav nehnuteľnosti: Kompletná rekonštrukcia\nEnergetický certifikát: Žiadny\nMateriál stavby: Panel\nMena: EUR\nJednotka ceny: Za mesiac\nEnergie: 200\nUmiestnenie: Vyššie poschodie",
+      "balcony": false,
+      "elevator": false,
+      "parking": true,
+      "posted_at": "2026-12-30",
+      "verified": true,
+      "verified_at": "2026-12-30T11:41:22+00:00",
+      "score": 54,
+      "reasons": [
+        "€740/mo rent",
+        "utilities not stated",
+        "fallback layout 2 rooms",
+        "furnished",
+        "available now",
+        "50 m²"
+      ],
+      "first_seen": "2026-12-30T11:41:51+00:00",
+      "last_seen": "2026-12-30T11:41:51+00:00",
+      "is_new": true
     },
     {
       "id": "JuUth0qv226",
@@ -4927,6 +5741,45 @@
       "is_new": false
     },
     {
+      "id": "Jun6aef4wmC",
+      "source": "nehnutelnosti",
+      "title": "NA PRENÁJOM | Úplne nový 2i byt s balkónom v projekte Čerešne",
+      "url": "https://www.nehnutelnosti.sk/detail/Jun6aef4wmC/na-prenajom-uplne-novy-2i-byt-s-balkonom-v-projekte-ceresne",
+      "price": 850.0,
+      "total_price": 1100.0,
+      "services": null,
+      "area": 52.0,
+      "rooms": null,
+      "layout_raw": "2 rooms",
+      "layout_class": "fallback",
+      "district": null,
+      "furnished": true,
+      "available_from": null,
+      "available_immediately": false,
+      "availability_unknown": true,
+      "image_url": "https://img.unitedclassifieds.sk/foto/Zml0LWluLzgwMHgyMDAwL2ZpbHRlcnM6cXVhbGl0eSg4MCk6Zm9ybWF0KHdlYnApL2p1bA==/Li5jVxsYp_fss?st=EpqBFBT7WMDKAgzKY6LcT_mDDS-JJnn0hExfDmg1ph4&ts=1798626834&e=0",
+      "category": "2 izbový byt",
+      "description": "NA PRENÁJOM | Úplne nový byt s balkónom v projekte Čerešne\n\nBuďte prvými nájomníkmi. V tomto byte ešte nikto nebýval.\n\nV novostavbe Čerešne ponúkam na prenájom luxusne zariadený byt s výmerou 55 m², balkónom a pekným výhľadom. Nachádza sa na 4. poschodí z 15 v bytovom dome s tromi výťahmi.\n\nObývacia izba s pohodlnou rohovou sedačkou je prepojená s jedálenským kútom a kuchyňou so vstavanými spotrebičmi. Teplé tóny dreva a príjemné osvetlenie dodávajú interiéru útulnosť. Vstavané skrine ponúkajú dostatok úložného priestoru a k bytu prislúcha aj pivničná kobka.\n\nKúpeľňa je vybavená vaňou so sklenenou zástenou, práčkou aj samostatnou sušičkou. V okolí je dobrá občianska vybavenosť a dopravná dostupnosť. V prípade záujmu si môžete prenajať aj podzemné garážové státie na −1. podlaží.\n\nCena prenájmu\n\n* 850 € mesačne – čisté nájomné\n* 250 € mesačne – energie a služby vrátane elektriny, TV a internetu\n* 80 € mesačne – voliteľné podzemné garážové státie\n\nSpolu 1 100 € mesačne bez parkovania alebo 1 180 € mesačne s garážovým státím.\n\nAk vás byt zaujal, ozvite sa mi. Rada vám ho ukážem osobne.",
+      "balcony": true,
+      "elevator": true,
+      "parking": true,
+      "posted_at": "2026-12-30T10:35:41.986Z",
+      "verified": true,
+      "verified_at": "2026-12-30T11:41:22+00:00",
+      "score": 53,
+      "reasons": [
+        "€850/mo rent",
+        "€1100 all-in (over €1000)",
+        "fallback layout 2 rooms",
+        "furnished",
+        "availability date unknown",
+        "52 m²"
+      ],
+      "first_seen": "2026-12-30T11:41:51+00:00",
+      "last_seen": "2026-12-30T11:41:51+00:00",
+      "is_new": true
+    },
+    {
       "id": "Ju891tWyHHS",
       "source": "nehnutelnosti",
       "title": "Nádherný luxusný byt na prenájom v historickom centre mesta",
@@ -4951,7 +5804,7 @@
       "parking": false,
       "posted_at": "2026-12-27T15:11:12.983Z",
       "verified": true,
-      "verified_at": "2026-12-30T05:13:15+00:00",
+      "verified_at": "2026-12-30T11:41:22+00:00",
       "score": 52,
       "reasons": [
         "€1000/mo rent",
@@ -4962,7 +5815,7 @@
         "80 m²"
       ],
       "first_seen": "2026-12-29T04:53:39+00:00",
-      "last_seen": "2026-12-30T05:13:33+00:00",
+      "last_seen": "2026-12-30T11:41:51+00:00",
       "is_new": false
     },
     {
@@ -4990,7 +5843,7 @@
       "parking": true,
       "posted_at": "2026-12-29",
       "verified": true,
-      "verified_at": "2026-12-30T05:13:15+00:00",
+      "verified_at": "2026-12-30T11:41:22+00:00",
       "score": 52,
       "reasons": [
         "€999/mo rent",
@@ -5001,7 +5854,7 @@
         "92 m²"
       ],
       "first_seen": "2026-12-29T17:12:11+00:00",
-      "last_seen": "2026-12-30T05:13:33+00:00",
+      "last_seen": "2026-12-30T11:41:51+00:00",
       "is_new": false
     },
     {
@@ -5029,7 +5882,7 @@
       "parking": false,
       "posted_at": "2026-12-29",
       "verified": true,
-      "verified_at": "2026-12-30T05:13:15+00:00",
+      "verified_at": "2026-12-30T11:41:22+00:00",
       "score": 52,
       "reasons": [
         "€800/mo rent",
@@ -5039,7 +5892,7 @@
         "available now"
       ],
       "first_seen": "2026-12-29T17:12:11+00:00",
-      "last_seen": "2026-12-30T05:13:33+00:00",
+      "last_seen": "2026-12-30T11:41:51+00:00",
       "is_new": false
     },
     {
@@ -5222,7 +6075,7 @@
       "parking": false,
       "posted_at": "2026-12-29",
       "verified": true,
-      "verified_at": "2026-12-30T05:13:15+00:00",
+      "verified_at": "2026-12-30T11:41:22+00:00",
       "score": 51,
       "reasons": [
         "€550/mo rent",
@@ -5233,7 +6086,7 @@
         "60 m²"
       ],
       "first_seen": "2026-12-29T17:12:11+00:00",
-      "last_seen": "2026-12-30T05:13:33+00:00",
+      "last_seen": "2026-12-30T11:41:51+00:00",
       "is_new": false
     },
     {
@@ -5292,7 +6145,7 @@
       "available_from": null,
       "available_immediately": false,
       "availability_unknown": true,
-      "image_url": "https://www.bazos.sk/img/1t/835/198935835.jpg",
+      "image_url": "https://www.bazos.sk/img/1t/835/198935835.jpg?t=1798622056",
       "category": "Byt na prenájom",
       "description": "Realitná kancelária ponúka na PRENÁJOM\nkomplet zariadený 2- IZB BYT v tichom prostredí\nulica ODBOJÁROV pri zimnom štadióne a blízko OC CENTRÁL\n- byt má 60m2 + balkón\n- byt je na 3 posch. s výťahom\n- k bytu aj pivnica\nBYT je komplet zariadený s kuchyn. linkouu a spotrebiče\nrohová sedačka, manželská posteľ, komody, ROLDOR skrine\nBlízko POLUS, OC CENTRÁL, zimný aj futbal štadión SLOVAN, Národ. tenis. centrum, letné kúpalisko Tehelná pole, Lekárska fakulta, atď.\nMes. nájom 550.-€ plus mes. správc. popl. a energie 300.-€\nPrenájom pre MAX. 2 ZAMESTNANÉ OSOBY = PÁR\nNIE - domáce zv.\nINFO v RK po TELEF.: 0903 599 600, 0948 316 613",
       "balcony": true,
@@ -5300,7 +6153,7 @@
       "parking": false,
       "posted_at": "2026-12-29",
       "verified": true,
-      "verified_at": "2026-12-30T05:13:15+00:00",
+      "verified_at": "2026-12-30T11:41:22+00:00",
       "score": 51,
       "reasons": [
         "€550/mo rent",
@@ -5311,7 +6164,7 @@
         "60 m²"
       ],
       "first_seen": "2026-12-29T22:50:41+00:00",
-      "last_seen": "2026-12-30T05:13:33+00:00",
+      "last_seen": "2026-12-30T11:41:51+00:00",
       "is_new": false
     },
     {
@@ -5378,7 +6231,7 @@
       "parking": true,
       "posted_at": "2026-12-30",
       "verified": true,
-      "verified_at": "2026-12-30T05:13:15+00:00",
+      "verified_at": "2026-12-30T11:41:22+00:00",
       "score": 51,
       "reasons": [
         "€520/mo rent",
@@ -5389,7 +6242,7 @@
         "61 m²"
       ],
       "first_seen": "2026-12-29T05:02:24+00:00",
-      "last_seen": "2026-12-30T05:13:33+00:00",
+      "last_seen": "2026-12-30T11:41:51+00:00",
       "is_new": false
     },
     {
@@ -5417,7 +6270,7 @@
       "parking": true,
       "posted_at": "2026-12-29",
       "verified": true,
-      "verified_at": "2026-12-30T05:13:15+00:00",
+      "verified_at": "2026-12-30T11:41:22+00:00",
       "score": 51,
       "reasons": [
         "€850/mo rent",
@@ -5427,8 +6280,163 @@
         "from 2027-02-01"
       ],
       "first_seen": "2026-12-29T17:12:11+00:00",
-      "last_seen": "2026-12-30T05:13:33+00:00",
+      "last_seen": "2026-12-30T11:41:51+00:00",
       "is_new": false
+    },
+    {
+      "id": "198944887",
+      "source": "bazos",
+      "title": "2- izb byt blízko POLUS a OC CENTRÁL.",
+      "url": "https://reality.bazos.sk/inzerat/198944887/2-izb-byt-blizko-polus-a-oc-central.php",
+      "price": 550.0,
+      "total_price": null,
+      "services": null,
+      "area": 60.0,
+      "rooms": null,
+      "layout_raw": "2 rooms",
+      "layout_class": "fallback",
+      "district": null,
+      "furnished": true,
+      "available_from": null,
+      "available_immediately": false,
+      "availability_unknown": true,
+      "image_url": "https://www.bazos.sk/img/1t/887/198944887.jpg",
+      "category": "Byt na prenájom",
+      "description": "Realitná kancelária ponúka na PRENÁJOM\nkomplet zariadený 2- IZB BYT v tichom prostredí\nulica ODBOJÁROV pri zimnom štadióne a blízko OC CENTRÁL\n- byt má 60m2 + balkón\n- byt je na 3 posch. s výťahom\n- k bytu aj pivnica\nBYT je komplet zariadený s kuchyn. linkouu a spotrebiče\nrohová sedačka, manželská posteľ, komody, ROLDOR skrine\nBlízko POLUS, OC CENTRÁL, zimný aj futbal štadión SLOVAN, Národ. tenis. centrum, letné kúpalisko Tehelná pole, Lekárska fakulta, atď.\nMes. nájom 550.-€ plus mes. správc. popl. a energie 300.-€\nPrenájom pre MAX. 2 ZAMESTNANÉ OSOBY = PÁR\nNIE - domáce zv.\nINFO v RK po TELEF.: 0903 599 600, 0948 316 613",
+      "balcony": true,
+      "elevator": true,
+      "parking": false,
+      "posted_at": "2026-12-30",
+      "verified": true,
+      "verified_at": "2026-12-30T11:41:22+00:00",
+      "score": 51,
+      "reasons": [
+        "€550/mo rent",
+        "utilities not stated",
+        "fallback layout 2 rooms",
+        "furnished",
+        "availability date unknown",
+        "60 m²"
+      ],
+      "first_seen": "2026-12-30T11:41:51+00:00",
+      "last_seen": "2026-12-30T11:41:51+00:00",
+      "is_new": true
+    },
+    {
+      "id": "198947889",
+      "source": "bazos",
+      "title": "Šikovná menšia 2izb novostavba pri pešej zóne",
+      "url": "https://reality.bazos.sk/inzerat/198947889/sikovna-mensia-2izb-novostavba-pri-pesej-zone.php",
+      "price": 625.0,
+      "total_price": 785.0,
+      "services": null,
+      "area": 30.0,
+      "rooms": null,
+      "layout_raw": "2 rooms",
+      "layout_class": "fallback",
+      "district": "Staré Mesto",
+      "furnished": null,
+      "available_from": null,
+      "available_immediately": false,
+      "availability_unknown": true,
+      "image_url": "https://www.bazos.sk/img/1t/889/198947889.jpg",
+      "category": "Byt na prenájom",
+      "description": "Prenajmem šikovne riešenú, svetlú dvojgarzónku (30 m²) v modernej novostavbe priamo v centre Bratislavy pri pešej zóne, s výhľadom smerom na Hodžovo námestie a Prezidentský palác. Byt sa nachádza na 3. poschodí zo 6 s výťahom a je určený výhradne pre 1 osobu (jednotlivca), ktorá hľadá dlhodobé bývanie s kompletnou mestskou vybavenosťou priamo pod domom.\n​Dispozícia a vybavenie bytu:\n​Predsieň:\nbezpečnostné vchodové dvere a veľká zrkadlová vstavaná skriňa (1. z 2).\n​Obývacia časť s kuchyňou:\nfrancúzsky balkón so záclonami a zatemňovacími závesmi, sedačka, kreslo, konferenčný stolík, TV stena, LCD TV a praktický barový pult s jedálenským stolíkom.\n​Kuchynská linka:\npodsvietená pracovná doska, chladnička s mrazničkou, sklokeramická varná doska, vstavaná elektrická rúra a digestor.\n​Samostatná spálňa:\ndvojposteľ a druhá vstavaná skriňa.\n​Kúpeľňa s WC:\nsprchový kút so sklenenými dverami, umývadlo so zrkadlom s integrovaným LED osvetlením, rebríkový radiátor a práčka.\n​Príslušenstvo: pivnica.\n​Základné informácie:\n​Lokalita: Suché mýto 4, Bratislava – Staré Mesto (pešia zóna, MHD, obchody, kaviarne a služby v bezprostrednom okolí).\n​Typ a stav: dvojgarzónka (samostatná spálňa + denná časť s kuchyňou), novostavba.\n​Výmera: 30 m².\n​Poschodie: 3 / 6 (s výťahom).\n​Voľný od: dohodou (obhliadky od 6.1.)\n​Cena a podmienky nájmu:\n​Mesačné nájomné: 625 € + 160 € energie (vyúčtovanie podľa skutočnej spotreby); spolu 785 € / mesiac\n​Obsadenosť: maximálne 1 osoba.\n​Doba nájmu: minimálne 1 rok.\n​Podmienky: iba nefajčiar, bez domácich zvierat. Zákaz podnájmu a krátkodobého prenájmu (žiadne Airbnb).\n​Upozornenie: prenájom priamo od majiteľa – realitné kancelárie a makléri, prosím, nekontaktovať.\n​Kontakt: Martin, +421 948 931 696, prosím volať po 18h\n​English version\n​Fully Furnished 1-Bedroom Apartment for Rent in City Centre – Suché mýto 4, Bratislava (New Building)\n​For rent: a cleverly laid-out, bright 1-bedroom apartment (30 m²) in a modern residential building right in the centre of Bratislava next to the pedestrian zone, with views toward Hodžovo námestie and the Presidential Palace. Situated on the 3rd floor out of 6 with an elevator, the apartment is strictly for 1 person (single occupancy) seeking a long-term home with full urban amenities at the doorstep.\n​Layout & Equipment:\n​Entrance hall:\nsecurity entrance door and a spacious mirrored built-in wardrobe (1 of 2).\n​Living area & kitchenette:\nFrench balcony with sheer curtains and blackout drapes, sofa, armchair, coffee table, TV wall unit, LCD TV, plus a practical breakfast bar and a compact dining table.\n​Kitchen:\nunder-cabinet lighting, fridge with freezer, glass-ceramic cooktop, built-in oven, and extractor hood.\n​Separate bedroom: double bed and a second built-in wardrobe.\n​Bathroom with WC:\nshower enclosure with glass doors, washbasin with an LED-lit mirror, heated towel rail, and washing machine.\n​Storage: cellar unit included.\n​Key Details:\n​Location: Suché mýto 4,",
+      "balcony": true,
+      "elevator": true,
+      "parking": false,
+      "posted_at": "2026-12-30",
+      "verified": true,
+      "verified_at": "2026-12-30T11:41:22+00:00",
+      "score": 51,
+      "reasons": [
+        "€625/mo rent",
+        "€785 all-in",
+        "fallback layout 2 rooms",
+        "furnished unknown",
+        "availability date unknown"
+      ],
+      "first_seen": "2026-12-30T11:41:51+00:00",
+      "last_seen": "2026-12-30T11:41:51+00:00",
+      "is_new": true
+    },
+    {
+      "id": "198947887",
+      "source": "bazos",
+      "title": "Na prenájom 2 izbový byt, 68 m2, Muškátová ul., Bratislava,",
+      "url": "https://reality.bazos.sk/inzerat/198947887/na-prenajom-2-izbovy-byt-68-m2-muskatova-ul-bratislava.php",
+      "price": 680.0,
+      "total_price": null,
+      "services": null,
+      "area": 68.0,
+      "rooms": null,
+      "layout_raw": "2 rooms",
+      "layout_class": "fallback",
+      "district": "Ružinov",
+      "furnished": true,
+      "available_from": null,
+      "available_immediately": false,
+      "availability_unknown": true,
+      "image_url": "https://www.bazos.sk/img/1t/887/198947887.jpg?t=1798627887",
+      "category": "Byt na prenájom",
+      "description": "Na prenájom priestranný 2 izbový byt po rekonštrukcii veľkosti 68 m2 s balkónom, Bratislava, Ružinov, Muškátová ulica\nNachádza sa v dobrej lokalite Ružinova v zateplenom bytovom dome s výťahom na 2. poschodí v 5 poschodovom bytovom dome.\nPozostáva: zo vstupnej chodby, priestrannej obývačky, samostatnej kuchyne, spálne s balkónom, kúpeľne s vaňou a samostatného WC.\nByt je kompletne zariadený a vybavený: vstavaná skriňa v chodbe, v obývačke rozťahovacia sedačka, TV, obývačkový nábytok, manželská postel, stolík a vstavaná skriňa v spálni. Jedálenský stôl so stoličkami v kuchyni, kuchynská linka so spotrebičmi - sporák, práčka, mikrovlnná rúra, chladnička, vybavená kuchynská linka. Vybavenie bytu, nábytok a zariadenie je ako na fotkách.\nMurovaná pivnica je k dispozícii na medziposchodí domu. Lokalita je v rezidentnej zóne PAAS.\nByt je voľný k nasťahovaniu od začiatku januára 2027. Bez domácich zvierat. Ponuka je aktuálna do zmazania.\nCena je nájmu uvedená bez energií. Cena nájmu je 680,- EUR/mes. + energie 230,- EUR/mes. energie vrátane pripojenia internetu, cena nájmu spolu 910,- EUR/mes.. (pre 2 osoby, ďalšia osoba + 20,- EUR/mes.). Depozit vo výške mesačného nájmu s energiami, provízia vo výške 1/2 nájmu s energiami.\nNachádza sa v blízkosti: OC Retro, potraviny, reštaurácie, zástavky MHD s dobrou dostupnosťou do centra mesta.\nNachádza sa v blízkosti ulíc: Pivonková, Rumančeková, Nezábudková, Nevädzová, Pažítková, Ďatelinová, Rezedová, Papraďová, Sedmokrásková, Ružinovská, Tomášikova, Seberíniho, Mierová, Prievozská, Gagarinova, Hraničná, Mlynské Nivy, Prievoz\nDodatok k cene: Cena je uvedená bez energií, +energie\nObytná plocha: 68m²\nCelková rozloha: 68m²\nÚžitková plocha: 68m²\nVlastníctvo: osobné\nStav: po rekonštrukcii\nPlyn: áno\nInternet: wifi\nKúpeľňa: vaňa\nVykurovanie: spoločné\nBalkón: áno\nPivnica: áno\nVýťah: áno\nParkovanie: verejné\nPostavené z: panel\nZariadenie: zariadený\nZateplený objekt: áno\nEnergetický certifikát: B\nBezbariérový prístup : nie\nOkná: plastové\nOrientácia: východ/západ",
+      "balcony": true,
+      "elevator": true,
+      "parking": true,
+      "posted_at": "2026-12-30",
+      "verified": true,
+      "verified_at": "2026-12-30T11:41:22+00:00",
+      "score": 51,
+      "reasons": [
+        "€680/mo rent",
+        "utilities not stated",
+        "fallback layout 2 rooms",
+        "furnished",
+        "availability date unknown",
+        "68 m²"
+      ],
+      "first_seen": "2026-12-30T11:41:51+00:00",
+      "last_seen": "2026-12-30T11:41:51+00:00",
+      "is_new": true
+    },
+    {
+      "id": "198944968",
+      "source": "bazos",
+      "title": "2- izb byt komplet NOVO zariadený, Račianská blízko Račko",
+      "url": "https://reality.bazos.sk/inzerat/198944968/2-izb-byt-komplet-novo-zariadeny-racianska-blizko-racko.php",
+      "price": 690.0,
+      "total_price": null,
+      "services": null,
+      "area": 56.0,
+      "rooms": null,
+      "layout_raw": "2 rooms",
+      "layout_class": "fallback",
+      "district": "Rača",
+      "furnished": true,
+      "available_from": null,
+      "available_immediately": false,
+      "availability_unknown": true,
+      "image_url": "https://www.bazos.sk/img/1t/968/198944968.jpg?t=1798630199",
+      "category": "Byt na prenájom",
+      "description": "Realitná kancelária ponúka na PRENÁJOM\nNOVO komplet zariadený a vybavený 2-IZB BYT\nulica RAČIANSKÁ blízko Račianské mýto\n- byt má 56m2, balkón\n- byt je na 3 posch. s výťahom\nBYT je kompletne NOVO zariadený a vybavený\nV okolí domu obchody, kaviarne, reštaurácie, banky, atď.\nMesačný nájom 690.-€ plus mes. správc. popl. a energie 200.-€\nPrenájom pre MAX. 2 ZAMESTNANÉ OSOBY\nNIE - domáce zv.\nRK TELEF.: 0948 316 613, 0903 599 600",
+      "balcony": true,
+      "elevator": true,
+      "parking": false,
+      "posted_at": "2026-12-30",
+      "verified": true,
+      "verified_at": "2026-12-30T11:41:22+00:00",
+      "score": 51,
+      "reasons": [
+        "€690/mo rent",
+        "utilities not stated",
+        "fallback layout 2 rooms",
+        "furnished",
+        "availability date unknown",
+        "56 m²"
+      ],
+      "first_seen": "2026-12-30T11:41:51+00:00",
+      "last_seen": "2026-12-30T11:41:51+00:00",
+      "is_new": true
     },
     {
       "id": "198672378",
@@ -5531,7 +6539,7 @@
       "parking": true,
       "posted_at": "2026-12-28T13:22:52.305Z",
       "verified": true,
-      "verified_at": "2026-12-30T05:13:15+00:00",
+      "verified_at": "2026-12-30T11:41:22+00:00",
       "score": 49,
       "reasons": [
         "€849/mo rent",
@@ -5541,7 +6549,7 @@
         "from 2027-01-15"
       ],
       "first_seen": "2026-12-29T04:53:39+00:00",
-      "last_seen": "2026-12-30T05:13:33+00:00",
+      "last_seen": "2026-12-30T11:41:51+00:00",
       "is_new": false
     },
     {
@@ -5608,7 +6616,7 @@
       "parking": true,
       "posted_at": "2026-12-29T15:08:29.083Z",
       "verified": true,
-      "verified_at": "2026-12-30T05:13:15+00:00",
+      "verified_at": "2026-12-30T11:41:22+00:00",
       "score": 49,
       "reasons": [
         "€700/mo rent",
@@ -5619,7 +6627,7 @@
         "64 m²"
       ],
       "first_seen": "2026-12-29T17:12:11+00:00",
-      "last_seen": "2026-12-30T05:13:33+00:00",
+      "last_seen": "2026-12-30T11:41:51+00:00",
       "is_new": false
     },
     {
@@ -5685,7 +6693,7 @@
       "parking": true,
       "posted_at": "2026-12-29T19:02:18.724Z",
       "verified": true,
-      "verified_at": "2026-12-30T05:13:15+00:00",
+      "verified_at": "2026-12-30T11:41:22+00:00",
       "score": 49,
       "reasons": [
         "€700/mo rent",
@@ -5696,8 +6704,47 @@
         "50 m²"
       ],
       "first_seen": "2026-12-29T22:50:41+00:00",
-      "last_seen": "2026-12-30T05:13:33+00:00",
+      "last_seen": "2026-12-30T11:41:51+00:00",
       "is_new": false
+    },
+    {
+      "id": "JuAbCb18_uF",
+      "source": "reality",
+      "title": "PRENÁJOM 2-IZBOVÉHO BYTU V NOVOSTAVBE V BLÍZKOSTI NÁKUPNEJ ZÓNY SMER ROVINKA",
+      "url": "https://www.reality.sk/byty/prenajom-2-izboveho-bytu-v-novostavbe-v-blizkosti-nakupnej-zony-smer-rovinka/JuAbCb18_uF/",
+      "price": 730.0,
+      "total_price": 750.0,
+      "services": 20.0,
+      "area": 51.0,
+      "rooms": null,
+      "layout_raw": "2 rooms",
+      "layout_class": "fallback",
+      "district": "Podunajské Biskupice",
+      "furnished": null,
+      "available_from": null,
+      "available_immediately": false,
+      "availability_unknown": true,
+      "image_url": "https://img.unitedclassifieds.sk/foto/MjY4eDIwNi9maWx0ZXJzOnF1YWxpdHkoODApOndhdGVybWFyayhwdXMvTDlJVzhNVTZEX2ZzcyxjZW50ZXIsY2VudGVyLDAsMzAsMzApL2p1bA==/Y4G6Lfja__fss?st=kEb-KqmYa1vdU6X3UUHZmXezF9Jx6T7EdiKwZm5nZhU&ts=1797936819&e=0",
+      "category": "Byt na prenájom",
+      "description": "Ponúkame na prenájom príjemný 2-izbový byt s výmerou 51 m² v novostavbe na Perličkovej ulici v Bratislave – Podunajských Biskupiciach.\n\nByt je vhodný pre tých, ktorí hľadajú pokojné a príjemné bývanie v rodinne orientovanom prostredí, s dostatkom súkromia a zároveň dobrou dostupnosťou občianskej vybavenosti.\n\nČo ponúka byt:\n2-izbový byt\nvýmera 51 m²\nnovostavba\npríjemné, pokojné prostredie\nvonkajšie posedenie v predzáhradke – ideálne na rannú kávu, oddych či posedenie s priateľmi\nparkovacie miesto\n\nPerličková ulica sa nachádza v pokojnej časti Podunajských Biskupíc, s množstvom zelene a rodinnou atmosférou. V okolí je dostupná kompletná občianska vybavenosť – obchody, služby, školy, škôlky, reštaurácie či možnosti na oddych a prechádzky.\n\nCena:\n\n730 € / mesiac + 20 € elektrina\n\nParkovacie miesto: + 60 € / mesiac\n\nCelková mesačná cena s parkovacím miestom a elektrinou: 810 €\n\nByt je vhodný najmä pre slušných a zodpovedných nájomníkov, ktorí hľadajú dlhodobejšie a pokojné bývanie.\n\nPri podpise nájomnej zmluvy sa hradí 1x nájom, 1x depozit vo výške mesačného\nnájmu a sprostredkovateľská provízia pre RK vo výške mesačného nájmu\n\nV prípade záujmu nás neváhajte kontaktovať 0905 491 888, 0905 338 888.",
+      "balcony": false,
+      "elevator": false,
+      "parking": true,
+      "posted_at": "2026-12-22",
+      "verified": true,
+      "verified_at": "2026-12-30T11:41:22+00:00",
+      "score": 49,
+      "reasons": [
+        "€730/mo rent",
+        "€750 all-in",
+        "fallback layout 2 rooms",
+        "furnished unknown",
+        "availability date unknown",
+        "51 m²"
+      ],
+      "first_seen": "2026-12-30T11:41:51+00:00",
+      "last_seen": "2026-12-30T11:41:51+00:00",
+      "is_new": true
     },
     {
       "id": "1400861151866268",
@@ -5763,7 +6810,7 @@
       "parking": true,
       "posted_at": "2026-11-23",
       "verified": true,
-      "verified_at": "2026-12-30T05:13:15+00:00",
+      "verified_at": "2026-12-30T11:41:22+00:00",
       "score": 48,
       "reasons": [
         "€820/mo rent",
@@ -5774,7 +6821,7 @@
         "51.03 m²"
       ],
       "first_seen": "2026-12-29T23:21:47+00:00",
-      "last_seen": "2026-12-30T05:13:33+00:00",
+      "last_seen": "2026-12-30T11:41:51+00:00",
       "is_new": false
     },
     {
@@ -5841,7 +6888,7 @@
       "parking": true,
       "posted_at": "2026-12-28T14:39:50.514Z",
       "verified": true,
-      "verified_at": "2026-12-30T05:13:15+00:00",
+      "verified_at": "2026-12-30T11:41:22+00:00",
       "score": 47,
       "reasons": [
         "€800/mo rent",
@@ -5852,7 +6899,7 @@
         "55 m²"
       ],
       "first_seen": "2026-12-29T04:53:39+00:00",
-      "last_seen": "2026-12-30T05:13:33+00:00",
+      "last_seen": "2026-12-30T11:41:51+00:00",
       "is_new": false
     },
     {
@@ -5880,7 +6927,7 @@
       "parking": true,
       "posted_at": "2026-12-29",
       "verified": true,
-      "verified_at": "2026-12-30T05:13:15+00:00",
+      "verified_at": "2026-12-30T11:41:22+00:00",
       "score": 47,
       "reasons": [
         "€780/mo rent",
@@ -5891,7 +6938,7 @@
         "63 m²"
       ],
       "first_seen": "2026-12-29T05:02:24+00:00",
-      "last_seen": "2026-12-30T05:13:33+00:00",
+      "last_seen": "2026-12-30T11:41:51+00:00",
       "is_new": false
     },
     {
@@ -6033,7 +7080,7 @@
       "parking": false,
       "posted_at": "2026-12-29",
       "verified": true,
-      "verified_at": "2026-12-30T05:13:15+00:00",
+      "verified_at": "2026-12-30T11:41:22+00:00",
       "score": 47,
       "reasons": [
         "€890/mo rent",
@@ -6044,7 +7091,7 @@
         "72 m²"
       ],
       "first_seen": "2026-12-29T17:12:11+00:00",
-      "last_seen": "2026-12-30T05:13:33+00:00",
+      "last_seen": "2026-12-30T11:41:51+00:00",
       "is_new": false
     },
     {
@@ -6189,7 +7236,7 @@
       "parking": true,
       "posted_at": "2026-12-30",
       "verified": true,
-      "verified_at": "2026-12-30T05:13:15+00:00",
+      "verified_at": "2026-12-30T11:41:22+00:00",
       "score": 46,
       "reasons": [
         "€55/mo rent",
@@ -6200,7 +7247,7 @@
         "45 m²"
       ],
       "first_seen": "2026-12-29T17:12:11+00:00",
-      "last_seen": "2026-12-30T05:13:33+00:00",
+      "last_seen": "2026-12-30T11:41:51+00:00",
       "is_new": false
     },
     {
@@ -6228,7 +7275,7 @@
       "parking": false,
       "posted_at": "2026-12-29T12:08:09.560Z",
       "verified": true,
-      "verified_at": "2026-12-30T05:13:15+00:00",
+      "verified_at": "2026-12-30T11:41:22+00:00",
       "score": 46,
       "reasons": [
         "€700/mo rent",
@@ -6239,8 +7286,47 @@
         "50 m²"
       ],
       "first_seen": "2026-12-29T17:12:11+00:00",
-      "last_seen": "2026-12-30T05:13:33+00:00",
+      "last_seen": "2026-12-30T11:41:51+00:00",
       "is_new": false
+    },
+    {
+      "id": "JulrEiBnUHy",
+      "source": "reality",
+      "title": "IMPREAL »»» Nové Mesto »» Exkluzívne zariadený a klimatizovaný 2 izb. byt  » parkovanie v cene » novostavba VINOHRADIS (ENG/DE text inside)",
+      "url": "https://www.reality.sk/byty/impreal-nove-mesto-exkluzivne-zariadeny-a-klimatizovany-2-izb-byt-parkovanie-v-cene-novostavba-vinohradis-eng-de-text-inside/JulrEiBnUHy/",
+      "price": 900.0,
+      "total_price": null,
+      "services": null,
+      "area": 55.0,
+      "rooms": null,
+      "layout_raw": "2 rooms",
+      "layout_class": "fallback",
+      "district": "Nové Mesto",
+      "furnished": true,
+      "available_from": null,
+      "available_immediately": false,
+      "availability_unknown": true,
+      "image_url": "https://img.unitedclassifieds.sk/foto/MjY4eDIwNi9maWx0ZXJzOnF1YWxpdHkoODApL2p1bA==/s1CWov8a3_fss?st=2pMlBuiNO8UX7zPlZZny2_Zmxpl1HUtadMRMLHTvRzQ&ts=1797501565&e=0",
+      "category": "Byt na prenájom",
+      "description": "Z poverenia majiteľov ponúkame na prvý prenájom exkluzívne a vkusne zariadený, nový, resp. čerstvo a kompletne zrekonštruovaný 2-izbový byt situovaný na 3. poschodí novostavby VINOHRADIS na Tupého ulici, v tichej lokalite novej výstavby nad Bratislavou. Byt o celkovej rozlohe 55 m2 je zariadený podľa návrhu architektov a v kvalite prevyšujúcej väčšinu konkurenčných ponúk. Byt má praktickú vstupnú chodbu so vstavanou skriňou, klimatizovanú obývaciu izbu s veľkými francúzskymi oknami moderne spojenú s kvalitnou a plne vybavenou kuchyňou s menším jedálenským sedením a so vstupom na malý ale praktický balkón. Tak isto ako obývacia izba je klimatizovaná aj útulná spálňa s kvalitnou manželskou posteľou a druhou veľkou vstavanou skriňou. Kúpeľňa je vybavená umývadlom, vaňou, WC a práčkou so sušičkou. Okolie domu tvoria menšie novostavby bytových domov s výhľadmi na mesto a bývalé vinohrady, ktoré siahajú až pod les pod Kolibou a Vtáčnikom, umožňujúci pohodlný beh, prechádzky a relax v ozajstnej prírode do 10min od domu. Cena tohto naozaj kvalitného bytu na veľmi zaujímavom mieste je 900,- EUR / mesiac a to vrátane parkovacieho miesta v garáži. Mesačná platba za energie plus cca. 250,- EUR, cena spolu vrátane energií je teda 1.150,- EUR / mesiac. \n\nPre ďalšie informácie o nehnuteľnosti alebo dohovorenie si termínu obhliadky kontaktujte svojho makléra:\nKristián Hučko 0903 425 560   Naše hodnotenie nehnuteľnosti:*****\n\nIMPREAL - overený člen Združenia realitných kancelárií Slovenska\nlicencovaný člen Národnej asociácie realitných kancelárií Slovenska\n0903 425 560 ● 0903 525 560 ● 0903 625 560 ● www.impreal.sk\n\nOn behalf of the owners, we are offering for the first rental an exclusive and tastefully furnished, new or freshly and completely renovated 2-room apartment located on the 3rd floor of the VINOHRADIS new building on Tupého Street, in a quiet area of new construction above Bratislava. The apartment has a total area of 55 m2 and is furnished according to architects&#039; designs, with a quality surpassing most competing offers. The apartment features a practical entrance hall with a built-in wardrobe, an air-conditioned living room with large French windows, modernly connected to a high-quality, fully equipped kitchen with a small dining area and access to a small but practical balcony. Just like the living room, the cozy bedroom is also air-conditioned, with a quality double bed and a second large built-in wardrobe. The bathroom is equipped with a sink, bathtub, toilet, and a washer-dryer. The surroundings of the building consist of smaller new apartment buildings with views of the city and former vineyards, stretching down to the forest under Koliba allowing jogging, Walks and relaxation in real nature just 10 minutes from home. The price of this really quality apartment in a very interesting location is 900 EUR/month, including a parking space in the garage. The monthly payment for utilities is around 250 EUR, so the total price including utilities is 1,150 EUR / month. \n\nFor more information about the property or to arrange a viewing, contact your agent: Kristián Hučko 0903 425 560.  \nOur property rating: *****   \n\nIm Auftrag der Eigentümer bieten wir zur Erstvermietung eine exklusiv und geschmackvoll eingerichtete, neue bzw. frisch und komplett renovierte 2-Zimmer-Wohnung im 3. Stock eines Neubaus VINOHRADIS in der Tupého-Straße an, in einer ruhigen Gegend der neuen Wohnbebauung über Bratislava. Die Wohnung mit einer Gesamtfläche von 55 m² ist nach den Entwürfen von Architekten eingerichtet und übertrifft in ihrer Qualität die meisten vergleichbaren Angebote. Die Wohnung verfügt über einen praktischen Eingangsbereich mit Einbauschrank, ein klimatisiertes Wohnzimmer mit großen französischen Fenstern, das modern mit einer hochwertigen, voll ausgestatteten Küche mit kleiner Essecke verbunden ist, sowie Zugang zu einem kleinen, aber praktischen Balkon. Ebenso wie das Wohnzimmer ist auch das gemütliche Schlafzimmer klimatisiert und verfügt über ein hochwertiges Doppelbett und einen weiteren großen Einbauschrank. Das Badezimmer ist mit Waschbecken, Badewanne, WC sowie einer Waschmaschine mit Trockner ausgestattet. Die Umgebung des Hauses besteht aus kleineren Neubauten von Wohnhäusern mit Blick auf die Stadt und die ehemaligen Weinberge, die bis an den Wald unter Koliba reichen und bequemes Joggen, Spaziergänge und Entspannung in echter Natur in nur 10 Minuten Entfernung vom Haus ermöglichen. Der Preis dieser wirklich hochwertigen Wohnung an einem sehr interessanten Ort beträgt 900,- EUR / Monat, inklusive eines Stellplatzes in der Garage. Die monatliche Energierechnung liegt bei ca. 250,- EUR, der Gesamtpreis inklusive Energie beträgt also 1.150,- EUR / Monat. \n\nFür weitere Informationen zur Immobilie oder zur Terminvereinbarung für eine Besichtigung kontaktieren Sie bitte Ihren Makler:  Kristián Hučko 0903 425 560   Unsere Bewertung der Immobilie: *****\n\n",
+      "balcony": true,
+      "elevator": true,
+      "parking": true,
+      "posted_at": "2026-12-17",
+      "verified": true,
+      "verified_at": "2026-12-30T11:41:22+00:00",
+      "score": 46,
+      "reasons": [
+        "€900/mo rent",
+        "utilities not stated",
+        "fallback layout 2 rooms",
+        "furnished",
+        "availability date unknown",
+        "55 m²"
+      ],
+      "first_seen": "2026-12-30T11:41:51+00:00",
+      "last_seen": "2026-12-30T11:41:51+00:00",
+      "is_new": true
     },
     {
       "id": "198863823",
@@ -6500,7 +7586,7 @@
       "parking": false,
       "posted_at": "2026-12-29",
       "verified": true,
-      "verified_at": "2026-12-30T05:13:15+00:00",
+      "verified_at": "2026-12-30T11:41:22+00:00",
       "score": 44,
       "reasons": [
         "€680/mo rent",
@@ -6510,7 +7596,7 @@
         "availability date unknown"
       ],
       "first_seen": "2026-12-29T18:48:33+00:00",
-      "last_seen": "2026-12-30T05:13:33+00:00",
+      "last_seen": "2026-12-30T11:41:51+00:00",
       "is_new": false
     },
     {
@@ -6538,7 +7624,7 @@
       "parking": true,
       "posted_at": "2026-12-29T20:51:04.397Z",
       "verified": true,
-      "verified_at": "2026-12-30T05:13:15+00:00",
+      "verified_at": "2026-12-30T11:41:22+00:00",
       "score": 44,
       "reasons": [
         "€900/mo rent",
@@ -6549,7 +7635,7 @@
         "61 m²"
       ],
       "first_seen": "2026-12-29T22:50:41+00:00",
-      "last_seen": "2026-12-30T05:13:33+00:00",
+      "last_seen": "2026-12-30T11:41:51+00:00",
       "is_new": false
     },
     {
@@ -6616,7 +7702,7 @@
       "parking": true,
       "posted_at": "2025-06-17",
       "verified": true,
-      "verified_at": "2026-12-30T05:13:15+00:00",
+      "verified_at": "2026-12-30T11:41:22+00:00",
       "score": 43,
       "reasons": [
         "€950/mo rent",
@@ -6627,7 +7713,7 @@
         "55 m²"
       ],
       "first_seen": "2026-12-29T23:21:47+00:00",
-      "last_seen": "2026-12-30T05:13:33+00:00",
+      "last_seen": "2026-12-30T11:41:51+00:00",
       "is_new": false
     },
     {
@@ -6897,6 +7983,44 @@
       "is_new": false
     },
     {
+      "id": "198945728",
+      "source": "bazos",
+      "title": "Prenájom 2 izbového bytu",
+      "url": "https://reality.bazos.sk/inzerat/198945728/prenajom-2-izboveho-bytu.php",
+      "price": 650.0,
+      "total_price": null,
+      "services": null,
+      "area": null,
+      "rooms": null,
+      "layout_raw": "2 rooms",
+      "layout_class": "fallback",
+      "district": null,
+      "furnished": true,
+      "available_from": null,
+      "available_immediately": false,
+      "availability_unknown": true,
+      "image_url": "https://www.bazos.sk/img/1t/728/198945728.jpg?t=1798623746",
+      "category": "Byt na prenájom",
+      "description": "Prenajmeme 2.izbový zariadený byt  na Tureckej ulici v Senci.\nCena konečná s energiami 650 euro.\nRealitky nevolať.\nProsím iba mail.",
+      "balcony": false,
+      "elevator": false,
+      "parking": false,
+      "posted_at": "2026-12-30",
+      "verified": true,
+      "verified_at": "2026-12-30T11:41:22+00:00",
+      "score": 42,
+      "reasons": [
+        "€650/mo rent",
+        "utilities not stated",
+        "fallback layout 2 rooms",
+        "furnished",
+        "availability date unknown"
+      ],
+      "first_seen": "2026-12-30T11:41:51+00:00",
+      "last_seen": "2026-12-30T11:41:51+00:00",
+      "is_new": true
+    },
+    {
       "id": "JuLyz51myZ4",
       "source": "reality",
       "title": "PRENÁJOM, 2 IZBOVÝ BYT S FRANCÚZSKYM BALKÓNOM, VÝBORNÁ LOKALITA, CYPRICHOVA ULICA, BRATISLAVA - KRASŇANY.",
@@ -6921,7 +8045,7 @@
       "parking": false,
       "posted_at": "2026-10-07",
       "verified": true,
-      "verified_at": "2026-12-30T05:13:15+00:00",
+      "verified_at": "2026-12-30T11:41:22+00:00",
       "score": 41,
       "reasons": [
         "€750/mo rent",
@@ -6932,8 +8056,47 @@
         "52 m²"
       ],
       "first_seen": "2026-12-29T23:21:47+00:00",
-      "last_seen": "2026-12-30T05:13:33+00:00",
+      "last_seen": "2026-12-30T11:41:51+00:00",
       "is_new": false
+    },
+    {
+      "id": "JuYChp_geeZ",
+      "source": "reality",
+      "title": "2 izbový byt, BA IV - Tománková ul.",
+      "url": "https://www.reality.sk/byty/2-izbovy-byt-ba-iv-tomankova-ul/JuYChp_geeZ/",
+      "price": 690.0,
+      "total_price": null,
+      "services": null,
+      "area": 52.0,
+      "rooms": null,
+      "layout_raw": "2 rooms",
+      "layout_class": "fallback",
+      "district": "Karlova Ves",
+      "furnished": null,
+      "available_from": "2027-02-01",
+      "available_immediately": false,
+      "availability_unknown": false,
+      "image_url": "https://img.unitedclassifieds.sk/foto/MjY4eDIwNi9maWx0ZXJzOnF1YWxpdHkoODApOndhdGVybWFyayhwdXMvTDlJVzhNVTZEX2ZzcyxjZW50ZXIsY2VudGVyLDAsMzAsMzApL2p1bA==/3uA_ZRcxH_fss?st=84GZ_bk9Lj-c03P4V98fnYnuAqO4S8YvCqFH5ZFoobg&ts=1796727535&e=0",
+      "category": "Byt na prenájom",
+      "description": "REALITY GOLD – Bratislava s.r.o. ponúka na prenájom 2 izbový byt vo vyhľadávanej lokalite BA IV- Karlova Ves - Dlhé Diely, TOMÁNKOVÁ ul..\n\nCena:\nnájom: 690,- Eur/mesiac, energie: 140,- Eur/mesiac, parkovacie státie 120,- eur\n\nK dispozícii od 01.02.2027\n\nByt :\n- 2-izbový byt :\n- úžitková plocha 52m2\n- 2 posch.\n- balkón 3 m2\n\nVýhody:\nviete sa hneď nasťahovať\ndostupnosť autom aj verejnou dopravou\nkompletná občianska vybavenosť\n\nDispozičné riešenie bytu:\nvstupná chodba\nobývačka spojená s kuchyňou\nspálňa\nkúpeľňa s vaňou\nsamostatné WC\n\nPri podpise zmluvy sa hradí 1 mesačné nájomné, kaucia a provízia pre RK vo výške mesačného nájmu.\n\n\nBližšie informácie Vám radi poskytneme na telefónnom čísle 0905 491 888, 0905 338 888",
+      "balcony": true,
+      "elevator": false,
+      "parking": true,
+      "posted_at": "2026-12-08",
+      "verified": true,
+      "verified_at": "2026-12-30T11:41:22+00:00",
+      "score": 41,
+      "reasons": [
+        "€690/mo rent",
+        "utilities not stated",
+        "fallback layout 2 rooms",
+        "furnished unknown",
+        "from 2027-02-01",
+        "52 m²"
+      ],
+      "first_seen": "2026-12-30T11:41:51+00:00",
+      "last_seen": "2026-12-30T11:41:51+00:00",
+      "is_new": true
     },
     {
       "id": "198895229",
@@ -7354,6 +8517,84 @@
       "is_new": true
     },
     {
+      "id": "Ju2-R3FBSPr",
+      "source": "nehnutelnosti",
+      "title": "Prenájom 2 izbový byt SKY PARK s parkovaním, Továrenska ulica, Bratislava  I. Staré Mesto",
+      "url": "https://www.nehnutelnosti.sk/detail/Ju2-R3FBSPr/prenajom-2-izbovy-byt-sky-park-s-parkovanim-tovarenska-ulica-bratislava-i-stare-mesto",
+      "price": 950.0,
+      "total_price": null,
+      "services": null,
+      "area": 48.0,
+      "rooms": 2,
+      "layout_raw": "2 rooms",
+      "layout_class": "fallback",
+      "district": "Staré Mesto",
+      "furnished": true,
+      "available_from": null,
+      "available_immediately": false,
+      "availability_unknown": true,
+      "image_url": "https://s.aimg.sk/nehnutelnosti/css/img/OG-vybrat-spravne-je-klucove.jpg",
+      "category": "2 izbový byt",
+      "description": "Ponúkame na prenájom moderný 2 izbový byt v novostavbe SKY PARK, Bratislava I. Staré Mesto, Továrenská ulica. Nachádza sa na 2/31 poschodí s 3 veľkokapacitnými výťahmi. Výmera je 48 m2, má lodžiu 4 m2. K bytu je vyhradené garážové státie pre jedno auto sledované kamerovým systémom. Recepcia je s 24-hodinovou prevádzkou.\n\nSTAV BYTU:\nTento byt v novostavbe SKY PARK, pozostáva zo vstupnej haly, obývacej izby spojenou s kuchyňou, samostatnej nepriechodnej spálne, kúpeľne, samostatného WC, lodžie.\nPrenajíma sa kompletne zariadený nábytkom a všetky potrebné spotrebiče smart TV, centrálna klimatizácia v celom byte, chladnička s mrazničkou, umývačka riadu, indukčná varná doska, elektrická rúra, práčka.\nK dispozícii je panoramatická vyhliadková terasa na najvyššom podlaží len pre obyvateľov domu. Na prízemí sa nachádza recepcia s 24 hodinovou prevádzkou.\nByt je k dispozícii od 1.2. a vhodný je pre 1-2 osoby, nefajčiarov, bez domácich zvierat.\nCena nájmu je 950,-€ + 325,-€ energie, vysokorýchlostný optický internet + možnosť 130,-€ parkovacie miesto nie je podmienkou.\n\nPLATBY:\nDepozit - 1 mesiac\nnájom - 1405,-€,\nprovízia pre RK - 950,-€\n\nLOKALITA:\nLokalita poskytuje kompletnú občiansku vybavenosť (obchody, služby, reštaurácie, kaviarne, škola, škôlka, sieť MHD). V tesnej blízkosti je nákupné centrum Eurovea s relaxačnou zónou na nábreží Dunaja, SND a výborné napojenie na obchvat a mosty, detské ihrisko a možnosti na rôznorodé športové aktivity a prechádzky. Vďaka týmto výhodám patrí medzi najobľúbenejšie lokality na život v Bratislave.\n",
+      "balcony": true,
+      "elevator": true,
+      "parking": true,
+      "posted_at": "2026-12-30T11:33:10.571Z",
+      "verified": true,
+      "verified_at": "2026-12-30T11:41:22+00:00",
+      "score": 40,
+      "reasons": [
+        "€950/mo rent",
+        "utilities not stated",
+        "fallback layout 2 rooms",
+        "furnished",
+        "availability date unknown",
+        "48 m²"
+      ],
+      "first_seen": "2026-12-30T11:41:51+00:00",
+      "last_seen": "2026-12-30T11:41:51+00:00",
+      "is_new": true
+    },
+    {
+      "id": "198947759",
+      "source": "bazos",
+      "title": "Prenájom 2 izbový byt SKY PARK, Továrenska ulica, BA I. Star",
+      "url": "https://reality.bazos.sk/inzerat/198947759/prenajom-2-izbovy-byt-sky-park-tovarenska-ulica-ba-i-star.php",
+      "price": 950.0,
+      "total_price": null,
+      "services": null,
+      "area": 48.0,
+      "rooms": null,
+      "layout_raw": "2 rooms",
+      "layout_class": "fallback",
+      "district": "Staré Mesto",
+      "furnished": true,
+      "available_from": null,
+      "available_immediately": false,
+      "availability_unknown": true,
+      "image_url": "https://www.bazos.sk/img/1t/759/198947759.jpg",
+      "category": "Byt na prenájom",
+      "description": "Ponúkame na prenájom moderný 2 izbový byt v novostavbe SKY PARK, Bratislava I. Staré Mesto, Továrenská ulica. Nachádza sa na 2/31 poschodí s 3 veľkokapacitnými výťahmi. Výmera je 48 m2, má lodžiu 4 m2. K bytu je vyhradené garážové státie pre jedno auto sledované kamerovým systémom. Recepcia je s 24-hodinovou prevádzkou.\nSTAV BYTU:\nTento byt v novostavbe SKY PARK, pozostáva zo vstupnej haly, obývacej izby spojenou s kuchyňou, samostatnej nepriechodnej spálne, kúpeľne, samostatného WC, lodžie.\nPrenajíma sa kompletne zariadený nábytkom a všetky potrebné spotrebiče smart TV, centrálna klimatizácia v celom byte, chladnička s mrazničkou, umývačka riadu, indukčná varná doska, elektrická rúra, práčka.\nK dispozícii je panoramatická vyhliadková terasa na najvyššom podlaží len pre obyvateľov domu. Na prízemí sa nachádza recepcia s 24 hodinovou prevádzkou.\nByt je k dispozícii od 1.2. a vhodný je pre 1-2 osoby, nefajčiarov, bez domácich zvierat.\nCena nájmu je 950,-€ + 325,-€ energie, vysokorýchlostný optický internet + možnosť 130,-€ parkovacie miesto nie je podmienkou.\nPLATBY:\nDepozit - 1 mesiac\nnájom - 1405,-€,\nprovízia pre RK - 950,-€\nLOKALITA:\nLokalita poskytuje kompletnú občiansku vybavenosť (obchody, služby, reštaurácie, kaviarne, škola, škôlka, sieť MHD). V tesnej blízkosti je nákupné centrum Eurovea s relaxačnou zónou na nábreží Dunaja, SND a výborné napojenie na obchvat a mosty, detské ihrisko a možnosti na rôznorodé športové aktivity a prechádzky. Vďaka týmto výhodám patrí medzi najobľúbenejšie lokality na život v Bratislave.\nDodatok k cene: energie, internet, klimatizácia, garáž, +energie\nObytná plocha: 48m²\nCelková rozloha: 48m²\nÚžitková plocha: 48m²\nVlastníctvo: osobné\nInternet: wifi\nKúpeľňa: áno\nVykurovanie: spoločné\nBalkón: áno - 1\nLódžia: nie\nTerasa: nie\nPivnica: nie\nGaráž: áno - 1 auto\nVýťah: áno\nParkovanie: verejné\nPostavené z: Zmiešané\nZariadenie: zariadený\nZateplený objekt: áno\nKlimatizácia: áno\nKáblová televízia: áno\nEnergetický certifikát: A\nPredzáhradka: nie\nOkná: plastové",
+      "balcony": true,
+      "elevator": true,
+      "parking": true,
+      "posted_at": "2026-12-30",
+      "verified": true,
+      "verified_at": "2026-12-30T11:41:22+00:00",
+      "score": 40,
+      "reasons": [
+        "€950/mo rent",
+        "utilities not stated",
+        "fallback layout 2 rooms",
+        "furnished",
+        "availability date unknown",
+        "48 m²"
+      ],
+      "first_seen": "2026-12-30T11:41:51+00:00",
+      "last_seen": "2026-12-30T11:41:51+00:00",
+      "is_new": true
+    },
+    {
       "id": "JuLbQbeIsaJ",
       "source": "nehnutelnosti",
       "title": "THE HOME I PRENÁJOM Útulný 3 izb. byt, Muchovo námestie, Petržalka",
@@ -7494,7 +8735,7 @@
       "parking": true,
       "posted_at": "2026-12-29T14:06:11.167Z",
       "verified": true,
-      "verified_at": "2026-12-30T05:13:15+00:00",
+      "verified_at": "2026-12-30T11:41:22+00:00",
       "score": 38,
       "reasons": [
         "€950/mo rent",
@@ -7505,7 +8746,7 @@
         "48.38 m²"
       ],
       "first_seen": "2026-12-29T17:12:11+00:00",
-      "last_seen": "2026-12-30T05:13:33+00:00",
+      "last_seen": "2026-12-30T11:41:51+00:00",
       "is_new": false
     },
     {
@@ -8450,7 +9691,7 @@
       "parking": false,
       "posted_at": "2026-12-29",
       "verified": true,
-      "verified_at": "2026-12-30T05:13:15+00:00",
+      "verified_at": "2026-12-30T11:41:22+00:00",
       "score": 30,
       "reasons": [
         "€125/mo rent",
@@ -8460,7 +9701,7 @@
         "availability date unknown"
       ],
       "first_seen": "2026-12-29T17:12:11+00:00",
-      "last_seen": "2026-12-30T05:13:33+00:00",
+      "last_seen": "2026-12-30T11:41:51+00:00",
       "is_new": false
     },
     {
@@ -8538,6 +9779,44 @@
       "first_seen": "2026-12-29T18:25:03+00:00",
       "last_seen": "2026-12-30T05:13:33+00:00",
       "is_new": false
+    },
+    {
+      "id": "198944572",
+      "source": "bazos",
+      "title": "SILVESTRA – BRATISLAVA 🥂 Apartmán",
+      "url": "https://reality.bazos.sk/inzerat/198944572/silvestra-bratislava-apartman-n.php",
+      "price": 160.0,
+      "total_price": null,
+      "services": null,
+      "area": null,
+      "rooms": null,
+      "layout_raw": null,
+      "layout_class": "unknown",
+      "district": null,
+      "furnished": true,
+      "available_from": null,
+      "available_immediately": false,
+      "availability_unknown": true,
+      "image_url": "https://www.bazos.sk/img/1t/572/198944572.jpg",
+      "category": "Byt na prenájom",
+      "description": "🎆 POSLEDNÉ APARTMÁNY NA SILVESTRA – BRATISLAVA! 🥂\nPonúkame posledné voľné apartmány na prenájom v Bratislave na silvestrovské oslavy a privítanie Nového roka! 🥳\n🏠 Komfortné a zariadené apartmány\n📍 Výborná lokalita – Bratislava\n📅 Termín podľa dohody\n🔑 Obmedzený počet voľných apartmánov!\n📩 Rezervácie cez SMS, WhatsApp alebo e-mail.\nNeváhajte, posledné apartmány sa rýchlo obsadzujú! 🎇",
+      "balcony": false,
+      "elevator": false,
+      "parking": false,
+      "posted_at": "2026-12-30",
+      "verified": true,
+      "verified_at": "2026-12-30T11:41:22+00:00",
+      "score": 30,
+      "reasons": [
+        "€160/mo rent",
+        "utilities not stated",
+        "layout unclear — check rooms",
+        "furnished",
+        "availability date unknown"
+      ],
+      "first_seen": "2026-12-30T11:41:51+00:00",
+      "last_seen": "2026-12-30T11:41:51+00:00",
+      "is_new": true
     },
     {
       "id": "198846070",
@@ -8680,7 +9959,7 @@
       "parking": true,
       "posted_at": "2026-12-30",
       "verified": true,
-      "verified_at": "2026-12-30T05:13:15+00:00",
+      "verified_at": "2026-12-30T11:41:22+00:00",
       "score": 29,
       "reasons": [
         "€600/mo rent",
@@ -8690,7 +9969,7 @@
         "availability date unknown"
       ],
       "first_seen": "2026-12-29T23:21:47+00:00",
-      "last_seen": "2026-12-30T05:13:33+00:00",
+      "last_seen": "2026-12-30T11:41:51+00:00",
       "is_new": false
     },
     {
@@ -8718,7 +9997,7 @@
       "parking": false,
       "posted_at": "2026-12-29",
       "verified": true,
-      "verified_at": "2026-12-30T05:13:15+00:00",
+      "verified_at": "2026-12-30T11:41:22+00:00",
       "score": 29,
       "reasons": [
         "€900/mo rent",
@@ -8729,7 +10008,7 @@
         "65 m²"
       ],
       "first_seen": "2026-12-29T17:12:11+00:00",
-      "last_seen": "2026-12-30T05:13:33+00:00",
+      "last_seen": "2026-12-30T11:41:51+00:00",
       "is_new": false
     },
     {
@@ -10012,7 +11291,7 @@
       "parking": true,
       "posted_at": "2026-12-29",
       "verified": true,
-      "verified_at": "2026-12-30T05:13:15+00:00",
+      "verified_at": "2026-12-30T11:41:22+00:00",
       "score": 20,
       "reasons": [
         "€900/mo rent",
@@ -10023,7 +11302,7 @@
         "93 m²"
       ],
       "first_seen": "2026-12-29T05:02:24+00:00",
-      "last_seen": "2026-12-30T05:13:33+00:00",
+      "last_seen": "2026-12-30T11:41:51+00:00",
       "is_new": false
     },
     {
