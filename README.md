@@ -38,6 +38,9 @@ fallback.
    `data/listings.json`, preserving first-seen timestamps.
 5. The dashboard is rebuilt from `data/listings.json` and published
    to GitHub Pages. New matches can be sent to Discord via webhook.
+   After each commit, the forum Worker is also asked to check whether
+   any saved listing has changed (price, availability, dead link, …)
+   and post a follow-up message in its forum thread.
 
 ## Setup
 
@@ -55,7 +58,11 @@ Local dashboard (includes manual search runs and Facebook paste-import):
 .venv\Scripts\python -m app.main
 ```
 
-Open http://127.0.0.1:8000.
+Open http://127.0.0.1:8000. To also create Discord forum posts from
+the local dashboard, put the Worker's public URL in `.env`:
+`FORUM_PROXY_URL=https://…workers.dev` (see
+[`worker/README.md`](worker/README.md)). Without it, saving works
+locally only.
 
 Single search from the command line (this is what GitHub Actions runs):
 
@@ -76,6 +83,17 @@ Build the static dashboard locally:
 .venv\Scripts\python scripts\build_static.py
 ```
 
+Set `FORUM_PROXY_URL` in the environment first if the built Pages
+site should post to Discord; otherwise Save buttons stay local-only.
+
+Manually trigger the forum update check (normally run by GitHub
+Actions after each commit; needs `FORUM_PROXY_URL` and
+`FORUM_PROXY_SECRET`):
+
+```powershell
+.venv\Scripts\python scripts\check_forum_updates.py
+```
+
 Tests:
 
 ```powershell
@@ -90,12 +108,23 @@ Saved/hidden state in the local dashboard is stored in
 `data/user_state.json` (gitignored); the static dashboard keeps it in
 browser localStorage instead.
 
+Environment variables (copy `.env.example` to `.env` locally; in
+GitHub Actions they are repository secrets):
+
+| Variable | Where | Purpose |
+| --- | --- | --- |
+| `DISCORD_WEBHOOK_URL` | `.env` / Actions secret | New-match webhook alerts (optional). |
+| `FORUM_PROXY_URL` | `.env` / Actions secret | Public `*.workers.dev` URL of the forum Worker. Baked into the static Pages build; also used by local dashboard saves. |
+| `FORUM_PROXY_SECRET` | `.env` / Actions secret | Shared secret authenticating `/internal/check-updates`. Never exposed to the browser. |
+
 ## Deployment
 
 `.github/workflows/scrape.yml` runs every 4 hours (and on push to
 `main`): it scrapes the cloud sources, rebuilds the static dashboard
-into `docs/`, commits the refreshed data, and GitHub Pages serves
-`docs/` from `main`.
+into `docs/` (with `FORUM_PROXY_URL` baked in), commits the refreshed
+data, and then runs the forum update check against the just-pushed
+`data/listings.json`. GitHub Pages serves `docs/` from `main`. The
+update check is non-fatal, so a Worker outage never blocks a scrape.
 
 Discord notifications are enabled by setting
 `notifications.discord_enabled: true` in `config.yaml` and providing
@@ -116,6 +145,28 @@ its `/internal/check-updates` endpoint with `FORUM_PROXY_SECRET` after
 each scrape. Unsaving leaves the forum post alone. Only structured
 fields are posted — raw descriptions (which can contain phone numbers)
 are not.
+
+How it behaves:
+
+- **Deduped by `source:id`.** Saving the same listing twice returns the
+  existing thread instead of posting again. The dashboard disables the
+  Save button while a post is in flight to reduce races.
+- **Tags are applied from the start**, resolved by tag *name* against
+  the channel's live tag list, so a channel missing some tags still
+  works and newly added tags pick up automatically. Priority order
+  (Discord allows at most 5 per post): district → layout
+  (`Primary` / `Fallback` / `Layout ?`) → `Available now` → furnished
+  → source (`nehnutelnosti`, `bazos`, `reality`, `facebook`).
+- **Updates are follow-up messages** in the existing thread, never
+  edits of the original post. Only meaningful fields are diffed
+  (price, all-in, utilities, area, rooms, layout, district, furnished,
+  availability, photo, link, verified) — score/reasons churn is
+  ignored. At most one update per listing per hour; a listing that
+  disappears from the feed gets one "no longer in the feed" message,
+  and a "back in the feed" message if it returns.
+- **Switching forum channels** is just re-running
+  `wrangler secret put DISCORD_FORUM_CHANNEL_ID` with the new
+  channel's ID — no redeploy needed.
 
 ## Notes
 
