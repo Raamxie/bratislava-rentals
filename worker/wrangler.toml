@@ -1,0 +1,17 @@
+name = "bratislava-rentals-forum"
+main = "src/index.js"
+compatibility_date = "2026-12-30"
+
+# Public configuration (no secrets here).
+[vars]
+LISTINGS_URL = "https://raw.githubusercontent.com/raamxie/bratislava-rentals/main/data/listings.json"
+ALLOWED_ORIGINS = "https://raamxie.github.io,http://127.0.0.1:8000,http://localhost:8000"
+
+# Replace REPLACE_WITH_KV_NAMESPACE_ID with the id printed by:
+#   npx wrangler kv namespace create FORUM_KV
+[[kv_namespaces]]
+binding = "FORUM_KV"
+id = "fa7cbd93c83b4e40be4a4b1a2f5dd4f8"
+
+# Secrets (set with `wrangler secret put`, never commit them):
+#   DISCORD_BOT_TOKEN, DISCORD_FORUM_CHANNEL_ID, PROXY_SECRET

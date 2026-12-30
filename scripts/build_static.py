@@ -8,6 +8,7 @@ also runnable locally to preview:  py scripts/build_static.py
 
 from __future__ import annotations
 
+import os
 import shutil
 import sys
 from pathlib import Path
@@ -45,6 +46,8 @@ def main() -> int:
                  "allin_only": False, "has_photo": False, "sort": "score"},
         summary="",
         static=True,
+        # Public Worker URL (no secret); empty disables Discord posting.
+        forum_proxy_url=os.environ.get("FORUM_PROXY_URL", "").strip(),
         # Relative path: Pages serves this site under a subpath
         # (/bratislava-rentals/), where an absolute /static/ 404s.
         static_base="static",

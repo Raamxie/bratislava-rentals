@@ -102,6 +102,21 @@ Discord notifications are enabled by setting
 the webhook as `DISCORD_WEBHOOK_URL` in `.env` locally or as a
 GitHub Actions secret. The webhook is never committed.
 
+### Discord forum posts (favourites)
+
+Saving a listing creates a forum post (title, link, photo, price/layout/
+availability fields, and forum tags) in a Discord forum channel, and later
+scrapes post follow-up messages when a saved listing changes price,
+availability, or dies. This needs a **bot**, not a webhook — webhooks
+cannot create forum threads — and a tiny Cloudflare Worker (free tier,
+no card) that holds the bot token. Setup, secrets, and the endpoint
+contract are in [`worker/README.md`](worker/README.md). The dashboard
+calls the Worker via the public `FORUM_PROXY_URL`; GitHub Actions calls
+its `/internal/check-updates` endpoint with `FORUM_PROXY_SECRET` after
+each scrape. Unsaving leaves the forum post alone. Only structured
+fields are posted — raw descriptions (which can contain phone numbers)
+are not.
+
 ## Notes
 
 - Requests are polite: one request per page with delays between

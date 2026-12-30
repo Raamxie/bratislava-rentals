@@ -196,6 +196,7 @@
       {% if static %}
       <button type="button" data-save="{{ item.id }}">Save</button>
       <button type="button" data-hide="{{ item.id }}">Hide</button>
+      <a class="button forum-link" data-forum-link="{{ item.id }}" href="#" target="_blank" rel="noopener" hidden>Discord post ↗</a>
       {% else %}
       <form method="post" action="/api/listings/{{ item.id }}/save">
         <button type="submit" class="{{ 'active' if item.id in state.saved }}">{{ 'Unsave' if item.id in state.saved else 'Save' }}</button>
@@ -220,7 +221,48 @@
 {% if static %}
 <script>
 (function () {
-  var SAVED_KEY = "brf_saved", HIDDEN_KEY = "brf_hidden";
+  var SAVED_KEY = "brf_saved", HIDDEN_KEY = "brf_hidden", FORUM_KEY = "brf_forum";
+  var FORUM_PROXY_URL = {{ forum_proxy_url | tojson }};
+  function forumKey(card) {
+    return card.getAttribute("data-source") + ":" + card.getAttribute("data-id");
+  }
+  function loadForumLinks() { try { return JSON.parse(localStorage.getItem(FORUM_KEY) || "{}"); } catch (e) { return {}; } }
+  function storeForumLinks(value) { try { localStorage.setItem(FORUM_KEY, JSON.stringify(value)); } catch (e) {} }
+  function refreshForumLinks() {
+    var links = loadForumLinks();
+    cards.forEach(function (card) {
+      var link = card.querySelector("[data-forum-link]");
+      if (!link) return;
+      var url = links[forumKey(card)];
+      if (url) { link.href = url; link.hidden = false; } else { link.hidden = true; }
+    });
+  }
+  function postToForum(card, btn) {
+    if (!FORUM_PROXY_URL) return;
+    var source = card.getAttribute("data-source"), id = card.getAttribute("data-id");
+    btn.disabled = true;
+    btn.textContent = "Posting…";
+    fetch(FORUM_PROXY_URL.replace(/\/$/, "") + "/favourite", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ source: source, id: id }),
+    }).then(function (res) { return res.json().then(function (data) { return { res: res, data: data }; }); })
+      .then(function (out) {
+        if (out.res.ok && out.data && out.data.thread_url) {
+          var links = loadForumLinks();
+          links[forumKey(card)] = out.data.thread_url;
+          storeForumLinks(links);
+          refreshForumLinks();
+        } else {
+          btn.title = "Saved locally, but the Discord post failed. Unsave and save again to retry.";
+        }
+      }).catch(function () {
+        btn.title = "Saved locally, but the Discord post failed. Unsave and save again to retry.";
+      }).finally(function () {
+        btn.disabled = false;
+        refreshSaveButtons();
+      });
+  }
   function load(key) { try { return JSON.parse(localStorage.getItem(key) || "[]"); } catch (e) { return []; } }
   function store(key, value) { try { localStorage.setItem(key, JSON.stringify(value)); } catch (e) {} }
   var saved = load(SAVED_KEY), hidden = load(HIDDEN_KEY);
@@ -313,10 +355,14 @@
   });
   document.querySelectorAll("[data-save]").forEach(function (btn) {
     btn.addEventListener("click", function () {
+      var card = btn.closest(".card");
       var id = btn.getAttribute("data-save");
       var i = saved.indexOf(id);
-      if (i === -1) saved.push(id); else saved.splice(i, 1);
+      var isSaving = i === -1;
+      if (isSaving) saved.push(id); else saved.splice(i, 1);
       store(SAVED_KEY, saved); refreshSaveButtons(); applyFilters();
+      // Only saving creates a Discord forum post; unsaving leaves it alone.
+      if (isSaving && card) postToForum(card, btn);
     });
   });
   document.querySelectorAll("[data-hide]").forEach(function (btn) {
@@ -327,6 +373,7 @@
     });
   });
   refreshSaveButtons();
+  refreshForumLinks();
   applyFilters();
 })();
 </script>

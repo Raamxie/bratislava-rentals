@@ -6,6 +6,7 @@ Run:  py -m app.main   ->  http://127.0.0.1:8000
 from __future__ import annotations
 
 import asyncio
+import os
 from datetime import date
 from pathlib import Path
 from urllib.parse import quote
@@ -18,6 +19,7 @@ from fastapi.templating import Jinja2Templates
 
 from .config import load_config
 from .facebook import parse_pasted_post
+from .forum_proxy import post_favourite
 from .filters import passes_hard_filters
 from .models import Listing
 from .pipeline import run_search
@@ -191,6 +193,7 @@ def dashboard(
                 "sort": sort,
             },
             "summary": summary,
+            "forum_proxy_url": os.environ.get("FORUM_PROXY_URL", "").strip(),
         },
     )
 
@@ -255,7 +258,29 @@ def facebook_import(
 
 @app.post("/api/listings/{listing_id}/save")
 def toggle_save(listing_id: str):
+    was_saved = listing_id in load_user_state(DEFAULT_STATE_PATH)["saved"]
     toggle_state(DEFAULT_STATE_PATH, listing_id, "saved")
+    if was_saved:
+        # Unsave: leave any existing Discord forum post alone.
+        return RedirectResponse("/", status_code=303)
+    # Saving: create a forum post for every matching listing (keyed by
+    # source:id, since bare ids can collide across sources). Best-effort:
+    # the local save stands even if the Worker is unreachable.
+    summary = None
+    for item in get_listings():
+        if item.id != listing_id:
+            continue
+        result = post_favourite(item.source, item.id)
+        if result and result.get("thread_url"):
+            summary = (
+                f"Saved and posted to Discord forum: {result['thread_url']}"
+                if not result.get("duplicate")
+                else "Already posted to Discord forum."
+            )
+        elif result is None and summary is None:
+            summary = "Saved locally, but the Discord post could not be sent (check FORUM_PROXY_URL)."
+    if summary:
+        return RedirectResponse(f"/?summary={quote(summary)}", status_code=303)
     return RedirectResponse("/", status_code=303)
 
 

@@ -38,6 +38,8 @@ jobs:
         run: python scripts/run_once.py
 
       - name: Build static dashboard
+        env:
+          FORUM_PROXY_URL: ${{ secrets.FORUM_PROXY_URL }}
         run: python scripts/build_static.py
 
       - name: Commit refreshed data
@@ -59,6 +61,18 @@ jobs:
             fi
             git push
           fi
+
+      # Post follow-up messages in Discord forum threads for saved
+      # listings whose data changed. Runs after the commit so the Worker
+      # reads the freshly pushed data/listings.json. Non-fatal: a Worker
+      # outage must never block the scrape/publish.
+      - name: Check Discord forum updates
+        if: always()
+        continue-on-error: true
+        env:
+          FORUM_PROXY_URL: ${{ secrets.FORUM_PROXY_URL }}
+          FORUM_PROXY_SECRET: ${{ secrets.FORUM_PROXY_SECRET }}
+        run: python scripts/check_forum_updates.py
 
       # Publishing: GitHub Pages serves docs/ from main (set once in
       # Settings → Pages → Deploy from a branch → main /docs). The

@@ -39,6 +39,7 @@ from . import extract
 from .extract import is_seeker_post  # re-exported: tests import it from here
 from .config import AppConfig, load_config
 from .dedupe import dedupe_listings
+from .forum_proxy import check_updates as forum_check_updates
 from .filters import filter_listings
 from .models import Listing
 from .notify import notify_discord
@@ -508,6 +509,12 @@ def run_collector(
             [item for item in scored if item.id in new_set],
             max_per_run=config.discord_max_per_run,
         )
+    # Best-effort: post follow-up messages for saved listings that changed.
+    # No-op unless FORUM_PROXY_URL / FORUM_PROXY_SECRET are set.
+    try:
+        forum_check_updates()
+    except Exception:
+        pass
     return {
         "fetched": len(fetched),
         "kept": len(scored),
