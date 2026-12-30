@@ -21,6 +21,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          # Full history: the commit step needs a merge-base to resolve
+          # rebase conflicts semantically (see below).
+          fetch-depth: 0
 
       - uses: actions/setup-python@v5
         with:
@@ -43,6 +47,8 @@ jobs:
         run: python scripts/build_static.py
 
       - name: Commit refreshed data
+        env:
+          FORUM_PROXY_URL: ${{ secrets.FORUM_PROXY_URL }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -52,14 +58,37 @@ jobs:
           else
             git commit -m "Update listings ($(date -u +%Y-%m-%dT%H:%M:%SZ))"
             # Rebase onto anything pushed while this run was scraping
-            # (e.g. a local Facebook collection via run_facebook.bat);
-            # a bare push would be rejected as non-fast-forward.
+            # (e.g. a local Facebook collection via run_facebook.bat, or a
+            # queued run from an earlier push); a bare push would be
+            # rejected as non-fast-forward.
+            # Capture the refs before rebasing: during a conflicted rebase
+            # HEAD points at origin/main, but these refs still exist.
+            LOCAL_HEAD=$(git rev-parse HEAD)
+            MERGE_BASE=$(git merge-base HEAD origin/main)
             if ! git pull --rebase origin main; then
-              git rebase --abort
-              echo "::error::Rebase onto latest main failed; next run will recover."
-              exit 1
+              # data/listings.json + docs/index.html are generated files,
+              # so a textual conflict usually means the other side only
+              # refreshed the same listings. Merge listings.json
+              # semantically and regenerate the dashboard instead of
+              # aborting (mirrors run_facebook.bat); fall back to abort
+              # if the merge or build fails.
+              if [ -d .git/rebase-merge ] && python scripts/merge_listings.py "$MERGE_BASE" "$LOCAL_HEAD" origin/main data/listings.json && python scripts/build_static.py; then
+                git add data/listings.json docs
+                if GIT_EDITOR=true git rebase --continue; then
+                  git push
+                else
+                  git rebase --abort || true
+                  echo "::error::Rebase onto latest main failed; next run will recover."
+                  exit 1
+                fi
+              else
+                git rebase --abort || true
+                echo "::error::Rebase onto latest main failed; next run will recover."
+                exit 1
+              fi
+            else
+              git push
             fi
-            git push
           fi
 
       # Post follow-up messages in Discord forum threads for saved
