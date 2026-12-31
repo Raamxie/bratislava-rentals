@@ -79,6 +79,19 @@ def _district_from_address(entity: dict[str, Any]) -> str | None:
     return None
 
 
+def _city_from_address(entity: dict[str, Any]) -> str | None:
+    """Structured city from the address name ("Reality Bratislava-
+    Karlova Ves" -> "Bratislava"; a foreign town -> that town, so the
+    city gate can drop it even when the URL is scoped to Bratislava)."""
+
+    address = entity.get("address")
+    name = address.get("name") if isinstance(address, dict) else None
+    if not isinstance(name, str) or not name.strip():
+        return None
+    cleaned = re.sub(r"^Reality\s+", "", name.strip(), flags=re.IGNORECASE)
+    return re.split(r"[-–]", cleaned)[0].strip() or None
+
+
 def _total_from_amenities(price: float | None, amenities: dict[str, str]) -> tuple[float | None, float | None] | None:
     """All-in price from structured amenities, or None to fall back to text."""
 
@@ -175,6 +188,7 @@ def _listing_from_entity(entity: dict[str, Any], posted_at: str | None = None) -
         layout_class=layout_class,
         district=_district_from_address(entity)
         or extract.detect_district(title, description),
+        city=_city_from_address(entity),
         furnished=furnished,
         available_from=available_from,
         available_immediately=immediately,

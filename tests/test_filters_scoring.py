@@ -1,5 +1,5 @@
 from app.config import SearchConfig
-from app.filters import passes_hard_filters
+from app.filters import passes_hard_filters, refilter_stored_listings
 from app.models import Listing
 from app.scoring import score_listing
 
@@ -68,6 +68,79 @@ def test_unfurnished_kept_when_only_preferred():
 def test_unfurnished_rejected_when_hard():
     kept, _ = passes_hard_filters(make_listing(furnished=False), SearchConfig(furnished="hard"))
     assert not kept
+
+
+def test_foreign_structured_city_rejected():
+    kept, reason = passes_hard_filters(
+        make_listing(city="Senec"), SearchConfig()
+    )
+    assert not kept and "not Bratislava" in reason
+    # A Bratislava district as the structured city is Bratislava.
+    kept, _ = passes_hard_filters(make_listing(city="Jarovce"), SearchConfig())
+    assert kept
+
+
+def test_foreign_town_in_text_rejected_unless_bratislava_evidence():
+    kept, _ = passes_hard_filters(
+        make_listing(title="PRIESTRANNÝ 3 izbový byt Senec Sokolská"), SearchConfig()
+    )
+    assert not kept
+    # "smer Rovinka" with Bratislava district evidence is kept.
+    kept, _ = passes_hard_filters(
+        make_listing(
+            title="PRENÁJOM 2-IZBOVÉHO BYTU V NOVOSTAVBE SMER ROVINKA",
+            description="byt na Perličkovej ulici v Bratislave – Podunajských Biskupiciach",
+        ),
+        SearchConfig(),
+    )
+    assert kept
+
+
+def test_refilter_stored_prunes_garsonka_single_room_and_foreign():
+    existing = {
+        "updated_at": "2026-12-30T00:00:00+00:00",
+        "listings": [
+            make_listing(id="good").to_dict(),
+            make_listing(id="garz", title="Prenájom dvojgarzónky").to_dict(),
+            make_listing(
+                id="room", title="Prenájom nepriechodnej izby s balkónom"
+            ).to_dict(),
+            make_listing(id="senec", title="3-izbový byt Senec Sokolská").to_dict(),
+            # Whole flat quoted per person: not a room offer, kept.
+            make_listing(
+                id="per-person",
+                title="2-izbový byt na prenájom – Bratislava, Petržalka",
+                description="Dve nepriechodné izby. Cena: 350 € na osobu",
+                rooms=2,
+                layout_class="unknown",
+                layout_raw=None,
+            ).to_dict(),
+        ],
+    }
+    cleaned, pruned = refilter_stored_listings(existing, SearchConfig())
+    kept_ids = {row["id"] for row in cleaned["listings"]}
+    assert kept_ids == {"good", "per-person"}
+    assert pruned == {"nehnutelnosti:garz", "nehnutelnosti:room", "nehnutelnosti:senec"}
+    # Survivors are re-classified and re-scored.
+    per_person = next(r for r in cleaned["listings"] if r["id"] == "per-person")
+    assert per_person["layout_class"] == "fallback"
+    assert per_person["score"] > 0
+
+
+def test_refilter_protects_saved_favourites():
+    existing = {
+        "updated_at": None,
+        "listings": [make_listing(id="garz", title="Prenájom dvojgarzónky").to_dict()],
+    }
+    cleaned, pruned = refilter_stored_listings(
+        existing, SearchConfig(), protected_keys={"nehnutelnosti:garz"}
+    )
+    assert len(cleaned["listings"]) == 1 and pruned == set()
+    # Bare-id protection works too.
+    cleaned, pruned = refilter_stored_listings(
+        existing, SearchConfig(), protected_keys={"garz"}
+    )
+    assert len(cleaned["listings"]) == 1 and pruned == set()
 
 
 def test_primary_scores_above_fallback():

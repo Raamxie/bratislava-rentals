@@ -214,11 +214,42 @@ def test_to_listing_state_gate_beats_title_rescue():
         listing_id="1", title="2-izbový byt, Bratislava – Petržalka",
         price=700.0, city="Košice", state="KI",
     )) is None
-    # BL (Bratislava region) keeps suburbs even with a clean title.
+    # BL (Bratislava region) is not enough: a suburb city drops even
+    # with a clean title. A Bratislava/district city in BL stays.
     assert marketplace_item_to_listing(RawMarketplaceItem(
         listing_id="2", title="2-izbový byt na prenájom",
         price=700.0, city="Senec", state="BL",
+    )) is None
+    assert marketplace_item_to_listing(RawMarketplaceItem(
+        listing_id="3", title="2-izbový byt na prenájom",
+        price=700.0, city="Bratislava", state="BL",
     )) is not None
+    assert marketplace_item_to_listing(RawMarketplaceItem(
+        listing_id="4", title="2-izbový byt na prenájom",
+        price=700.0, city="Jarovce", state="BL",
+    )) is not None
+
+
+def test_to_listing_drops_single_room_titles():
+    base = dict(city="Bratislava", price=400.0)
+    assert marketplace_item_to_listing(
+        RawMarketplaceItem(
+            listing_id="1", title="Prenájom nepriechodnej izby, Bratislava", **base
+        )
+    ) is None
+    assert marketplace_item_to_listing(
+        RawMarketplaceItem(
+            listing_id="2", title="Izba nepriechodna na prenajom, Petržalka", **base
+        )
+    ) is None
+    # A whole flat mentioning a nepriechodná izba is kept.
+    assert marketplace_item_to_listing(
+        RawMarketplaceItem(
+            listing_id="3",
+            title="2+1 byt, nepriechodná izba 15 m2, Ružinov, Bratislava",
+            **base,
+        )
+    ) is not None
 
 
 def test_to_listing_filters_non_bratislava_over_budget_and_sales():

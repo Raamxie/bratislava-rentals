@@ -4,8 +4,8 @@ Unlike nehnutelnosti.sk there is no structured JSON-LD, so cards are
 parsed with BeautifulSoup from the server-rendered HTML (40 per page).
 The location filter is a GET form: hlokalita=Bratislava resolves to a
 postal-code id and the site forces a 25 km radius (humkreis), so
-neighbouring towns can appear — district detection + hard filters
-handle that downstream.
+neighbouring towns can appear — the card's location element is kept
+as the structured ``city`` and the hard-filter city gate drops them.
 
 Card ``div.popis`` snippets are truncated ("..."), which loses most
 utilities/availability text. When ``enrich_bazos_detail`` is on, each
@@ -99,6 +99,10 @@ def _listing_from_card(card) -> Listing | None:  # type: ignore[no-untyped-def]
 
     location_el = card.select_one("div.inzeratylok")
     location_text = location_el.get_text(" ", strip=True) if location_el else ""
+    # "Bratislava 841 04" / "Senec 902 01": the town precedes the postal
+    # code. Keep it as the structured city so the hard-filter city gate
+    # can drop the 25 km radius towns instead of discarding the element.
+    city = re.split(r"\s+\d{3}\s?\d{2}\b", location_text)[0].strip() or None
 
     posted = _parse_date(card.get_text(" ", strip=True))
 
@@ -120,6 +124,7 @@ def _listing_from_card(card) -> Listing | None:  # type: ignore[no-untyped-def]
         layout_raw=layout_raw,
         layout_class=layout_class,
         district=extract.detect_district(title, description),
+        city=city,
         furnished=extract.detect_furnished(title, description),
         available_from=available_from,
         available_immediately=immediately,

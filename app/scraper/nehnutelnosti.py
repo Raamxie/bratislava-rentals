@@ -60,6 +60,15 @@ def _listing_from_item(item: dict[str, Any]) -> Listing | None:
     title = str(item.get("name", "")).strip()
     description = str(item.get("description", "") or "")
     category = item.get("category")
+    # The results JSON-LD does not expose an address; use one only if a
+    # future shape provides it, otherwise the text city gate applies.
+    address = item.get("address")
+    address_name = address.get("name") if isinstance(address, dict) else address
+    city = (
+        re.split(r"[-–]", str(address_name).strip())[0].strip() or None
+        if isinstance(address_name, str) and address_name.strip()
+        else None
+    )
 
     layout_class, layout_raw = extract.classify_layout(title, description, rooms, category)
     available_from, immediately, unknown = extract.detect_availability(title, description)
@@ -79,6 +88,7 @@ def _listing_from_item(item: dict[str, Any]) -> Listing | None:
         layout_raw=layout_raw,
         layout_class=layout_class,
         district=extract.detect_district(title, description),
+        city=city,
         furnished=extract.detect_furnished(title, description),
         available_from=available_from,
         available_immediately=immediately,

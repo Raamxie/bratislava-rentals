@@ -43,5 +43,35 @@ def test_no_price_returns_none():
     assert parse_pasted_post("Krásny byt, ozvite sa!", kind="facebook_group") is None
 
 
+def test_single_room_and_garsonka_posts_rejected():
+    assert parse_pasted_post(
+        "Prenájom nepriechodnej izby s balkónom, Bratislava\nCena: 350 € mesačne",
+        kind="facebook_group",
+    ) is None
+    assert parse_pasted_post(
+        "Prenájom iba izby v 3-izbovom byte\nNájomné 400 € na osobu mesačne",
+        kind="facebook_group",
+    ) is None
+    assert parse_pasted_post(
+        "Prenájom dvojgarzónky, Ružinov\nCena: 600 € mesačne",
+        kind="facebook_group",
+    ) is None
+
+
+def test_foreign_town_post_rejected_but_per_person_whole_flat_kept():
+    assert parse_pasted_post(
+        "PRIESTRANNÝ 3 izbový byt Senec Sokolská\nCena: 750 € mesačne",
+        kind="facebook_group",
+    ) is None
+    # Whole flat quoted per person is not a single-room offer.
+    item = parse_pasted_post(
+        "2-izbový byt na prenájom – Bratislava, Petržalka\n"
+        "Dve nepriechodné izby. Cena prenájmu: 350 € na osobu",
+        kind="facebook_group",
+    )
+    assert item is not None
+    assert item.layout_class == "fallback"
+
+
 def test_unknown_kind_falls_back_to_group():
     assert parse_pasted_post(GROUP_POST, kind="something_else").source == "facebook_group"

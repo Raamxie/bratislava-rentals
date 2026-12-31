@@ -20,6 +20,7 @@ class Listing:
     layout_raw: str | None = None  # e.g. "2+1", "2+kk"
     layout_class: str = "unknown"  # primary | fallback | excluded | unknown
     district: str | None = None
+    city: str | None = None  # structured location, when the source provides one
     furnished: bool | None = None  # True / False / None = unknown
     available_from: str | None = None  # ISO date, or None
     available_immediately: bool = False

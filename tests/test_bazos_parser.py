@@ -1,6 +1,7 @@
 import pytest
 
 from app.config import SearchConfig
+from app.filters import passes_hard_filters
 from app.scraper.base import ScraperError
 from app.scraper.bazos import build_url, parse_results_page
 
@@ -58,6 +59,20 @@ def test_parse_card_extracts_fields():
     # Detail pages live on reality.bazos.sk; the www host returns 404.
     assert item.url == "https://reality.bazos.sk/inzerat/198797199/prenajom-3-izboveho-bytu-s-velkou-loggiou-bratislava-karl.php"
     assert item.image_url.endswith("198797199.jpg")
+
+
+def test_parse_card_extracts_city_from_location_element():
+    item = parse_results_page(_page(_card()))[0]
+    assert item.city == "Bratislava"
+    # A 25 km radius town: the city is kept on the listing so the
+    # hard-filter city gate can drop it (title alone is not trusted).
+    foreign = parse_results_page(_page(_card(
+        id="222", slug="byt-senec", title="PRIESTRANNÝ 3 izbový byt Senec Sokolská",
+        location="Senec<br>902 01", price="750 €",
+    )))[0]
+    assert foreign.city == "Senec"
+    kept, reason = passes_hard_filters(foreign, SearchConfig())
+    assert not kept and "not Bratislava" in reason
 
 
 def test_parse_multiple_cards_and_skip_broken():

@@ -37,6 +37,83 @@ def test_garsonka_is_excluded():
     assert extract.classify_layout("Zariadená garzónka", "")[0] == "excluded"
 
 
+def test_prefixed_garsonka_forms_are_excluded():
+    # The \b anchor missed "dvojgarzónka"; a rooms=2/category hint must
+    # not rescue a garsonka either.
+    for title in (
+        "dvojgarzónka", "dvojgarsonka", "Dvojgarsónka (47,99 m²)",
+        "2-garsónka byt", "mini garzonka",
+    ):
+        assert extract.classify_layout(title, "")[0] == "excluded", title
+    assert extract.classify_layout(
+        "Prenajmem dvojgarzonku 30m2", "", category="2 izbovy byt"
+    )[0] == "excluded"
+    assert extract.classify_layout(
+        "Zariadená garsónka", "garsonka 19m2"
+    )[0] == "excluded"
+
+
+def test_single_room_offers_are_excluded():
+    for title, desc in (
+        ("Prenájom nepriechodnej izby s balkónom pri Cityaréne", ""),
+        ("Izba nepriechodna na prenajom", ""),
+        ("t", "Prenájom nepriechodnej izby s balkónom"),
+        ("t", "iba izba 350 € na osobu"),
+        ("t", "Prenajíma sa izba v 3-izbovom byte"),
+        ("Podnajom", "Izba pre jednu osobu v 4-izbovom byte. Nájomné 400 € na osobu"),
+    ):
+        assert extract.classify_layout(title, desc)[0] == "excluded", (title, desc)
+
+
+def test_whole_flats_mentioning_nepriechodna_are_kept():
+    # A non-through bedroom inside a whole flat is not a single room.
+    assert extract.classify_layout(
+        "2-izbový byt",
+        "Dve nepriechodné izby, samostatná kuchyňa, balkón. Cena 350 € na osobu",
+    )[0] == "fallback"
+    assert extract.classify_layout(
+        "2+1 byt v Ružinove",
+        "Byt má nepriechodnú izbu 15 m² a obývačku 28 m².",
+    )[0] == "primary"
+    # Per-person pricing alone does not make a whole flat a room offer.
+    assert extract.classify_layout(
+        "2-izbový byt na prenájom – Bratislava, Petržalka",
+        "Byt vhodný pre maximálne 4 osoby. Dispozícia: dve nepriechodné izby. "
+        "Cena prenájmu: 350 € na osobu",
+    )[0] == "fallback"
+    # Plural "nepriechodne izby." opening a bullet line is a whole-flat
+    # disposition, not a single room (real stored Rača listing).
+    assert extract.classify_layout(
+        "NA PRENÁJOM – 2-IZBOVÝ BYT S BALKÓNOM- KARPATSKÉ NÁMESTIE",
+        "Ponúkame na prenájom 2-izbový byt v BA- Rača.\n* 2-izbový byt\n"
+        "* nepriechodne izby.\nCena prenájmu: 790 € / mesiac",
+    )[0] == "fallback"
+
+
+def test_foreign_location_detection():
+    # Suburb in the title, no Bratislava evidence -> foreign.
+    assert extract.is_foreign_location("PRIESTRANNÝ 3 izbový byt Senec Sokolská", "")
+    assert extract.is_foreign_location("3-Izbový byt na prenájom Pezinok 82m2", "")
+    assert extract.is_foreign_location("2-izbový byt", "", city="Stupava")
+    # Bratislava districts are Bratislava.
+    assert not extract.is_foreign_location("2-izbový byt", "", city="Jarovce")
+    assert not extract.is_foreign_location("2-izbový byt", "", city="Bratislava")
+    # A Podunajské Biskupice flat titled "...smer Rovinka" is rescued
+    # by Bratislava/district evidence in the description.
+    assert not extract.is_foreign_location(
+        "PRENÁJOM 2-IZBOVÉHO BYTU V NOVOSTAVBE SMER ROVINKA",
+        "byt na Perličkovej ulici v Bratislave – Podunajských Biskupiciach",
+    )
+    # A Senec ad mentioning Bratislava only as a distance reference is
+    # still foreign.
+    assert extract.is_foreign_location(
+        "3 izbový byt Senec",
+        "Byt v centre Senca. Senec leží 25 km od hlavného mesta Bratislava.",
+    )
+    # No foreign town mentioned at all: unknown location, kept.
+    assert not extract.is_foreign_location("2+1 byt v Ružinove", "Krásny byt.")
+
+
 def test_one_and_a_half_dot_decimal_is_fallback():
     assert extract.classify_layout("1.5 izbový byt v Petržalke", "") == ("fallback", "1,5-izb")
     assert extract.classify_layout("1,5 izbový byt", "")[0] == "fallback"

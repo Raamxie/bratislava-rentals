@@ -72,6 +72,242 @@ def is_seeker_post(text: str) -> bool:
     return bool(_SEEKER_RE.search(text or ""))
 
 
+# Towns outside Bratislava proper: suburbs on the bazos 25 km radius
+# (humkreis=25) and in the BL region, plus other Slovak towns and the
+# cross-border neighbours. Bratislava's own administrative districts
+# (DISTRICTS) are NOT here. Used for the city gate only — a mention in
+# free text is rescued by strong Bratislava evidence (see
+# is_foreign_location), because e.g. a Podunajské Biskupice flat can
+# be titled "...smer Rovinka".
+NON_BRATISLAVA_TOWNS: tuple[str, ...] = (
+    "Nové Mesto nad Váhom",
+    "Banská Bystrica",
+    "Spišská Nová Ves",
+    "Ivanka pri Dunaji",
+    "Dunajská Streda",
+    "Dolný Kubín",
+    "Košice",
+    "Žilina",
+    "Nitra",
+    "Trnava",
+    "Prešov",
+    "Poprad",
+    "Trenčín",
+    "Piešťany",
+    "Komárno",
+    "Levice",
+    "Šaľa",
+    "Nové Zámky",
+    "Brezno",
+    "Zvolen",
+    "Hlohovec",
+    "Čadca",
+    "Michalovce",
+    "Humenné",
+    "Kežmarok",
+    "Levoča",
+    "Bardejov",
+    "Lučenec",
+    "Púchov",
+    "Partizánske",
+    "Ružomberok",
+    "Prievidza",
+    "Topoľčany",
+    "Bytča",
+    "Senec",
+    "Pezinok",
+    "Stupava",
+    "Malacky",
+    "Miloslavov",
+    "Rovinka",
+    "Vinosady",
+    "Šenkvice",
+    "Galanta",
+    "Bernolákovo",
+    "Šamorín",
+    "Dunajská Lužná",
+    "Kittsee",
+    "Győr",
+    "Györ",
+    "Wiedeň",
+    "Budapešť",
+)
+
+
+def _town_pattern(towns: tuple[str, ...]) -> str:
+    parts = []
+    for town in towns:
+        pattern = re.escape(town).replace(r"\ ", r"\s+")
+        parts.append(rf"{pattern}\w*")
+    return rf"\b(?:{'|'.join(parts)})\b"
+
+
+_NON_BRATISLAVA_RE = re.compile(_town_pattern(NON_BRATISLAVA_TOWNS), re.IGNORECASE)
+
+
+def is_bratislava_city(city: str | None) -> bool:
+    """True when a structured location value is Bratislava or one of
+    its administrative districts (Jarovce, Rusovce, Devín, ...)."""
+
+    if not city or not str(city).strip():
+        return False
+    cleaned = re.sub(r"^Reality\s+", "", str(city).strip(), flags=re.IGNORECASE)
+    first = re.split(r"[-–]", cleaned)[0].strip().lower()
+    if first == "bratislava":
+        return True
+    for district in DISTRICTS:
+        stem = district[:-1] if len(district) > 3 else district
+        if first == district.lower() or first.startswith(stem.lower()):
+            return True
+    return False
+
+
+def _has_bratislava_evidence(title: str, full: str) -> bool:
+    """Strong Bratislava location evidence in free text.
+
+    A bare "Bratislava" in the description is not enough (suburb ads
+    often say "25 km od Bratislavy"); require a district name, a
+    "Bratislava – <district>" form, a "v Bratislave" location phrase,
+    or a bare Bratislava word in the title itself.
+    """
+
+    if re.search(r"\bBratislava\b", title or "", re.IGNORECASE):
+        return True
+    if re.search(r"\bBratislav\w*\s*[-–]", full, re.IGNORECASE):
+        return True
+    if re.search(r"\bv\s+Bratislav\w*\b", full, re.IGNORECASE):
+        return True
+    for district in DISTRICTS:
+        stem = re.escape(district[:-1]) if len(district) > 3 else re.escape(district)
+        if re.search(rf"\b{stem}\w*", full, re.IGNORECASE):
+            return True
+    return False
+
+
+def is_foreign_location(
+    title: str,
+    description: str = "",
+    *,
+    city: str | None = None,
+) -> bool:
+    """True when the listing is for a town other than Bratislava.
+
+    A structured ``city`` (bazos location element, reality address,
+    Marketplace geocode) wins over free text. Without one, a foreign
+    town mentioned in title/description counts unless strong
+    Bratislava evidence rescues it. No foreign town mentioned at all
+    means "unknown location", which is kept.
+    """
+
+    if city and str(city).strip():
+        return not is_bratislava_city(city)
+    full = f"{title or ''}\n{description or ''}"
+    if not _NON_BRATISLAVA_RE.search(full):
+        return False
+    return not _has_bratislava_evidence(title or "", full)
+
+
+def is_single_room_offer(title: str, description: str = "") -> bool:
+    """True when the rental object is a single room, not a whole flat.
+
+    Keyed on offer language: accusative "izbu/izbovku" as the rental
+    object, a room as the title's head noun ("Prenájom nepriechodnej
+    izby...", "Izba nepriechodna na prenajom"), "iba/len izba",
+    "room only", spolubývanie, or "izba pre jednu osobu". A whole
+    flat that merely *mentions* a nepriechodná bedroom, a living
+    room ("obývaciu izbu"), or a disposition ("Dve nepriechodné
+    izby") is not a single-room offer. Per-person pricing alone is
+    NOT a signal: whole flats are sometimes quoted per person.
+    """
+
+    title = title or ""
+    full = f"{title}\n{description or ''}"
+    if re.search(r"\bspolubýv\w*", full, re.IGNORECASE):
+        return True
+    if re.search(
+        r"\biba\s+izb\w*|\blen\s+izb\w*|\bizb\w*\s+(?:iba|len)\b",
+        full,
+        re.IGNORECASE,
+    ):
+        return True
+    if re.search(
+        r"\broom\s+only\b|\bsingle\s+room\b|\bonly\s+one\s+room\b"
+        r"|\broom\s+for\s+rent\b|\brent(?:ing)?\s+a\s+room\b",
+        full,
+        re.IGNORECASE,
+    ):
+        return True
+    if re.search(
+        r"\bizb\w*\s+pre\s+jednu?\s+osobu\b|\bizb\w*\s+na\s+jednu\s+osobu\b",
+        full,
+        re.IGNORECASE,
+    ):
+        return True
+    # Offer verb + singular room noun anywhere, e.g. "Prenajíma sa izba
+    # v 3-izbovom byte" or "Prenájom izby". The singular-only form
+    # keeps "3-izbový byt" / "izbami" (plural disposition) out.
+    if re.search(
+        r"(?:pren[áa]j\w*\s+sa|na\s+pren[áa]jom|pren[áa]jom|pon[úu]kame?\s+na\s+pren[áa]jom)"
+        r"\s+(?:jednej\s+|jednu\s+|jedna\s+)?"
+        r"(?:nepriechodn\w*\s+|priechodn\w*\s+)?izb[ayu]\b",
+        full,
+        re.IGNORECASE,
+    ):
+        return True
+    # A nepriechodná izba as the offering, in a line that opens with it
+    # or immediately follows an offer verb — but not a singular bedroom
+    # mentioned inside a whole flat's disposition ("nepriechodná izba
+    # 15 m²", "...dve nepriechodné izby. Cena prenájmu: ..."). Only
+    # text *before* the match counts as an offer verb; a price phrase
+    # after the mention must not rescue/exclude a whole flat.
+    # Singular adjective forms only: "izby" is ambiguous (genitive
+    # singular "nepriechodnej izby" vs. nominative plural
+    # "nepriechodné izby"), so a bare \bnepriechodn\w*\s+izb[ayu]\b
+    # would exclude whole flats whose bullet disposition opens a
+    # line with "nepriechodne izby."
+    for match in re.finditer(
+        r"\bnepriechodn[áaúu]?\s+izb[au]\b|\bnepriechodnej\s+izby\b"
+        r"|\bizb[au]\s+nepriechodn[áaúu]?",
+        full,
+        re.IGNORECASE,
+    ):
+        line_prefix = full[full.rfind("\n", 0, match.start()) + 1 : match.start()]
+        prefix = full[max(0, match.start() - 25) : match.start()]
+        if not line_prefix.strip(" \t-–—•▪*") or re.search(
+            r"pren[áa]j|pon[úu]k", prefix, re.IGNORECASE
+        ):
+            return True
+    # Room as the title's head noun, e.g. "Prenájom nepriechodnej izby",
+    # "Izba nepriechodna na prenajom", "Nepriechodná izba na prenájom",
+    # "Jedna izba ...". Start-anchored so a whole-flat title that merely
+    # mentions a nepriechodná izba is not excluded.
+    if re.search(
+        r"^\s*izb[ayu]\b"
+        r"|^\s*(?:pren[áa]jom|na\s+pren[áa]jom|pon[úu]kam|pon[úu]kame)\s+"
+        r"(?:jednej\s+)?(?:nepriechodn\w*\s+|priechodn\w*\s+)?izb[ayu]\b"
+        r"|^\s*(?:nepriechodn\w*|priechodn\w*)\s+izb[ayu]\b"
+        r"|^\s*(?:jedna|jednu)\s+izb[ayu]\b",
+        title,
+        re.IGNORECASE,
+    ):
+        return True
+    # Accusative "izbu/izbovku" as the rental object. "obývaciu izbu"
+    # (living room) and "samostatnú izbu" (a bedroom in a whole flat's
+    # disposition) are not offers, and a bare "izbu" with no offer
+    # context is ambiguous — require an offer verb nearby or a title hit.
+    for match in re.finditer(r"\b(izbu|izbovku)\b", full, re.IGNORECASE):
+        prefix = full[: match.start()]
+        if re.search(r"(?:obývaci\w*|obývack\w*|samostatn\w*)\s*$", prefix, re.IGNORECASE):
+            continue
+        if match.start() < len(title) or re.search(
+            r"pon[úu]k|pren[áa]j|na\s+pren[áa]jom|hľad[áa]|izb\w*\s+v\b",
+            prefix[-45:],
+            re.IGNORECASE,
+        ):
+            return True
+    return False
+
+
 # "voľný od 1. 2. 2027" / "nástup od 15. 1. 2027" / "od 01.02.2027"
 _DATE_RE = re.compile(
     r"(?:voľn[ýa]\s+od|nástup\s+(?:je\s+)?od|možn[ýy]\s+nástup\s+od|"
@@ -125,6 +361,17 @@ def classify_layout(
     name_text = title or ""
     full = f"{name_text}\n{description or ''}"
 
+    # Exclusions first: a garsonka (including prefixed forms such as
+    # "dvojgarzónka" / "2-garsónka") or a single-room offer must not be
+    # rescued by a room-count or X+Y mention in the same text. The
+    # garsonka match is unanchored so prefixed forms are caught.
+    if is_single_room_offer(name_text, description):
+        return "excluded", None
+    if re.search(r"gar[sz][oó]n", full, re.IGNORECASE) or re.search(
+        r"\bštúdio\b|\bstudio\b", full, re.IGNORECASE
+    ):
+        return "excluded", None
+
     match = _LAYOUT_RE.search(name_text) or _LAYOUT_RE.search(full)
     if match:
         first, second = int(match.group(1)), match.group(2).lower()
@@ -143,13 +390,6 @@ def classify_layout(
         if first == 2:
             return "fallback", "2+kk"
         return "primary", f"{first}+kk"
-
-    if re.search(r"\bgar[sz][oó]n|štúdio|studio", full, re.IGNORECASE):
-        return "excluded", None
-    # A single room in a shared flat ("room only", "izba len") is not
-    # a flat of its own, even if the house has several beds.
-    if re.search(r"\broom only\b|\bizba\s+(?:len|iba)\b", full, re.IGNORECASE):
-        return "excluded", None
 
     inferred = rooms
     if inferred is None:

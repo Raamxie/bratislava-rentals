@@ -40,11 +40,17 @@ from .extract import is_seeker_post  # re-exported: tests import it from here
 from .config import AppConfig, load_config
 from .dedupe import dedupe_listings
 from .forum_proxy import check_updates as forum_check_updates
-from .filters import filter_listings
+from .filters import filter_listings, refilter_stored_listings
 from .models import Listing
 from .notify import notify_discord
 from .scoring import score_all
-from .store import DEFAULT_LISTINGS_PATH, load_listings, merge_listings
+from .store import (
+    DEFAULT_LISTINGS_PATH,
+    DEFAULT_STATE_PATH,
+    load_listings,
+    load_user_state,
+    merge_listings,
+)
 
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
 DEFAULT_PROFILE_DIR = PROJECT_ROOT / "data" / "fb_profile"
@@ -298,17 +304,13 @@ def merge_posts(*batches: list[RawPost]) -> list[RawPost]:
     return list(found.values())
 
 
+# Single-room detection lives in app.extract.is_single_room_offer so
+# every source (groups, Marketplace, scrapers, paste-import) applies
+# the same offer-language rules. Kept as a thin alias for callers that
+# only have the post text.
 def is_room_only_offer(text: str) -> bool:
-    """True when the rental object is a single room ("izbu").
-
-    The user wants whole flats (2+1 / 3+1) so both people have their
-    own room; a room in a shared flat doesn't fit, even when the post
-    mentions the flat's room count ("izbu ... v 3-izbovom byte").
-    The accusative "izbu/izbovku" is room-offer language — whole-flat
-    posts use "izba/izby/izbový" instead.
-    """
-
-    return bool(re.search(r"\b(izbu|izbovku)\b", text or "", re.IGNORECASE))
+    first_line = next((line.strip() for line in (text or "").splitlines() if line.strip()), "")
+    return extract.is_single_room_offer(first_line, text or "")
 
 
 def is_sale_post(text: str) -> bool:
@@ -330,10 +332,11 @@ def post_to_listing(
     """Turn a collected post into a Listing, or None if unusable."""
 
     text = (post.text or "").strip()
+    first_line = next((line.strip() for line in text.splitlines() if line.strip()), "")
     if (
         len(text) < 10
         or is_seeker_post(text)
-        or is_room_only_offer(text)
+        or extract.is_single_room_offer(first_line, text)
         or is_sale_post(text)
     ):
         return None
@@ -578,7 +581,16 @@ def run_collector(
 
     candidates = dedupe_listings(filter_listings(fetched, config.search))
     scored = score_all(candidates, config.search, config.scoring)
-    payload, new_keys = merge_listings(load_listings(listings_path), scored, listings_path)
+    # Same store re-filter as the scraper pipeline: prune stored entries
+    # that no longer pass the current layout/city rules, saving
+    # favourites untouched.
+    saved_ids = set(load_user_state(DEFAULT_STATE_PATH).get("saved", []))
+    existing, pruned_keys = refilter_stored_listings(
+        load_listings(listings_path), config.search, config.scoring, saved_ids
+    )
+    payload, new_keys = merge_listings(
+        existing, scored, listings_path, prune_keys=pruned_keys
+    )
     new_set = set(new_keys)
     notified = 0
     if (config.discord_enabled if notify is None else notify) and new_set:

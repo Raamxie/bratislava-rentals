@@ -52,6 +52,17 @@ def parse_pasted_post(
     if price is None:
         return None  # no plausible rent -> not something we can rank
     title = _first_line_title(text)
+    # Single-room offers and foreign towns are dropped here (not just
+    # via classify_layout / the hard filters downstream), using the
+    # shared detectors every other source uses.
+    if extract.is_single_room_offer(title, text) or extract.is_foreign_location(
+        title, text
+    ):
+        return None
+    # Garsonka (including prefixed forms) is excluded layout — the same
+    # unanchored check classify_layout applies first.
+    if re.search(r"gar[sz][oó]n|\bštúdio\b|\bstudio\b", text, re.IGNORECASE):
+        return None
     # Facebook posts often have no clean title line; keep the first
     # line but mark the source in the title for the dashboard.
     if not re.search(r"\d\s*\+|\d-izb|2i|3i|garzónka|byt", title, re.IGNORECASE):

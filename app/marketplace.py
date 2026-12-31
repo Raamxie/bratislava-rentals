@@ -11,10 +11,10 @@ photo to the 720px gallery; already-stored items are not re-visited.
 
 The keyword search is geography-blind (it returns Nitra, Žilina, ...),
 so ``marketplace_item_to_listing`` gates on the feed node's location:
-the region code (``state``) must be ``BL`` (Bratislava region, which
-keeps the suburbs) when known, falling back to a title blacklist when
-the node carries no usable location. Items are *not* live-verified
-(``verified`` stays ``None``).
+a known non-``BL`` region drops outright, a ``BL`` node must carry a
+Bratislava/district ``city`` (suburbs such as Senec drop), and with no
+location at all it falls back to the shared foreign-town text check.
+Items are *not* live-verified (``verified`` stays ``None``).
 
 Requires the one-time EU DMA consent interstitial to have been clicked
 through by the user; the collector stops on a login/consent wall.
@@ -23,7 +23,6 @@ through by the user; the collector stops on a login/consent wall.
 from __future__ import annotations
 
 import json
-import re
 import time
 from dataclasses import dataclass, field
 from datetime import datetime, timezone
@@ -31,7 +30,7 @@ from urllib.parse import quote
 
 from . import extract
 from .facebook_collector import FacebookLoginError, _decline_cookies, _is_login_page
-from .facebook_collector import is_room_only_offer, is_sale_post, is_seeker_post
+from .facebook_collector import is_sale_post, is_seeker_post
 from .models import Listing
 
 # City id observed in the search URL after consent; the search itself
@@ -44,20 +43,11 @@ DEFAULT_QUERY = "prenájom bytu Bratislava"
 # location as ``location.reverse_geocode_detailed`` (city/state/postal
 # code) plus coordinates, and search-feed nodes use
 # ``location.reverse_geocode`` with the same city/state shape. The
-# ``state`` code is authoritative when present; ``BL`` is the
-# Bratislava region, so suburbs (Senec, Pezinok, Stupava, ...) stay
-# in. When a node has no location at all, fall back to the title
-# blacklist below: drop titles naming a clearly foreign town unless
-# they also show Bratislava evidence (the city word or a district).
-_NON_BRATISLAVA_RE = re.compile(
-    r"\b(košice|žilina|martin|nitra|trnava|prešov|banská\s+bystrica|"
-    r"poprad|trenčín|piešťany|komárno|levice|dunajská\s+stred[ane]?|"
-    r"šaľa|nové\s+zámky|brezno|zvolen|hlohovec|nové\s+mesto\s+nad\s+v[áa]hom|"
-    r"čadca|dolný\s+kubín|michalovce|humenné|kežmarok|levoča|"
-    r"spišská\s+nová\s+ves|bardejov|lučenec|púchov|partizánske|"
-    r"kittsee|győr|bratislava\s*–?\s*košice)\b",
-    re.IGNORECASE,
-)
+# ``state`` code is authoritative when present; ``BL`` alone is not
+# enough — the node's ``city`` must be Bratislava or one of its
+# districts, so suburbs (Senec, Pezinok, Stupava, ...) drop. With no
+# location at all, ``extract.is_foreign_location`` drops titles naming
+# a foreign town unless they also show Bratislava evidence.
 
 
 @dataclass
@@ -265,14 +255,17 @@ def marketplace_item_to_listing(
         return None
     if item.state and item.state.upper() != "BL":
         return None  # known region is not Bratislava — no title rescue
-    if _NON_BRATISLAVA_RE.search(item.title) and not (
-        re.search(r"\bbratislava\b", item.title, re.IGNORECASE)
-        or extract.detect_district(item.title, item.title) is not None
-    ):
-        return None  # names a foreign town and shows no Bratislava evidence
+    if item.state and item.city and extract.is_foreign_location("", "", city=item.city):
+        return None  # BL region, but the city is a suburb or another town
+    if not item.state and extract.is_foreign_location(item.title, item.title):
+        return None  # no region code: fall back to the title's town
     if item.price is None or item.price > max_price or item.price < 50:
         return None  # out of budget, implausibly low, or unpriced
-    if is_seeker_post(item.title) or is_room_only_offer(item.title) or is_sale_post(item.title):
+    if (
+        is_seeker_post(item.title)
+        or extract.is_single_room_offer(item.title, item.title)
+        or is_sale_post(item.title)
+    ):
         return None
 
     image_urls = list(item.image_urls)
@@ -298,6 +291,7 @@ def marketplace_item_to_listing(
         layout_raw=layout_raw,
         layout_class=layout_class,
         district=extract.detect_district(text, text),
+        city=item.city,
         furnished=extract.detect_furnished(text, text),
         available_from=available_from,
         available_immediately=immediately,

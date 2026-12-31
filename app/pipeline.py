@@ -7,14 +7,20 @@ from pathlib import Path
 
 from .config import AppConfig, load_config
 from .dedupe import dedupe_listings, drop_duplicates_against
-from .filters import filter_listings
+from .filters import filter_listings, refilter_stored_listings
 from .models import Listing
 from .notify import notify_discord, notify_scraper_errors
 from .scoring import score_all
 from .scraper import BazosScraper, NehnutelnostiScraper, RealityScraper, normalize_detail_url
 from .scraper.base import ScraperError
 from .scraper.gallery import fetch_gallery
-from .store import DEFAULT_LISTINGS_PATH, load_listings, merge_listings
+from .store import (
+    DEFAULT_LISTINGS_PATH,
+    DEFAULT_STATE_PATH,
+    load_listings,
+    load_user_state,
+    merge_listings,
+)
 from .verify import verify_listings
 
 # Reality last: agencies cross-post, so existing sources win dedupe ties.
@@ -59,7 +65,14 @@ def run_search(
         except ScraperError as exc:
             errors.append(f"{getattr(scraper, 'name', scraper)}: {exc}")
 
-    existing = load_listings(listings_path)
+    # Re-check the stored set against the current layout/city rules so
+    # entries stored before those rules tightened (garsonkas, single
+    # rooms, foreign towns) are pruned even when not re-fetched.
+    # Saved favourites are protected.
+    saved_ids = set(load_user_state(DEFAULT_STATE_PATH).get("saved", []))
+    existing, pruned_keys = refilter_stored_listings(
+        load_listings(listings_path), config.search, config.scoring, saved_ids
+    )
     existing_listings: list[Listing] = []
     for raw in existing.get("listings", []):
         if isinstance(raw, dict):
@@ -107,7 +120,9 @@ def run_search(
     for raw in existing.get("listings", []):
         if isinstance(raw, dict) and raw.get("source") == "bazos" and raw.get("url"):
             raw["url"] = normalize_detail_url(str(raw["url"]))
-    payload, new_keys = merge_listings(existing, scored, listings_path, prune_keys=dead_keys)
+    payload, new_keys = merge_listings(
+        existing, scored, listings_path, prune_keys=dead_keys | pruned_keys
+    )
     new_set = set(new_keys)
     new_listings = [item for item in scored if item.key in new_set]
 
