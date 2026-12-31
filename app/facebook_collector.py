@@ -518,6 +518,7 @@ def run_collector(
 
     fetched: list[Listing] = []
     errors: list[str] = []
+    marketplace_pruned_keys: set[str] = set()
     with sync_playwright() as pw:
         context = pw.chromium.launch_persistent_context(
             str(profile_dir), headless=headless,
@@ -552,27 +553,40 @@ def run_collector(
                 from .marketplace import (
                     collect_marketplace,
                     enrich_item_gallery,
+                    is_foreign_location_item,
                     marketplace_item_to_listing,
                 )
 
                 kwargs = {}
                 if marketplace_query:
                     kwargs["query"] = marketplace_query
-                stored_keys = {
-                    f"{raw.get('source')}:{raw.get('id')}"
+                stored_by_key = {
+                    f"{raw.get('source')}:{raw.get('id')}": raw
                     for raw in load_listings(listings_path).get("listings", [])
                     if isinstance(raw, dict)
                 }
                 for item in collect_marketplace(page, **kwargs):
-                    # Full galleries live on detail pages: one extra
-                    # polite visit per new-to-store item only.
-                    if f"facebook_marketplace:{item.listing_id}" not in stored_keys:
+                    # Full galleries and the authoritative geocode live
+                    # on detail pages: one extra polite visit per
+                    # new-to-store item, or per stored item whose
+                    # location is still unknown (entries collected
+                    # before structured city capture, or whose feed
+                    # node carried no location).
+                    stored = stored_by_key.get(f"facebook_marketplace:{item.listing_id}")
+                    if stored is None or (not stored.get("city") and not item.city):
                         item = enrich_item_gallery(page, item)
                     listing = marketplace_item_to_listing(
                         item, max_price=config.search.max_price,
                     )
                     if listing is not None:
                         fetched.append(listing)
+                    elif stored is not None and is_foreign_location_item(item):
+                        # Re-fetched and now provably foreign, but the
+                        # stored copy (city null) would survive the
+                        # store re-filter below — prune it explicitly.
+                        marketplace_pruned_keys.add(
+                            f"facebook_marketplace:{item.listing_id}"
+                        )
             except FacebookLoginError as exc:
                 errors.append(f"marketplace: {exc}")
             except Exception as exc:  # Marketplace must not kill the group run
@@ -589,7 +603,8 @@ def run_collector(
         load_listings(listings_path), config.search, config.scoring, saved_ids
     )
     payload, new_keys = merge_listings(
-        existing, scored, listings_path, prune_keys=pruned_keys
+        existing, scored, listings_path,
+        prune_keys=pruned_keys | marketplace_pruned_keys,
     )
     new_set = set(new_keys)
     notified = 0

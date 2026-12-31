@@ -11,9 +11,10 @@ photo to the 720px gallery; already-stored items are not re-visited.
 
 The keyword search is geography-blind (it returns Nitra, Žilina, ...),
 so ``marketplace_item_to_listing`` gates on the feed node's location:
-a known non-``BL`` region drops outright, a ``BL`` node must carry a
-Bratislava/district ``city`` (suburbs such as Senec drop), and with no
-location at all it falls back to the shared foreign-town text check.
+a known non-``BL`` region drops outright, a known ``city`` must be
+Bratislava or one of its districts (suburbs such as Senec drop,
+whether or not a region code was captured), and with no location at
+all it falls back to the shared foreign-town text check.
 Items are *not* live-verified (``verified`` stays ``None``).
 
 Requires the one-time EU DMA consent interstitial to have been clicked
@@ -118,6 +119,31 @@ def _collect_listing_photos(node: object, galleries: dict[str, list[str]]) -> No
             _collect_listing_photos(item, galleries)
 
 
+def _extract_location(location: object) -> tuple[str | None, str | None]:
+    """(city, state) from a node's ``location`` subtree, or (None, None).
+
+    Detail pages use ``reverse_geocode_detailed``; search-feed nodes use
+    ``reverse_geocode``. Both carry city/state; the detailed one wins
+    per-field (a detailed city is not overwritten by a plainer reverse
+    geocode, and a missing detailed state can still be filled in).
+    """
+
+    if not isinstance(location, dict):
+        return None, None
+    city = state = None
+    for key in ("reverse_geocode_detailed", "reverse_geocode"):
+        reverse = location.get(key)
+        if not isinstance(reverse, dict):
+            continue
+        if city is None and isinstance(reverse.get("city"), str) and reverse["city"]:
+            city = reverse["city"]
+        if state is None and isinstance(reverse.get("state"), str) and reverse["state"]:
+            state = reverse["state"]
+        if city and state:
+            break
+    return city, state
+
+
 def _walk(
     node: object,
     found: dict[str, RawMarketplaceItem],
@@ -126,8 +152,19 @@ def _walk(
     if isinstance(node, dict):
         if "marketplace_listing_title" in node and isinstance(node.get("listing_price"), dict):
             item = _node_to_item(node, galleries)
-            if item is not None and item.listing_id not in found:
-                found[item.listing_id] = item
+            if item is not None:
+                existing = found.get(item.listing_id)
+                if existing is None:
+                    found[item.listing_id] = item
+                else:
+                    # First capture wins for title/price/photos, but a
+                    # location-less first node must not shadow a later
+                    # capture that carries city/state (the Piešťany item
+                    # arrived exactly this way and stayed on the page).
+                    if not existing.city and item.city:
+                        existing.city = item.city
+                    if not existing.state and item.state:
+                        existing.state = item.state
         for value in node.values():
             _walk(value, found, galleries)
     elif isinstance(node, list):
@@ -148,21 +185,7 @@ def _node_to_item(
         price = float(amount)
     except (TypeError, ValueError):
         price = None
-    city = state = None
-    location = node.get("location") or {}
-    if not isinstance(location, dict):
-        location = {}
-    # Detail pages use reverse_geocode_detailed; search-feed nodes use
-    # reverse_geocode. Both carry city/state; prefer the detailed one.
-    for key in ("reverse_geocode_detailed", "reverse_geocode"):
-        reverse = location.get(key)
-        if isinstance(reverse, dict):
-            if isinstance(reverse.get("city"), str):
-                city = reverse["city"]
-            if isinstance(reverse.get("state"), str):
-                state = reverse["state"]
-            if city and state:
-                break
+    city, state = _extract_location(node.get("location"))
     image_url = None
     photo = node.get("primary_listing_photo") or {}
     if isinstance(photo, dict) and isinstance(photo.get("image"), dict) and isinstance(
@@ -235,13 +258,39 @@ def merge_marketplace_items(*batches: list[RawMarketplaceItem]) -> list[RawMarke
                 found[item.listing_id] = item
             else:
                 # Keep the first capture, but union its photo gallery —
-                # a later batch may carry the full listing_photos.
+                # a later batch may carry the full listing_photos — and
+                # backfill a location the first capture did not carry.
                 for url in item.image_urls:
                     if url not in existing.image_urls:
                         existing.image_urls.append(url)
                 if not existing.image_url and item.image_url:
                     existing.image_url = item.image_url
+                if not existing.city and item.city:
+                    existing.city = item.city
+                if not existing.state and item.state:
+                    existing.state = item.state
     return list(found.values())
+
+
+def is_foreign_location_item(item: RawMarketplaceItem) -> bool:
+    """True when the item's known location is outside Bratislava.
+
+    A known non-``BL`` region drops outright, and a known ``city`` is
+    checked on its own — a foreign city with *no* region code must drop
+    too (checking it only when a state was present let Piešťany/TA-style
+    items through whenever the feed node carried just the city). With
+    neither city nor state, fall back to the title's town.
+    """
+
+    if item.state and item.state.upper() != "BL":
+        return True
+    if item.city and extract.is_foreign_location("", "", city=item.city):
+        return True
+    if not item.city and not item.state and extract.is_foreign_location(
+        item.title, item.title
+    ):
+        return True
+    return False
 
 
 def marketplace_item_to_listing(
@@ -253,12 +302,8 @@ def marketplace_item_to_listing(
 
     if not item.title or len(item.title) < 5:
         return None
-    if item.state and item.state.upper() != "BL":
-        return None  # known region is not Bratislava — no title rescue
-    if item.state and item.city and extract.is_foreign_location("", "", city=item.city):
-        return None  # BL region, but the city is a suburb or another town
-    if not item.state and extract.is_foreign_location(item.title, item.title):
-        return None  # no region code: fall back to the title's town
+    if is_foreign_location_item(item):
+        return None
     if item.price is None or item.price > max_price or item.price < 50:
         return None  # out of budget, implausibly low, or unpriced
     if (
@@ -323,6 +368,60 @@ def galleries_from_html(html_text: str) -> dict[str, list[str]]:
     return galleries
 
 
+def locations_from_html(html_text: str) -> dict[str, tuple[str | None, str | None]]:
+    """Map listing id -> (city, state) from a detail page's embedded JSON.
+
+    The detail page carries the authoritative ``reverse_geocode_detailed``
+    even when the search feed node had no location at all; enrichment
+    previously threw that away and only kept the photo gallery.
+    """
+
+    from bs4 import BeautifulSoup
+
+    locations: dict[str, tuple[str | None, str | None]] = {}
+    soup = BeautifulSoup(html_text or "", "html.parser")
+    for script in soup.select("script[type='application/json']"):
+        try:
+            payload = json.loads(script.string or "")
+        except (json.JSONDecodeError, TypeError):
+            continue
+
+        def _collect(node: object) -> None:
+            if isinstance(node, dict):
+                listing_id = node.get("id")
+                if isinstance(listing_id, (str, int)) and isinstance(
+                    node.get("location"), dict
+                ):
+                    city, state = _extract_location(node["location"])
+                    if city or state:
+                        known_city, known_state = locations.get(str(listing_id), (None, None))
+                        locations[str(listing_id)] = (
+                            known_city or city,
+                            known_state or state,
+                        )
+                for value in node.values():
+                    _collect(value)
+            elif isinstance(node, list):
+                for item in node:
+                    _collect(item)
+
+        _collect(payload)
+    return locations
+
+
+def apply_location(
+    item: RawMarketplaceItem, locations: dict[str, tuple[str | None, str | None]]
+) -> RawMarketplaceItem:
+    """Fill a missing city/state from a detail page's geocode."""
+
+    city, state = locations.get(item.listing_id, (None, None))
+    if not item.city and city:
+        item.city = city
+    if not item.state and state:
+        item.state = state
+    return item
+
+
 def apply_gallery(item: RawMarketplaceItem, galleries: dict[str, list[str]]) -> RawMarketplaceItem:
     """Union a detail-page gallery into an item (primary photo stays first)."""
 
@@ -351,6 +450,7 @@ def enrich_item_gallery(page, item: RawMarketplaceItem, *, delay: float = 1.5) -
         if _is_login_page(page):
             return item
         apply_gallery(item, galleries_from_html(page.content()))
+        apply_location(item, locations_from_html(page.content()))
     except Exception:
         pass
     return item

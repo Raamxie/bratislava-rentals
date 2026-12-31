@@ -5,8 +5,12 @@ import json
 from app.marketplace import (
     RawMarketplaceItem,
     apply_gallery,
+    apply_location,
     galleries_from_html,
+    is_foreign_location_item,
+    locations_from_html,
     marketplace_item_to_listing,
+    merge_marketplace_items,
     parse_marketplace_body,
 )
 
@@ -252,14 +256,97 @@ def test_to_listing_drops_single_room_titles():
     ) is not None
 
 
+def test_parse_backfills_location_from_later_capture():
+    # The Piešťany item (1173267015084705): a location-less first node
+    # must not shadow a later capture carrying city/state.
+    body = _ndjson(
+        {"data": {"node": {
+            "id": "1173267015084705",
+            "marketplace_listing_title": "Na prenajom od 01.01.2027",
+            "listing_price": {"amount": "500.00"},
+        }}},
+        {"data": {"node": _listing_node(
+            1173267015084705, "Na prenajom od 01.01.2027", 500.0,
+            "Piešťany", state="TA")}},
+    )
+    (item,) = parse_marketplace_body(body)
+    assert item.city == "Piešťany"
+    assert item.state == "TA"
+    assert marketplace_item_to_listing(item) is None
+
+
+def test_merge_marketplace_items_backfills_location():
+    first = RawMarketplaceItem(
+        listing_id="1", title="2-izbový byt na prenájom", price=700.0,
+    )
+    located = RawMarketplaceItem(
+        listing_id="1", title="2-izbový byt na prenájom", price=700.0,
+        city="Senec", state="BL",
+    )
+    (merged,) = merge_marketplace_items([first], [located])
+    assert merged.city == "Senec"
+    assert merged.state == "BL"
+
+
+def test_to_listing_drops_foreign_city_without_state():
+    # A known foreign city drops even when the feed node carried no
+    # region code — checking the city only alongside a state let
+    # Piešťany through with a location-less title.
+    assert marketplace_item_to_listing(RawMarketplaceItem(
+        listing_id="1173267015084705", title="Na prenajom od 01.01.2027",
+        price=500.0, city="Piešťany",
+    )) is None
+    assert marketplace_item_to_listing(RawMarketplaceItem(
+        listing_id="2", title="2-izbový byt na prenájom", price=700.0,
+        city="Senec",
+    )) is None
+    assert is_foreign_location_item(RawMarketplaceItem(
+        listing_id="3", title="2-izbový byt", price=700.0, city="Piešťany",
+    ))
+    # ...but a Bratislava/district city without a state stays.
+    assert marketplace_item_to_listing(RawMarketplaceItem(
+        listing_id="4", title="2-izbový byt na prenájom", price=700.0,
+        city="Jarovce",
+    )) is not None
+
+
+def test_locations_from_html_and_apply_location():
+    # Detail-page shape: reverse_geocode_detailed on the listing node.
+    payload = {"data": {"node": {
+        "__typename": "GroupCommerceProductItem",
+        "id": "1173267015084705",
+        "location": {"reverse_geocode_detailed": {
+            "city": "Piešťany", "state": "TA", "postal_code": "921 01",
+        }},
+    }}}
+    html = (
+        '<html><head><script type="application/json">'
+        + json.dumps(payload, ensure_ascii=False)
+        + "</script></head></html>"
+    )
+    assert locations_from_html(html) == {
+        "1173267015084705": ("Piešťany", "TA")
+    }
+    item = RawMarketplaceItem(
+        listing_id="1173267015084705", title="Na prenajom od 01.01.2027",
+        price=500.0,
+    )
+    apply_location(item, locations_from_html(html))
+    assert (item.city, item.state) == ("Piešťany", "TA")
+    assert marketplace_item_to_listing(item) is None
+
+
 def test_to_listing_filters_non_bratislava_over_budget_and_sales():
     base = dict(city="Bratislava", price=700.0)
-    # No state on the node: fall back to the title blacklist.
+    # No location at all: fall back to the title blacklist. (A known
+    # Bratislava city wins over a foreign town mentioned in the title.)
     assert marketplace_item_to_listing(
-        RawMarketplaceItem(listing_id="1", title="2-izbový byt na prenájom, Žilina", **base)
+        RawMarketplaceItem(listing_id="1", title="2-izbový byt na prenájom, Žilina",
+                           price=700.0)
     ) is None
     assert marketplace_item_to_listing(
-        RawMarketplaceItem(listing_id="7", title="2-izbový byt v rodinnom dome – Kittsee", **base)
+        RawMarketplaceItem(listing_id="7", title="2-izbový byt v rodinnom dome – Kittsee",
+                           price=700.0)
     ) is None
     # ...unless the title also shows Bratislava evidence.
     assert marketplace_item_to_listing(
