@@ -8,8 +8,13 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "scripts"))
 import merge_listings  # noqa: E402
 
 
+def _payload(*listings):
+    return {"updated_at": "2026-12-30T05:05:38+00:00", "listings": list(listings)}
+
+
 def _rec(**overrides):
     rec = {"source": "facebook_marketplace", "id": "1", "title": "Flat",
+           "url": "https://example.test/1",
            "price": 500.0, "score": 10, "image_url": "https://img/old",
            "verified": None, "verified_at": None,
            "first_seen": "2026-12-29T00:00:00+00:00",
@@ -62,3 +67,50 @@ def test_payload_unions_keys_and_takes_max_updated_at():
     assert len(merged["listings"]) == 2
     assert merged["listings"][0]["id"] == "2"  # sorted by -score
     assert merged["listings"][1]["last_seen"] == "2026-12-30T05:05:38+00:00"
+
+
+def test_deletion_by_remote_wins_over_unchanged_local():
+    # Regression for the failed scheduled run 2026-12-31T00:55Z: a
+    # refilter pushed mid-scrape deleted 44 base listings while the
+    # bot's commit preserved them. Field-merging against the missing
+    # side used to strip every unchanged field and emit {} stubs.
+    base = _payload(_rec())
+    local = _payload(_rec(last_seen="2026-12-30T05:05:38+00:00", is_new=False))
+    remote = _payload()  # key pruned
+    merged = merge_listings.merge_payloads(base, local, remote)
+    assert merged["listings"] == []
+
+
+def test_deletion_by_local_wins_and_new_keys_on_either_side_are_kept():
+    base = _payload(_rec(), _rec(source="bazos", id="gone", url="https://example.test/gone"))
+    local = _payload(_rec(), _rec(source="bazos", id="new-local",
+                                  url="https://example.test/new-local"))
+    remote = _payload(_rec(), _rec(source="reality", id="new-remote",
+                                   url="https://example.test/new-remote"))
+    merged = merge_listings.merge_payloads(base, local, remote)
+    ids = {(x["source"], x["id"]) for x in merged["listings"]}
+    assert ids == {("facebook_marketplace", "1"), ("bazos", "new-local"),
+                   ("reality", "new-remote")}
+
+
+def test_merge_record_with_missing_side_aborts_instead_of_stubbing():
+    for local, remote in ((None, _rec()), (_rec(), None)):
+        try:
+            merge_listings.merge_record("facebook_marketplace:1", _rec(), local, remote)
+        except ValueError:
+            pass
+        else:
+            raise AssertionError("expected ValueError for deleted key")
+
+
+def test_merge_payloads_rejects_record_missing_required_fields():
+    # A one-sided new record copied as-is must not be written if the
+    # dashboard could not load it.
+    bad = _rec(id="bad")
+    del bad["url"]
+    try:
+        merge_listings.merge_payloads(_payload(), _payload(bad), _payload())
+    except ValueError as exc:
+        assert "url" in str(exc)
+    else:
+        raise AssertionError("expected ValueError for missing url")

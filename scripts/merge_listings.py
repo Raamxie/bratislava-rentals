@@ -5,8 +5,18 @@ Actions bot regenerate this file, so a textual rebase routinely conflicts
 even though the underlying changes are disjoint. This merges the two
 generated versions semantically instead:
 
-* keys present on only one side are kept as-is (new Facebook listings
-  from the local run, or cloud listings the bot found);
+* keys present on only one side *and not in base* are kept as-is
+  (new Facebook listings from the local run, or cloud listings the
+  bot found);
+* a key present in base but missing on one side was deliberately
+  pruned by that side (verified dead, or failing the current filter
+  rules -- both writers only drop keys via explicit prune lists in
+  ``app.store.merge_listings``), so the deletion wins. Field-merging
+  a deleted record against ``None`` must never resurrect it: a
+  missing side reads as "changed on every field", which used to
+  strip every unchanged field -- including ``id``/``source``/
+  ``title``/``url`` -- and leave an empty stub that crashed the
+  dashboard build (failed scheduled run 2026-12-31T00:55Z);
 * for shared keys, a field changed on only one side wins;
 * if both sides changed a field, timestamps take the later value
   (``first_seen`` takes the earlier), ``image_url`` takes the side with
@@ -36,6 +46,9 @@ _MISSING = object()
 # Fields where the later timestamp is the fresher fact (first_seen: earlier).
 _MAX_TS = {"last_seen", "verified_at", "posted_at", "available_from"}
 _MIN_TS = {"first_seen"}
+# ``app.models.Listing`` requires these (no defaults); a merged record
+# without them cannot be loaded by the dashboard at all.
+_REQUIRED_FIELDS = ("id", "source", "title", "url")
 
 
 def load_payload(ref: str) -> dict:
@@ -47,11 +60,47 @@ def load_payload(ref: str) -> dict:
 
 
 def _by_key(payload: dict) -> dict[str, dict]:
-    return {f"{x['source']}:{x['id']}": x for x in payload["listings"]}
+    listings = payload.get("listings") if isinstance(payload, dict) else None
+    if not isinstance(listings, list):
+        raise ValueError(f"payload has no listings list: {payload!r:.120}")
+    by_key: dict[str, dict] = {}
+    for rec in listings:
+        if not isinstance(rec, dict) or not rec.get("source") or not rec.get("id"):
+            raise ValueError(f"listing without source/id in payload: {rec!r:.200}")
+        by_key[f"{rec['source']}:{rec['id']}"] = rec
+    return by_key
+
+
+def _validate_payload(payload: dict) -> None:
+    """Refuse to emit a payload the dashboard cannot load.
+
+    ``main`` calls this (via ``merge_payloads``) before writing, so a
+    merge bug fails the commit step loudly -- and the caller aborts
+    the rebase -- instead of committing a corrupt ``listings.json``
+    that only crashes downstream in ``build_static``.
+    """
+    listings = payload.get("listings") if isinstance(payload, dict) else None
+    if not isinstance(listings, list):
+        raise ValueError(f"merged payload has no listings list: {payload!r:.120}")
+    for rec in listings:
+        if not isinstance(rec, dict):
+            raise ValueError(f"merged listing is not an object: {rec!r:.200}")
+        for field in _REQUIRED_FIELDS:
+            value = rec.get(field)
+            if not isinstance(value, str) or not value:
+                raise ValueError(
+                    f"merged listing missing required field {field!r}: {rec!r:.200}")
 
 
 def merge_record(key: str, base: dict | None, local: dict | None,
                  remote: dict | None) -> dict:
+    if base is not None and (local is None or remote is None):
+        # Deletion, not a field change: handled by merge_payloads
+        # (deletion wins). Field-merging against None would drop
+        # every unchanged field from the surviving copy.
+        raise ValueError(
+            f"merge_record called for deleted key {key!r}; "
+            "deletions must be handled by merge_payloads")
     out: dict = {}
     # Preserve original field order (dataclass order) so the merged file
     # diffs cleanly against both parents.
@@ -96,20 +145,22 @@ def merge_payloads(base: dict, local: dict, remote: dict) -> dict:
     for key in ordered:
         if key in b and key in l and key in r:
             merged[key] = merge_record(key, b[key], l[key], r[key])
-        elif key in b and key in l:
-            merged[key] = merge_record(key, b[key], l[key], None)
-        elif key in b and key in r:
-            merged[key] = merge_record(key, b[key], None, r[key])
+        elif key in b:
+            # In base but missing on one side (or both): that side
+            # pruned it deliberately -- deletion wins, see module
+            # docstring. Never resurrect it from the other side.
+            continue
         elif key in l:
             merged[key] = l[key]
         elif key in r:
             merged[key] = r[key]
-        # In base only: both sides dropped it -> stays dropped.
-    return {
+    payload = {
         "updated_at": max(local.get("updated_at") or "",
                           remote.get("updated_at") or "") or None,
         "listings": sorted(merged.values(), key=lambda x: -x.get("score", 0)),
     }
+    _validate_payload(payload)
+    return payload
 
 
 def main(argv: list[str] | None = None) -> int:
