@@ -3,6 +3,7 @@
 import json
 
 from app.facebook_collector import (
+    _chronological_group_url,
     is_seeker_post,
     merge_posts,
     parse_embedded_json,
@@ -184,6 +185,38 @@ def test_merge_posts_keeps_longest():
     short = RawPost("1", "u", "short text here", group_url=GROUP)
     long_ = RawPost("1", "u", "a much longer version of the same post", group_url=GROUP)
     assert merge_posts([short], [long_])[0].text.startswith("a much longer")
+
+
+def test_chronological_group_url():
+    # Plain config URL gains the chronological sort.
+    assert _chronological_group_url(GROUP) == (
+        "https://www.facebook.com/groups/724349171023932/"
+        "?sorting_setting=CHRONOLOGICAL"
+    )
+    # No trailing slash, and an existing activity sort is replaced.
+    assert _chronological_group_url(
+        "https://www.facebook.com/groups/abc?sorting_setting=RECENT_ACTIVITY"
+    ) == "https://www.facebook.com/groups/abc?sorting_setting=CHRONOLOGICAL"
+    # Other parameters and the fragment survive.
+    assert _chronological_group_url(
+        "https://www.facebook.com/groups/abc/?foo=1#frag"
+    ) == (
+        "https://www.facebook.com/groups/abc/?foo=1"
+        "&sorting_setting=CHRONOLOGICAL#frag"
+    )
+
+
+def test_merge_posts_newest_first():
+    from app.facebook_collector import RawPost
+
+    older = RawPost("1", "u", "older deal", posted_at="2026-12-20T10:00:00+00:00",
+                    group_url=GROUP)
+    newer = RawPost("2", "u", "newer deal", posted_at="2026-12-29T15:31:16+00:00",
+                    group_url=GROUP)
+    undated = RawPost("3", "u", "undated deal", group_url=GROUP)
+    assert [p.post_id for p in merge_posts([older, undated], [newer])] == [
+        "2", "1", "3",
+    ]
 
 
 def test_seeker_detection():

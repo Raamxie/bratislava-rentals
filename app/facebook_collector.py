@@ -96,6 +96,32 @@ def _group_id_from_url(url: str) -> str | None:
     return match.group(1) if match else None
 
 
+def _chronological_group_url(group_url: str) -> str:
+    """Group feed URL sorted by posting date, newest first.
+
+    The plain group URL serves Facebook's default ``RECENT_ACTIVITY``
+    ranking — posts surface by latest comment/reaction, so stale deals
+    bumped by replies crowd out genuinely new ones during a fixed
+    scroll budget. ``sorting_setting=CHRONOLOGICAL`` restores posting
+    order (an existing value, e.g. RECENT_ACTIVITY, is replaced).
+    """
+
+    from urllib.parse import parse_qsl, urlsplit, urlunsplit
+
+    parts = urlsplit(group_url)
+    params = [
+        (key, value)
+        for key, value in parse_qsl(parts.query, keep_blank_values=True)
+        if key != "sorting_setting"
+    ]
+    params.append(("sorting_setting", "CHRONOLOGICAL"))
+    return urlunsplit(
+        (parts.scheme, parts.netloc, parts.path, "&".join(
+            f"{key}={value}" for key, value in params
+        ), parts.fragment)
+    )
+
+
 def _canonical_url(post_id: str, group_url: str) -> str:
     group_id = _group_id_from_url(group_url)
     if group_id:
@@ -301,7 +327,13 @@ def merge_posts(*batches: list[RawPost]) -> list[RawPost]:
                 found[post.post_id] = post
             elif post.image_urls and not existing.image_urls:
                 existing.image_urls = post.image_urls
-    return list(found.values())
+    # Newest first, so downstream processing sees the latest deals
+    # before older ones; posts without a timestamp go last.
+    return sorted(
+        found.values(),
+        key=lambda post: post.posted_at or "",
+        reverse=True,
+    )
 
 
 # Single-room detection lives in app.extract.is_single_room_offer so
@@ -441,7 +473,10 @@ def collect_group_posts(
     delay: float = 1.5,
 ) -> list[RawPost]:
     """Scroll one group feed, harvesting posts from the JSON the page
-    loads. Read-only: no joins, likes, or comments."""
+    loads. Read-only: no joins, likes, or comments.
+
+    Loads the feed in CHRONOLOGICAL (newest-posted-first) order, not
+    Facebook's default recent-activity ranking."""
 
     captured_bodies: list[str] = []
 
@@ -455,7 +490,11 @@ def collect_group_posts(
 
     page.on("response", on_response)
     try:
-        page.goto(group_url, wait_until="domcontentloaded", timeout=60_000)
+        page.goto(
+            _chronological_group_url(group_url),
+            wait_until="domcontentloaded",
+            timeout=60_000,
+        )
         time.sleep(6)
         _decline_cookies(page)
         if _is_login_page(page):
@@ -525,7 +564,7 @@ def run_collector(
             viewport={"width": 1400, "height": 900}, locale="en-US",
         )
         page = context.pages[0] if context.pages else context.new_page()
-        first_url = group_urls[0] if group_urls else (
+        first_url = _chronological_group_url(group_urls[0]) if group_urls else (
             "https://www.facebook.com/marketplace/"
             "112464962113189/search/?query=pren%C3%A1jom%20bytu%20Bratislava"
         )
