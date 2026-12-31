@@ -5,8 +5,11 @@ Only new matches are sent (callers pass only listings whose source:id
 key was not already stored). Each offer is sent as its own message, so
 it can be replied to individually, and transient failures (429 / 5xx /
 network errors) are retried, so one bad message does not drop the
-rest. Structured fields only: raw descriptions (which can contain
-phone numbers) are never posted.
+rest. Offer messages are sent silently (``SUPPRESS_NOTIFICATIONS``,
+``flags: 4096``) so nobody gets pinged per offer; once every offer has
+been posted, a single non-silent ``@everyone`` summary message pings
+the channel instead. Structured fields only: raw descriptions (which
+can contain phone numbers) are never posted.
 
 Discord embeds carry a single ``image``, so a listing with several
 photos is posted as a main embed (fields + first photo) followed by
@@ -27,6 +30,9 @@ from .models import Listing
 
 _MAX_ATTEMPTS = 3
 _MAX_PHOTOS_PER_LISTING = 3
+# Discord MessageFlags.SUPPRESS_NOTIFICATIONS (1 << 12): the message
+# appears in the channel but triggers no push/desktop notifications.
+_FLAG_SUPPRESS_NOTIFICATIONS = 4096
 
 
 def _embed_for(listing: Listing) -> dict:
@@ -92,15 +98,15 @@ def _retry_delay(response: httpx.Response | None, attempt: int) -> float:
     return float(2**attempt)
 
 
-def _send_message(client: httpx.Client, url: str, embeds: list[dict]) -> bool:
-    """POST one message (one offer's embeds); retry 429/5xx/network errors.
+def _send_payload(client: httpx.Client, url: str, payload: dict) -> bool:
+    """POST one webhook payload; retry 429/5xx and network errors.
 
     Returns success.
     """
 
     for attempt in range(_MAX_ATTEMPTS):
         try:
-            response = client.post(url, json={"embeds": embeds})
+            response = client.post(url, json=payload)
         except httpx.HTTPError as exc:
             if attempt + 1 < _MAX_ATTEMPTS:
                 time.sleep(_retry_delay(None, attempt))
@@ -118,27 +124,69 @@ def _send_message(client: httpx.Client, url: str, embeds: list[dict]) -> bool:
     return False
 
 
+def _send_message(
+    client: httpx.Client, url: str, embeds: list[dict], *, silent: bool = False
+) -> bool:
+    """POST one message (one offer's embeds). Returns success.
+
+    Silent messages suppress notifications and disable all mention
+    parsing, so a listing title can never ping anyone.
+    """
+
+    payload: dict = {"embeds": embeds}
+    if silent:
+        payload["flags"] = _FLAG_SUPPRESS_NOTIFICATIONS
+        payload["allowed_mentions"] = {"parse": []}
+    return _send_payload(client, url, payload)
+
+
+def _send_ping(client: httpx.Client, url: str, sent_listings: list[Listing]) -> None:
+    """One non-silent ``@everyone`` summary, after all offers are posted."""
+
+    counts: dict[str, int] = {}
+    for item in sent_listings:
+        counts[item.source] = counts.get(item.source, 0) + 1
+    breakdown = ", ".join(f"{count} × {source}" for source, count in counts.items())
+    noun = "offer" if len(sent_listings) == 1 else "offers"
+    content = (
+        f"@everyone — {len(sent_listings)} new {noun} posted above "
+        f"({breakdown}). Reply to an offer to claim it."
+    )
+    _send_payload(
+        client,
+        url,
+        {
+            "content": content,
+            "allowed_mentions": {"parse": ["everyone"]},
+        },
+    )
+
+
 def notify_discord(
     listings: list[Listing],
     max_per_run: int | None = None,
     webhook_url: str | None = None,
 ) -> int:
-    """Send one message per listing. Returns the number of messages sent.
+    """Send one silent message per listing, then one ``@everyone`` ping.
 
-    ``max_per_run`` caps how many listings are posted; ``None`` or a value
-    <= 0 means no cap (all new offers).
+    Returns the number of offer messages sent (the ping is not counted).
+    ``max_per_run`` caps how many listings are posted; ``None`` or a
+    value <= 0 means no cap (all new offers). No ping is sent if no
+    offer posted successfully.
     """
 
     url = webhook_url or os.environ.get("DISCORD_WEBHOOK_URL", "").strip()
     if not url or not listings:
         return 0
     selected = listings if max_per_run is None or max_per_run <= 0 else listings[:max_per_run]
-    sent = 0
+    sent_listings: list[Listing] = []
     with httpx.Client(timeout=15) as client:
         for item in selected:
-            if _send_message(client, url, _embeds_for(item)):
-                sent += 1
-    return sent
+            if _send_message(client, url, _embeds_for(item), silent=True):
+                sent_listings.append(item)
+        if sent_listings:
+            _send_ping(client, url, sent_listings)
+    return len(sent_listings)
 
 
 def notify_scraper_errors(errors: list[str], webhook_url: str | None = None) -> bool:
