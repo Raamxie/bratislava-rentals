@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T23:43:59+00:00",
+  "updated_at": "2026-12-31T00:32:08+00:00",
   "listings": [
     {
       "id": "198923632",
@@ -175,6 +175,9 @@
       "available_immediately": true,
       "availability_unknown": false,
       "image_url": "https://img.unitedclassifieds.sk/foto/MjY4eDIwNi9maWx0ZXJzOnF1YWxpdHkoODApL2p1bA==/M5mfgocuyf_fss?st=oIg_gujVbxF9N-3bStPJreskIb7ZQ5KubvyOdnvlYZ0&ts=1795777242&e=0",
+      "image_urls": [
+        "https://img.unitedclassifieds.sk/foto/MjY4eDIwNi9maWx0ZXJzOnF1YWxpdHkoODApL2p1bA==/M5mfgocuyf_fss?st=oIg_gujVbxF9N-3bStPJreskIb7ZQ5KubvyOdnvlYZ0&ts=1795777242&e=0"
+      ],
       "category": "Byt na prenájom",
       "description": "HERRYS - Na prenájom moderný 2 izbový apartmán v novostavbe Pari pri Dulovom Námestí\n\nRealitná kancelária HERRYS ponúka exkluzívne na prenájom moderný 2 izbový apartmán v miestnej časti Ružinov - Nivy. Je kompletne zariadený a nachádza sa na 2. poschodí novostavby Pari pri Dulovom námestí. Byt je vhodný pre jednotlivca alebo pár, bez detí a domácich zvierat. Voľný ihneď.\n\ncelková úžitková plocha: 43 m2 + 0,7 m2 francúzsky balkón\norientácia: severozápad800 EUR nájom + 130 EUR energie (bez internetu)v prípade obsadenosti 2 osobami +20€ k nájmu\n\nBENEFITY\n•nadštandardne zariadený\n•dostupnosť centra mesta pešo\n•plne zariadená priestranná kuchyňa vrátane umývačky riadu\n•širšie centrum mesta\n•ideálne dopravné napojenie prostredníctvom MHD alebo pešo\n\nDISPOZÍCIA\nByt pozostáva zo vstupnej chodby, kúpeľne, kuchyne spojenej s obývačkou a výstupom na balkón a samostatná spálňa.\n\nLOKALITA\nProjekt Pari je situovaný v širšom centre mesta v lokalite Nivy. Blízko objektu sa buduje nová autobusová stanica s nákupným centrom. Spolu s ďalšou výstavbou pretvoria industriálne okolie na novú obytnú zónu s množstvom možností na aktívny mestský život. V blízkosti je kompletná občianska vybavenosť, reštaurácie, kaviarne, Trhovisko Miletičova, MHD hneď pred budovou.\n\nCENA\n800 EUR nájom + 130 EUR energie (bez internetu)v pripade obsadenosti 2 osobami +20€ k nájmu\n\nText a fotografie sú autorským dielom a majetkom realitnej kancelárie HERRYS.",
       "balcony": true,
@@ -182,7 +185,7 @@
       "parking": true,
       "posted_at": "2026-11-27",
       "verified": true,
-      "verified_at": "2026-12-30T23:43:25+00:00",
+      "verified_at": "2026-12-31T00:31:40+00:00",
       "score": 87,
       "reasons": [
         "€800/mo rent",
@@ -192,11 +195,8 @@
         "available now"
       ],
       "first_seen": "2026-12-29T23:21:47+00:00",
-      "last_seen": "2026-12-30T23:43:59+00:00",
-      "is_new": false,
-      "image_urls": [
-        "https://img.unitedclassifieds.sk/foto/MjY4eDIwNi9maWx0ZXJzOnF1YWxpdHkoODApL2p1bA==/M5mfgocuyf_fss?st=oIg_gujVbxF9N-3bStPJreskIb7ZQ5KubvyOdnvlYZ0&ts=1795777242&e=0"
-      ]
+      "last_seen": "2026-12-31T00:32:08+00:00",
+      "is_new": false
     },
     {
       "id": "30406282222394580",
@@ -327,7 +327,7 @@
       "parking": true,
       "posted_at": "2026-12-30",
       "verified": true,
-      "verified_at": "2026-12-30T23:43:25+00:00",
+      "verified_at": "2026-12-31T00:31:40+00:00",
       "score": 85,
       "reasons": [
         "€800/mo rent",
@@ -338,7 +338,7 @@
         "110 m²"
       ],
       "first_seen": "2026-12-30T14:10:19+00:00",
-      "last_seen": "2026-12-30T23:43:59+00:00",
+      "last_seen": "2026-12-31T00:32:08+00:00",
       "is_new": false
     },
     {
@@ -517,32 +517,9 @@
       "available_from": null,
       "available_immediately": false,
       "availability_unknown": true,
-      "image_url": "https://s.unitedclassifieds.sk/jul/ljlamLZlM_fss?st=FzODyCmnBNnFd5rBx1diSB0GPQIIx2wnk3ZdR-0oAi0&ts=1728236107&e=0",
+      "image_url": "https://img.unitedclassifieds.sk/foto/MjY4eDIwNi9maWx0ZXJzOnF1YWxpdHkoODApL2p1bA==/ljlamLZlM_fss?st=Q-gfKUdCQWoLJQWRqG1eI5rdbLH_TuBopAqP-sbpNyc&ts=1728236107&e=0",
       "image_urls": [
-        "https://s.unitedclassifieds.sk/jul/ljlamLZlM_fss?st=FzODyCmnBNnFd5rBx1diSB0GPQIIx2wnk3ZdR-0oAi0&ts=1728236107&e=0",
-        "https://s.unitedclassifieds.sk/jul/H5boKRtSo_fss?st=b7XGxSZM7UPXmu4B4yXy4FLx7xX7CJUPmIyeW8axw4k&ts=1728235365&e=0",
-        "https://s.unitedclassifieds.sk/jul/f8P8uzthg_fss?st=GO4E3SSvmw-GD4C5jNXCprGY2UJTnAEFhYNZ5XFn800&ts=1728235367&e=0",
-        "https://s.unitedclassifieds.sk/jul/UmicubuKI_fss?st=HrcfKt1hpx5VW0A7AIlak2cO2fUif5RiNKkUF9uk_no&ts=1728236111&e=0",
-        "https://s.unitedclassifieds.sk/jul/pvI5o1-F6_fss?st=mumHa4U4I1MyxcjApjqJBTSx1Hs7aoP-bugQHSq1dMM&ts=1728235368&e=0",
-        "https://s.unitedclassifieds.sk/jul/d4_mbd-xA_fss?st=2EoXVwny2NwrIn8vi1McPaMYBtOeiAKVCE-GDf06660&ts=1728235373&e=0",
-        "https://s.unitedclassifieds.sk/jul/54-Vq2t0R_fss?st=F1smX3S5L_LA8SrJ_fvXMmg5AJ3FbiOiJaK65PwOWFQ&ts=1728235376&e=0",
-        "https://s.unitedclassifieds.sk/jul/sdoArX3tQ_fss?st=WHyvfmxruYu-gu68qlqJyCMVMTb11fbnumtVBiL4Pko&ts=1728236101&e=0",
-        "https://s.unitedclassifieds.sk/jul/FdFjy0RZN_fss?st=QFZa6n_j2M907ptY43r4iiG2ccd5WFb4xdPSuV9HGKM&ts=1728236104&e=0",
-        "https://s.unitedclassifieds.sk/jul/SGNywCqI9_fss?st=NCryK6i1fVIjo_QfKb3xZT2Lq9qRz9FxsHfTLEokZ9o&ts=1728236106&e=0",
-        "https://s.unitedclassifieds.sk/jul/nAI_3CPII_fss?st=u2MwhHej6cyjb2bURGplPdYaa24u9r71azXNhMY_rxM&ts=1728236104&e=0",
-        "https://s.unitedclassifieds.sk/jul/gHAa4adsh_fss?st=JnZ9uZ4VGVCLez0iwjGeQimiULra0-jjOSsZseDzWxc&ts=1728236105&e=0",
-        "https://s.unitedclassifieds.sk/jul/CgXagbitC_fss?st=N8f_7NQPTfvbrJ3cCy2i8sh-ms7VSYi_aBcRXxa-mMA&ts=1728236106&e=0",
-        "https://s.unitedclassifieds.sk/jul/sFWqNdDvA_fss?st=7b1HaH59QnWVXxD-BSdCrOivne2CVy6kDJ_iWBUIXaE&ts=1728236107&e=0",
-        "https://s.unitedclassifieds.sk/jul/H8z65iaKy_fss?st=q767yxWE9Aoa4YQPrjxN-KHf_U-cQcOO3Y6QPc1FwmM&ts=1728236107&e=0",
-        "https://s.unitedclassifieds.sk/jul/sD4JKZADH_fss?st=FsTXiu13Ixp45F_55bNGnAAyNMSGODrg7gXOVioszAI&ts=1728236107&e=0",
-        "https://s.unitedclassifieds.sk/jul/lD_COkDrT_fss?st=ugcVfT_vAK9x5idYb1s3RKNJGnH-plnCJmhmIGUblTQ&ts=1728236110&e=0",
-        "https://s.unitedclassifieds.sk/jul/KO23aBFm7_fss?st=JBM8ZEhJKaCyOYJ2fsgx1SSOikZAsQ9-Kvmumi8TUWE&ts=1728236110&e=0",
-        "https://s.unitedclassifieds.sk/jul/hJkSSfqyL_fss?st=HRgoyYmm270cuMovGARdl4_bkLRy7Els-GkKLPbwUvQ&ts=1728236110&e=0",
-        "https://s.unitedclassifieds.sk/jul/PGoi9jLQR_fss?st=fnEgKlGDSHaJ6WTpiQiUIBwlVHcBoYYxCj_1QYn46jI&ts=1728236110&e=0",
-        "https://s.unitedclassifieds.sk/jul/LEMOFEyVE_fss?st=Y1CTjG0ox-MEmZQ2MLFgpYqlABemgjUzY_VTWj32gFc&ts=1728236113&e=0",
-        "https://s.unitedclassifieds.sk/jul/clkS07lBO_fss?st=qS-ljNGcgjE2vTts8XAhOUD2e7PqAEVgcF8b8LW6La0&ts=1728236115&e=0",
-        "https://s.unitedclassifieds.sk/jul/F12EY6qlb_fss?st=NJWUl812xYuXg6HhMmeiKW7U5-SdarBoITEwtREZF_k&ts=1728236115&e=0",
-        "https://s.unitedclassifieds.sk/jul/Yt_eTWRDA_fss?st=oY_K8BN2WdaNjkYnBHJJE9etzx6xgS6Ku_7ry7E_jOs&ts=1728236115&e=0"
+        "https://img.unitedclassifieds.sk/foto/MjY4eDIwNi9maWx0ZXJzOnF1YWxpdHkoODApL2p1bA==/ljlamLZlM_fss?st=Q-gfKUdCQWoLJQWRqG1eI5rdbLH_TuBopAqP-sbpNyc&ts=1728236107&e=0"
       ],
       "category": "Byt na prenájom",
       "description": "2izb NOVOSTAVBA RUŽINOV KRÁSNY BYT S PARKOVACÍM MIESTOM MôŽE byť aj PES\nBYT JE VOĽNÝ OD konca decembra 2026\n.\n.\nNLREAL ponúka na prenájom 2-izbový byt na Hraničnej ulici č.20 B - juho-západne orientovaný s veľkým balkónom – východ z obývačky aj zo spálne, orientovaný na príjemnú, svetlú a slnečnú stranu, na 2. poschodí, 56 m2 + 6m2 loggia, pozostávajúci z predsiene v ktorej je veľká rolldor skriňa,vstup do priestrannej kúpeľne so sprchovým kútom a práčkou. Samostatné WC. Z predsiene sa vchádza do veľkej obývacej izby spojenej s kuchyňou. Veľká rohová, kvalitná, moderná kuchynská linka, komplet vybavená všetkými spotrebičmi vrátane umývačky riadu. V obývacej izbe je sedačka, konferenčný stolík, veľká komoda, televízor –kompletné zariadenie. Z obývacej izby aj zo spálne je vstup na balkón. V byte sú žalúzie.\nVeľká – priestranná samostatná spálňa so skriňou a komodou, manželskou kvalitnou posteľou. Všetko zariadenie tak ako ho vidíte na fotografiách zostáva v byte.\n\nByt je kompletne zariadený kvalitným nábytkom, takže všetko je veľmi zachovalé a plne funkčné a esteticky zariadené.\nVýhodná poloha v širšom centre mesta v Ružinove, dobré spojenie MHD. V blízkosti cyklotrasa, TELEKOM, Ministerstvo hospodárstva SR – veľmi rýchly výjazd na diaľnicu.\n\nVeľmi tichý – príjemný byt. V byte je zavedená KBTV a INTERNET.\nNájom 730-€ + zálohovo energie a služby, kbtv, interenet a parkovanie 170,-€\nCena nájmu komplet vrátane energii, KBTV, INTERNETU a parkovania je 900,-€ JEDNA OSOBA – druhá osoba plus 50,-€. V prípade bývania so psom plus 50,-€\nPri podpise zmluvy sa hradí: nájom na mesiac vopred + kaucia (vratná na konci nájmu) + provízia realitnej kancelárii ( všetky platby vo výške komplet nájomného).\nByt je určený na prenájom maximálne dvom dospelým osobám ak tvoria pár.\n\nBLIŽŠIE INFORMÁCIE telefonicky 0948 943 349 AK SA NEDOTELEFONUJTE, TAK PROSÍM NAPÍŠTE SMS alebo MAIL OHĽADNE KTORÉHO BYTU STE TELEFONOVALI – OZVEME SA VÁM. ( na všetky sms a maily reagujeme, ak je však iba zmeškaný hovor a nepríde správa, tak keď aj zavoláme späť väčšinou volajúci nevie na ktorý byt telefonoval – preto napíšte sms. )\n\nTELEFONOVAŤ môžete DENNE do 22:00 hod. aj v SO a NE\nInformácie mailom NON-STOP: krajcovic@nlreal.sk",
@@ -551,7 +528,7 @@
       "parking": true,
       "posted_at": "2024-10-06",
       "verified": true,
-      "verified_at": "2026-12-30T23:43:25+00:00",
+      "verified_at": "2026-12-31T00:31:40+00:00",
       "score": 82,
       "reasons": [
         "€730/mo rent",
@@ -562,8 +539,8 @@
         "56 m²"
       ],
       "first_seen": "2026-12-30T23:43:59+00:00",
-      "last_seen": "2026-12-30T23:43:59+00:00",
-      "is_new": true
+      "last_seen": "2026-12-31T00:32:08+00:00",
+      "is_new": false
     },
     {
       "id": "30391192740570195",
@@ -632,7 +609,7 @@
       "parking": true,
       "posted_at": "2026-12-29T11:55:39.774Z",
       "verified": true,
-      "verified_at": "2026-12-30T23:43:25+00:00",
+      "verified_at": "2026-12-31T00:31:40+00:00",
       "score": 81,
       "reasons": [
         "€790/mo rent",
@@ -643,7 +620,7 @@
         "58 m²"
       ],
       "first_seen": "2026-12-29T17:12:11+00:00",
-      "last_seen": "2026-12-30T23:43:59+00:00",
+      "last_seen": "2026-12-31T00:32:08+00:00",
       "is_new": false
     },
     {
@@ -767,7 +744,7 @@
       "parking": true,
       "posted_at": "2026-12-31",
       "verified": true,
-      "verified_at": "2026-12-30T23:43:25+00:00",
+      "verified_at": "2026-12-31T00:31:40+00:00",
       "score": 81,
       "reasons": [
         "€560/mo rent",
@@ -778,7 +755,7 @@
         "55 m²"
       ],
       "first_seen": "2026-12-29T05:02:24+00:00",
-      "last_seen": "2026-12-30T23:43:59+00:00",
+      "last_seen": "2026-12-31T00:32:08+00:00",
       "is_new": false
     },
     {
@@ -809,7 +786,7 @@
       "parking": true,
       "posted_at": "2026-12-03",
       "verified": true,
-      "verified_at": "2026-12-30T23:43:25+00:00",
+      "verified_at": "2026-12-31T00:31:40+00:00",
       "score": 80,
       "reasons": [
         "€850/mo rent",
@@ -820,7 +797,7 @@
         "75.37 m²"
       ],
       "first_seen": "2026-12-29T23:21:47+00:00",
-      "last_seen": "2026-12-30T23:43:59+00:00",
+      "last_seen": "2026-12-31T00:32:08+00:00",
       "is_new": false
     },
     {
@@ -841,6 +818,9 @@
       "available_immediately": true,
       "availability_unknown": false,
       "image_url": "https://img.unitedclassifieds.sk/foto/MjY4eDIwNi9maWx0ZXJzOnF1YWxpdHkoODApL2p1bA==/3MRDh105o_fss?st=nAAzNNIn6i-ZXZT8cjEo2SsYJqJ3MYJBqlomodQdUHc&ts=1796997613&e=0",
+      "image_urls": [
+        "https://img.unitedclassifieds.sk/foto/MjY4eDIwNi9maWx0ZXJzOnF1YWxpdHkoODApL2p1bA==/3MRDh105o_fss?st=nAAzNNIn6i-ZXZT8cjEo2SsYJqJ3MYJBqlomodQdUHc&ts=1796997613&e=0"
+      ],
       "category": "Byt na prenájom",
       "description": "HERRYS – Na prenájom priestranný 3-izbový byt s veľkým parkovaním na skok od centra - Pet Friendly\n\nRealitná kancelária HERRYS ponúka na prenájom priestranný a kompletne zariadený 3-izbový byt s výmerou 102 m², situovaný vo vyhľadávanej lokalite na Tupého ulici v Bratislave.K bytu prislúcha lodžia s výmerou 7 m² a nadštandardne veľké parkovacie miesto situované priamo pod bytom, ktoré zabezpečuje maximálny komfort pri každodennom parkovaní.Byt zaujme prakticky riešenou dispozíciou, veľkorysými miestnosťami a dostatkom úložného priestoru. Všetky obytné miestnosti sú orientované do pokojného vnútrobloku, čo zabezpečuje príjemné a tiché bývanie bez výrazného hluku z okolitého prostredia.Kuchyňa je vybavená potrebnými spotrebičmi vrátane novej umývačky riadu a varnej dosky. Praktickým benefitom je samostatná toaleta s umývadlom.Komfort bývania dopĺňa nový bojler na ohrev teplej vody a podlahové vykurovanie.Lokalita ponúka príjemné bývanie v pokojnom prostredí s dobrou občianskou vybavenosťou a výbornou dostupnosťou do centra Bratislavy.Byt je vhodný pre maximálne 1 – 4 osoby (nefajčiarov).Domáce zvieratá sú povolené po predchádzajúcej dohode s majiteľom.Byt je voľný IHNEĎ.\n\nBENEFITY\n•Výborná dostupnosť do centra Bratislavy\n•Nadštandardne veľké parkovacie miesto\n•Pokojné bývanie v tichom byte s minimálnym hlukom z okolia\n\nDISPOZÍCIA\nByt disponuje prakticky riešenou dispozíciou, ktorú tvorí vstupná chodba s úložným priestorom, priestranná kúpeľňa, samostatná toaleta s umývadlom a svetlá obývacia izba prepojená s kuchyňou a jedálenskou časťou. Nočnú časť bytu tvoria dve samostatné spálne. K príjemným benefitom patrí aj lodžia.\n\nLOKALITA\nLokalita – Tupého ulica, Bratislava – Nové Mesto (Koliba)Byt sa nachádza vo vyhľadávanej rezidenčnej lokalite na úpätí Koliby, na Tupého ulici v mestskej časti Bratislava – Nové Mesto. Táto lokalita ponúka ideálne spojenie pokojného bývania v príjemnom zelenom prostredí s dobrou dostupnosťou do centra Bratislavy.Veľkou výhodou je blízkosť prírody a obľúbených rekreačných lokalít Malých Karpát. V okolí sa nachádzajú lesné chodníky a možnosti na prechádzky, beh, cyklistiku či ďalšie voľnočasové aktivity. Milovníci prírody ocenia najmä blízkosť Koliby a Bratislavského lesoparku.Lokalita disponuje aj základnou občianskou vybavenosťou. V blízkom okolí sa nachádzajú potraviny Žabka, reštaurácie, kaviarne a ďalšie služby. Pohodlné spojenie s ostatnými časťami mesta zabezpečuje mestská hromadná doprava, pričom autobusová zastávka Tupého ponúka spojenie smerom na Hlavnú stanicu a Kolibu.Tupého ulica je ideálnou voľbou pre tých, ktorí uprednostňujú pokojné a komfortné bývanie v blízkosti prírody, no zároveň chcú mať centrum mesta a všetky výhody mestského života na dosah.\n\nCENA\nNájomné: 900 EUR/mesiacEnergie: 200 EUR/mesiacParkovacie miesto v budove: 100/mesiacDepozit: 1200 EURInternet: V cene nájmu\n\nText a fotografie sú autorským dielom a majetkom realitnej kancelárie HERRYS.",
       "balcony": true,
@@ -848,7 +828,7 @@
       "parking": true,
       "posted_at": "2026-11-19",
       "verified": true,
-      "verified_at": "2026-12-30T23:43:25+00:00",
+      "verified_at": "2026-12-31T00:31:40+00:00",
       "score": 80,
       "reasons": [
         "€900/mo rent",
@@ -859,11 +839,8 @@
         "102 m²"
       ],
       "first_seen": "2026-12-29T23:21:47+00:00",
-      "last_seen": "2026-12-30T23:43:59+00:00",
-      "is_new": false,
-      "image_urls": [
-        "https://img.unitedclassifieds.sk/foto/MjY4eDIwNi9maWx0ZXJzOnF1YWxpdHkoODApL2p1bA==/3MRDh105o_fss?st=nAAzNNIn6i-ZXZT8cjEo2SsYJqJ3MYJBqlomodQdUHc&ts=1796997613&e=0"
-      ]
+      "last_seen": "2026-12-31T00:32:08+00:00",
+      "is_new": false
     },
     {
       "id": "JuMh2gU4Nw4",
@@ -893,7 +870,7 @@
       "parking": true,
       "posted_at": "2026-12-28T17:40:32.946Z",
       "verified": true,
-      "verified_at": "2026-12-30T23:43:25+00:00",
+      "verified_at": "2026-12-31T00:31:40+00:00",
       "score": 79,
       "reasons": [
         "€550/mo rent",
@@ -904,7 +881,7 @@
         "60 m²"
       ],
       "first_seen": "2026-12-29T04:53:39+00:00",
-      "last_seen": "2026-12-30T23:43:59+00:00",
+      "last_seen": "2026-12-31T00:32:08+00:00",
       "is_new": false
     },
     {
@@ -967,6 +944,9 @@
       "available_immediately": true,
       "availability_unknown": false,
       "image_url": "https://img.unitedclassifieds.sk/foto/MjY4eDIwNi9maWx0ZXJzOnF1YWxpdHkoODApL2p1bA==/HybXksXoV_fss?st=Qy7NXm-1NarkkXV65SlfphYmxhXLIX60qVJJgXLVYOA&ts=1754290422&e=0",
+      "image_urls": [
+        "https://img.unitedclassifieds.sk/foto/MjY4eDIwNi9maWx0ZXJzOnF1YWxpdHkoODApL2p1bA==/HybXksXoV_fss?st=Qy7NXm-1NarkkXV65SlfphYmxhXLIX60qVJJgXLVYOA&ts=1754290422&e=0"
+      ],
       "category": "Byt na prenájom",
       "description": "HERRYS - Na prenájom útulný, zariadený 2-izbový byt s garážovým státím v Rezidencii Podjavorinskej\n\nRealitná kancelária HERRYS ponúka na prenájom útulný, plne zariadený a moderný 2 izbový byt s balkónom v atraktívnej rezidenčnej štvrti na Palisádach. Nachádza sa na 3. poschodí s výťahom v Rezidencii Podjavorinskej. K bytu prislúcha priestranná pivnica a parkovacie státie v podzemnej garáži. •Úžitková plocha 64 m2 (byt 53,4 m2 + 4,8m2 balkón + pivničná kobka 5,98 m2)\n•Mesačné prevádzkové náklady 250 €\n•Byt je na prenájom IHNEĎ\n\n3D prehliadka k dispozícii tu: https://my.matterport.com/show/?m=oGjegy8veWH\n\nBENEFITY\n•atraktívna lokalita na Palisádach\n•bytový dom má len 8 bytových jednotiek\n•moderné prevedenie bytu s klimatizáciou\n•príjemný balkón\n•k dispozícii priestranná pivnica a parkovacie státie v garáži\n\nDISPOZÍCIA\nByt sa skladá zo vstupnej chodby s odkladacím priestorom, samostatnej toalety, obývacej izby prepojenej s kuchynskou časťou a prístupom na balkón, samostatnej spálne s prístupom na balkón a kúpeľne so sprchovým kútom.\n\nLOKALITA\nByt sa nachádza v príjemnej rezidenčnej štvrti na Podjavorinskej ulici v blízkosti Palisád. Okolie poskytuje kompletnú občiansku vybavenosť - potraviny, kaviareň, školu, MHD, park, lekáreň. V blízkosti sa nachádza historické centrum Starého mesta, Bratislavský hrad aj dobrý prístup na diaľničný obchvat.\n\nCENA\n900 € nájomné + 250 € energie + 150 € parking\n\n© Text a fotografie sú autorským dielom a majetkom realitnej kancelárie HERRYS.",
       "balcony": true,
@@ -974,7 +954,7 @@
       "parking": true,
       "posted_at": "2022-10-12",
       "verified": true,
-      "verified_at": "2026-12-30T23:43:25+00:00",
+      "verified_at": "2026-12-31T00:31:40+00:00",
       "score": 79,
       "reasons": [
         "€900/mo rent",
@@ -985,11 +965,8 @@
         "64 m²"
       ],
       "first_seen": "2026-12-29T23:21:47+00:00",
-      "last_seen": "2026-12-30T23:43:59+00:00",
-      "is_new": false,
-      "image_urls": [
-        "https://img.unitedclassifieds.sk/foto/MjY4eDIwNi9maWx0ZXJzOnF1YWxpdHkoODApL2p1bA==/HybXksXoV_fss?st=Qy7NXm-1NarkkXV65SlfphYmxhXLIX60qVJJgXLVYOA&ts=1754290422&e=0"
-      ]
+      "last_seen": "2026-12-31T00:32:08+00:00",
+      "is_new": false
     },
     {
       "id": "JuNiYGXTQh_",
@@ -1009,6 +986,9 @@
       "available_immediately": false,
       "availability_unknown": false,
       "image_url": "https://img.unitedclassifieds.sk/foto/MjY4eDIwNi9maWx0ZXJzOnF1YWxpdHkoODApL2p1bA==/nirXOLWq9_fss?st=OHH8o7xb2uiHVqlEYjZz0GpMUJE7cwa0KvlIFcg-Z48&ts=1790586056&e=0",
+      "image_urls": [
+        "https://img.unitedclassifieds.sk/foto/MjY4eDIwNi9maWx0ZXJzOnF1YWxpdHkoODApL2p1bA==/nirXOLWq9_fss?st=OHH8o7xb2uiHVqlEYjZz0GpMUJE7cwa0KvlIFcg-Z48&ts=1790586056&e=0"
+      ],
       "category": "Byt na prenájom",
       "description": "HERRYS - Na prenájom 3 izbový byt v novostavbe pri Trnavskom mýte s vyhradeným parkovacím státím\n\nRealitná kancelária HERRYS ponúka na prenájom priestranný 3 izbový byt s balkónom a loggiou v novostavbe na Kováčskej ulici v obľúbenej lokalite v blízkosti Trnavského mýta, s kompletnou občianskou vybavenosťou v okolí a s výbornou dopravnou dostupnosťou. Nachádza sa na 4. poschodí v bytovom dome s výťahom a je kompletne zariadený nábytkom a spotrebičmi (chladnička s mrazničkou, mikrovlnka, umývačka riadu, sporák, rúra, digestor, práčka, TV). Vyhradené parkovanie vo dvore pre 1 auto. Internet a TV pripojenie si zriaďuje nájomca. Byt je vhodný pre max. 1-2 dospelé osoby, bez zvierat. Byt je k dispozícii od 25.10.2026.•Úžitková plocha: 80 m² (byt 71 m² + balkón 2 m² + loggia 7 m²)\n•Orientácia: severovýchod a juhozápad\n•Mesačné náklady: 180 EUR\n\nBENEFITY\n•výborná poloha v tichej lokalite\n•novostavba\n•príjemná dispozícia bytu - 2 samostatné nepriechodné izby + balkón a priestranná loggia\n•vyhradené parkovanie pre 1 auto\n•kobka na prízemí\n•súkromné detské ihrisko len pre obyvateľov bytového domu\n•kompletná občianska vybavenosť v okolí a výborná dopravná dostupnosť\n\nDISPOZÍCIA\nByt pozostáva zo: vstupná chodba s rolldorom, obývacia izba s kuchyňou a prístupom na loggiu, 2 samostatné izby (v jednej je balkón), WC, kúpeľňa\n\nLOKALITA\nByt sa nachádza v obľúbenej lokalite pri Trnavskom mýte s výbornou dostupnosťou do centra mesta. V blízkosti OC Central, LIDL, reštaurácie, MHD zastávka. Parkovanie je možné na vyhradenom vonkajšom parkovacom mieste.\n\nCENA\n920 EUR/mesiac + 180 EUR energie2-mesačný depozit1m provízia pre RK\n\nText a fotografie sú autorským dielom a majetkom realitnej kancelárie HERRYS.",
       "balcony": true,
@@ -1016,7 +996,7 @@
       "parking": true,
       "posted_at": "2022-03-22",
       "verified": true,
-      "verified_at": "2026-12-30T23:43:25+00:00",
+      "verified_at": "2026-12-31T00:31:40+00:00",
       "score": 79,
       "reasons": [
         "€920/mo rent",
@@ -1027,11 +1007,8 @@
         "80 m²"
       ],
       "first_seen": "2026-12-29T23:21:47+00:00",
-      "last_seen": "2026-12-30T23:43:59+00:00",
-      "is_new": false,
-      "image_urls": [
-        "https://img.unitedclassifieds.sk/foto/MjY4eDIwNi9maWx0ZXJzOnF1YWxpdHkoODApL2p1bA==/nirXOLWq9_fss?st=OHH8o7xb2uiHVqlEYjZz0GpMUJE7cwa0KvlIFcg-Z48&ts=1790586056&e=0"
-      ]
+      "last_seen": "2026-12-31T00:32:08+00:00",
+      "is_new": false
     },
     {
       "id": "JuVFlNkcAIw",
@@ -1061,7 +1038,7 @@
       "parking": false,
       "posted_at": "2026-12-29T09:03:06.610Z",
       "verified": true,
-      "verified_at": "2026-12-30T23:43:25+00:00",
+      "verified_at": "2026-12-31T00:31:40+00:00",
       "score": 79,
       "reasons": [
         "€650/mo rent",
@@ -1072,7 +1049,7 @@
         "55 m²"
       ],
       "first_seen": "2026-12-29T17:12:11+00:00",
-      "last_seen": "2026-12-30T23:43:59+00:00",
+      "last_seen": "2026-12-31T00:32:08+00:00",
       "is_new": false
     },
     {
@@ -1103,7 +1080,7 @@
       "parking": true,
       "posted_at": "2026-12-28T13:43:21.428Z",
       "verified": true,
-      "verified_at": "2026-12-30T23:43:25+00:00",
+      "verified_at": "2026-12-31T00:31:40+00:00",
       "score": 78,
       "reasons": [
         "€750/mo rent",
@@ -1114,7 +1091,7 @@
         "54 m²"
       ],
       "first_seen": "2026-12-29T04:53:39+00:00",
-      "last_seen": "2026-12-30T23:43:59+00:00",
+      "last_seen": "2026-12-31T00:32:08+00:00",
       "is_new": false
     },
     {
@@ -1184,7 +1161,7 @@
       "parking": true,
       "posted_at": "2026-12-16",
       "verified": true,
-      "verified_at": "2026-12-30T23:43:25+00:00",
+      "verified_at": "2026-12-31T00:31:40+00:00",
       "score": 78,
       "reasons": [
         "€700/mo rent",
@@ -1195,7 +1172,7 @@
         "52 m²"
       ],
       "first_seen": "2026-12-29T23:21:47+00:00",
-      "last_seen": "2026-12-30T23:43:59+00:00",
+      "last_seen": "2026-12-31T00:32:08+00:00",
       "is_new": false
     },
     {
@@ -1293,22 +1270,9 @@
       "available_from": null,
       "available_immediately": true,
       "availability_unknown": false,
-      "image_url": "https://img.unitedclassifieds.sk/foto/ZmlsdGVyczpmb3JtYXQod2VicCkvanVs/1Q8Ji_4QJ_fss?st=6zP-YKd0bXXg_-9pZ21BJbBlz_3fPCPJ-o0wGrgiNbc&ts=1798643519&e=0",
+      "image_url": "https://img.unitedclassifieds.sk/foto/Zml0LWluLzgwMHgyMDAwL2ZpbHRlcnM6cXVhbGl0eSg4MCk6Zm9ybWF0KHdlYnApL2p1bA==/1Q8Ji_4QJ_fss?st=Y9SYQD__6qEeaSiiO2KGdgKYiCR-PydOFNIKijNBvNA&ts=1798643519&e=0",
       "image_urls": [
-        "https://img.unitedclassifieds.sk/foto/ZmlsdGVyczpmb3JtYXQod2VicCkvanVs/1Q8Ji_4QJ_fss?st=6zP-YKd0bXXg_-9pZ21BJbBlz_3fPCPJ-o0wGrgiNbc&ts=1798643519&e=0",
-        "https://img.unitedclassifieds.sk/foto/ZmlsdGVyczpmb3JtYXQod2VicCkvanVs/nT4LQMFqL_fss?st=V600hoQ-cc2WzEYmNiflW-3Ovk59daPsEf82vYxkPDQ&ts=1798643519&e=0",
-        "https://img.unitedclassifieds.sk/foto/ZmlsdGVyczpmb3JtYXQod2VicCkvanVs/Fq8mHac01_fss?st=QmGRnBi9pFc7vEsoE3SgXWS20sut7o0H4DctgvsIkRA&ts=1798643519&e=0",
-        "https://img.unitedclassifieds.sk/foto/ZmlsdGVyczpmb3JtYXQod2VicCkvanVs/aVpdIC2EF2_fss?st=vJo-Jib8K4PKeKJm4TPt5wIiTzo2ZZUB6HfaNdO2TNI&ts=1798643519&e=0",
-        "https://img.unitedclassifieds.sk/foto/ZmlsdGVyczpmb3JtYXQod2VicCkvanVs/z7ov5i9Ff_fss?st=4VCZtNpG9z5ujpSWpBP2EmF5LR5Wx-lyVj-nRS4a1jo&ts=1798643519&e=0",
-        "https://img.unitedclassifieds.sk/foto/ZmlsdGVyczpmb3JtYXQod2VicCkvanVs/JBEoS5pKBz_fss?st=JpeFqPJb6m_ROMCdYEN3geVD7OvHi1WCaN37VSduTkQ&ts=1798643521&e=0",
-        "https://img.unitedclassifieds.sk/foto/ZmlsdGVyczpmb3JtYXQod2VicCkvanVs/ZjZPTBBQO_fss?st=rO4vsFATOisVDpTUxhYguEcNwqlXNqMNFzKYZCxqTMk&ts=1798643520&e=0",
-        "https://img.unitedclassifieds.sk/foto/ZmlsdGVyczpmb3JtYXQod2VicCkvanVs/lZbEiJ9uL_fss?st=ZcNEd0YzKQ5BBDyJXEwE6szmgt-7N3zcfJgF28o-Lh4&ts=1798643539&e=0",
-        "https://img.unitedclassifieds.sk/foto/ZmlsdGVyczpmb3JtYXQod2VicCkvanVs/v4OTw8vlJ_fss?st=QZf79nZN6gLSWWPK-PuwPKvNxfYEFso6kDZQR_wvNTY&ts=1798643539&e=0",
-        "https://img.unitedclassifieds.sk/foto/ZmlsdGVyczpmb3JtYXQod2VicCkvanVs/mreSwnbTf_fss?st=KxjoqF4zDDW_vEPb58twcUvPzFcWrd-557gRq986VmA&ts=1798643540&e=0",
-        "https://img.unitedclassifieds.sk/foto/ZmlsdGVyczpmb3JtYXQod2VicCkvanVs/aKzb5DU0__fss?st=VY7cOLLP6_eJ_pc7_aHVgwz27KMdo-Y6vGPLQAUndbk&ts=1798643539&e=0",
-        "https://img.unitedclassifieds.sk/foto/ZmlsdGVyczpmb3JtYXQod2VicCkvanVs/V1zq96orH_fss?st=0jKBvmaDtQ1aA8CG8QW2DLM1zyQ_o-OEWgHNepXLr1E&ts=1798643540&e=0",
-        "https://img.unitedclassifieds.sk/foto/ZmlsdGVyczpmb3JtYXQod2VicCkvanVs/1yVO5sK_hp_fss?st=ouPyr2IY5bhfqqLxOqzmx4Ves14qgYFCuS9cz8hTkxc&ts=1798643539&e=0",
-        "https://img.unitedclassifieds.sk/foto/ZmlsdGVyczpmb3JtYXQod2VicCkvanVs/6q9B0lNF5_fss?st=R-bC7BgvSnfFqMmLLbOJbCt-cxh53YlrGcvRC-IMrGk&ts=1798643540&e=0"
+        "https://img.unitedclassifieds.sk/foto/Zml0LWluLzgwMHgyMDAwL2ZpbHRlcnM6cXVhbGl0eSg4MCk6Zm9ybWF0KHdlYnApL2p1bA==/1Q8Ji_4QJ_fss?st=Y9SYQD__6qEeaSiiO2KGdgKYiCR-PydOFNIKijNBvNA&ts=1798643519&e=0"
       ],
       "category": "2 izbový byt",
       "description": "Ponúkam na dlhodobý prenájom kompletne zariadený 2-izbový byt s balkónom a klimatizáciou na ulici Jozefa Cígera Hronského, pár minút pešo od Račianskeho mýta. Byt je voľný ihneď.\n\n52 m² + balkón\n3. poschodie zo 6, výťah\n\nDispozícia:\nobývacia izba s jedálenským stolom a pracovným kútom\nsamostatná kuchyňa s barovým sedením a vstupom na balkón\nspálňa s výhľadom do zelene\nkúpeľňa so sprchovým kútom\nsamostatné WC\nchodba s veľkými vstavanými skriňami\n\nVybavenie (všetko, čo vidíte na fotkách, ostáva v byte):\nklimatizácia v obývacej izbe\nkuchyňa na mieru, vstavaná rúra a mikrovlnka Bosch, varná doska, digestor, umývačka riadu\npráčka\nveľká TV\nmanželská posteľ s matracom, vstavaná skriňa so zrkadlom a komoda\nsedačka, knižnica, jedálenský stôl so stoličkami, pracovný stôl\ndrevené parkety, žalúzie na oknách\n\nLokalita:\nTichá ulica v širšom centre vedľa parku Račianske mýto s detským ihriskom. Električky a autobusy sú pár minút pešo, do centra sa dostanete za niekoľko minút. V okolí sú obchody, reštaurácie, kaviarne a OC Centrál.\n\nCena a podmienky:\nNájomné: 700 €/mes.\nEnergie a služby vrátane internetu: 300 €/mes.\nSpolu: 1 000 €/mes.\nDepozit: 1 mesačná platba\nParkovanie: na ulici v zóne PAAS\nMalý psík je v poriadku\nNefajčiarsky byt\nBez provízie",
@@ -1317,7 +1281,7 @@
       "parking": true,
       "posted_at": "2026-12-30T15:12:45.302Z",
       "verified": true,
-      "verified_at": "2026-12-30T23:43:25+00:00",
+      "verified_at": "2026-12-31T00:31:40+00:00",
       "score": 78,
       "reasons": [
         "€700/mo rent",
@@ -1328,8 +1292,8 @@
         "52 m²"
       ],
       "first_seen": "2026-12-30T23:43:59+00:00",
-      "last_seen": "2026-12-30T23:43:59+00:00",
-      "is_new": true
+      "last_seen": "2026-12-31T00:32:08+00:00",
+      "is_new": false
     },
     {
       "id": "Jup4XZXzhHJ",
@@ -1359,7 +1323,7 @@
       "parking": false,
       "posted_at": "2026-12-28T13:20:47.388Z",
       "verified": true,
-      "verified_at": "2026-12-30T23:43:25+00:00",
+      "verified_at": "2026-12-31T00:31:40+00:00",
       "score": 77,
       "reasons": [
         "€800/mo rent",
@@ -1370,7 +1334,7 @@
         "59 m²"
       ],
       "first_seen": "2026-12-29T04:53:39+00:00",
-      "last_seen": "2026-12-30T23:43:59+00:00",
+      "last_seen": "2026-12-31T00:32:08+00:00",
       "is_new": false
     },
     {
@@ -1401,7 +1365,7 @@
       "parking": true,
       "posted_at": "2026-12-28T20:41:05.285Z",
       "verified": true,
-      "verified_at": "2026-12-30T23:43:25+00:00",
+      "verified_at": "2026-12-31T00:31:40+00:00",
       "score": 76,
       "reasons": [
         "€657.4/mo rent",
@@ -1412,7 +1376,7 @@
         "45 m²"
       ],
       "first_seen": "2026-12-29T04:53:39+00:00",
-      "last_seen": "2026-12-30T23:43:59+00:00",
+      "last_seen": "2026-12-31T00:32:08+00:00",
       "is_new": false
     },
     {
@@ -1443,7 +1407,7 @@
       "parking": true,
       "posted_at": "2026-12-28T21:29:10.158Z",
       "verified": true,
-      "verified_at": "2026-12-30T23:43:25+00:00",
+      "verified_at": "2026-12-31T00:31:40+00:00",
       "score": 76,
       "reasons": [
         "€650/mo rent",
@@ -1454,7 +1418,7 @@
         "50 m²"
       ],
       "first_seen": "2026-12-29T04:53:39+00:00",
-      "last_seen": "2026-12-30T23:43:59+00:00",
+      "last_seen": "2026-12-31T00:32:08+00:00",
       "is_new": false
     },
     {
@@ -1572,7 +1536,7 @@
       "parking": true,
       "posted_at": "2026-12-31",
       "verified": true,
-      "verified_at": "2026-12-30T23:43:25+00:00",
+      "verified_at": "2026-12-31T00:31:40+00:00",
       "score": 76,
       "reasons": [
         "€730/mo rent",
@@ -1583,7 +1547,7 @@
         "45 m²"
       ],
       "first_seen": "2026-12-29T17:12:11+00:00",
-      "last_seen": "2026-12-30T23:43:59+00:00",
+      "last_seen": "2026-12-31T00:32:08+00:00",
       "is_new": false
     },
     {
@@ -1756,7 +1720,7 @@
       "parking": true,
       "posted_at": "2026-12-30",
       "verified": true,
-      "verified_at": "2026-12-30T23:43:25+00:00",
+      "verified_at": "2026-12-31T00:31:40+00:00",
       "score": 75,
       "reasons": [
         "€850/mo rent",
@@ -1767,7 +1731,7 @@
         "70 m²"
       ],
       "first_seen": "2026-12-30T11:41:51+00:00",
-      "last_seen": "2026-12-30T23:43:59+00:00",
+      "last_seen": "2026-12-31T00:32:08+00:00",
       "is_new": false
     },
     {
@@ -2035,6 +1999,9 @@
       "available_immediately": true,
       "availability_unknown": false,
       "image_url": "https://img.unitedclassifieds.sk/foto/MjY4eDIwNi9maWx0ZXJzOnF1YWxpdHkoODApOndhdGVybWFyayhqdWwvc1pzMDZjel9oX2ZzcyxjZW50ZXIsY2VudGVyLDgwLDMwLDMwKS9qdWw=/JSlpcNHgJ_fss?st=Zs0jr2mcVDlX1ATfilfLRL8raPLUpjEJGahxsVgEP50&ts=1797502929&e=0",
+      "image_urls": [
+        "https://img.unitedclassifieds.sk/foto/MjY4eDIwNi9maWx0ZXJzOnF1YWxpdHkoODApOndhdGVybWFyayhqdWwvc1pzMDZjel9oX2ZzcyxjZW50ZXIsY2VudGVyLDgwLDMwLDMwKS9qdWw=/JSlpcNHgJ_fss?st=Zs0jr2mcVDlX1ATfilfLRL8raPLUpjEJGahxsVgEP50&ts=1797502929&e=0"
+      ],
       "category": "Byt na prenájom",
       "description": "Realitná kancelária PrimeReality ponúka na prenájom pekný 3 izbový byt, po rekonštrukcii, kompletne moderne zariadený s dvomi samostatnými izbami, samostatnou kuchyňou na Janáčkovej ulici v blízkosti OC NIVY, Medickej záhrady priamo v centre Starého Mesta v mestskej časti Bratislava.\n\nByt sa nachádza v zateplenom tehlovom bytovom dome na 2/5 bez výťahu. Výmera bytu prestavuje 57 m2.\n\nVýhody:\n - zateplený tehlový bytový dom\n - tichá časť\n - rekonštrukcia\n - kompletne moderne zariadený s kuchynskou linkou na mieru a so zabudovanými spotrebičmi ( plynový sporák, elektrická rúra na pečenie, práčka, chladnička s mrazničkou, mikrovlnná rúra ), so šatníkovými skriňami v oboch spálňach)\n - 2 x samostatná izba, samostatná kuchyňa\n - uzamykateľná pavlač \n - internet v cene nájmu\n - byt je voľný ihneď\n\nDISPOPZÍCIA:\nvstupná chodba, kuchyňa, obývačka, 2 x spálňa, kúpeľňa s toaletou.\n\nPOPIS BYTU:\nBytový dom sa nachádza vo vyhľadávanej miestnej časti Staré Mesto. V blízkosti bytového domu sa nachádza nákupné centrum OC NIVY, Lekárska fakulta, Medická záhrada, reštaurácie, kaviarne, potraviny, obchody a služby rôzneho zamerania a taktiež zástavky MHD  - \n\nVeľmi pekné a príjemné bývanie.\n\nMožnosť prenájmu aj krátkodobo (2–6 mesiacov).\n\nByt je voľný ihneď a je vhodný pre 2 alebo 3 dospelé osoby bez domácich miláčikov.\n\nMesačný prenájom predstavuje 950 € + 150 € energie.\n\nKontakt: 0948 902 505\nEmail: kiss@primereality.sk",
       "balcony": false,
@@ -2042,7 +2009,7 @@
       "parking": false,
       "posted_at": "2026-12-17",
       "verified": true,
-      "verified_at": "2026-12-30T23:43:25+00:00",
+      "verified_at": "2026-12-31T00:31:40+00:00",
       "score": 74,
       "reasons": [
         "€950/mo rent",
@@ -2053,11 +2020,8 @@
         "57 m²"
       ],
       "first_seen": "2026-12-30T11:41:51+00:00",
-      "last_seen": "2026-12-30T23:43:59+00:00",
-      "is_new": false,
-      "image_urls": [
-        "https://img.unitedclassifieds.sk/foto/MjY4eDIwNi9maWx0ZXJzOnF1YWxpdHkoODApOndhdGVybWFyayhqdWwvc1pzMDZjel9oX2ZzcyxjZW50ZXIsY2VudGVyLDgwLDMwLDMwKS9qdWw=/JSlpcNHgJ_fss?st=Zs0jr2mcVDlX1ATfilfLRL8raPLUpjEJGahxsVgEP50&ts=1797502929&e=0"
-      ]
+      "last_seen": "2026-12-31T00:32:08+00:00",
+      "is_new": false
     },
     {
       "id": "JubL6FDysty",
@@ -2087,7 +2051,7 @@
       "parking": true,
       "posted_at": "2026-12-28T19:10:47.441Z",
       "verified": true,
-      "verified_at": "2026-12-30T23:43:25+00:00",
+      "verified_at": "2026-12-31T00:31:40+00:00",
       "score": 73,
       "reasons": [
         "€960/mo rent",
@@ -2098,7 +2062,7 @@
         "55 m²"
       ],
       "first_seen": "2026-12-29T04:53:39+00:00",
-      "last_seen": "2026-12-30T23:43:59+00:00",
+      "last_seen": "2026-12-31T00:32:08+00:00",
       "is_new": false
     },
     {
@@ -2323,7 +2287,7 @@
       "parking": false,
       "posted_at": "2026-12-30",
       "verified": true,
-      "verified_at": "2026-12-30T23:43:25+00:00",
+      "verified_at": "2026-12-31T00:31:40+00:00",
       "score": 72,
       "reasons": [
         "€680/mo rent",
@@ -2333,7 +2297,7 @@
         "from 2027-01-01"
       ],
       "first_seen": "2026-12-30T14:10:19+00:00",
-      "last_seen": "2026-12-30T23:43:59+00:00",
+      "last_seen": "2026-12-31T00:32:08+00:00",
       "is_new": false
     },
     {
@@ -2402,7 +2366,7 @@
       "parking": false,
       "posted_at": "2026-12-29T11:51:12.896Z",
       "verified": true,
-      "verified_at": "2026-12-30T23:43:25+00:00",
+      "verified_at": "2026-12-31T00:31:40+00:00",
       "score": 71,
       "reasons": [
         "€690/mo rent",
@@ -2413,7 +2377,7 @@
         "56 m²"
       ],
       "first_seen": "2026-12-29T17:12:11+00:00",
-      "last_seen": "2026-12-30T23:43:59+00:00",
+      "last_seen": "2026-12-31T00:32:08+00:00",
       "is_new": false
     },
     {
@@ -2444,7 +2408,7 @@
       "parking": true,
       "posted_at": "2026-12-09",
       "verified": true,
-      "verified_at": "2026-12-30T23:43:25+00:00",
+      "verified_at": "2026-12-31T00:31:40+00:00",
       "score": 71,
       "reasons": [
         "€700/mo rent",
@@ -2455,7 +2419,7 @@
         "57 m²"
       ],
       "first_seen": "2026-12-29T23:21:47+00:00",
-      "last_seen": "2026-12-30T23:43:59+00:00",
+      "last_seen": "2026-12-31T00:32:08+00:00",
       "is_new": false
     },
     {
@@ -2486,7 +2450,7 @@
       "parking": true,
       "posted_at": "2026-12-28T13:02:45.547Z",
       "verified": true,
-      "verified_at": "2026-12-30T23:43:25+00:00",
+      "verified_at": "2026-12-31T00:31:40+00:00",
       "score": 70,
       "reasons": [
         "€885/mo rent",
@@ -2497,7 +2461,7 @@
         "81 m²"
       ],
       "first_seen": "2026-12-29T04:53:39+00:00",
-      "last_seen": "2026-12-30T23:43:59+00:00",
+      "last_seen": "2026-12-31T00:32:08+00:00",
       "is_new": false
     },
     {
@@ -2518,6 +2482,9 @@
       "available_immediately": false,
       "availability_unknown": false,
       "image_url": "https://img.unitedclassifieds.sk/foto/MjY4eDIwNi9maWx0ZXJzOnF1YWxpdHkoODApL2p1bA==/310m5yoIH_fss?st=kzjwBjcAxxq0EjUGeN3gtBls_OWCHhUzFHiwVIz3qLs&ts=1796115619&e=0",
+      "image_urls": [
+        "https://img.unitedclassifieds.sk/foto/MjY4eDIwNi9maWx0ZXJzOnF1YWxpdHkoODApL2p1bA==/310m5yoIH_fss?st=kzjwBjcAxxq0EjUGeN3gtBls_OWCHhUzFHiwVIz3qLs&ts=1796115619&e=0"
+      ],
       "category": "Byt na prenájom",
       "description": "HERRYS – Veľkorysý 2-izbový byt priamo v centre Starého Mesta - Pet Friendly\n\nRealitná kancelária HERRYS ponúka na prenájom priestranný a kompletne zariadený 2-izbový byt s výmerou 76 m², situovaný vo vyhľadávanej lokalite priamo v centre bratislavského Starého Mesta.K bytu prislúcha pivničná kobka s výmerou 2 m². Internetové pripojenie je zahrnuté v cene nájmu.Byt disponuje prakticky riešenou dispozíciou, komfortným zariadením a dostatkom úložného priestoru. Dominantou interiéru je priestranná kuchyňa vybavená všetkými potrebnými spotrebičmi vrátane umývačky riadu. K dispozícii je tiež práčka umiestnená v kúpeľni. Obývacia izba aj spálňa sú orientované na západ, vďaka čomu si interiér počas popoludnia užíva príjemné prirodzené svetlo. Komfort bývania dopĺňa kúpeľňa so sprchovacím kútom a samostatná toaleta.Lokalita ponúka kompletnú občiansku vybavenosť a všetky výhody mestského bývania. V pešej dostupnosti sa nachádzajú supermarkety, vrátane predajne Tesco, lekárne, zdravotnícke zariadenia, reštaurácie, kaviarne a ďalšie služby. Výbornú dostupnosť do ostatných častí Bratislavy zabezpečuje aj blízkosť zastávok električiek.Domáce zvieratá sú povolené po dohode s majiteľom.Byt je k dispozícii od 21. 12. 2026.\n\nBENEFITY\n•Vyhľadávaná lokalita v centre Starého Mesta, v blízkosti Kamenného námestia\n•Výborná občianska vybavenosť – Tesco, trhovisko, nemocnice a ďalšie služby v pešej dostupnosti\n•Pohodlné spojenie MHD vďaka blízkym zastávkam električiek\n•Nadštandardná výmera 76 m², ktorá poskytuje komfortný priestor na bývanie\n\nDISPOZÍCIA\nByt disponuje prakticky riešenou dispozíciou, ktorá zahŕňa vstupnú predsieň s úložným priestorom, samostatnú toaletu, kúpeľňu a svetlú obývaciu izbu prepojenú s kuchyňou a jedálenskou časťou. Nočnú časť bytu tvorí samostatná spálňa s priestranným šatníkom, ktorý poskytuje dostatok úložného priestoru.\n\nLOKALITA\nHollého ulica sa nachádza vo vyhľadávanej lokalite bratislavského Starého Mesta, v bezprostrednej blízkosti historického centra a jeho bohatej občianskej vybavenosti. Ide o atraktívnu mestskú lokalitu, ktorá ponúka pohodlné bývanie s množstvom služieb, obchodov, reštaurácií a kaviarní v pešej dostupnosti.V okolí sa nachádza Kamenné námestie, Obchodná ulica, Námestie SNP či obľúbená Medická záhrada, ktorá poskytuje príjemný priestor na oddych a relax. Výhodou je tiež blízkosť zastávok MHD na uliciach Mariánska a Špitálska, ktoré zabezpečujú pohodlné spojenie s ostatnými časťami Bratislavy.Lokalita spája výhody centrálneho mestského bývania s kompletnou občianskou vybavenosťou a výbornou dostupnosťou všetkého, čo ponúka hlavné mesto.\n\nCENA\nNájomné: 800 EUR/mesiacEnergie: 300 EUR/mesiacDepozit: 1100 EURInternet: V cene nájmu\n\nText a fotografie sú autorským dielom a majetkom realitnej kancelárie HERRYS.",
       "balcony": false,
@@ -2525,7 +2492,7 @@
       "parking": true,
       "posted_at": "2026-12-01",
       "verified": true,
-      "verified_at": "2026-12-30T23:43:25+00:00",
+      "verified_at": "2026-12-31T00:31:40+00:00",
       "score": 70,
       "reasons": [
         "€800/mo rent",
@@ -2536,11 +2503,8 @@
         "76 m²"
       ],
       "first_seen": "2026-12-29T23:21:47+00:00",
-      "last_seen": "2026-12-30T23:43:59+00:00",
-      "is_new": false,
-      "image_urls": [
-        "https://img.unitedclassifieds.sk/foto/MjY4eDIwNi9maWx0ZXJzOnF1YWxpdHkoODApL2p1bA==/310m5yoIH_fss?st=kzjwBjcAxxq0EjUGeN3gtBls_OWCHhUzFHiwVIz3qLs&ts=1796115619&e=0"
-      ]
+      "last_seen": "2026-12-31T00:32:08+00:00",
+      "is_new": false
     },
     {
       "id": "JuY9yfpjjVP",
@@ -2685,7 +2649,7 @@
       "parking": false,
       "posted_at": "2026-12-30T08:49:24.839Z",
       "verified": true,
-      "verified_at": "2026-12-30T23:43:25+00:00",
+      "verified_at": "2026-12-31T00:31:40+00:00",
       "score": 69,
       "reasons": [
         "€1000/mo rent",
@@ -2696,7 +2660,7 @@
         "74 m²"
       ],
       "first_seen": "2026-12-30T11:41:51+00:00",
-      "last_seen": "2026-12-30T23:43:59+00:00",
+      "last_seen": "2026-12-31T00:32:08+00:00",
       "is_new": false
     },
     {
@@ -2820,7 +2784,7 @@
       "parking": true,
       "posted_at": "2026-12-29T01:33:04.644Z",
       "verified": true,
-      "verified_at": "2026-12-30T23:43:25+00:00",
+      "verified_at": "2026-12-31T00:31:40+00:00",
       "score": 67,
       "reasons": [
         "€900/mo rent",
@@ -2831,7 +2795,7 @@
         "105 m²"
       ],
       "first_seen": "2026-12-29T04:53:39+00:00",
-      "last_seen": "2026-12-30T23:43:59+00:00",
+      "last_seen": "2026-12-31T00:32:08+00:00",
       "is_new": false
     },
     {
@@ -2881,7 +2845,7 @@
       "parking": true,
       "posted_at": "2026-12-31",
       "verified": true,
-      "verified_at": "2026-12-30T23:43:25+00:00",
+      "verified_at": "2026-12-31T00:31:40+00:00",
       "score": 67,
       "reasons": [
         "€650/mo rent",
@@ -2892,7 +2856,7 @@
         "54.13 m²"
       ],
       "first_seen": "2026-12-29T05:02:24+00:00",
-      "last_seen": "2026-12-30T23:43:59+00:00",
+      "last_seen": "2026-12-31T00:32:08+00:00",
       "is_new": false
     },
     {
@@ -3008,7 +2972,7 @@
       "parking": true,
       "posted_at": "2026-12-02",
       "verified": true,
-      "verified_at": "2026-12-30T23:43:25+00:00",
+      "verified_at": "2026-12-31T00:31:40+00:00",
       "score": 66,
       "reasons": [
         "€750/mo rent",
@@ -3019,7 +2983,7 @@
         "54.7 m²"
       ],
       "first_seen": "2026-12-29T23:21:47+00:00",
-      "last_seen": "2026-12-30T23:43:59+00:00",
+      "last_seen": "2026-12-31T00:32:08+00:00",
       "is_new": false
     },
     {
@@ -3056,7 +3020,7 @@
       "parking": true,
       "posted_at": "2026-12-29",
       "verified": true,
-      "verified_at": "2026-12-30T23:43:25+00:00",
+      "verified_at": "2026-12-31T00:31:40+00:00",
       "score": 66,
       "reasons": [
         "€750/mo rent",
@@ -3066,7 +3030,7 @@
         "availability date unknown"
       ],
       "first_seen": "2026-12-29T22:50:41+00:00",
-      "last_seen": "2026-12-30T23:43:59+00:00",
+      "last_seen": "2026-12-31T00:32:08+00:00",
       "is_new": false
     },
     {
@@ -3136,7 +3100,7 @@
       "parking": false,
       "posted_at": "2026-12-29T14:24:53.755Z",
       "verified": true,
-      "verified_at": "2026-12-30T23:43:25+00:00",
+      "verified_at": "2026-12-31T00:31:40+00:00",
       "score": 66,
       "reasons": [
         "€625/mo rent",
@@ -3146,7 +3110,7 @@
         "availability date unknown"
       ],
       "first_seen": "2026-12-30T11:41:51+00:00",
-      "last_seen": "2026-12-30T23:43:59+00:00",
+      "last_seen": "2026-12-31T00:32:08+00:00",
       "is_new": false
     },
     {
@@ -3177,7 +3141,7 @@
       "parking": true,
       "posted_at": "2026-11-28",
       "verified": true,
-      "verified_at": "2026-12-30T23:43:25+00:00",
+      "verified_at": "2026-12-31T00:31:40+00:00",
       "score": 66,
       "reasons": [
         "€760/mo rent",
@@ -3187,7 +3151,7 @@
         "availability date unknown"
       ],
       "first_seen": "2026-12-30T11:41:51+00:00",
-      "last_seen": "2026-12-30T23:43:59+00:00",
+      "last_seen": "2026-12-31T00:32:08+00:00",
       "is_new": false
     },
     {
@@ -3207,30 +3171,9 @@
       "available_from": null,
       "available_immediately": false,
       "availability_unknown": true,
-      "image_url": "https://img.unitedclassifieds.sk/foto/ZmlsdGVyczpxdWFsaXR5KDEwMCk6d2F0ZXJtYXJrKGp1bC9JajZmRXJReUhfZnNzLGNlbnRlcixjZW50ZXIsNjAsMzAsMzApL2p1bA==/MungCS-iO_fss?st=9h0i1BoGb2hJUKKTwbu2tSfx6NsKnmF-CABsla56DVs&ts=1795545591&e=0",
+      "image_url": "https://img.unitedclassifieds.sk/foto/MjY4eDIwNi9maWx0ZXJzOnF1YWxpdHkoODApOndhdGVybWFyayhqdWwvSWo2ZkVyUXlIX2ZzcyxjZW50ZXIsY2VudGVyLDYwLDMwLDMwKS9qdWw=/MungCS-iO_fss?st=FxziQI0toaS8XZ6xfW3hlZgZPx8np4DoRyEWsnOzfHc&ts=1795545591&e=0",
       "image_urls": [
-        "https://img.unitedclassifieds.sk/foto/ZmlsdGVyczpxdWFsaXR5KDEwMCk6d2F0ZXJtYXJrKGp1bC9JajZmRXJReUhfZnNzLGNlbnRlcixjZW50ZXIsNjAsMzAsMzApL2p1bA==/MungCS-iO_fss?st=9h0i1BoGb2hJUKKTwbu2tSfx6NsKnmF-CABsla56DVs&ts=1795545591&e=0",
-        "https://img.unitedclassifieds.sk/foto/ZmlsdGVyczpxdWFsaXR5KDEwMCk6d2F0ZXJtYXJrKGp1bC9JajZmRXJReUhfZnNzLGNlbnRlcixjZW50ZXIsNjAsMzAsMzApL2p1bA==/G6UOB9w77_fss?st=WEumgxeFhtp6CAVm6GHpXjKKKXix8WENBRy9UC3BZLk&ts=1795545595&e=0",
-        "https://img.unitedclassifieds.sk/foto/ZmlsdGVyczpxdWFsaXR5KDEwMCk6d2F0ZXJtYXJrKGp1bC9JajZmRXJReUhfZnNzLGNlbnRlcixjZW50ZXIsNjAsMzAsMzApL2p1bA==/kP7mSDdc5_fss?st=DlhPciCaQndxzVYfeKC2c1w3RmJqz8YUEZT2tT3rQuY&ts=1795545592&e=0",
-        "https://img.unitedclassifieds.sk/foto/ZmlsdGVyczpxdWFsaXR5KDEwMCk6d2F0ZXJtYXJrKGp1bC9JajZmRXJReUhfZnNzLGNlbnRlcixjZW50ZXIsNjAsMzAsMzApL2p1bA==/jG0vJNgJ9_fss?st=FrCDK4C-uSaoQ8VK_TdbVjT6JnPwTlnZKPI7l5Epk4w&ts=1795545591&e=0",
-        "https://img.unitedclassifieds.sk/foto/ZmlsdGVyczpxdWFsaXR5KDEwMCk6d2F0ZXJtYXJrKGp1bC9JajZmRXJReUhfZnNzLGNlbnRlcixjZW50ZXIsNjAsMzAsMzApL2p1bA==/T41ygMMb7_fss?st=PvyTGBU8hamKlumdsv1Ib9CHxC8IyiQdpKyk4gwK00U&ts=1795545599&e=0",
-        "https://img.unitedclassifieds.sk/foto/ZmlsdGVyczpxdWFsaXR5KDEwMCk6d2F0ZXJtYXJrKGp1bC9JajZmRXJReUhfZnNzLGNlbnRlcixjZW50ZXIsNjAsMzAsMzApL2p1bA==/51tkt4Hgw1_fss?st=ILd8XJcO9fvkq9I_fwqmHkmCo1SOd2a3gLyWWhe5YUo&ts=1795545596&e=0",
-        "https://img.unitedclassifieds.sk/foto/ZmlsdGVyczpxdWFsaXR5KDEwMCk6d2F0ZXJtYXJrKGp1bC9JajZmRXJReUhfZnNzLGNlbnRlcixjZW50ZXIsNjAsMzAsMzApL2p1bA==/cWypWt8dM_fss?st=iYNTqvEuxmUpufMa0v5saM6y7DMuUIydJqrq0IDDR1E&ts=1795545595&e=0",
-        "https://img.unitedclassifieds.sk/foto/ZmlsdGVyczpxdWFsaXR5KDEwMCk6d2F0ZXJtYXJrKGp1bC9JajZmRXJReUhfZnNzLGNlbnRlcixjZW50ZXIsNjAsMzAsMzApL2p1bA==/eIrBuFP2m_fss?st=T8PlSLjdE9ivjn0ZxgEyHBDhvjk0nfG7RihdRNFV8iY&ts=1795545599&e=0",
-        "https://img.unitedclassifieds.sk/foto/ZmlsdGVyczpxdWFsaXR5KDEwMCk6d2F0ZXJtYXJrKGp1bC9JajZmRXJReUhfZnNzLGNlbnRlcixjZW50ZXIsNjAsMzAsMzApL2p1bA==/A9CBxvNHU_fss?st=jDIvCabJYnOdnjDluRt1UAn7THj8o0hGMN4tYzAjUfQ&ts=1795545600&e=0",
-        "https://img.unitedclassifieds.sk/foto/ZmlsdGVyczpxdWFsaXR5KDEwMCk6d2F0ZXJtYXJrKGp1bC9JajZmRXJReUhfZnNzLGNlbnRlcixjZW50ZXIsNjAsMzAsMzApL2p1bA==/4AwLL1MYQ_fss?st=YvwQinTzbbf10k3PhVquoBJRVBDu0K89eNY96qXHOWg&ts=1795545599&e=0",
-        "https://img.unitedclassifieds.sk/foto/ZmlsdGVyczpxdWFsaXR5KDEwMCk6d2F0ZXJtYXJrKGp1bC9JajZmRXJReUhfZnNzLGNlbnRlcixjZW50ZXIsNjAsMzAsMzApL2p1bA==/vSl-HOqan_fss?st=EWt2bXYUKi3nBqNdxW9V38DVT1eJ6ZS-cnycCk5JE5g&ts=1795545601&e=0",
-        "https://img.unitedclassifieds.sk/foto/ZmlsdGVyczpxdWFsaXR5KDEwMCk6d2F0ZXJtYXJrKGp1bC9JajZmRXJReUhfZnNzLGNlbnRlcixjZW50ZXIsNjAsMzAsMzApL2p1bA==/lbhVDm-xY_fss?st=8_taCMoy8ef1lJqADTabS46KDFDfMt-AOAkaeJYPgx0&ts=1795545602&e=0",
-        "https://img.unitedclassifieds.sk/foto/ZmlsdGVyczpxdWFsaXR5KDEwMCk6d2F0ZXJtYXJrKGp1bC9JajZmRXJReUhfZnNzLGNlbnRlcixjZW50ZXIsNjAsMzAsMzApL2p1bA==/Zk8buY9L7_fss?st=6aFfi2tt7H7qwNXWkgYetuomS_vWVz7WcbDoNd0CInc&ts=1795545603&e=0",
-        "https://img.unitedclassifieds.sk/foto/ZmlsdGVyczpxdWFsaXR5KDEwMCk6d2F0ZXJtYXJrKGp1bC9JajZmRXJReUhfZnNzLGNlbnRlcixjZW50ZXIsNjAsMzAsMzApL2p1bA==/VDW3xY7BH_fss?st=lk9Clpg6FBhIKJfpzsXiE_hYEyL9pufJZXw_gan5Ubo&ts=1795545605&e=0",
-        "https://img.unitedclassifieds.sk/foto/ZmlsdGVyczpxdWFsaXR5KDEwMCk6d2F0ZXJtYXJrKGp1bC9JajZmRXJReUhfZnNzLGNlbnRlcixjZW50ZXIsNjAsMzAsMzApL2p1bA==/5QpMwKv16_fss?st=AODSikOmNmTGI-ize6Khi_V8qr5b_It-YbYTlHv2pFQ&ts=1795545605&e=0",
-        "https://img.unitedclassifieds.sk/foto/ZmlsdGVyczpxdWFsaXR5KDEwMCk6d2F0ZXJtYXJrKGp1bC9JajZmRXJReUhfZnNzLGNlbnRlcixjZW50ZXIsNjAsMzAsMzApL2p1bA==/0_rwGNn3u_fss?st=6JzAxLc_iFpFyXewZVxhl4XzZYh_B2amFEsoDAxrGsU&ts=1795545607&e=0",
-        "https://img.unitedclassifieds.sk/foto/ZmlsdGVyczpxdWFsaXR5KDEwMCk6d2F0ZXJtYXJrKGp1bC9JajZmRXJReUhfZnNzLGNlbnRlcixjZW50ZXIsNjAsMzAsMzApL2p1bA==/4HPZYJ7sN_fss?st=BVpRjqv5kN98nhnPZUzWseCV6dtst4dIIs60ShRKaLE&ts=1795545608&e=0",
-        "https://img.unitedclassifieds.sk/foto/ZmlsdGVyczpxdWFsaXR5KDEwMCk6d2F0ZXJtYXJrKGp1bC9JajZmRXJReUhfZnNzLGNlbnRlcixjZW50ZXIsNjAsMzAsMzApL2p1bA==/njVjt9NME_fss?st=Bx3mZn1S5vk7XqU7UYvY_1YjFYpoGKR8sg56BgvZt1E&ts=1795545610&e=0",
-        "https://img.unitedclassifieds.sk/foto/ZmlsdGVyczpxdWFsaXR5KDEwMCk6d2F0ZXJtYXJrKGp1bC9JajZmRXJReUhfZnNzLGNlbnRlcixjZW50ZXIsNjAsMzAsMzApL2p1bA==/Tm69CqsUa_fss?st=6vT7SLkaD7a7IOGCv88NhxHFAT5xf6cpAJNCy81bAew&ts=1795545609&e=0",
-        "https://img.unitedclassifieds.sk/foto/ZmlsdGVyczpxdWFsaXR5KDEwMCk6d2F0ZXJtYXJrKGp1bC9JajZmRXJReUhfZnNzLGNlbnRlcixjZW50ZXIsNjAsMzAsMzApL2p1bA==/svlt89kYH_fss?st=xAWLPqwOqfSa_3Fdn5ncavv4GcSFMGVJe7kWmmG5we8&ts=1795545609&e=0",
-        "https://img.unitedclassifieds.sk/foto/ZmlsdGVyczpxdWFsaXR5KDEwMCk6d2F0ZXJtYXJrKGp1bC9JajZmRXJReUhfZnNzLGNlbnRlcixjZW50ZXIsNjAsMzAsMzApL2p1bA==/2zh8fmKsr_fss?st=3fhGoD7faUneq9hicf0pnzkxyYCzRDzVr22ymdZqJgY&ts=1795545610&e=0",
-        "https://img.unitedclassifieds.sk/foto/ZmlsdGVyczpxdWFsaXR5KDEwMCk6d2F0ZXJtYXJrKGp1bC9JajZmRXJReUhfZnNzLGNlbnRlcixjZW50ZXIsNjAsMzAsMzApL2p1bA==/PTG4Zl3HS_fss?st=TeNVa33AxuEfluJrmj9C2CUmg_DNGKWEuZLK8znWfBE&ts=1795545610&e=0"
+        "https://img.unitedclassifieds.sk/foto/MjY4eDIwNi9maWx0ZXJzOnF1YWxpdHkoODApOndhdGVybWFyayhqdWwvSWo2ZkVyUXlIX2ZzcyxjZW50ZXIsY2VudGVyLDYwLDMwLDMwKS9qdWw=/MungCS-iO_fss?st=FxziQI0toaS8XZ6xfW3hlZgZPx8np4DoRyEWsnOzfHc&ts=1795545591&e=0"
       ],
       "category": "Byt na prenájom",
       "description": "Ponúkame na prenájom praktický 2 – izbový byt s podlahovou plochou 46 m2 situovaný na 4. p. s výťahom tehlového bytového domu na Tobruckej ulici. Vďaka nízkemu počtu bytov v rámci bytového domu poskytuje bývanie s pokojnou atmosférou. Lokalita má výborné napojenie na všetky smery a pešiu dostupnosť nového centra v okolí Nív a tiež historického jadra mesta. V priamom okolí je kompletná občianska vybavenosť, nábrežie Dunaja, dôležité inštitúcie a OC Eurovea. \n\nByt po kompletnej a nedávno ukončenej rekonštrukcii poskytuje komfortné bývanie a pôsobí príjemným a svetlým dojmom. Dispozične pozostáva z predsiene samostatnej spálne s posteľou (160 cm), dostatočne veľkej obývacej izby (5 x 5m) s kuchyňou a kúpeľne s vaňou a  toaletou. Prenajíma sa zariadený so zabudovanými spotrebičmi v rámci kuchynskej linky a práčky v kúpeľni. Dostatok  úložného priestoru je pre nájomcu v skriniach v spálni i predsieni. Je vhodný na dlhodobý prenájom pre 1 – 2 osoby bez detí a domácich zvierat.\n\nCena: 800 € / mesiac + energie 160 € / mesiac\n",
@@ -3239,7 +3182,7 @@
       "parking": false,
       "posted_at": "2026-11-24",
       "verified": true,
-      "verified_at": "2026-12-30T23:43:25+00:00",
+      "verified_at": "2026-12-31T00:31:40+00:00",
       "score": 66,
       "reasons": [
         "€800/mo rent",
@@ -3250,8 +3193,8 @@
         "46 m²"
       ],
       "first_seen": "2026-12-30T23:43:59+00:00",
-      "last_seen": "2026-12-30T23:43:59+00:00",
-      "is_new": true
+      "last_seen": "2026-12-31T00:32:08+00:00",
+      "is_new": false
     },
     {
       "id": "198864392",
@@ -3388,6 +3331,9 @@
       "available_immediately": false,
       "availability_unknown": false,
       "image_url": "https://img.unitedclassifieds.sk/foto/MjY4eDIwNi9maWx0ZXJzOnF1YWxpdHkoODApL2p1bA==/xzMxg0dS2_fss?st=2BvHrcGW0LcTe_Seyni4daHTwrpnmcxLAyoIRe3YZ2E&ts=1795003231&e=0",
+      "image_urls": [
+        "https://img.unitedclassifieds.sk/foto/MjY4eDIwNi9maWx0ZXJzOnF1YWxpdHkoODApL2p1bA==/xzMxg0dS2_fss?st=2BvHrcGW0LcTe_Seyni4daHTwrpnmcxLAyoIRe3YZ2E&ts=1795003231&e=0"
+      ],
       "category": "Byt na prenájom",
       "description": "HERRYS - Na prenájom priestranný, dizajnérom zariadený 2-izbový byt v novostavbe Jégého alej\n\nRealitná kancelária HERRYS ponúka exkluzívne na prenájom veľmi priestranný, dizajnový 2-izbový byt na Trnavskej ceste. Byt sa nachádza v nedávno skolaudovanej novostavbe Jégeho Alej V na 7.poschodí z celkových 8. Prislúcha k nemu murovaná pivnica na poschodí a garážové státie v bytovom dome.\nByt má veľkú lodžiu a disponuje moderným nábytkom na mieru. Bez domácich zvierat.Voľný od 1.2.2027.\n\nBENEFITY\n•novostavba Jégého alej V\n•priestranný byt s výbornou dispozíciou vrátane šatníka\n•k dispozícii murovaná pivnica na poschodí a parkovacie miesto\n•vyhľadávaná lokalita s výborným dopravným napojením a občianskou vybavenosťou\n\nDISPOZÍCIA\nByt pozostáva zo vstupnej chodby, obývacej izby spojenej s kuchyňou, samostatná spálňa, šatník, kúpeľňa s toaletou.\n\nLOKALITA\nByt sa nachádza v novostavbe Jégeho Alej V na ulici Trnavská cesta v blízkosti OC Centrál. V pešej dostupnosti sa nachádza kompletná občianska vybavenosť – obchody, kaviarne, reštaurácie, MHD. Neďaleko sa nachádza jazero Štrkovec či Kuchajda, trhovisko Miletičová.\n\nCENA\n840 EUR nájom + 200 EUR energie, vrátane parkovacieho státia\n\nText a fotografie sú autorským dielom a majetkom realitnej kancelárie HERRYS.",
       "balcony": true,
@@ -3395,7 +3341,7 @@
       "parking": true,
       "posted_at": "2023-04-04",
       "verified": true,
-      "verified_at": "2026-12-30T23:43:25+00:00",
+      "verified_at": "2026-12-31T00:31:40+00:00",
       "score": 64,
       "reasons": [
         "€840/mo rent",
@@ -3406,11 +3352,8 @@
         "61.18 m²"
       ],
       "first_seen": "2026-12-29T23:21:47+00:00",
-      "last_seen": "2026-12-30T23:43:59+00:00",
-      "is_new": false,
-      "image_urls": [
-        "https://img.unitedclassifieds.sk/foto/MjY4eDIwNi9maWx0ZXJzOnF1YWxpdHkoODApL2p1bA==/xzMxg0dS2_fss?st=2BvHrcGW0LcTe_Seyni4daHTwrpnmcxLAyoIRe3YZ2E&ts=1795003231&e=0"
-      ]
+      "last_seen": "2026-12-31T00:32:08+00:00",
+      "is_new": false
     },
     {
       "id": "198923460",
@@ -3771,7 +3714,7 @@
       "parking": true,
       "posted_at": "2026-12-29T14:26:27.877Z",
       "verified": true,
-      "verified_at": "2026-12-30T23:43:25+00:00",
+      "verified_at": "2026-12-31T00:31:40+00:00",
       "score": 62,
       "reasons": [
         "€750/mo rent",
@@ -3782,7 +3725,7 @@
         "78 m²"
       ],
       "first_seen": "2026-12-29T17:12:11+00:00",
-      "last_seen": "2026-12-30T23:43:59+00:00",
+      "last_seen": "2026-12-31T00:32:08+00:00",
       "is_new": false
     },
     {
@@ -3859,7 +3802,7 @@
       "parking": false,
       "posted_at": "2026-12-31",
       "verified": true,
-      "verified_at": "2026-12-30T23:43:25+00:00",
+      "verified_at": "2026-12-31T00:31:40+00:00",
       "score": 62,
       "reasons": [
         "€350/mo rent",
@@ -3869,7 +3812,7 @@
         "availability date unknown"
       ],
       "first_seen": "2026-12-29T05:02:24+00:00",
-      "last_seen": "2026-12-30T23:43:59+00:00",
+      "last_seen": "2026-12-31T00:32:08+00:00",
       "is_new": false
     },
     {
@@ -4071,7 +4014,7 @@
       "parking": false,
       "posted_at": "2026-12-29",
       "verified": true,
-      "verified_at": "2026-12-30T23:43:25+00:00",
+      "verified_at": "2026-12-31T00:31:40+00:00",
       "score": 62,
       "reasons": [
         "€650/mo rent",
@@ -4082,7 +4025,7 @@
         "82 m²"
       ],
       "first_seen": "2026-12-29T17:12:11+00:00",
-      "last_seen": "2026-12-30T23:43:59+00:00",
+      "last_seen": "2026-12-31T00:32:08+00:00",
       "is_new": false
     },
     {
@@ -4169,7 +4112,7 @@
       "parking": true,
       "posted_at": "2026-12-30",
       "verified": true,
-      "verified_at": "2026-12-30T23:43:25+00:00",
+      "verified_at": "2026-12-31T00:31:40+00:00",
       "score": 62,
       "reasons": [
         "€850/mo rent",
@@ -4180,8 +4123,8 @@
         "56 m²"
       ],
       "first_seen": "2026-12-30T23:43:59+00:00",
-      "last_seen": "2026-12-30T23:43:59+00:00",
-      "is_new": true
+      "last_seen": "2026-12-31T00:32:08+00:00",
+      "is_new": false
     },
     {
       "id": "JuPnAWs9JhE",
@@ -4406,7 +4349,7 @@
       "parking": true,
       "posted_at": "2026-12-14",
       "verified": true,
-      "verified_at": "2026-12-30T23:43:25+00:00",
+      "verified_at": "2026-12-31T00:31:40+00:00",
       "score": 61,
       "reasons": [
         "€900/mo rent",
@@ -4417,7 +4360,7 @@
         "46.47 m²"
       ],
       "first_seen": "2026-12-29T23:21:47+00:00",
-      "last_seen": "2026-12-30T23:43:59+00:00",
+      "last_seen": "2026-12-31T00:32:08+00:00",
       "is_new": false
     },
     {
@@ -4448,7 +4391,7 @@
       "parking": true,
       "posted_at": "2026-12-16",
       "verified": true,
-      "verified_at": "2026-12-30T23:43:25+00:00",
+      "verified_at": "2026-12-31T00:31:40+00:00",
       "score": 61,
       "reasons": [
         "€950/mo rent",
@@ -4459,7 +4402,7 @@
         "55 m²"
       ],
       "first_seen": "2026-12-29T23:21:47+00:00",
-      "last_seen": "2026-12-30T23:43:59+00:00",
+      "last_seen": "2026-12-31T00:32:08+00:00",
       "is_new": false
     },
     {
@@ -4606,7 +4549,7 @@
       "parking": false,
       "posted_at": "2026-12-28T14:03:11.596Z",
       "verified": true,
-      "verified_at": "2026-12-30T23:43:25+00:00",
+      "verified_at": "2026-12-31T00:31:40+00:00",
       "score": 60,
       "reasons": [
         "€900/mo rent",
@@ -4617,7 +4560,7 @@
         "73 m²"
       ],
       "first_seen": "2026-12-29T04:53:39+00:00",
-      "last_seen": "2026-12-30T23:43:59+00:00",
+      "last_seen": "2026-12-31T00:32:08+00:00",
       "is_new": false
     },
     {
@@ -4676,6 +4619,9 @@
       "available_immediately": false,
       "availability_unknown": false,
       "image_url": "https://img.unitedclassifieds.sk/foto/MjY4eDIwNi9maWx0ZXJzOnF1YWxpdHkoODApL2p1bA==/dzPbdXpyg_fss?st=rxjSGsl5oD4OBVCfyUi2Qs6iC3E5v4oQ2W_ongWnlRI&ts=1795779018&e=0",
+      "image_urls": [
+        "https://img.unitedclassifieds.sk/foto/MjY4eDIwNi9maWx0ZXJzOnF1YWxpdHkoODApL2p1bA==/dzPbdXpyg_fss?st=rxjSGsl5oD4OBVCfyUi2Qs6iC3E5v4oQ2W_ongWnlRI&ts=1795779018&e=0"
+      ],
       "category": "Byt na prenájom",
       "description": "HERRYS - Na prenájom staromestský 2 izbový byt s terasou priamo v centre mesta\n\nRealitná kancelária HERRYS ponúka na prenájom krásny, priestranný 2-izbový byt s terasou, ktorý sa nachádza v nadstavbe historickej budovy na Dobrovičovej ulici v Bratislave – Starom Meste. Byt je situovaný na 3. poschodí zo 4, bez výťahu, a je orientovaný do tichého vnútrobloku, čo poskytuje príjemné bývanie priamo v centre mesta, no zároveň mimo ruchu ulíc.Interiér je klimatizovaný a plne zariadený. Komfort bývania dopĺňajú kvalitné spotrebiče značiek BOSCH, AEG a Electrolux. K bytu prislúcha terasa s výmerou 8 m². Byt je voľný od 01.02.2027.\n\nBENEFITY\n•priame centrum mesta\n•priestranný slnečný byt\n•terasa\n•kompletne zrekonštruovaný a zariadený\n•výborná občianska vybavenosť\n•bezproblémová dostupnosť\n\nDISPOZÍCIA\nVstupná chodba, samostatné WC, kuchyňa spojená s obývačkou a východom na terasu, spálňa, šatník, kúpeľňa s vaňou\n\nLOKALITA\nDobrovičova ulica sa nachádza v atraktívnej časti bratislavského Starého Mesta, v pešej dostupnosti historického centra a významných mestských bodov. V blízkosti sa nachádzajú Slovenské národné múzeum, Vajanského nábrežie, Hviezdoslavovo námestie, historická budova Slovenského národného divadla, Šafárikovo námestie či Univerzita Komenského. Lokalita ponúka široké možnosti mestského života vrátane obchodov, reštaurácií a kaviarní.Byt je ideálnou voľbou pre nájomcov, ktorí hľadajú priestranné a komfortné bývanie v centre Starého Mesta, pričom ocenia pokojné prostredie tichého vnútrobloku a vlastnú terasu.\n\nCENA\n1000eur/mesiac + 150eur/energie\n\nText a fotografie sú autorským dielom a majetkom realitnej kancelárie HERRYS.",
       "balcony": true,
@@ -4683,7 +4629,7 @@
       "parking": false,
       "posted_at": "2025-01-15",
       "verified": true,
-      "verified_at": "2026-12-30T23:43:25+00:00",
+      "verified_at": "2026-12-31T00:31:40+00:00",
       "score": 60,
       "reasons": [
         "€1000/mo rent",
@@ -4694,11 +4640,8 @@
         "51.83 m²"
       ],
       "first_seen": "2026-12-29T23:21:47+00:00",
-      "last_seen": "2026-12-30T23:43:59+00:00",
-      "is_new": false,
-      "image_urls": [
-        "https://img.unitedclassifieds.sk/foto/MjY4eDIwNi9maWx0ZXJzOnF1YWxpdHkoODApL2p1bA==/dzPbdXpyg_fss?st=rxjSGsl5oD4OBVCfyUi2Qs6iC3E5v4oQ2W_ongWnlRI&ts=1795779018&e=0"
-      ]
+      "last_seen": "2026-12-31T00:32:08+00:00",
+      "is_new": false
     },
     {
       "id": "198923501",
@@ -4806,7 +4749,7 @@
       "parking": true,
       "posted_at": "2026-12-29T15:23:27.559Z",
       "verified": true,
-      "verified_at": "2026-12-30T23:43:25+00:00",
+      "verified_at": "2026-12-31T00:31:40+00:00",
       "score": 59,
       "reasons": [
         "€650/mo rent",
@@ -4817,7 +4760,7 @@
         "60.5 m²"
       ],
       "first_seen": "2026-12-29T17:12:11+00:00",
-      "last_seen": "2026-12-30T23:43:59+00:00",
+      "last_seen": "2026-12-31T00:32:08+00:00",
       "is_new": false
     },
     {
@@ -5024,7 +4967,7 @@
       "parking": true,
       "posted_at": "2026-12-31",
       "verified": true,
-      "verified_at": "2026-12-30T23:43:25+00:00",
+      "verified_at": "2026-12-31T00:31:40+00:00",
       "score": 59,
       "reasons": [
         "€980/mo rent",
@@ -5035,7 +4978,7 @@
         "79 m²"
       ],
       "first_seen": "2026-12-29T05:02:24+00:00",
-      "last_seen": "2026-12-30T23:43:59+00:00",
+      "last_seen": "2026-12-31T00:32:08+00:00",
       "is_new": false
     },
     {
@@ -5079,7 +5022,7 @@
       "parking": false,
       "posted_at": "2026-12-29",
       "verified": true,
-      "verified_at": "2026-12-30T23:43:25+00:00",
+      "verified_at": "2026-12-31T00:31:40+00:00",
       "score": 59,
       "reasons": [
         "€690/mo rent",
@@ -5090,7 +5033,7 @@
         "56 m²"
       ],
       "first_seen": "2026-12-29T22:50:41+00:00",
-      "last_seen": "2026-12-30T23:43:59+00:00",
+      "last_seen": "2026-12-31T00:32:08+00:00",
       "is_new": false
     },
     {
@@ -5121,7 +5064,7 @@
       "parking": true,
       "posted_at": "2026-12-30T09:18:26.832Z",
       "verified": true,
-      "verified_at": "2026-12-30T23:43:25+00:00",
+      "verified_at": "2026-12-31T00:31:40+00:00",
       "score": 59,
       "reasons": [
         "€513/mo rent",
@@ -5132,7 +5075,7 @@
         "56 m²"
       ],
       "first_seen": "2026-12-30T11:41:51+00:00",
-      "last_seen": "2026-12-30T23:43:59+00:00",
+      "last_seen": "2026-12-31T00:32:08+00:00",
       "is_new": false
     },
     {
@@ -5397,7 +5340,7 @@
       "parking": true,
       "posted_at": "2026-12-26T10:03:46.234Z",
       "verified": true,
-      "verified_at": "2026-12-30T23:43:25+00:00",
+      "verified_at": "2026-12-31T00:31:40+00:00",
       "score": 58,
       "reasons": [
         "€980/mo rent",
@@ -5408,7 +5351,7 @@
         "49.22 m²"
       ],
       "first_seen": "2026-12-29T04:53:39+00:00",
-      "last_seen": "2026-12-30T23:43:59+00:00",
+      "last_seen": "2026-12-31T00:32:08+00:00",
       "is_new": false
     },
     {
@@ -5497,7 +5440,7 @@
       "parking": true,
       "posted_at": "2026-12-29",
       "verified": true,
-      "verified_at": "2026-12-30T23:43:25+00:00",
+      "verified_at": "2026-12-31T00:31:40+00:00",
       "score": 58,
       "reasons": [
         "€560/mo rent",
@@ -5508,7 +5451,7 @@
         "50 m²"
       ],
       "first_seen": "2026-12-29T18:18:26+00:00",
-      "last_seen": "2026-12-30T23:43:59+00:00",
+      "last_seen": "2026-12-31T00:32:08+00:00",
       "is_new": false
     },
     {
@@ -5602,7 +5545,7 @@
       "parking": true,
       "posted_at": "2026-12-30",
       "verified": true,
-      "verified_at": "2026-12-30T23:43:25+00:00",
+      "verified_at": "2026-12-31T00:31:40+00:00",
       "score": 58,
       "reasons": [
         "€990/mo rent",
@@ -5613,7 +5556,7 @@
         "50 m²"
       ],
       "first_seen": "2026-12-30T11:41:51+00:00",
-      "last_seen": "2026-12-30T23:43:59+00:00",
+      "last_seen": "2026-12-31T00:32:08+00:00",
       "is_new": false
     },
     {
@@ -6126,7 +6069,7 @@
       "parking": false,
       "posted_at": "2026-12-30",
       "verified": true,
-      "verified_at": "2026-12-30T23:43:25+00:00",
+      "verified_at": "2026-12-31T00:31:40+00:00",
       "score": 57,
       "reasons": [
         "€900/mo rent",
@@ -6137,7 +6080,7 @@
         "79 m²"
       ],
       "first_seen": "2026-12-30T14:10:19+00:00",
-      "last_seen": "2026-12-30T23:43:59+00:00",
+      "last_seen": "2026-12-31T00:32:08+00:00",
       "is_new": false
     },
     {
@@ -6207,7 +6150,7 @@
       "parking": true,
       "posted_at": "2026-12-28T19:43:28.503Z",
       "verified": true,
-      "verified_at": "2026-12-30T23:43:25+00:00",
+      "verified_at": "2026-12-31T00:31:40+00:00",
       "score": 56,
       "reasons": [
         "€750/mo rent",
@@ -6217,7 +6160,7 @@
         "available now"
       ],
       "first_seen": "2026-12-29T04:53:39+00:00",
-      "last_seen": "2026-12-30T23:43:59+00:00",
+      "last_seen": "2026-12-31T00:32:08+00:00",
       "is_new": false
     },
     {
@@ -6248,7 +6191,7 @@
       "parking": true,
       "posted_at": "2026-12-29T15:23:03.255Z",
       "verified": true,
-      "verified_at": "2026-12-30T23:43:25+00:00",
+      "verified_at": "2026-12-31T00:31:40+00:00",
       "score": 56,
       "reasons": [
         "€900/mo rent",
@@ -6259,7 +6202,7 @@
         "66.2 m²"
       ],
       "first_seen": "2026-12-29T17:12:11+00:00",
-      "last_seen": "2026-12-30T23:43:59+00:00",
+      "last_seen": "2026-12-31T00:32:08+00:00",
       "is_new": false
     },
     {
@@ -6334,7 +6277,7 @@
       "parking": false,
       "posted_at": "2026-12-29",
       "verified": true,
-      "verified_at": "2026-12-30T23:43:25+00:00",
+      "verified_at": "2026-12-31T00:31:40+00:00",
       "score": 56,
       "reasons": [
         "€580/mo rent",
@@ -6345,7 +6288,7 @@
         "45 m²"
       ],
       "first_seen": "2026-12-29T22:50:41+00:00",
-      "last_seen": "2026-12-30T23:43:59+00:00",
+      "last_seen": "2026-12-31T00:32:08+00:00",
       "is_new": false
     },
     {
@@ -6504,7 +6447,7 @@
       "parking": true,
       "posted_at": "2026-12-30",
       "verified": true,
-      "verified_at": "2026-12-30T23:43:25+00:00",
+      "verified_at": "2026-12-31T00:31:40+00:00",
       "score": 56,
       "reasons": [
         "€600/mo rent",
@@ -6515,7 +6458,7 @@
         "52 m²"
       ],
       "first_seen": "2026-12-30T11:41:51+00:00",
-      "last_seen": "2026-12-30T23:43:59+00:00",
+      "last_seen": "2026-12-31T00:32:08+00:00",
       "is_new": false
     },
     {
@@ -6623,7 +6566,7 @@
       "parking": false,
       "posted_at": "2026-12-25T11:43:39.953Z",
       "verified": true,
-      "verified_at": "2026-12-30T23:43:25+00:00",
+      "verified_at": "2026-12-31T00:31:40+00:00",
       "score": 54,
       "reasons": [
         "€800/mo rent",
@@ -6634,7 +6577,7 @@
         "48 m²"
       ],
       "first_seen": "2026-12-29T04:53:39+00:00",
-      "last_seen": "2026-12-30T23:43:59+00:00",
+      "last_seen": "2026-12-31T00:32:08+00:00",
       "is_new": false
     },
     {
@@ -6761,7 +6704,7 @@
       "parking": true,
       "posted_at": "2026-12-30",
       "verified": true,
-      "verified_at": "2026-12-30T23:43:25+00:00",
+      "verified_at": "2026-12-31T00:31:40+00:00",
       "score": 54,
       "reasons": [
         "€700/mo rent",
@@ -6771,7 +6714,7 @@
         "from 2026-01-04"
       ],
       "first_seen": "2026-12-30T11:41:51+00:00",
-      "last_seen": "2026-12-30T23:43:59+00:00",
+      "last_seen": "2026-12-31T00:32:08+00:00",
       "is_new": false
     },
     {
@@ -6911,27 +6854,9 @@
       "available_from": null,
       "available_immediately": true,
       "availability_unknown": false,
-      "image_url": "https://img.unitedclassifieds.sk/foto/ZmlsdGVyczpmb3JtYXQod2VicCkvanVs/X67QA3q_4_fss?st=NXOSomH7slpoxJoUHy1S_wSyHzaGvoWiaSL87r5T6NI&ts=1798623652&e=0",
+      "image_url": "https://img.unitedclassifieds.sk/foto/Zml0LWluLzgwMHgyMDAwL2ZpbHRlcnM6cXVhbGl0eSg4MCk6Zm9ybWF0KHdlYnApL2p1bA==/X67QA3q_4_fss?st=sthywIq4Y_YWiqpPT42dYSPN_hP96sKRqjE9-sem_8I&ts=1798623652&e=0",
       "image_urls": [
-        "https://img.unitedclassifieds.sk/foto/ZmlsdGVyczpmb3JtYXQod2VicCkvanVs/X67QA3q_4_fss?st=NXOSomH7slpoxJoUHy1S_wSyHzaGvoWiaSL87r5T6NI&ts=1798623652&e=0",
-        "https://img.unitedclassifieds.sk/foto/ZmlsdGVyczpmb3JtYXQod2VicCkvanVs/r3nIcXVsT_fss?st=DX6JHHExSo02GnRpjc8Te0Uu7tiA8ypCOtqsyXCdl24&ts=1798623653&e=0",
-        "https://img.unitedclassifieds.sk/foto/ZmlsdGVyczpmb3JtYXQod2VicCkvanVs/fjrLlFXJf_fss?st=-lri0jyTME2spES7-8rHBZuPQ5f4uiYlYpWXrr-n1Js&ts=1798623654&e=0",
-        "https://img.unitedclassifieds.sk/foto/ZmlsdGVyczpmb3JtYXQod2VicCkvanVs/wgcVu1ANM_fss?st=LOjap2ZAD4um8gG4jSre7BrKmYXf_PgEYhRfSbTNQTI&ts=1798623656&e=0",
-        "https://img.unitedclassifieds.sk/foto/ZmlsdGVyczpmb3JtYXQod2VicCkvanVs/jGMGsnHUy_fss?st=YOslPugcziYBZNyezoeTfXCySqKkr7LvJwusHRzfiU0&ts=1798623656&e=0",
-        "https://img.unitedclassifieds.sk/foto/ZmlsdGVyczpmb3JtYXQod2VicCkvanVs/Eq1dzpYfN_fss?st=z_ebjsqg6D6gzJAB44_9roYkDw69woFqaV_0lphwAco&ts=1798623657&e=0",
-        "https://img.unitedclassifieds.sk/foto/ZmlsdGVyczpmb3JtYXQod2VicCkvanVs/XeJB93VyFc_fss?st=5cVAsQ2XK-xAvI8EeCRXR94B0mM9WvkRBlzkIpoujMg&ts=1798623657&e=0",
-        "https://img.unitedclassifieds.sk/foto/ZmlsdGVyczpmb3JtYXQod2VicCkvanVs/q4byz3eBG_fss?st=koMRqRxrzH21GF3UtM9ViaGfNvOVOheuegYx2A01vCM&ts=1798623658&e=0",
-        "https://img.unitedclassifieds.sk/foto/ZmlsdGVyczpmb3JtYXQod2VicCkvanVs/pwvTssWS-_fss?st=usfZCq_5AZ1_Yz39AxlOukd_-3Th8rq4ns3R64STmIg&ts=1798623660&e=0",
-        "https://img.unitedclassifieds.sk/foto/ZmlsdGVyczpmb3JtYXQod2VicCkvanVs/ih7GqaoTX_fss?st=g0oo5J3LKN228gU2rbdrEzeqPsY-8BtJaAwOIpKR6b8&ts=1798623660&e=0",
-        "https://img.unitedclassifieds.sk/foto/ZmlsdGVyczpmb3JtYXQod2VicCkvanVs/5qeXx0uVk_fss?st=Uo4knZTGVYotyKJwFGNShU9NRiFTb3weArFgblHUuWk&ts=1798623661&e=0",
-        "https://img.unitedclassifieds.sk/foto/ZmlsdGVyczpmb3JtYXQod2VicCkvanVs/6jylol_WsD_fss?st=lFJ6plg4JbbBUtgYuRX0bxo2xyku3C5o-ouvCfDelsc&ts=1798623662&e=0",
-        "https://img.unitedclassifieds.sk/foto/ZmlsdGVyczpmb3JtYXQod2VicCkvanVs/Fycq1lknF_fss?st=v1FXFKX07ZHdSaou2mnv2Li7zd75gNslHXfLsp21p1Y&ts=1798623662&e=0",
-        "https://img.unitedclassifieds.sk/foto/ZmlsdGVyczpmb3JtYXQod2VicCkvanVs/dhJJ2uVWi_fss?st=xIpCeNhGjXBq4dcH575nrC7EUdSo0fIEYKrRTekzbSU&ts=1798623663&e=0",
-        "https://img.unitedclassifieds.sk/foto/ZmlsdGVyczpmb3JtYXQod2VicCkvanVs/PKHEv6OkV_fss?st=OI6-K-y_piMjQ_PTPkJkJNlGxCAUYLIAJVPzzFvGV18&ts=1798623664&e=0",
-        "https://img.unitedclassifieds.sk/foto/ZmlsdGVyczpmb3JtYXQod2VicCkvanVs/uiwUWJUUA_fss?st=l78m4fBPa0ASbP__2gpxf0Y5JOOv5hQGGVcZyb7DtAs&ts=1798623666&e=0",
-        "https://img.unitedclassifieds.sk/foto/ZmlsdGVyczpmb3JtYXQod2VicCkvanVs/ukA1wUuyW_fss?st=r8ULGWk4tBTwMCkK_1GaLe14THk0SW5CCAf63K7By1M&ts=1798623667&e=0",
-        "https://img.unitedclassifieds.sk/foto/ZmlsdGVyczpmb3JtYXQod2VicCkvanVs/RvKIDJLlYE_fss?st=MOp1fcHvdt3P0PubIdYnkrLVCKFUGfGppt7URAyG_Ag&ts=1798623668&e=0",
-        "https://img.unitedclassifieds.sk/foto/ZmlsdGVyczpmb3JtYXQod2VicCkvanVs/7VdcdeE7N_fss?st=Wsva9c9g-INzeNIpq5MVAPxEXcS9Iqbi5HEhimOCfKk&ts=1798623671&e=0"
+        "https://img.unitedclassifieds.sk/foto/Zml0LWluLzgwMHgyMDAwL2ZpbHRlcnM6cXVhbGl0eSg4MCk6Zm9ybWF0KHdlYnApL2p1bA==/X67QA3q_4_fss?st=sthywIq4Y_YWiqpPT42dYSPN_hP96sKRqjE9-sem_8I&ts=1798623652&e=0"
       ],
       "category": "2 izbový byt",
       "description": "Exkluzívne ponúkame na  dlhodobý prenájom slnečný, vkusne a kompletne zrekonštruovaný menší 2-izbový byt vo vyhľadávanej lokalite Ružinova na Trenčianskej ulici. Byt prešiel v roku 2026 úplnou rekonštrukciou – nový nájomca bude mať možnosť užívať si čistý, moderný priestor v stave novostavby.\r\n\r\nZákladné parametre:\r\n * Lokalita: Bratislava – Ružinov, Trenčianska ulica\r\n * Dispozícia: menší 2-izbový byt (samostatná spálňa + obývačka spojená s kuchyňou)\r\n * Výmera: 42 m² + balkón 2,8 m²\r\n * Stav: Kompletná rekonštrukcia (2026)\r\n\r\nDispozičné riešenie a vybavenie:\r\n * Obývacia izba s kuchyňou: Priestranná a presvetlená denná časť s priamym vstupom na balkón. Súčasťou je veľká kuchynská linka vybavená novými vstavanými spotrebičmi vrátane chladničky a umývačky riadu.\r\n * Spálňa: Samostatná, útulná spálňa vybavená šatníkovou skriňou, ideálna na nerušený oddych po práci.\r\n * Kúpeľňa: Väčšia, moderná kúpeľňa so sprchovacím kútom a toaletou.\r\n * Chodba: Praktická vstupná chodba s úložným priestorom (skriňa).\r\n\r\nLokalita a občianska vybavenosť:\r\nTrenčianska ulica ponúka skvelú kombináciu pokojného bývania a výbornej dostupnosti do centra mesta aj na hlavné dopravné ťahy. V bezprostrednej pešej dostupnosti sa nachádza kompletná občianska vybavenosť – potraviny Lidl, obľúbené kaviarne, reštaurácie, lekárne,  či zastávky MHD.\r\n\r\nByt sa prenajíma kompletne zariadený a je k dispozícii ihneď. Je výborným riešením bývania pre jednotlivca, prípadne pracujúcich pár bez zvierat.\r\nByt je určený pre nefajčiarov. \r\n\r\n\r\nCena mesačného nájmu je vo výške 650€ + 200€ je cena energii vrátane internetu . V prípade 2 osôb sa cena energii navýši o 50 €.\r\nPri podpise nájomnej zmluvy sa skladá kaucia vo výške jednomesačného nájmu s energiami, ktorá je vratná po uplynutí nájomnej zmluvy a provízia realitnej kancelárie vo výške 800 €.\r\n\r\n\r\n\r\nV prípade záujmu o obhliadky ma neváhajte kontaktovať na tel. čísle +421 908 665 074.\r\n\r\n",
@@ -6940,7 +6865,7 @@
       "parking": false,
       "posted_at": "2026-12-30T15:29:30.528Z",
       "verified": true,
-      "verified_at": "2026-12-30T23:43:25+00:00",
+      "verified_at": "2026-12-31T00:31:40+00:00",
       "score": 54,
       "reasons": [
         "€650/mo rent",
@@ -6950,8 +6875,8 @@
         "available now"
       ],
       "first_seen": "2026-12-30T23:43:59+00:00",
-      "last_seen": "2026-12-30T23:43:59+00:00",
-      "is_new": true
+      "last_seen": "2026-12-31T00:32:08+00:00",
+      "is_new": false
     },
     {
       "id": "JuUth0qv226",
@@ -7059,7 +6984,7 @@
       "parking": false,
       "posted_at": "2026-12-27T15:11:12.983Z",
       "verified": true,
-      "verified_at": "2026-12-30T23:43:25+00:00",
+      "verified_at": "2026-12-31T00:31:40+00:00",
       "score": 52,
       "reasons": [
         "€1000/mo rent",
@@ -7070,7 +6995,7 @@
         "80 m²"
       ],
       "first_seen": "2026-12-29T04:53:39+00:00",
-      "last_seen": "2026-12-30T23:43:59+00:00",
+      "last_seen": "2026-12-31T00:32:08+00:00",
       "is_new": false
     },
     {
@@ -7144,7 +7069,7 @@
       "parking": false,
       "posted_at": "2026-12-29",
       "verified": true,
-      "verified_at": "2026-12-30T23:43:25+00:00",
+      "verified_at": "2026-12-31T00:31:40+00:00",
       "score": 52,
       "reasons": [
         "€800/mo rent",
@@ -7154,7 +7079,7 @@
         "available now"
       ],
       "first_seen": "2026-12-29T17:12:11+00:00",
-      "last_seen": "2026-12-30T23:43:59+00:00",
+      "last_seen": "2026-12-31T00:32:08+00:00",
       "is_new": false
     },
     {
@@ -7430,7 +7355,7 @@
       "parking": false,
       "posted_at": "2026-12-29",
       "verified": true,
-      "verified_at": "2026-12-30T23:43:25+00:00",
+      "verified_at": "2026-12-31T00:31:40+00:00",
       "score": 51,
       "reasons": [
         "€550/mo rent",
@@ -7441,7 +7366,7 @@
         "60 m²"
       ],
       "first_seen": "2026-12-29T22:50:41+00:00",
-      "last_seen": "2026-12-30T23:43:59+00:00",
+      "last_seen": "2026-12-31T00:32:08+00:00",
       "is_new": false
     },
     {
@@ -7521,7 +7446,7 @@
       "parking": true,
       "posted_at": "2026-12-31",
       "verified": true,
-      "verified_at": "2026-12-30T23:43:25+00:00",
+      "verified_at": "2026-12-31T00:31:40+00:00",
       "score": 51,
       "reasons": [
         "€520/mo rent",
@@ -7532,7 +7457,7 @@
         "61 m²"
       ],
       "first_seen": "2026-12-29T05:02:24+00:00",
-      "last_seen": "2026-12-30T23:43:59+00:00",
+      "last_seen": "2026-12-31T00:32:08+00:00",
       "is_new": false
     },
     {
@@ -7654,7 +7579,7 @@
       "parking": false,
       "posted_at": "2026-12-30",
       "verified": true,
-      "verified_at": "2026-12-30T23:43:25+00:00",
+      "verified_at": "2026-12-31T00:31:40+00:00",
       "score": 51,
       "reasons": [
         "€625/mo rent",
@@ -7664,7 +7589,7 @@
         "availability date unknown"
       ],
       "first_seen": "2026-12-30T11:41:51+00:00",
-      "last_seen": "2026-12-30T23:43:59+00:00",
+      "last_seen": "2026-12-31T00:32:08+00:00",
       "is_new": false
     },
     {
@@ -7714,7 +7639,7 @@
       "parking": true,
       "posted_at": "2026-12-31",
       "verified": true,
-      "verified_at": "2026-12-30T23:43:25+00:00",
+      "verified_at": "2026-12-31T00:31:40+00:00",
       "score": 51,
       "reasons": [
         "€680/mo rent",
@@ -7725,7 +7650,7 @@
         "68 m²"
       ],
       "first_seen": "2026-12-30T11:41:51+00:00",
-      "last_seen": "2026-12-30T23:43:59+00:00",
+      "last_seen": "2026-12-31T00:32:08+00:00",
       "is_new": false
     },
     {
@@ -7801,7 +7726,7 @@
       "parking": false,
       "posted_at": "2026-12-30",
       "verified": true,
-      "verified_at": "2026-12-30T23:43:25+00:00",
+      "verified_at": "2026-12-31T00:31:40+00:00",
       "score": 51,
       "reasons": [
         "€690/mo rent",
@@ -7812,7 +7737,7 @@
         "56 m²"
       ],
       "first_seen": "2026-12-30T14:10:19+00:00",
-      "last_seen": "2026-12-30T23:43:59+00:00",
+      "last_seen": "2026-12-31T00:32:08+00:00",
       "is_new": false
     },
     {
@@ -7853,7 +7778,7 @@
       "parking": false,
       "posted_at": "2026-12-30",
       "verified": true,
-      "verified_at": "2026-12-30T23:43:25+00:00",
+      "verified_at": "2026-12-31T00:31:40+00:00",
       "score": 51,
       "reasons": [
         "€691/mo rent",
@@ -7864,7 +7789,7 @@
         "56 m²"
       ],
       "first_seen": "2026-12-30T14:10:19+00:00",
-      "last_seen": "2026-12-30T23:43:59+00:00",
+      "last_seen": "2026-12-31T00:32:08+00:00",
       "is_new": false
     },
     {
@@ -7904,7 +7829,7 @@
       "parking": false,
       "posted_at": "2026-12-30",
       "verified": true,
-      "verified_at": "2026-12-30T23:43:25+00:00",
+      "verified_at": "2026-12-31T00:31:40+00:00",
       "score": 51,
       "reasons": [
         "€691/mo rent",
@@ -7915,8 +7840,8 @@
         "56 m²"
       ],
       "first_seen": "2026-12-30T23:43:59+00:00",
-      "last_seen": "2026-12-30T23:43:59+00:00",
-      "is_new": true
+      "last_seen": "2026-12-31T00:32:08+00:00",
+      "is_new": false
     },
     {
       "id": "JuxAu6U73HI",
@@ -7935,34 +7860,9 @@
       "available_from": null,
       "available_immediately": true,
       "availability_unknown": false,
-      "image_url": "https://s.unitedclassifieds.sk/jul/jip6RgVnu_fss?st=C4NtR3wMgCS9aostu_z5GzLRcdo0eAZi8lCa6gXsFq8&ts=1797016638&e=0",
+      "image_url": "https://img.unitedclassifieds.sk/foto/MjY4eDIwNi9maWx0ZXJzOnF1YWxpdHkoODApL2p1bA==/jip6RgVnu_fss?st=h-ZrwPOqBNYNpcFk7oqpyhzYLqG6_I0MeJ8l2MsO0RM&ts=1797016638&e=0",
       "image_urls": [
-        "https://s.unitedclassifieds.sk/jul/jip6RgVnu_fss?st=C4NtR3wMgCS9aostu_z5GzLRcdo0eAZi8lCa6gXsFq8&ts=1797016638&e=0",
-        "https://s.unitedclassifieds.sk/jul/xUt7KDRi__fss?st=YR0YHt0yKufAoj8--FXYPW6DIoyaGi5mvf6kpg1j-TM&ts=1797016639&e=0",
-        "https://s.unitedclassifieds.sk/jul/g_4416-4P_fss?st=wlEV2WdoREEziUS6CS1Oyt7G1WcHw6_D9mM1FqWcEQg&ts=1797016640&e=0",
-        "https://s.unitedclassifieds.sk/jul/33TWJMe_l_fss?st=iFxclxNKgOPYi_C9ieXfnABgpPBeACIh6aYXHaoDrss&ts=1797016641&e=0",
-        "https://s.unitedclassifieds.sk/jul/1x5aH4cld_fss?st=Wh9VZ37QnuLUHNUmNKt54CDmScjbkWf1ZaHjKkZeHnM&ts=1797016642&e=0",
-        "https://s.unitedclassifieds.sk/jul/bhqapqXgL_fss?st=yfj0f4NQbrE3O9mfb3RSlm1nWICXBEl1Bdq-cZMYF8s&ts=1797016643&e=0",
-        "https://s.unitedclassifieds.sk/jul/ieEA_raBm_fss?st=jBEtiyzpT5ubj5L4bs_ZJcBL3DGBN_74FFnsq6ct9AQ&ts=1797016644&e=0",
-        "https://s.unitedclassifieds.sk/jul/RhnkvETWq_fss?st=HNv0CMJ4c9wtF6sL5dGd5xmW5QWcrXpEf3lrpKki8I0&ts=1797016646&e=0",
-        "https://s.unitedclassifieds.sk/jul/CjvN0BZUW_fss?st=_PG8SL7CEtAu9ojXoFlC0K_yKxslSxF_mSq61327ZoI&ts=1797016646&e=0",
-        "https://s.unitedclassifieds.sk/jul/e9FFrKDaU_fss?st=HNkx8MjqEGJBZYlhU1PTwg7GfPhY6l7g29GBepRZAFc&ts=1797016648&e=0",
-        "https://s.unitedclassifieds.sk/jul/HDSGzX5Vd_fss?st=5Q6ntUQ0YJ_8uOjSmN25FHryla7lu3QpjQ7uM8hIrwg&ts=1797016649&e=0",
-        "https://s.unitedclassifieds.sk/jul/9vPfx4CDG_fss?st=w9Ph-icTRgRiGK-ZepkzXMXRusDftV3315PP3ofJ27Q&ts=1797016649&e=0",
-        "https://s.unitedclassifieds.sk/jul/zVOAFQif6_fss?st=08-QFwKX7bzUflAiQMwckBV7pTlaCxAH19__0RRpQww&ts=1797016650&e=0",
-        "https://s.unitedclassifieds.sk/jul/ESsqvdSrb_fss?st=9J44pZl76B2vTDSRzUh35vfoAiQ_Z8CKYIuo8lg2bSE&ts=1797016651&e=0",
-        "https://s.unitedclassifieds.sk/jul/iCVm9LaJR_fss?st=8tH8QOHCXuN1uKY4lTkZK8yM1fI-UaJYksZxCJX9qbM&ts=1797016651&e=0",
-        "https://s.unitedclassifieds.sk/jul/s_sCcwOC6_fss?st=QZQpI3dzEVwazLfHWUNrzguhXH8CXqndp87z3H0dIiM&ts=1797016652&e=0",
-        "https://s.unitedclassifieds.sk/jul/YsDMoB27_e_fss?st=7s9RpYRCAK5vX7LlA1H2-8jNoKL3uuMY2iyVp4IHib0&ts=1797016653&e=0",
-        "https://s.unitedclassifieds.sk/jul/6akuDOT4W_fss?st=SXqb-hFh-R00ktNdMY1RQcwooOtDvESZgqv7M40T-R8&ts=1797016654&e=0",
-        "https://s.unitedclassifieds.sk/jul/iwu-3aJuR_fss?st=1xVgRtjaG5RGOtcH2uOaQOAWxa298_Msr6DiLhDEV70&ts=1797016655&e=0",
-        "https://s.unitedclassifieds.sk/jul/zcz0PlOWO_fss?st=QS1zpklOCfcwA8fPJd4aRysFs70dVUXkJTwfptdi9U4&ts=1797016656&e=0",
-        "https://s.unitedclassifieds.sk/jul/hBQTwicAU_fss?st=Ar7noPi-STK71h45aduj9ofVex77T71alGSghmHkDg8&ts=1797016656&e=0",
-        "https://s.unitedclassifieds.sk/jul/7l5IMquYlT_fss?st=CFxBAUUxJO4KFbBC30qTW68USN_GTPAb9WNzwVm2tIo&ts=1797016658&e=0",
-        "https://s.unitedclassifieds.sk/jul/prK_DWzQA_fss?st=ofw2zDm1dxbiLvauSqilH5Gkgpddgdd-eZEIJ9uCDf0&ts=1797016658&e=0",
-        "https://s.unitedclassifieds.sk/jul/IunbOwNBr_fss?st=OITsMp3f-r4zDd7vCs8dqGGCjsytzsRjJ9dEoy6yn8k&ts=1797016659&e=0",
-        "https://s.unitedclassifieds.sk/jul/Wh1DOKgXa_fss?st=FJu5TP5XOawOtVgxKaCpwdOQxWz2mO855KLjyIp417E&ts=1797016660&e=0",
-        "https://s.unitedclassifieds.sk/jul/RCaiRdKKA_fss?st=cUqCOKTlVwmgOX6iiL4-wbpyYuS6uT21X66BponidXk&ts=1797016663&e=0"
+        "https://img.unitedclassifieds.sk/foto/MjY4eDIwNi9maWx0ZXJzOnF1YWxpdHkoODApL2p1bA==/jip6RgVnu_fss?st=h-ZrwPOqBNYNpcFk7oqpyhzYLqG6_I0MeJ8l2MsO0RM&ts=1797016638&e=0"
       ],
       "category": "Byt na prenájom",
       "description": "NOVINKA! Práve pridané do ponuky – zabezpečte si obhliadku medzi prvými.\r\n\r\nSIRIUS Realitná kancelária exkluzívne ponúka na prenájom zariadený, klimatizovaný 2-izbový byt vo vyhľadávanej lokalite na začiatku Petržalky. Ideálne bývanie pre tých, ktorí chcú mať centrum mesta, prácu, služby aj možnosti aktívneho oddychu na dosah a nestrácať čas každodenným cestovaním.\r\n\r\nVýborná strategická poloha v blízkosti významných biznis centier, nákupného centra Aupark, Sadu Janka Kráľa a s rýchlym napojením na hlavné dopravné ťahy vrátane smeru do Rakúska.\r\n\r\nByt sa prenajíma zariadený, pokojne aj s domácim miláčikom a je IHNEĎ K DISPOZÍCII.\r\n\r\nZÁKLADNÉ INFORMÁCIE:\r\n• Bratislava V, Petržalka – Zadunajská cesta 8\r\n• 2-izbový byt\r\n• výmera bytu: cca 43 m²\r\n• 3. poschodie / 12\r\n• 2 výťahy\r\n• orientácia na západ\r\n• klimatizácia\r\n• bez balkóna a pivnice\r\n• parkovanie pred bytovým domom a v jeho okolí – systém PAAS\r\n• možnosť zriadenia trvalého pobytu pre nájomcu\r\n\r\nVYBAVENIE A ZARIADENIE BYTU:\r\n• eurookná\r\n• laminátová podlaha a dlažba\r\n• klimatizovaná obývacia izba prepojená s kuchyňou a jedálenskou časťou\r\n• kuchynská linka vybavená elektrickou rúrou, indukčnou varnou doskou, digestorom a mikrovlnnou rúrou, umývačkou riadu\r\n• chladnička s mrazničkou\r\n• práčka\r\n• samostatná spálňa s manželskou posteľou a šatníkovou skriňou\r\n• kúpeľňa s vaňou, sklenenou sprchovou zástenou, umývadlom a rebríkovým radiátorom\r\n• samostatná toaleta s umývadlom\r\n• zariadenie bytu podľa fotografií\r\n\r\nAKÉ JE OKOLIE BYTU:\r\n• CENTRUM MESTA NA DOSAH – atraktívna poloha na začiatku Petržalky s výbornou dostupnosťou historického centra Bratislavy, nábrežia Dunaja a Starého Mesta cez Most SNP.\r\n• BÝVAJTE BLÍZKO PRÁCE – v bezprostrednom okolí sa nachádzajú významné administratívne centrá Digital Park, Aupark Tower, KISTLER a ďalšie kancelárske komplexy pozdĺž Einsteinovej ulice. Lokalita ponúka široké spektrum pracovných príležitostí a možnosť každodenného dochádzania do práce aj bez auta.\r\n• VŠETKO POTREBNÉ PO RUKE – nákupné centrum Aupark, potraviny, reštaurácie, kaviarne, lekárne a množstvo obchodov a služieb každodennej potreby.\r\n• ŠPORT A AKTÍVNY ODDYCH – fitness centrá, lezecká stena, športoviská, Sad Janka Kráľa, dunajské nábrežie a obľúbené cyklotrasy smerujúce aj do Rakúska. Ideálne podmienky na aktívne trávenie voľného času.\r\n• VÝNIMOČNÁ DOPRAVNÁ DOSTUPNOSŤ – zastávky MHD v okolí, priame napojenie na Einsteinovu ulicu, diaľničný obchvat a hlavné dopravné ťahy smerujúce do Rakúska, Maďarska či Českej republiky. Výborná poloha aj pre ľudí pravidelne cestujúcich do zahraničia.\r\n\r\nZ NÁŠHO POHĽADU:\r\nBývanie, pri ktorom je lokalita skutočnou pridanou hodnotou. Ideálna voľba pre pracujúceho jednotlivca alebo pár, ktorí preferujú aktívny mestský život, flexibilitu a výbornú dostupnosť. Praktická dispozícia so samostatnou spálňou, západná orientácia, klimatizácia a kompletné zariadenie vytvárajú príjemné zázemie pre každodenný život.\r\n\r\nStačí sa nasťahovať a bývať.\r\n\r\nCENA:\r\n900 EUR\r\n750 EUR / mesiac + 150 EUR energie / mesiac\r\nInternet a TV nie sú zahrnuté v cene.\r\n\r\nPOSTARÁME SA O VÁS – budeme vás sprevádzať celým obchodom, od prvej obhliadky až po odovzdanie kľúčov od vášho nového bývania.\r\n\r\nSIRIUS – VÁŠ KOMPAS VO SVETE REALÍT\r\n\r\nDajte nám o sebe vedieť:\r\nNorbert Hrnčiar\r\n0904 441 441\r\nhrnciar@sirius.sk\r\nwww.sirius.sk\r\n",
@@ -7971,7 +7871,7 @@
       "parking": true,
       "posted_at": "2026-12-11",
       "verified": true,
-      "verified_at": "2026-12-30T23:43:25+00:00",
+      "verified_at": "2026-12-31T00:31:40+00:00",
       "score": 51,
       "reasons": [
         "€900/mo rent",
@@ -7981,8 +7881,8 @@
         "available now"
       ],
       "first_seen": "2026-12-30T23:43:59+00:00",
-      "last_seen": "2026-12-30T23:43:59+00:00",
-      "is_new": true
+      "last_seen": "2026-12-31T00:32:08+00:00",
+      "is_new": false
     },
     {
       "id": "198672378",
@@ -8088,7 +7988,7 @@
       "parking": true,
       "posted_at": "2026-12-28T13:22:52.305Z",
       "verified": true,
-      "verified_at": "2026-12-30T23:43:25+00:00",
+      "verified_at": "2026-12-31T00:31:40+00:00",
       "score": 49,
       "reasons": [
         "€849/mo rent",
@@ -8098,7 +7998,7 @@
         "from 2027-01-15"
       ],
       "first_seen": "2026-12-29T04:53:39+00:00",
-      "last_seen": "2026-12-30T23:43:59+00:00",
+      "last_seen": "2026-12-31T00:32:08+00:00",
       "is_new": false
     },
     {
@@ -8168,7 +8068,7 @@
       "parking": true,
       "posted_at": "2026-12-29T15:08:29.083Z",
       "verified": true,
-      "verified_at": "2026-12-30T23:43:25+00:00",
+      "verified_at": "2026-12-31T00:31:40+00:00",
       "score": 49,
       "reasons": [
         "€700/mo rent",
@@ -8179,7 +8079,7 @@
         "64 m²"
       ],
       "first_seen": "2026-12-29T17:12:11+00:00",
-      "last_seen": "2026-12-30T23:43:59+00:00",
+      "last_seen": "2026-12-31T00:32:08+00:00",
       "is_new": false
     },
     {
@@ -8358,6 +8258,9 @@
       "available_immediately": false,
       "availability_unknown": false,
       "image_url": "https://img.unitedclassifieds.sk/foto/MjY4eDIwNi9maWx0ZXJzOnF1YWxpdHkoODApL2p1bA==/ZE_1MP6tI_fss?st=AGVqQEPtt8LiieAucq6YEFrfF-piMBhAzZZOwJ2l0Hg&ts=1795474873&e=0",
+      "image_urls": [
+        "https://img.unitedclassifieds.sk/foto/MjY4eDIwNi9maWx0ZXJzOnF1YWxpdHkoODApL2p1bA==/ZE_1MP6tI_fss?st=AGVqQEPtt8LiieAucq6YEFrfF-piMBhAzZZOwJ2l0Hg&ts=1795474873&e=0"
+      ],
       "category": "Byt na prenájom",
       "description": "HERRYS - 2-izbový byt s veľkým balkónom v tichej časti Starého Mesta - Konventná ul.\n\nHľadáte pokojné mestské bývanie v historickom centre, kde si rannú kávu vychutnáte na priestrannom balkóne mimo mestského ruchu?\n\nRealitná kancelária HERRYS ponúka na prenájom príjemný 2-izbový byt na Konventnej ul. v bratislavskom Starom Meste. Byt s podlahovou plochou 51,03 m² a veľkým 10,5 m² balkónom sa nachádza na 2. poschodí z 3 v bytovom dome s výťahom. Vstup do bytu je riešený cez tichú pavlač zrekonštruovaného Feiglerovho domu, čo zaručuje maximálne súkromie a pokoj.\n\nVybavenie bytu:•Kuchyňa kompletne vybavená všetkými spotrebičmi (umývačka riadu, chladnička, mraznička, el. sporák, indukčná varná doska, digestor + malé spotrebiče) aj základným riadom.\n•TV, práčka, rolldoor v predsieni aj v spálni\n•Mobilná klimatizácia pre komfort počas horúcich dní.\n\nPodmienky prenájmu:•Energie 270 EUR / mesiac (vrátane internetu)\n•Depozit vo výške 1090 EUR\n•Byt je ideálny pre 1-2 osoby bez domácich zvierat.\n•K dispozícii od januára 2027.\n\nBENEFITY\n•praktický byt s veľkým balkónom\n•tichá lokalita v rámci Starého Mesta\n•kompletné vybavenie\n•dostatok úložného priestoru\n\nDISPOZÍCIA\nByt má veľmi logickú a praktickú dispozíciu. Pozostáva zo vstupnej predsiene, ktorá plynulo nadväzuje na obývaciu izbu spojenú s kuchyňou. Nočnú časť tvorí samostatná, nepriechodná spálňa a kúpeľňa je vybavená vaňou a je spojená s toaletou. Veľkým benefitom bytu je priestranný balkón, ktorý sa tiahne pozdĺž celého bytu.\n\nLOKALITA\n\nKonventná ulica leží v historickej časti bratislavského Starého Mesta (okolie Panenskej ulice). Ide o reprezentatívnu a dlhodobo hodnotnú lokalitu v bezprostrednom kontakte s centrom.•Atmosféra a okolie: Pokojnejšia jednosmerná ulica v historickej zástavbe, ktorá prešla revitalizáciou verejného priestoru.\n•Pešia dostupnosť: Historické jadro mesta a Prezidentský palác sú v pohodlnom pešom dosahu, rovnako ako Bratislavský hrad.\n•Vybavenosť a nákupy: V blízkom okolí sú kaviarne, služby, školy aj menšie potraviny na rýchle denné nákupy.\n•Doprava a parkovanie: Výborné napojenie na MHD aj autom na obchvat. V ulici platí regulované parkovanie PAAS.\n\nCENA\nNájom: 820 EUR Energie: 270 EUR (vrátane internetu) Depozit: 1090 EUR\n\nText a fotografie sú autorským dielom a majetkom realitnej kancelárie HERRYS.",
       "balcony": true,
@@ -8365,7 +8268,7 @@
       "parking": true,
       "posted_at": "2026-11-23",
       "verified": true,
-      "verified_at": "2026-12-30T23:43:25+00:00",
+      "verified_at": "2026-12-31T00:31:40+00:00",
       "score": 48,
       "reasons": [
         "€820/mo rent",
@@ -8376,11 +8279,8 @@
         "51.03 m²"
       ],
       "first_seen": "2026-12-29T23:21:47+00:00",
-      "last_seen": "2026-12-30T23:43:59+00:00",
-      "is_new": false,
-      "image_urls": [
-        "https://img.unitedclassifieds.sk/foto/MjY4eDIwNi9maWx0ZXJzOnF1YWxpdHkoODApL2p1bA==/ZE_1MP6tI_fss?st=AGVqQEPtt8LiieAucq6YEFrfF-piMBhAzZZOwJ2l0Hg&ts=1795474873&e=0"
-      ]
+      "last_seen": "2026-12-31T00:32:08+00:00",
+      "is_new": false
     },
     {
       "id": "198745973",
@@ -8498,7 +8398,7 @@
       "parking": true,
       "posted_at": "2026-12-30",
       "verified": true,
-      "verified_at": "2026-12-30T23:43:25+00:00",
+      "verified_at": "2026-12-31T00:31:40+00:00",
       "score": 48,
       "reasons": [
         "€950/mo rent",
@@ -8509,8 +8409,8 @@
         "48.38 m²"
       ],
       "first_seen": "2026-12-30T23:43:59+00:00",
-      "last_seen": "2026-12-30T23:43:59+00:00",
-      "is_new": true
+      "last_seen": "2026-12-31T00:32:08+00:00",
+      "is_new": false
     },
     {
       "id": "JuvNBgv_Ggr",
@@ -8540,7 +8440,7 @@
       "parking": true,
       "posted_at": "2026-12-28T14:39:50.514Z",
       "verified": true,
-      "verified_at": "2026-12-30T23:43:25+00:00",
+      "verified_at": "2026-12-31T00:31:40+00:00",
       "score": 47,
       "reasons": [
         "€800/mo rent",
@@ -8551,7 +8451,7 @@
         "55 m²"
       ],
       "first_seen": "2026-12-29T04:53:39+00:00",
-      "last_seen": "2026-12-30T23:43:59+00:00",
+      "last_seen": "2026-12-31T00:32:08+00:00",
       "is_new": false
     },
     {
@@ -8591,7 +8491,7 @@
       "parking": true,
       "posted_at": "2026-12-29",
       "verified": true,
-      "verified_at": "2026-12-30T23:43:25+00:00",
+      "verified_at": "2026-12-31T00:31:40+00:00",
       "score": 47,
       "reasons": [
         "€780/mo rent",
@@ -8602,7 +8502,7 @@
         "63 m²"
       ],
       "first_seen": "2026-12-29T05:02:24+00:00",
-      "last_seen": "2026-12-30T23:43:59+00:00",
+      "last_seen": "2026-12-31T00:32:08+00:00",
       "is_new": false
     },
     {
@@ -8845,7 +8745,7 @@
       "parking": true,
       "posted_at": "2026-12-30",
       "verified": true,
-      "verified_at": "2026-12-30T23:43:25+00:00",
+      "verified_at": "2026-12-31T00:31:40+00:00",
       "score": 47,
       "reasons": [
         "€900/mo rent",
@@ -8855,7 +8755,7 @@
         "from 2027-01-01"
       ],
       "first_seen": "2026-12-30T14:10:19+00:00",
-      "last_seen": "2026-12-30T23:43:59+00:00",
+      "last_seen": "2026-12-31T00:32:08+00:00",
       "is_new": false
     },
     {
@@ -8974,7 +8874,7 @@
       "parking": true,
       "posted_at": "2026-12-31",
       "verified": true,
-      "verified_at": "2026-12-30T23:43:25+00:00",
+      "verified_at": "2026-12-31T00:31:40+00:00",
       "score": 46,
       "reasons": [
         "€55/mo rent",
@@ -8985,7 +8885,7 @@
         "45 m²"
       ],
       "first_seen": "2026-12-29T17:12:11+00:00",
-      "last_seen": "2026-12-30T23:43:59+00:00",
+      "last_seen": "2026-12-31T00:32:08+00:00",
       "is_new": false
     },
     {
@@ -9016,7 +8916,7 @@
       "parking": false,
       "posted_at": "2026-12-29T12:08:09.560Z",
       "verified": true,
-      "verified_at": "2026-12-30T23:43:25+00:00",
+      "verified_at": "2026-12-31T00:31:40+00:00",
       "score": 46,
       "reasons": [
         "€700/mo rent",
@@ -9027,7 +8927,7 @@
         "50 m²"
       ],
       "first_seen": "2026-12-29T17:12:11+00:00",
-      "last_seen": "2026-12-30T23:43:59+00:00",
+      "last_seen": "2026-12-31T00:32:08+00:00",
       "is_new": false
     },
     {
@@ -9339,7 +9239,7 @@
       "parking": false,
       "posted_at": "2026-12-29",
       "verified": true,
-      "verified_at": "2026-12-30T23:43:25+00:00",
+      "verified_at": "2026-12-31T00:31:40+00:00",
       "score": 44,
       "reasons": [
         "€680/mo rent",
@@ -9349,7 +9249,7 @@
         "availability date unknown"
       ],
       "first_seen": "2026-12-29T18:48:33+00:00",
-      "last_seen": "2026-12-30T23:43:59+00:00",
+      "last_seen": "2026-12-31T00:32:08+00:00",
       "is_new": false
     },
     {
@@ -9380,7 +9280,7 @@
       "parking": true,
       "posted_at": "2026-12-29T20:51:04.397Z",
       "verified": true,
-      "verified_at": "2026-12-30T23:43:25+00:00",
+      "verified_at": "2026-12-31T00:31:40+00:00",
       "score": 44,
       "reasons": [
         "€900/mo rent",
@@ -9391,7 +9291,7 @@
         "61 m²"
       ],
       "first_seen": "2026-12-29T22:50:41+00:00",
-      "last_seen": "2026-12-30T23:43:59+00:00",
+      "last_seen": "2026-12-31T00:32:08+00:00",
       "is_new": false
     },
     {
@@ -9422,7 +9322,7 @@
       "parking": false,
       "posted_at": "2026-12-31",
       "verified": true,
-      "verified_at": "2026-12-30T23:43:25+00:00",
+      "verified_at": "2026-12-31T00:31:40+00:00",
       "score": 44,
       "reasons": [
         "€800/mo rent",
@@ -9433,8 +9333,8 @@
         "54 m²"
       ],
       "first_seen": "2026-12-30T23:43:59+00:00",
-      "last_seen": "2026-12-30T23:43:59+00:00",
-      "is_new": true
+      "last_seen": "2026-12-31T00:32:08+00:00",
+      "is_new": false
     },
     {
       "id": "JugAxt52P2y",
@@ -9503,7 +9403,7 @@
       "parking": true,
       "posted_at": "2025-06-17",
       "verified": true,
-      "verified_at": "2026-12-30T23:43:25+00:00",
+      "verified_at": "2026-12-31T00:31:40+00:00",
       "score": 43,
       "reasons": [
         "€950/mo rent",
@@ -9514,7 +9414,7 @@
         "55 m²"
       ],
       "first_seen": "2026-12-29T23:21:47+00:00",
-      "last_seen": "2026-12-30T23:43:59+00:00",
+      "last_seen": "2026-12-31T00:32:08+00:00",
       "is_new": false
     },
     {
@@ -10345,7 +10245,7 @@
       "parking": true,
       "posted_at": "2026-12-30T11:33:10.571Z",
       "verified": true,
-      "verified_at": "2026-12-30T23:43:25+00:00",
+      "verified_at": "2026-12-31T00:31:40+00:00",
       "score": 40,
       "reasons": [
         "€950/mo rent",
@@ -10356,7 +10256,7 @@
         "48 m²"
       ],
       "first_seen": "2026-12-30T11:41:51+00:00",
-      "last_seen": "2026-12-30T23:43:59+00:00",
+      "last_seen": "2026-12-31T00:32:08+00:00",
       "is_new": false
     },
     {
@@ -10395,7 +10295,7 @@
       "parking": true,
       "posted_at": "2026-12-30",
       "verified": true,
-      "verified_at": "2026-12-30T23:43:25+00:00",
+      "verified_at": "2026-12-31T00:31:40+00:00",
       "score": 40,
       "reasons": [
         "€950/mo rent",
@@ -10406,7 +10306,7 @@
         "48 m²"
       ],
       "first_seen": "2026-12-30T11:41:51+00:00",
-      "last_seen": "2026-12-30T23:43:59+00:00",
+      "last_seen": "2026-12-31T00:32:08+00:00",
       "is_new": false
     },
     {
@@ -10602,7 +10502,7 @@
       "parking": true,
       "posted_at": "2026-12-29T14:06:11.167Z",
       "verified": true,
-      "verified_at": "2026-12-30T23:43:25+00:00",
+      "verified_at": "2026-12-31T00:31:40+00:00",
       "score": 38,
       "reasons": [
         "€950/mo rent",
@@ -10613,7 +10513,7 @@
         "48.38 m²"
       ],
       "first_seen": "2026-12-29T17:12:11+00:00",
-      "last_seen": "2026-12-30T23:43:59+00:00",
+      "last_seen": "2026-12-31T00:32:08+00:00",
       "is_new": false
     },
     {
@@ -11583,7 +11483,7 @@
       "parking": false,
       "posted_at": "2026-12-29",
       "verified": true,
-      "verified_at": "2026-12-30T23:43:25+00:00",
+      "verified_at": "2026-12-31T00:31:40+00:00",
       "score": 30,
       "reasons": [
         "€125/mo rent",
@@ -11593,7 +11493,7 @@
         "availability date unknown"
       ],
       "first_seen": "2026-12-29T17:12:11+00:00",
-      "last_seen": "2026-12-30T23:43:59+00:00",
+      "last_seen": "2026-12-31T00:32:08+00:00",
       "is_new": false
     },
     {
@@ -11700,7 +11600,7 @@
       "parking": false,
       "posted_at": "2026-12-30",
       "verified": true,
-      "verified_at": "2026-12-30T23:43:25+00:00",
+      "verified_at": "2026-12-31T00:31:40+00:00",
       "score": 30,
       "reasons": [
         "€100/mo rent",
@@ -11710,7 +11610,7 @@
         "availability date unknown"
       ],
       "first_seen": "2026-12-30T11:41:51+00:00",
-      "last_seen": "2026-12-30T23:43:59+00:00",
+      "last_seen": "2026-12-31T00:32:08+00:00",
       "is_new": false
     },
     {
@@ -11860,7 +11760,7 @@
       "parking": true,
       "posted_at": "2026-12-30",
       "verified": true,
-      "verified_at": "2026-12-30T23:43:25+00:00",
+      "verified_at": "2026-12-31T00:31:40+00:00",
       "score": 29,
       "reasons": [
         "€600/mo rent",
@@ -11870,7 +11770,7 @@
         "availability date unknown"
       ],
       "first_seen": "2026-12-29T23:21:47+00:00",
-      "last_seen": "2026-12-30T23:43:59+00:00",
+      "last_seen": "2026-12-31T00:32:08+00:00",
       "is_new": false
     },
     {
@@ -12613,7 +12513,7 @@
       "parking": false,
       "posted_at": "2026-12-30",
       "verified": true,
-      "verified_at": "2026-12-30T23:43:25+00:00",
+      "verified_at": "2026-12-31T00:31:40+00:00",
       "score": 27,
       "reasons": [
         "€1/mo rent",
@@ -12623,8 +12523,8 @@
         "availability date unknown"
       ],
       "first_seen": "2026-12-30T23:43:59+00:00",
-      "last_seen": "2026-12-30T23:43:59+00:00",
-      "is_new": true
+      "last_seen": "2026-12-31T00:32:08+00:00",
+      "is_new": false
     },
     {
       "id": "198953823",
@@ -12654,7 +12554,7 @@
       "parking": false,
       "posted_at": "2026-12-30",
       "verified": true,
-      "verified_at": "2026-12-30T23:43:25+00:00",
+      "verified_at": "2026-12-31T00:31:40+00:00",
       "score": 27,
       "reasons": [
         "€650/mo rent",
@@ -12664,8 +12564,8 @@
         "availability date unknown"
       ],
       "first_seen": "2026-12-30T23:43:59+00:00",
-      "last_seen": "2026-12-30T23:43:59+00:00",
-      "is_new": true
+      "last_seen": "2026-12-31T00:32:08+00:00",
+      "is_new": false
     },
     {
       "id": "1173267015084705",
@@ -13431,7 +13331,7 @@
       "parking": true,
       "posted_at": "2026-12-29",
       "verified": true,
-      "verified_at": "2026-12-30T23:43:25+00:00",
+      "verified_at": "2026-12-31T00:31:40+00:00",
       "score": 20,
       "reasons": [
         "€900/mo rent",
@@ -13442,7 +13342,7 @@
         "93 m²"
       ],
       "first_seen": "2026-12-29T05:02:24+00:00",
-      "last_seen": "2026-12-30T23:43:59+00:00",
+      "last_seen": "2026-12-31T00:32:08+00:00",
       "is_new": false
     },
     {
@@ -16035,7 +15935,7 @@
       "parking": false,
       "posted_at": "2026-12-30",
       "verified": true,
-      "verified_at": "2026-12-30T23:43:25+00:00",
+      "verified_at": "2026-12-31T00:31:40+00:00",
       "score": 15,
       "reasons": [
         "€370/mo rent",
@@ -16045,7 +15945,7 @@
         "availability date unknown"
       ],
       "first_seen": "2026-12-30T14:10:19+00:00",
-      "last_seen": "2026-12-30T23:43:59+00:00",
+      "last_seen": "2026-12-31T00:32:08+00:00",
       "is_new": false
     },
     {
