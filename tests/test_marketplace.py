@@ -3,9 +3,12 @@
 import json
 
 from app.marketplace import (
+    MARKETPLACE_RADIUS_KM,
+    MARKETPLACE_SORT,
     RawMarketplaceItem,
     apply_gallery,
     apply_location,
+    build_marketplace_search_url,
     galleries_from_html,
     is_foreign_location_item,
     locations_from_html,
@@ -13,6 +16,27 @@ from app.marketplace import (
     merge_marketplace_items,
     parse_marketplace_body,
 )
+
+
+def test_search_url_is_bratislava_anchored_newest_first():
+    # Live-probed 2026-12-31: the slug locks location_id, radius
+    # renders as "Within 15 km" and sortBy echoes creation_time_descend.
+    assert build_marketplace_search_url() == (
+        "https://www.facebook.com/marketplace/bratislava/search/"
+        "?query=pren%C3%A1jom+bytu+Bratislava&radius=15"
+        "&sortBy=creation_time_descend"
+    )
+    assert MARKETPLACE_RADIUS_KM == 15
+    assert MARKETPLACE_SORT == "creation_time_descend"
+
+
+def test_search_url_overrides_and_no_location_query():
+    url = build_marketplace_search_url("prenájom bytu", radius=20, sort="distance_ascend")
+    assert "/marketplace/bratislava/search/" in url
+    assert "radius=20" in url and "sortBy=distance_ascend" in url
+    assert "112464962113189" not in url and "locationQuery" not in url
+    # Empty sort omits the parameter rather than sending sortBy=.
+    assert "sortBy" not in build_marketplace_search_url(sort="")
 
 
 def _listing_node(listing_id, title, amount, city, *, state="BL", detailed=False,

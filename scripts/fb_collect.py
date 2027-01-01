@@ -34,6 +34,12 @@ def main() -> int:
                         help="Also collect the Facebook Marketplace search.")
     parser.add_argument("--marketplace-query", default="",
                         help="Marketplace search query (default: prenájom bytu Bratislava).")
+    parser.add_argument("--marketplace-radius", type=int, default=15,
+                        help="Marketplace search radius in km (default 15). "
+                             "Soft hint only; the city/state gate still applies.")
+    parser.add_argument("--marketplace-sort", default="creation_time_descend",
+                        help="Marketplace sortBy value (default: "
+                             "creation_time_descend, i.e. newest first).")
     args = parser.parse_args()
     try:
         summary = run_collector(
@@ -41,6 +47,8 @@ def main() -> int:
             scroll_steps=args.scroll_steps,
             marketplace=args.marketplace,
             marketplace_query=args.marketplace_query,
+            marketplace_radius=args.marketplace_radius,
+            marketplace_sort=args.marketplace_sort,
         )
     except FacebookLoginError as exc:
         print(f"Login failed: {exc}", file=sys.stderr)

@@ -535,6 +535,8 @@ def run_collector(
     profile_dir: str | Path = DEFAULT_PROFILE_DIR,
     marketplace: bool = False,
     marketplace_query: str = "",
+    marketplace_radius: int = 15,
+    marketplace_sort: str = "creation_time_descend",
 ) -> dict:
     """Collect all configured groups once, then filter/score/store.
 
@@ -564,10 +566,18 @@ def run_collector(
             viewport={"width": 1400, "height": 900}, locale="en-US",
         )
         page = context.pages[0] if context.pages else context.new_page()
-        first_url = _chronological_group_url(group_urls[0]) if group_urls else (
-            "https://www.facebook.com/marketplace/"
-            "112464962113189/search/?query=pren%C3%A1jom%20bytu%20Bratislava"
-        )
+        if group_urls:
+            first_url = _chronological_group_url(group_urls[0])
+        else:
+            # Marketplace-only run: just need a logged-in page for
+            # wait_for_login; use the same Bratislava-anchored search
+            # URL the collector itself will load.
+            from .marketplace import DEFAULT_QUERY, build_marketplace_search_url
+
+            first_url = build_marketplace_search_url(
+                marketplace_query or DEFAULT_QUERY,
+                radius=marketplace_radius, sort=marketplace_sort,
+            )
         page.goto(first_url, wait_until="domcontentloaded", timeout=60_000)
         time.sleep(5)
         _decline_cookies(page)
@@ -596,7 +606,7 @@ def run_collector(
                     marketplace_item_to_listing,
                 )
 
-                kwargs = {}
+                kwargs = {"radius": marketplace_radius, "sort": marketplace_sort}
                 if marketplace_query:
                     kwargs["query"] = marketplace_query
                 stored_by_key = {

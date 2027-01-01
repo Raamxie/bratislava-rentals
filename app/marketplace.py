@@ -9,12 +9,17 @@ shows up on the detail page, so new-to-store items get one extra polite
 detail visit (see ``enrich_item_gallery``) to upgrade the 261px primary
 photo to the 720px gallery; already-stored items are not re-visited.
 
-The keyword search is geography-blind (it returns Nitra, Žilina, ...),
-so ``marketplace_item_to_listing`` gates on the feed node's location:
-a known non-``BL`` region drops outright, a known ``city`` must be
-Bratislava or one of its districts (suburbs such as Senec drop,
-whether or not a region code was captured), and with no location at
-all it falls back to the shared foreign-town text check.
+The search is anchored on the ``bratislava`` location slug with a
+15 km radius and newest-first sort (see
+``build_marketplace_search_url``). That narrows the feed (54/72
+Bratislava in a live probe vs 48/72 for the old numeric-ID URL) but
+``radius`` is only a soft hint — Facebook still returns keyword
+matches from Piešťany, Trnava, Nitra, ... — so
+``marketplace_item_to_listing`` still gates on the feed node's
+location: a known non-``BL`` region drops outright, a known ``city``
+must be Bratislava or one of its districts (suburbs such as Senec
+drop, whether or not a region code was captured), and with no
+location at all it falls back to the shared foreign-town text check.
 Items are *not* live-verified (``verified`` stays ``None``).
 
 Requires the one-time EU DMA consent interstitial to have been clicked
@@ -27,17 +32,46 @@ import json
 import time
 from dataclasses import dataclass, field
 from datetime import datetime, timezone
-from urllib.parse import quote
+from urllib.parse import urlencode
 
 from . import extract
 from .facebook_collector import FacebookLoginError, _decline_cookies, _is_login_page
 from .facebook_collector import is_sale_post, is_seeker_post
 from .models import Listing
 
-# City id observed in the search URL after consent; the search itself
-# is keyword-based, so this only scopes the page, not the results.
-BRATISLAVA_CITY_ID = "112464962113189"
+# Location slug for the search URL. The old numeric city id
+# (112464962113189) plus ``locationQuery=Bratislava`` was geography-
+# blind in practice (48/72 Bratislava in a live probe). The slug
+# anchors the search server-side (``location_id: "bratislava"`` in the
+# SSR payload, verified live), and ``radius``/``sortBy`` are honoured
+# as rendered ("Within 15 km", "Sort by: Date"). Radius is still only
+# a soft hint, so the city/state gate in ``marketplace_item_to_listing``
+# remains authoritative.
+MARKETPLACE_LOCATION_SLUG = "bratislava"
+MARKETPLACE_RADIUS_KM = 15
+MARKETPLACE_SORT = "creation_time_descend"  # newest first
 DEFAULT_QUERY = "prenájom bytu Bratislava"
+
+
+def build_marketplace_search_url(
+    query: str = DEFAULT_QUERY,
+    radius: int = MARKETPLACE_RADIUS_KM,
+    sort: str = MARKETPLACE_SORT,
+) -> str:
+    """Bratislava-anchored Marketplace search URL.
+
+    ``sortBy``/``radius`` are URL parameters Facebook honours as
+    rendered in the page header; they do not replace the post-filter
+    location gate (see module docstring).
+    """
+
+    params: dict[str, str] = {"query": query, "radius": str(radius)}
+    if sort:
+        params["sortBy"] = sort
+    return (
+        f"https://www.facebook.com/marketplace/{MARKETPLACE_LOCATION_SLUG}"
+        f"/search/?{urlencode(params)}"
+    )
 
 # Verified against a logged-in capture of item 4304683253089888 (see
 # scripts/fb_capture_item.py): the listing node carries its real
@@ -464,16 +498,15 @@ def collect_marketplace(
     page,
     *,
     query: str = DEFAULT_QUERY,
+    radius: int = MARKETPLACE_RADIUS_KM,
+    sort: str = MARKETPLACE_SORT,
     scroll_steps: int = 12,
     scroll_px: int = 900,
     delay: float = 1.5,
 ) -> list[RawMarketplaceItem]:
-    """Scroll a Marketplace keyword search, harvesting feed JSON."""
+    """Scroll a Bratislava-anchored Marketplace search, harvesting feed JSON."""
 
-    url = (
-        f"https://www.facebook.com/marketplace/{BRATISLAVA_CITY_ID}/search/"
-        f"?query={quote(query)}&locationQuery=Bratislava"
-    )
+    url = build_marketplace_search_url(query, radius=radius, sort=sort)
     captured_bodies: list[str] = []
 
     def on_response(response) -> None:
@@ -493,6 +526,14 @@ def collect_marketplace(
             raise FacebookLoginError(
                 "Marketplace consent interstitial — click through it once "
                 "in the browser, then re-run."
+            )
+        if f"/marketplace/{MARKETPLACE_LOCATION_SLUG}/" not in page.url:
+            # A redirect (e.g. to /marketplace/category/search/) drops
+            # the Bratislava anchor entirely; harvesting then would
+            # collect a geography-blind feed. Fail loudly instead.
+            raise FacebookLoginError(
+                f"Marketplace search redirected away from the Bratislava "
+                f"location: {page.url}"
             )
         if _is_login_page(page):
             raise FacebookLoginError("Login wall on Marketplace search — stopping.")
