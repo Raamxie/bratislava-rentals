@@ -10,8 +10,30 @@ if exist ".venv\Scripts\python.exe" (
 )
 
 echo Fetching latest from GitHub...
+REM Capture the pre-rebase HEAD and merge-base first: during a conflicted
+REM rebase HEAD points at origin/main, but these refs still exist. The
+REM initial pull can conflict on data/listings.json (a bot run landed
+REM while a local Facebook run was unpushed), so resolve it with the
+REM semantic merge instead of aborting before the collector ever runs.
+set "LOCAL_HEAD="
+for /f %%H in ('git rev-parse HEAD') do set "LOCAL_HEAD=%%H"
+set "MERGE_BASE="
+for /f %%H in ('git merge-base HEAD origin/main') do set "MERGE_BASE=%%H"
 git pull --rebase origin main
-if errorlevel 1 (
+if not errorlevel 1 set "FIRST_PULL_OK=1"
+if not defined FIRST_PULL_OK if exist ".git\rebase-merge" if defined LOCAL_HEAD if defined MERGE_BASE (
+    echo.
+    echo Rebase conflict - auto-merging generated data...
+    "%PY%" scripts\merge_listings.py %MERGE_BASE% %LOCAL_HEAD% origin/main data\listings.json
+    if not errorlevel 1 (
+        git add data\listings.json docs
+        set "GIT_EDITOR=true"
+        git rebase --continue
+        if not errorlevel 1 set "FIRST_PULL_OK=1"
+    )
+)
+if not defined FIRST_PULL_OK (
+    if exist ".git\rebase-merge" git rebase --abort
     echo.
     echo Git pull failed. Fix the problem above, then run this again.
     pause
