@@ -28,7 +28,13 @@ import httpx
 
 from .models import Listing
 
-_MAX_ATTEMPTS = 3
+_MAX_ATTEMPTS = 5
+# Discord can hand back very large Retry-After values (minutes) on a
+# rate-limited webhook. Sleeping them verbatim stalls the whole
+# pipeline for that long -- and every queued scrape run behind it is
+# cancelled -- while a capped wait with more attempts usually gets
+# through once the burst passes.
+_MAX_RETRY_DELAY = 60.0
 _MAX_PHOTOS_PER_LISTING = 3
 # Discord MessageFlags.SUPPRESS_NOTIFICATIONS (1 << 12): the message
 # appears in the channel but triggers no push/desktop notifications.
@@ -92,10 +98,10 @@ def _embeds_for(listing: Listing) -> list[dict]:
 def _retry_delay(response: httpx.Response | None, attempt: int) -> float:
     if response is not None:
         try:
-            return max(0.0, float(response.headers.get("Retry-After", "")))
+            return min(_MAX_RETRY_DELAY, max(0.0, float(response.headers.get("Retry-After", ""))))
         except (TypeError, ValueError):
             pass
-    return float(2**attempt)
+    return min(_MAX_RETRY_DELAY, float(2**attempt))
 
 
 def _send_payload(client: httpx.Client, url: str, payload: dict) -> bool:
@@ -109,7 +115,13 @@ def _send_payload(client: httpx.Client, url: str, payload: dict) -> bool:
             response = client.post(url, json=payload)
         except httpx.HTTPError as exc:
             if attempt + 1 < _MAX_ATTEMPTS:
-                time.sleep(_retry_delay(None, attempt))
+                delay = _retry_delay(None, attempt)
+                print(
+                    f"Discord webhook request failed ({exc}); "
+                    f"retrying in {delay:g}s (attempt {attempt + 1}/{_MAX_ATTEMPTS}).",
+                    file=sys.stderr,
+                )
+                time.sleep(delay)
                 continue
             print(f"Discord webhook request failed: {exc}", file=sys.stderr)
             return False
@@ -117,7 +129,13 @@ def _send_payload(client: httpx.Client, url: str, payload: dict) -> bool:
             return True
         if response.status_code == 429 or response.status_code >= 500:
             if attempt + 1 < _MAX_ATTEMPTS:
-                time.sleep(_retry_delay(response, attempt))
+                delay = _retry_delay(response, attempt)
+                print(
+                    f"Discord webhook returned HTTP {response.status_code}; "
+                    f"retrying in {delay:g}s (attempt {attempt + 1}/{_MAX_ATTEMPTS}).",
+                    file=sys.stderr,
+                )
+                time.sleep(delay)
                 continue
         print(f"Discord webhook rejected message (HTTP {response.status_code}).", file=sys.stderr)
         return False

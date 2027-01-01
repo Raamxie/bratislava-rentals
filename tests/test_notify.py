@@ -194,6 +194,25 @@ def test_retries_429_then_succeeds(monkeypatch):
     assert calls["n"] == 3
 
 
+def test_large_retry_after_is_capped(monkeypatch):
+    # A huge Retry-After must not stall the pipeline for minutes:
+    # waits are capped and the send keeps retrying instead.
+    calls = {"n": 0}
+
+    def handler(request):
+        calls["n"] += 1
+        if calls["n"] <= 2:
+            return httpx.Response(429, headers={"Retry-After": "1800"})
+        return httpx.Response(204)
+
+    requests, sleeps = [], []
+    _patch_client(monkeypatch, handler, requests)
+    monkeypatch.setattr(notify.time, "sleep", sleeps.append)
+    assert notify.notify_discord([_listing("1")], webhook_url="https://discord.example/webhook") == 1
+    assert calls["n"] == 4  # offer: two capped waits, then success; plus the ping
+    assert sleeps == [notify._MAX_RETRY_DELAY, notify._MAX_RETRY_DELAY]
+
+
 def test_failed_message_does_not_stop_later_messages(monkeypatch):
     def handler(request):
         embeds = json.loads(request.content).get("embeds", [])
@@ -207,7 +226,7 @@ def test_failed_message_does_not_stop_later_messages(monkeypatch):
     sent = notify.notify_discord(listings, webhook_url="https://discord.example/webhook")
     # First message exhausts retries; the other 11 succeed, then the ping.
     assert sent == 11
-    assert len(requests) == 3 + 11 + 1
+    assert len(requests) == 5 + 11 + 1
     assert json.loads(requests[-1].content)["content"] == (
         "@everyone — 11 new offers posted above (11 × bazos). "
         "Reply to an offer to claim it."
@@ -255,7 +274,7 @@ def test_no_ping_when_all_offers_fail(monkeypatch):
         [_listing("51"), _listing("52")], webhook_url="https://discord.example/webhook"
     ) == 0
     # Both offers exhaust retries; no ping is sent.
-    assert len(requests) == 6
+    assert len(requests) == 10
     assert all("@everyone" not in r.content.decode() for r in requests)
 
 
@@ -279,7 +298,7 @@ def test_network_error_retries_then_gives_up(monkeypatch):
     requests = []
     _patch_client(monkeypatch, handler, requests)
     assert notify.notify_discord([_listing("1")], webhook_url="https://discord.example/webhook") == 0
-    assert len(requests) == 3
+    assert len(requests) == 5
 
 
 def test_config_loads_zero_max_as_unlimited():
