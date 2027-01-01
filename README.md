@@ -12,8 +12,8 @@ Live dashboard: https://raamxie.github.io/bratislava-rentals/
 
 | Source | How it runs |
 | --- | --- |
-| [nehnutelnosti.sk](https://www.nehnutelnosti.sk) | Scraped by GitHub Actions every 4 hours |
-| [bazos.sk](https://www.bazos.sk) | Scraped by GitHub Actions every 4 hours |
+| [nehnutelnosti.sk](https://www.nehnutelnosti.sk) | Scraped by GitHub Actions every 5 minutes |
+| [bazos.sk](https://www.bazos.sk) | Scraped by GitHub Actions every 5 minutes |
 | Facebook groups | Local, logged-in collector (`scripts/fb_collect.py`) |
 | Facebook Marketplace | Local, logged-in collector (`scripts/fb_collect.py --marketplace`) |
 
@@ -119,7 +119,7 @@ GitHub Actions they are repository secrets):
 
 ## Deployment
 
-`.github/workflows/scrape.yml` runs every 4 hours (and on push to
+`.github/workflows/scrape.yml` runs every 5 minutes (and on push to
 `main`): it scrapes the cloud sources, rebuilds the static dashboard
 into `docs/` (with `FORUM_PROXY_URL` baked in), commits the refreshed
 data, and then runs the forum update check against the just-pushed
