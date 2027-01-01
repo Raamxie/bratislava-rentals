@@ -11,6 +11,7 @@ import { desiredTagNames, resolveTagIds } from "./tags.js";
 import { buildBackMessage, buildDeadMessage, buildUpdateMessage, diffChanges, snapshotOf } from "./diff.js";
 import { createForumPost, fetchListings, getChannel, postThreadMessage } from "./discord.js";
 import { getRecord, kvKey, listRecords, putRecord } from "./store.js";
+import { dispatchScrape } from "./trigger.js";
 
 const UPDATE_COOLDOWN_MS = 60 * 60 * 1000; // at most one update per listing per hour
 
@@ -138,6 +139,19 @@ async function handleCheckUpdates(request, env, headers) {
 }
 
 export default {
+  // Cron trigger (see [triggers] in wrangler.toml): re-trigger the scrape
+  // workflow every 5 minutes. GitHub's own schedule is best-effort and
+  // silently drops runs; dispatching explicitly is reliable. No-ops until
+  // the GITHUB_DISPATCH_TOKEN secret is set.
+  async scheduled(_event, env) {
+    try {
+      const result = await dispatchScrape(env);
+      if (!result.ok) console.error("Scrape dispatch failed", result);
+    } catch (error) {
+      console.error("Scrape dispatch failed", error);
+    }
+  },
+
   async fetch(request, env) {
     const headers = corsHeaders(request, env);
     if (request.method === "OPTIONS") return new Response(null, { status: 204, headers });

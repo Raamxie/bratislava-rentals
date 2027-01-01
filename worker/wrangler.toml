@@ -2,10 +2,20 @@ name = "bratislava-rentals-forum"
 main = "src/index.js"
 compatibility_date = "2026-12-30"
 
+# Cron trigger: re-dispatch the scrape workflow every 5 minutes (offset 2
+# to avoid the top-of-hour peak). GitHub's `schedule` event drops runs
+# silently, so this is the reliable path; the workflow's concurrency group
+# makes a duplicate (schedule + dispatch) harmless.
+[triggers]
+crons = ["2-59/5 * * * *"]
+
 # Public configuration (no secrets here).
 [vars]
 LISTINGS_URL = "https://raw.githubusercontent.com/raamxie/bratislava-rentals/main/data/listings.json"
 ALLOWED_ORIGINS = "https://raamxie.github.io,http://127.0.0.1:8000,http://localhost:8000"
+GITHUB_REPO = "Raamxie/bratislava-rentals"
+SCRAPE_WORKFLOW = "scrape.yml"
+DISPATCH_REF = "main"
 
 # Replace REPLACE_WITH_KV_NAMESPACE_ID with the id printed by:
 #   npx wrangler kv namespace create FORUM_KV
@@ -14,4 +24,7 @@ binding = "FORUM_KV"
 id = "fa7cbd93c83b4e40be4a4b1a2f5dd4f8"
 
 # Secrets (set with `wrangler secret put`, never commit them):
-#   DISCORD_BOT_TOKEN, DISCORD_FORUM_CHANNEL_ID, PROXY_SECRET
+#   DISCORD_BOT_TOKEN, DISCORD_FORUM_CHANNEL_ID, PROXY_SECRET,
+#   GITHUB_DISPATCH_TOKEN (fine-grained PAT, this repo only, Actions:
+#   Read and write — only needed for the cron dispatch; the Worker
+#   no-ops until it is set)

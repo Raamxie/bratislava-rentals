@@ -51,13 +51,14 @@ npx wrangler kv namespace create FORUM_KV
 ```
 
 Paste the printed `id` into `wrangler.toml` (replacing
-`REPLACE_WITH_KV_NAMESPACE_ID`). Then set the three secrets — each
-command prompts locally and hides the input:
+`REPLACE_WITH_KV_NAMESPACE_ID`). Then set the secrets — each command
+prompts locally and hides the input:
 
 ```powershell
 npx wrangler secret put DISCORD_BOT_TOKEN
 npx wrangler secret put DISCORD_FORUM_CHANNEL_ID   # test channel first
 npx wrangler secret put PROXY_SECRET               # long random string
+npx wrangler secret put GITHUB_DISPATCH_TOKEN      # see "Scrape cron trigger" below
 npx wrangler deploy
 ```
 
@@ -71,6 +72,29 @@ check with `FORUM_PROXY_SECRET`.
 To **switch to the real channel** once testing passes, just re-run
 `npx wrangler secret put DISCORD_FORUM_CHANNEL_ID` with the new
 channel's ID — no redeploy needed.
+
+## Scrape cron trigger
+
+GitHub's `schedule` event is best-effort and silently drops runs — this
+repo saw zero scheduled runs for ~6 hours on a 5-minute cron while push
+and manual runs worked fine. As a reliable fallback, a Worker cron
+(`[triggers]` in `wrangler.toml`, `2-59/5 * * * *`) calls the
+`workflow_dispatch` API for `scrape.yml` on `main` every 5 minutes
+(`src/trigger.js`). The workflow's `concurrency` group makes a duplicate
+dispatch (native schedule + Worker) harmless: only the newest pending
+run is kept.
+
+It needs a fine-grained PAT as `GITHUB_DISPATCH_TOKEN`: GitHub →
+Settings → Developer settings → Fine-grained tokens → scoped to
+**this repository only** with **Actions: Read and write** (nothing
+else). Then:
+
+```powershell
+npx wrangler secret put GITHUB_DISPATCH_TOKEN   # paste the token
+```
+
+No redeploy needed — the handler no-ops (with a log line) until the
+secret is set. Confirm with `npx wrangler tail` at the next tick.
 
 ## Endpoints
 
