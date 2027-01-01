@@ -11,7 +11,14 @@ from .filters import filter_listings, refilter_stored_listings
 from .models import Listing
 from .notify import notify_discord, notify_scraper_errors
 from .scoring import score_all
-from .scraper import BazosScraper, NehnutelnostiScraper, RealityScraper, normalize_detail_url
+from .scraper import (
+    BazosScraper,
+    BezrealitkyScraper,
+    NehnutelnostiScraper,
+    RealityScraper,
+    ToprealityScraper,
+    normalize_detail_url,
+)
 from .scraper.base import ScraperError
 from .scraper.gallery import fetch_gallery
 from .store import (
@@ -27,6 +34,8 @@ from .verify import verify_listings
 _SCRAPERS = {
     "nehnutelnosti": NehnutelnostiScraper,
     "bazos": BazosScraper,
+    "bezrealitky": BezrealitkyScraper,
+    "topreality": ToprealityScraper,
     "reality": RealityScraper,
 }
 

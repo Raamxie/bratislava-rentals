@@ -38,6 +38,8 @@ search:
 sources:
   nehnutelnosti: true
   bazos: true
+  bezrealitky: true
+  topreality: true
   reality: true
 
 # Facebook groups for the local collector (py scripts/fb_collect.py).
