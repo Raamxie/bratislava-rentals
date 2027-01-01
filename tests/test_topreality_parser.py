@@ -2,8 +2,9 @@ import pytest
 
 from app.config import SearchConfig
 from app.filters import passes_hard_filters
+from app.scraper import topreality
 from app.scraper.base import ScraperError
-from app.scraper.topreality import build_url, parse_results_page
+from app.scraper.topreality import ToprealityScraper, build_url, parse_results_page
 
 
 def _card(**overrides):
@@ -84,6 +85,112 @@ def test_parse_skips_sales_and_empty_page_is_not_error():
 def test_parse_raises_without_cards():
     with pytest.raises(ScraperError):
         parse_results_page("<html><body>no listings</body></html>")
+
+
+def _new_card(**overrides):
+    fields = {
+        "id": "JuZ1R-ezuzQ",
+        "slug": "herrys-na-prenajom-velkometrazny-4-izbovy-byt",
+        "title": "HERRYS - Na prenájom veľkometrážny 4-izbový byt s balkónom",
+        "price": "3 200 €/mes.",
+        "area": "146",
+        "location": "Hlaváčiková, Bratislava-Karlova Ves, okres Bratislava IV",
+        "category": "4 izbový byt",
+        "date": "1.1.2027",
+        "description": (
+            "Realitná kancelária HERRYS ponúka na prenájom priestranný "
+            "4-izbový byt. Byt je voľný ihneď a prenajíma sa zariadený."
+        ),
+    }
+    fields.update(overrides)
+    area = f"<span class='shrink-0'>{fields['area']} m²</span>" if fields["area"] else ""
+    return f"""
+<article class="group" aria-labelledby="advertisement-title-{fields['id']}-trsk">
+  <div><img src="https://img.unitedclassifieds.sk/foto/{fields['id']}-1.jpg"
+            alt="{fields['title']} - fotka 1"/></div>
+  <div class="text-lg">{fields['price']}</div>
+  <h2><a href="/detail/{fields['slug']}/{fields['id']}/">{fields['title']}</a></h2>
+  <span class="block">{fields['location']}</span>
+  <span class="truncate">{fields['category']}</span>
+  {area}
+  <p class="mt-3">{fields['description']}</p>
+  <span class="shrink-0">{fields['date']}</span>
+</article>"""
+
+
+def test_parse_new_format_card_extracts_fields():
+    item = parse_results_page(_page(_new_card()))[0]
+    assert item.id == "JuZ1R-ezuzQ"
+    assert item.source == "topreality"
+    assert item.url == (
+        "https://www.topreality.sk/detail/"
+        "herrys-na-prenajom-velkometrazny-4-izbovy-byt/JuZ1R-ezuzQ/"
+    )
+    assert item.price == 3200
+    assert item.area == 146
+    assert item.rooms == 4
+    assert item.layout_class == "primary"
+    assert item.city == "Bratislava"
+    assert item.district == "Karlova Ves"
+    assert item.posted_at == "2027-01-01"
+    assert item.available_immediately is True
+    assert item.furnished is True
+    assert item.balcony is True
+    assert item.image_url == "https://img.unitedclassifieds.sk/foto/JuZ1R-ezuzQ-1.jpg"
+
+
+def test_parse_new_format_plain_price_kept_only_for_rentals():
+    # Some new-format rentals show a bare "€" price (no "/mes.").
+    rental = _new_card(id="abc123", price="2 200 €")
+    assert [item.id for item in parse_results_page(_page(rental))] == ["abc123"]
+    sale = _new_card(
+        id="sale1", price="156 900 €", description="Na predaj 4-izbový byt."
+    )
+    assert parse_results_page(_page(sale)) == []
+
+
+def test_parse_new_format_missing_area_and_sale_page_is_not_error():
+    item = parse_results_page(_page(_new_card(area=None)))[0]
+    assert item.area is None
+    assert item.rooms == 4
+
+
+def test_fetch_keeps_earlier_room_types_when_a_later_page_fails(monkeypatch):
+    def fake_fetch_html(url, timeout=30):
+        if "2-izbovy-byt" in url:
+            return _page(_card())
+        raise ScraperError(f"Failed to fetch {url}")
+
+    monkeypatch.setattr(topreality, "fetch_html", fake_fetch_html)
+    monkeypatch.setattr(topreality.time, "sleep", lambda *_args: None)
+    listings = ToprealityScraper().fetch(SearchConfig(pages=1, delay_seconds=0))
+    assert [item.id for item in listings] == ["9481771"]
+
+
+def test_fetch_raises_only_when_no_page_succeeds(monkeypatch):
+    def boom(url, timeout=30):
+        raise ScraperError(f"Failed to fetch {url}")
+
+    monkeypatch.setattr(topreality, "fetch_html", boom)
+    monkeypatch.setattr(topreality.time, "sleep", lambda *_args: None)
+    with pytest.raises(ScraperError):
+        ToprealityScraper().fetch(SearchConfig(pages=1, delay_seconds=0))
+
+
+def test_fetch_stops_room_type_on_duplicate_only_page(monkeypatch):
+    calls = []
+
+    def fake_fetch_html(url, timeout=30):
+        calls.append(url)
+        return _page(_card())
+
+    monkeypatch.setattr(topreality, "fetch_html", fake_fetch_html)
+    monkeypatch.setattr(topreality.time, "sleep", lambda *_args: None)
+    listings = ToprealityScraper().fetch(SearchConfig(pages=2, delay_seconds=0))
+    # Page 2 repeats page 1's card, so the duplicate is dropped and
+    # each room type stops after that page.
+    assert len(calls) == 2 * len(topreality.ROOM_TYPES)
+    assert len(listings) == len(topreality.ROOM_TYPES)
 
 
 def test_build_url_first_and_second_page():

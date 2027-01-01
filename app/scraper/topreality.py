@@ -1,20 +1,36 @@
 """topreality.sk scraper ("Byty na prenájom" in Bratislava).
 
 The room-type search pages (``/bratislava/byty/<room>/prenajom/``)
-are server-rendered HTML with 16 cards per page, rentals only.
-There is no JSON-LD for listings, so cards are parsed with
-BeautifulSoup from the ``div.row.estate`` blocks. The reliable
-machine-readable fields are the GA4 ``data-ga4-container-*``
-attributes on the card (id, name, price, currency, room category);
-the DOM supplies the area, location, photo (``data-src``; ``src``
-is a placeholder) and the ``li.date`` posting date.
+are server-rendered HTML, rentals only. The site is mid-migration
+to a Next.js app and the same URL is served by either generation
+intermittently, so ``parse_results_page`` handles both:
 
-Rental prices are marked ``data-ga4-container-currency="€/mesiac"``
-and the visible ``.price`` shows ``base + services € / mesiac``;
-sales use currency ``EUR`` and a single lump price. Only rentals
-are kept — page 2+ (``prenajom2.html``) currently falls back to
-unfiltered/sale results, so non-rental pages parse to an empty list
-and ``fetch`` stops instead of importing sales.
+* Legacy: 16 ``div.row.estate`` cards per page. There is no
+  JSON-LD, so cards are parsed with BeautifulSoup. The reliable
+  machine-readable fields are the GA4 ``data-ga4-container-*``
+  attributes on the card (id, name, price, currency, room
+  category); the DOM supplies the area, location, photo
+  (``data-src``; ``src`` is a placeholder) and the ``li.date``
+  posting date. Rental prices are marked
+  ``data-ga4-container-currency="€/mesiac"`` and the visible
+  ``.price`` shows ``base + services € / mesiac``; sales use
+  currency ``EUR`` and a single lump price.
+* New (Next.js): 25 ``article.group`` cards per page whose data
+  lives only in the rendered text (single monthly ``€/mes.``
+  price, ``Bratislava-<district>`` location, ``<n> izbový byt``
+  + ``m²`` meta line, ``d.m.yyyy`` date) and a ``/detail/<slug>/
+  <id>/`` link. Most new cards carry ``/mes.``; a few rentals
+  show a bare ``€`` price and are kept only when the card text
+  says prenájom (sales are dropped).
+
+Only rentals are kept in either format. Page 2+
+(``prenajom2.html``) 302-redirects to the unfiltered category
+page, whose first results are the same rentals page 1 already
+returned — so ``fetch`` stops a room type once a page adds no
+new ids, instead of assuming a fixed page size (16 vs 25) or
+importing duplicates. A failed page no longer discards the
+room types already fetched; ``fetch`` raises only when no
+page at all produced listings.
 
 1- and 0-room categories (garsonka, 1-izbovy) are not fetched: the
 pipeline's hard filters exclude them anyway.
@@ -35,11 +51,18 @@ from .base import ScraperError, fetch_html
 
 BASE_URL = "https://www.topreality.sk/bratislava/byty"
 HOST = "https://www.topreality.sk"
-PAGE_SIZE = 16
 ROOM_TYPES = ("2-izbovy-byt", "3-izbovy-byt", "4-izbovy-byt")
 _DATE_RE = re.compile(r"(\d{1,2})\.(\d{1,2})\.(\d{4})")
 _ROOM_CATEGORY_RE = re.compile(r"^(\d+)\s*izb", re.IGNORECASE)
 _DETAIL_ID_RE = re.compile(r"-r(\d+)\.html")
+# New-format card fields, matched against whole leaf-text strings
+# (Tailwind class names are not stable enough to key on).
+_NEW_PRICE_RE = re.compile(r"^([\d][\d\s.,]*)\s*€\s*(/mes\.?)?$")
+_NEW_AREA_RE = re.compile(r"^([\d][\d\s.,]*)\s*m[²2]$")
+_NEW_DATE_RE = re.compile(r"^\d{1,2}\.\d{1,2}\.\d{4}$")
+_NEW_LOCATION_RE = re.compile(r"Bratislava\s*[-–]\s*([^,]+)")
+_RENTAL_WORD_RE = re.compile(r"\b(?:pren[áa]j\w*|n[áa]jom)\b", re.IGNORECASE)
+_SALE_WORD_RE = re.compile(r"\b(?:na\s+predaj|predaj)\b", re.IGNORECASE)
 
 
 def build_url(config: SearchConfig, page: int, room_type: str) -> str:
@@ -170,42 +193,187 @@ def _listing_from_card(card) -> Listing | None:  # type: ignore[no-untyped-def]
     )
 
 
-def parse_results_page(html: str) -> list[Listing]:
-    """Parse one results page. Raises ScraperError if no cards at all.
+def _leaf_texts(article) -> list[str]:  # type: ignore[no-untyped-def]
+    """Direct text of each element in the card, in document order.
 
+    The new format has no data attributes: price, location, rooms,
+    area and date are each a single leaf, while the title and
+    description sit in their own elements. Reading direct strings
+    keeps the (long) description from being mistaken for a field.
+    """
+
+    texts = []
+    for element in article.find_all(True):
+        parts = [
+            str(node).strip()
+            for node in element.find_all(string=True, recursive=False)
+        ]
+        joined = " ".join(part for part in parts if part)
+        if joined:
+            texts.append(joined)
+    return texts
+
+
+def _listing_from_new_card(article) -> Listing | None:  # type: ignore[no-untyped-def]
+    heading = article.select_one("h2 a[href^='/detail/']")
+    if heading is None or not heading.get("href"):
+        return None
+    href = str(heading["href"])
+    url = href if href.startswith("http") else f"{HOST}{href}"
+    listing_id = href.rstrip("/").rsplit("/", 1)[-1]
+    if not listing_id:
+        return None
+    title = heading.get_text(" ", strip=True)
+
+    description_el = article.select_one("p")
+    description = description_el.get_text(" ", strip=True) if description_el else ""
+
+    price = None
+    monthly = False
+    area = None
+    rooms = None
+    city = district = None
+    posted = None
+    for text in _leaf_texts(article):
+        price_match = _NEW_PRICE_RE.match(text)
+        if price_match and price is None:
+            price = extract.parse_sk_number(price_match.group(1))
+            monthly = bool(price_match.group(2))
+            continue
+        if area is None:
+            area_match = _NEW_AREA_RE.match(text)
+            if area_match:
+                area = extract.parse_sk_number(area_match.group(1))
+                continue
+        if rooms is None:
+            room_match = _ROOM_CATEGORY_RE.match(text)
+            if room_match:
+                rooms = int(room_match.group(1))
+                continue
+        if city is None:
+            location_match = _NEW_LOCATION_RE.search(text)
+            if location_match:
+                city = "Bratislava"
+                district = location_match.group(1).strip()
+                continue
+        if posted is None and _NEW_DATE_RE.match(text):
+            posted = _parse_date(text)
+    if price is None:
+        return None
+    # A bare "€" price is a sale on an unfiltered page unless the
+    # card text says it is a rental (some new-format rentals omit
+    # the "/mes." suffix).
+    if not monthly and not (
+        _RENTAL_WORD_RE.search(f"{title}\n{description}")
+        and not _SALE_WORD_RE.search(f"{title}\n{description}")
+    ):
+        return None
+
+    total_price, services = extract.detect_total_price(price, description)
+    layout_class, layout_raw = extract.classify_layout(title, description, rooms=rooms)
+    available_from, immediately, unknown = extract.detect_availability(
+        title, description
+    )
+    amenities = extract.detect_amenities(f"{title}\n{description}")
+
+    image_url = None
+    image_tag = article.select_one("img")
+    if image_tag and image_tag.get("src") and not str(image_tag["src"]).startswith("data:"):
+        image_url = str(image_tag["src"]) if str(image_tag["src"]).startswith("http") else f"{HOST}{image_tag['src']}"
+
+    return Listing(
+        id=listing_id,
+        source="topreality",
+        title=title,
+        url=url,
+        price=price,
+        total_price=total_price,
+        services=services,
+        area=area,
+        rooms=rooms,
+        layout_raw=layout_raw,
+        layout_class=layout_class,
+        district=district or extract.detect_district(title, description),
+        city=city,
+        furnished=extract.detect_furnished(title, description),
+        available_from=available_from,
+        available_immediately=immediately,
+        availability_unknown=unknown,
+        image_url=image_url,
+        image_urls=[image_url] if image_url else [],
+        category="Byt na prenájom",
+        description="",
+        balcony=amenities["balcony"],
+        elevator=amenities["elevator"],
+        parking=amenities["parking"],
+        posted_at=posted,
+    )
+
+
+def parse_results_page(html: str) -> list[Listing]:
+    """Parse one results page in either site format.
+
+    Raises ScraperError if neither legacy nor new cards are present.
     A page whose cards are all sales (e.g. a fallback ``prenajom2.html``)
     parses to an empty list, not an error.
     """
 
     soup = BeautifulSoup(html, "html.parser")
-    cards = soup.select("div.row.estate")
-    if not cards:
-        raise ScraperError("No listing cards found on topreality.sk page")
-    return [
-        listing
-        for card in cards
-        if (listing := _listing_from_card(card)) is not None
-    ]
+    legacy_cards = soup.select("div.row.estate")
+    if legacy_cards:
+        return [
+            listing
+            for card in legacy_cards
+            if (listing := _listing_from_card(card)) is not None
+        ]
+    new_cards = soup.select("article.group")
+    if new_cards:
+        return [
+            listing
+            for card in new_cards
+            if (listing := _listing_from_new_card(card)) is not None
+        ]
+    raise ScraperError("No listing cards found on topreality.sk page")
 
 
 class ToprealityScraper:
     name = "topreality"
 
     def fetch(self, config: SearchConfig) -> list[Listing]:
-        """Fetch up to config.pages pages per room type, politely."""
+        """Fetch up to config.pages pages per room type, politely.
+
+        A failed page no longer aborts the run: the room types
+        already fetched are kept, and a ScraperError is raised only
+        when no page produced anything (so the pipeline still
+        alerts on a total outage). A room type stops once a page
+        adds no new ids — the ``prenajom2.html`` fallback repeats
+        page 1's rentals, and page sizes differ (16 legacy / 25
+        new), so a fixed-size check would misfire either way.
+        """
 
         listings: list[Listing] = []
+        errors: list[str] = []
         first_fetch = True
         for room_type in ROOM_TYPES:
+            seen: set[str] = set()
             for page in range(1, config.pages + 1):
                 if not first_fetch and config.delay_seconds > 0:
                     time.sleep(config.delay_seconds)
                 first_fetch = False
-                html = fetch_html(
-                    build_url(config, page, room_type), timeout=config.request_timeout
-                )
-                page_listings = parse_results_page(html)
-                listings.extend(page_listings)
-                if len(page_listings) < PAGE_SIZE:
-                    break  # last page for this room type
+                try:
+                    html = fetch_html(
+                        build_url(config, page, room_type),
+                        timeout=config.request_timeout,
+                    )
+                    page_listings = parse_results_page(html)
+                except ScraperError as exc:
+                    errors.append(f"{room_type} page {page}: {exc}")
+                    continue
+                fresh = [item for item in page_listings if item.id not in seen]
+                if not fresh:
+                    break  # last page, or a duplicate-only fallback page
+                seen.update(item.id for item in fresh)
+                listings.extend(fresh)
+        if not listings and errors:
+            raise ScraperError("; ".join(errors))
         return listings
