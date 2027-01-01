@@ -9,7 +9,9 @@
 // any duplicate (schedule + dispatch) from overlapping.
 //
 // The GitHub token is a Worker secret (GITHUB_DISPATCH_TOKEN): a
-// fine-grained PAT scoped to this repo with Actions: Read and write only.
+// fine-grained PAT scoped to this repo with Actions: Read and write
+// (GitHub's docs list this as sufficient; some setups also require
+// Workflows: Read and write, which is harmless to grant as well).
 
 const DEFAULT_REPO = "Raamxie/bratislava-rentals";
 const DEFAULT_WORKFLOW = "scrape.yml";
@@ -29,6 +31,9 @@ export async function dispatchScrape(env, fetchFn = fetch) {
     {
       method: "POST",
       headers: {
+        // GitHub's API rejects requests without a User-Agent header with
+        // a 403 ("Request forbidden by administrative rules").
+        "User-Agent": "bratislava-rentals-scrape-trigger",
         Authorization: `Bearer ${token}`,
         Accept: "application/vnd.github+json",
         "X-GitHub-Api-Version": "2022-11-28",
@@ -37,6 +42,18 @@ export async function dispatchScrape(env, fetchFn = fetch) {
       body: JSON.stringify({ ref }),
     },
   );
-  // A successful dispatch returns 204 No Content.
-  return { ok: response.status === 204, status: response.status };
+  // A successful dispatch returns 204 No Content. On failure, surface
+  // GitHub's error body and X-Accepted-GitHub-Permissions header so a
+  // 403 says exactly which permission is missing instead of a bare code.
+  const result = { ok: response.status === 204, status: response.status };
+  if (!result.ok) {
+    if (typeof response.text === "function") {
+      result.body = (await response.text()).slice(0, 500);
+    }
+    if (response.headers && typeof response.headers.get === "function") {
+      const accepted = response.headers.get("x-accepted-github-permissions");
+      if (accepted) result.acceptedPermissions = accepted;
+    }
+  }
+  return result;
 }
