@@ -137,6 +137,87 @@ def test_merge_canonicalizes_one_sided_numeric_topreality_id():
     assert merged["listings"][0]["id"].startswith("prenajom-priestranny-")
 
 
+def test_merge_one_side_migrating_numeric_to_slug_keeps_one_entry():
+    # Base stores the numeric id; one side has already migrated the
+    # same record to the slug, the other still has the numeric id.
+    # The numeric key must not be resurrected as a second copy.
+    slug = "prenajom-priestranny-2-izbovy-byt-s-balkonom-klimatizaciou-a-garazovym-statim-slnecnice-fialova"
+    seen = "2027-01-02T08:41:36+00:00"
+    base = _payload(_topreality(first_seen=seen, last_seen=seen))
+    local = _payload(_topreality(id=slug, first_seen=seen, last_seen="2027-01-02T08:45:40+00:00"))
+    remote = _payload(_topreality(first_seen=seen, last_seen=seen))
+    merged = merge_listings.merge_payloads(base, local, remote)
+    assert len(merged["listings"]) == 1
+    assert merged["listings"][0]["id"] == slug
+    assert merged["listings"][0]["first_seen"] == seen
+
+
+def test_merge_one_side_still_numeric_while_base_is_slug():
+    # Mirror image: base already slugified, one side still carries the
+    # numeric id. Canonicalization must collapse it back to the slug.
+    slug = "prenajom-priestranny-2-izbovy-byt-s-balkonom-klimatizaciou-a-garazovym-statim-slnecnice-fialova"
+    seen = "2027-01-02T08:41:36+00:00"
+    base = _payload(_topreality(id=slug, first_seen=seen, last_seen=seen))
+    local = _payload(_topreality(first_seen=seen, last_seen="2027-01-02T08:45:40+00:00"))
+    remote = _payload(_topreality(id=slug, first_seen=seen, last_seen=seen))
+    merged = merge_listings.merge_payloads(base, local, remote)
+    assert len(merged["listings"]) == 1
+    assert merged["listings"][0]["id"] == slug
+    assert merged["listings"][0]["first_seen"] == seen
+
+
+def test_merge_collapse_keeps_earliest_first_seen_regardless_of_side():
+    # Slug copy is the earlier one here; the numeric copy must not win
+    # just because its side is listed first.
+    slug = "prenajom-priestranny-2-izbovy-byt-s-balkonom-klimatizaciou-a-garazovym-statim-slnecnice-fialova"
+    local = _payload(_topreality(first_seen="2027-01-02T08:45:40+00:00",
+                                 last_seen="2027-01-02T08:45:40+00:00"))
+    remote = _payload(_topreality(id=slug, first_seen="2027-01-02T08:41:36+00:00",
+                                  last_seen="2027-01-02T08:41:36+00:00"))
+    merged = merge_listings.merge_payloads(_payload(), local, remote)
+    assert len(merged["listings"]) == 1
+    assert merged["listings"][0]["first_seen"] == "2027-01-02T08:41:36+00:00"
+
+
+def test_merge_does_not_collapse_distinct_topreality_flats():
+    other = _topreality(
+        id="9481771",
+        url="https://www.topreality.sk/herrys-na-prenajom-prijemne-zariadeny-"
+            "2-izbovy-byt-s-balkonom-r9481771.html",
+        title="HERRYS – Na prenájom príjemne zariadený 2-izbový byt",
+    )
+    merged = merge_listings.merge_payloads(
+        _payload(), _payload(_topreality()), _payload(other))
+    assert {x["id"] for x in merged["listings"]} == {
+        "prenajom-priestranny-2-izbovy-byt-s-balkonom-klimatizaciou-a-garazovym-statim-slnecnice-fialova",
+        "herrys-na-prenajom-prijemne-zariadeny-2-izbovy-byt-s-balkonom",
+    }
+
+
+def test_merge_leaves_non_topreality_r_html_urls_untouched():
+    rec = _rec(source="bazos", id="123",
+               url="https://www.topreality.sk/some-flat-r123.html")
+    merged = merge_listings.merge_payloads(_payload(), _payload(rec), _payload())
+    assert merged["listings"][0]["id"] == "123"
+
+
+def test_merge_leaves_topreality_record_without_slug_untouched():
+    rec = _topreality(id="42", url="https://www.topreality.sk/bratislava/byty/")
+    merged = merge_listings.merge_payloads(_payload(), _payload(rec), _payload())
+    assert merged["listings"][0]["id"] == "42"
+
+
+def test_merge_shared_topreality_key_keeps_one_sided_field_change():
+    slug = "prenajom-priestranny-2-izbovy-byt-s-balkonom-klimatizaciou-a-garazovym-statim-slnecnice-fialova"
+    base = _payload(_topreality(id=slug))
+    local = _payload(_topreality(id=slug, last_seen="2027-01-02T08:45:40+00:00", is_new=False))
+    remote = _payload(_topreality(id=slug))
+    merged = merge_listings.merge_payloads(base, local, remote)
+    assert len(merged["listings"]) == 1
+    assert merged["listings"][0]["last_seen"] == "2027-01-02T08:45:40+00:00"
+    assert merged["listings"][0]["is_new"] is False
+
+
 def test_merge_payloads_rejects_record_missing_required_fields():
     # A one-sided new record copied as-is must not be written if the
     # dashboard could not load it.

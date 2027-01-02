@@ -168,6 +168,46 @@ def test_strict_mode_corrobates_on_long_description():
     assert drop_duplicates_against([b], [a], strict=True) == []
 
 
+def test_topreality_numeric_and_slug_copies_dedupe_by_fields():
+    # Fallback for stores written before slug canonicalization: the
+    # legacy numeric copy and the Next.js slug copy of the same ad
+    # still dedupe on price + title + area.
+    title = "PRENÁJOM | Priestranný 2-izbový byt s balkónom – Fialová"
+    legacy = make("topreality", "9445519", title, 800, 59)
+    slug = make("topreality", "prenajom-priestranny-2-izbovy-byt-fialova", title, 800, 59)
+    assert dedupe_listings([legacy, slug]) == [legacy]
+    assert dedupe_listings([slug, legacy]) == [slug]
+
+
+def test_topreality_copies_with_different_price_basis_do_not_dedupe_by_fields():
+    # Legacy base price vs Next.js all-in price breaks the price gate;
+    # this is why the slug id (same key), not field dedupe, is the
+    # reliable identity across generations.
+    title = "PRENÁJOM | Priestranný 2-izbový byt s balkónom – Fialová"
+    legacy = make("topreality", "9445519", title, 800, 59)
+    slug = make("topreality", "prenajom-priestranny-2-izbovy-byt-fialova", title, 990, 59)
+    assert len(dedupe_listings([legacy, slug])) == 2
+
+
+def test_same_key_refresh_is_kept_even_when_price_changed():
+    stored = make("topreality", "prenajom-byt-fialova", "PRENÁJOM byt Fialová", 800, 59)
+    refresh = make("topreality", "prenajom-byt-fialova", "PRENÁJOM byt Fialová", 990, 59)
+    assert drop_duplicates_against([refresh], [stored]) == [refresh]
+
+
+def test_prune_stored_duplicates_same_key_reports_no_dropped_keys():
+    # After slug migration, two stored copies can share a key. The
+    # earliest must be kept and the key must NOT be reported dropped,
+    # or merge_listings would prune the surviving copy too.
+    early = make("topreality", "prenajom-byt-fialova", "PRENÁJOM byt Fialová", 800, 59)
+    late = make("topreality", "prenajom-byt-fialova", "PRENÁJOM byt Fialová", 800, 59)
+    early.first_seen = "2027-01-02T08:41:36+00:00"
+    late.first_seen = "2027-01-02T08:45:40+00:00"
+    kept, dropped = prune_stored_duplicates([late, early])
+    assert kept == [early]
+    assert dropped == []
+
+
 def test_prune_stored_duplicates_keeps_earliest_first_seen():
     early = make("nehnutelnosti", "JuD3vDEWOu3", "PRENÁJOM PEKNÉHO 2 IZBOVÉHO BYTU V NOVOSTAVBE RNDZ V RAČI", 700, 52)
     late = make("nehnutelnosti", "Ju_FnYPrnRY", "PRENÁJOM PEKNÉHO 2 IZBOVÉHO BYTU V NOVOSTAVBE RNDZ V RAČI", 700, 52)

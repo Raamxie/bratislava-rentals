@@ -26,6 +26,21 @@ class FixedScraper:
         return deepcopy(self._listings)
 
 
+FIALOVA_SLUG = ("prenajom-priestranny-2-izbovy-byt-s-balkonom-"
+                "klimatizaciou-a-garazovym-statim-slnecnice-fialova")
+FIALOVA_TITLE = ("PRENÁJOM | Priestranný 2-izbový byt s balkónom, "
+                 "klimatizáciou a garážovým státím– Slnečnice, Fialová")
+FIALOVA_LEGACY_URL = (f"https://www.topreality.sk/{FIALOVA_SLUG}-r9445519.html")
+FIALOVA_DETAIL_URL = (f"https://www.topreality.sk/detail/{FIALOVA_SLUG}/JuSIy8A0MBJ/")
+
+
+def _fialova(id_, url, first_seen, price=800.0):
+    listing = Listing(id=id_, source="topreality", title=FIALOVA_TITLE, url=url,
+                      price=price, area=59.0)
+    listing.first_seen = first_seen
+    return listing
+
+
 class FakeScraper:
     """Returns fresh Listing objects (score_all mutates them) on each fetch."""
 
@@ -210,6 +225,86 @@ def test_stored_topreality_numeric_id_migrates_to_slug_without_renotifying(tmp_p
     payload = load_listings(path)
     assert payload["listings"][0]["id"] == slug
     assert payload["listings"][0]["first_seen"] == "2027-01-02T04:52:35+00:00"
+
+
+def test_both_numeric_and_slug_copies_collapse_without_renotifying(tmp_path, monkeypatch):
+    # The 2027-01-02T08:45Z store held the same flat twice (numeric
+    # id from a pre-fix run, slug id from a post-fix run). A slug
+    # fetch must refresh the earliest copy, not add a third.
+    from app.store import load_listings, save_listings
+
+    path = tmp_path / "listings.json"
+    save_listings(path, {"updated_at": None, "listings": [
+        _fialova(FIALOVA_SLUG, FIALOVA_LEGACY_URL, "2027-01-02T08:45:40+00:00").to_dict(),
+        _fialova("9445519", FIALOVA_LEGACY_URL, "2027-01-02T08:41:36+00:00").to_dict(),
+    ]})
+    notified = []
+    monkeypatch.setattr(
+        "app.pipeline.notify_discord",
+        lambda listings, max_per_run=None, webhook_url=None: notified.extend(
+            item.key for item in listings
+        ) or len(listings),
+    )
+    result = run_search(
+        config=_make_config(), listings_path=path, notify=True,
+        scrapers=[FixedScraper([_fialova(FIALOVA_SLUG, FIALOVA_LEGACY_URL, None)], name="topreality")],
+    )
+    assert result["new"] == 0 and result["notified"] == 0 and notified == []
+    payload = load_listings(path)
+    hits = [x for x in payload["listings"] if x.get("source") == "topreality"]
+    assert len(hits) == 1
+    assert hits[0]["id"] == FIALOVA_SLUG
+    assert hits[0]["first_seen"] == "2027-01-02T08:41:36+00:00"
+
+
+def test_stored_nextjs_token_id_migrates_to_slug_without_renotifying(tmp_path, monkeypatch):
+    # Stored by the Next.js generation (token id, /detail/ URL); the
+    # next fetch serves the legacy URL. Migration keys on the slug
+    # from either URL form.
+    from app.store import load_listings, save_listings
+
+    path = tmp_path / "listings.json"
+    save_listings(path, {"updated_at": None, "listings": [
+        _fialova("JuSIy8A0MBJ", FIALOVA_DETAIL_URL, "2027-01-02T06:00:00+00:00").to_dict(),
+    ]})
+    notified = []
+    monkeypatch.setattr(
+        "app.pipeline.notify_discord",
+        lambda listings, max_per_run=None, webhook_url=None: notified.extend(
+            item.key for item in listings
+        ) or len(listings),
+    )
+    result = run_search(
+        config=_make_config(), listings_path=path, notify=True,
+        scrapers=[FixedScraper([_fialova(FIALOVA_SLUG, FIALOVA_LEGACY_URL, None)], name="topreality")],
+    )
+    assert result["new"] == 0 and result["notified"] == 0 and notified == []
+    payload = load_listings(path)
+    assert payload["listings"][0]["id"] == FIALOVA_SLUG
+    assert payload["listings"][0]["first_seen"] == "2027-01-02T06:00:00+00:00"
+
+
+def test_price_basis_change_on_same_ad_does_not_renotify(tmp_path, monkeypatch):
+    # Legacy cards show base + services; the Next.js format shows the
+    # all-in price. Same slug key, different price: a refresh, not new.
+    from app.store import save_listings
+
+    path = tmp_path / "listings.json"
+    save_listings(path, {"updated_at": None, "listings": [
+        _fialova(FIALOVA_SLUG, FIALOVA_LEGACY_URL, "2027-01-02T08:41:36+00:00", price=800.0).to_dict(),
+    ]})
+    notified = []
+    monkeypatch.setattr(
+        "app.pipeline.notify_discord",
+        lambda listings, max_per_run=None, webhook_url=None: notified.extend(
+            item.key for item in listings
+        ) or len(listings),
+    )
+    result = run_search(
+        config=_make_config(), listings_path=path, notify=True,
+        scrapers=[FixedScraper([_fialova(FIALOVA_SLUG, FIALOVA_DETAIL_URL, None, price=990.0)], name="topreality")],
+    )
+    assert result["new"] == 0 and result["notified"] == 0 and notified == []
 
 
 def test_dead_verdict_within_grace_does_not_prune_or_renotify(tmp_path, monkeypatch):

@@ -4,7 +4,12 @@ from app.config import SearchConfig
 from app.filters import passes_hard_filters
 from app.scraper import topreality
 from app.scraper.base import ScraperError
-from app.scraper.topreality import ToprealityScraper, build_url, parse_results_page
+from app.scraper.topreality import (
+    ToprealityScraper,
+    build_url,
+    detail_slug,
+    parse_results_page,
+)
 
 
 def _card(**overrides):
@@ -113,6 +118,43 @@ def test_legacy_and_new_format_of_same_ad_share_an_id():
         "topreality:prenajom-priestranny-2-izbovy-byt-s-balkonom-"
         "klimatizaciou-a-garazovym-statim-slnecnice-fialova"
     )
+
+
+def test_detail_slug_variants():
+    assert detail_slug(
+        "https://www.topreality.sk/prenajom-byt-r9445519.html") == "prenajom-byt"
+    assert detail_slug(
+        "https://www.topreality.sk/prenajom-byt-r9445519.html?_v=1") == "prenajom-byt"
+    assert detail_slug(
+        "https://www.topreality.sk/detail/prenajom-byt/JuSIy8A0MBJ/") == "prenajom-byt"
+    assert detail_slug(
+        "https://www.topreality.sk/detail/prenajom-byt/JuSIy8A0MBJ") == "prenajom-byt"
+    # A slug may itself contain a "-r" segment; only the trailing
+    # "-r<digits>.html" is the id suffix.
+    assert detail_slug(
+        "https://www.topreality.sk/byt-na-prenajom-r2-r12345.html") == "byt-na-prenajom-r2"
+    assert detail_slug("https://www.topreality.sk/") is None
+    assert detail_slug(
+        "https://www.topreality.sk/bratislava/byty/2-izbovy-byt/prenajom/") is None
+    assert detail_slug("https://www.topreality.sk/detail/") is None
+    assert detail_slug("https://www.topreality.sk/detail//AbC123/") is None
+
+
+def test_legacy_card_slug_wins_over_data_idinz_and_ga4_ids():
+    # The URL slug is canonical even when the GA4 / data-idinz ids
+    # disagree with the URL suffix.
+    card = _card().replace(
+        'data-ga4-container-item_id_generic="9481771"',
+        'data-ga4-container-item_id_generic="111"',
+    ).replace('data-idinz="9481771"', 'data-idinz="222"')
+    assert parse_results_page(_page(card))[0].id == (
+        "herrys-na-prenajom-prijemne-zariadeny-2-izbovy-byt-s-balkonom"
+    )
+
+
+def test_new_card_falls_back_to_token_when_slug_segment_is_empty():
+    item = parse_results_page(_page(_new_card(slug="")))[0]
+    assert item.id == "JuZ1R-ezuzQ"
 
 
 def test_parse_raises_without_cards():

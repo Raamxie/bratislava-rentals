@@ -1,6 +1,6 @@
 from app.models import Listing
 from app.scraper.bazos import normalize_detail_url
-from app.verify import _redirected_to_other_page, looks_dead, verify_listings
+from app.verify import _is_detail_url, _redirected_to_other_page, looks_dead, verify_listings
 
 
 def make(source: str, id_: str, url: str) -> Listing:
@@ -86,6 +86,48 @@ def test_redirect_between_topreality_detail_generations_is_not_dead():
     # ... but a redirect to a category/index page still means dead.
     assert _redirected_to_other_page(legacy, "https://www.topreality.sk/bratislava/byty/2-izbovy-byt/prenajom/")
     assert _redirected_to_other_page(legacy, "https://www.topreality.sk/")
+
+
+def test_redirect_to_detail_on_other_host_is_dead():
+    # A detail-shaped URL on a different host is not the same ad.
+    legacy = (
+        "https://www.topreality.sk/prenajom-priestranny-2-izbovy-byt-"
+        "s-balkonom-klimatizaciou-a-garazovym-statim-slnecnice-fialova-r9445519.html"
+    )
+    assert _redirected_to_other_page(
+        legacy,
+        "https://example.com/detail/prenajom-priestranny-2-izbovy-byt-"
+        "s-balkonom-klimatizaciou-a-garazovym-statim-slnecnice-fialova/JuSIy8A0MBJ/",
+    )
+
+
+def test_redirect_between_generations_ignores_query_and_trailing_slash():
+    # The legacy URL sometimes 302s to its Next.js twin with a
+    # ``?_v=1`` cache-buster; query strings are not a different page.
+    legacy = (
+        "https://www.topreality.sk/prenajom-priestranny-2-izbovy-byt-"
+        "s-balkonom-klimatizaciou-a-garazovym-statim-slnecnice-fialova-r9445519.html"
+    )
+    new = (
+        "https://www.topreality.sk/detail/prenajom-priestranny-2-izbovy-byt-"
+        "s-balkonom-klimatizaciou-a-garazovym-statim-slnecnice-fialova/JuSIy8A0MBJ"
+    )
+    assert not _redirected_to_other_page(legacy, new + "/?_v=1")
+    assert not _redirected_to_other_page(legacy, new)
+
+
+def test_is_detail_url_classification():
+    assert _is_detail_url(
+        "https://www.topreality.sk/some-flat-r1234567.html")
+    assert _is_detail_url(
+        "https://www.topreality.sk/some-flat-r1234567.html?_v=1")
+    assert _is_detail_url("https://www.topreality.sk/detail/some-flat/AbC123/")
+    assert _is_detail_url("https://www.topreality.sk/detail/some-flat/AbC123")
+    assert not _is_detail_url("https://www.topreality.sk/")
+    assert not _is_detail_url(
+        "https://www.topreality.sk/bratislava/byty/2-izbovy-byt/prenajom/")
+    assert not _is_detail_url("https://www.topreality.sk/detail/")
+    assert not _is_detail_url("https://www.reality.sk/byty/")
 
 
 def test_verify_listings_empty():

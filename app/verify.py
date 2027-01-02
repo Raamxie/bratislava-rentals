@@ -42,7 +42,7 @@ _DEAD_MARKERS = (
 )
 
 
-_DETAIL_URL_RE = re.compile(r"(?:/detail/|-r\d+\.html)")
+_DETAIL_URL_RE = re.compile(r"(?:/detail/[^/]|-r\d+\.html)")
 
 
 def _is_detail_url(url: str) -> bool:
