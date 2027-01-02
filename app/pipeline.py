@@ -3,10 +3,11 @@
 from __future__ import annotations
 
 import time
+from datetime import datetime, timezone
 from pathlib import Path
 
 from .config import AppConfig, load_config
-from .dedupe import dedupe_listings, drop_duplicates_against
+from .dedupe import dedupe_listings, drop_duplicates_against, prune_stored_duplicates
 from .filters import filter_listings, refilter_stored_listings
 from .models import Listing
 from .notify import notify_discord, notify_scraper_errors
@@ -20,6 +21,7 @@ from .scraper import (
     normalize_detail_url,
 )
 from .scraper.base import ScraperError
+from .scraper.topreality import detail_slug as topreality_detail_slug
 from .scraper.gallery import fetch_gallery
 from .store import (
     DEFAULT_LISTINGS_PATH,
@@ -29,6 +31,32 @@ from .store import (
     merge_listings,
 )
 from .verify import verify_listings
+
+# A stored listing verified alive within this window is not pruned on a
+# single "dead" verdict: detail-page checks flap (e.g. topreality.sk
+# redirects between its legacy and Next.js detail URLs, and sometimes
+# 404s one generation while the other is live). Pruning it would make
+# the next run re-add and re-notify the same flat as new. Genuinely
+# removed ads stop verifying alive, so the grace expires and they are
+# pruned on a later dead verdict.
+_DEAD_PRUNE_GRACE_SECONDS = 3600
+
+
+def _recently_verified_alive(existing: dict, key: str) -> bool:
+    for raw in existing.get("listings", []):
+        if isinstance(raw, dict) and f"{raw.get('source')}:{raw.get('id')}" == key:
+            verified_at = raw.get("verified_at")
+            if not raw.get("verified") or not isinstance(verified_at, str):
+                return False
+            try:
+                seen_at = datetime.fromisoformat(verified_at)
+            except ValueError:
+                return False
+            if seen_at.tzinfo is None:
+                seen_at = seen_at.replace(tzinfo=timezone.utc)
+            return (datetime.now(timezone.utc) - seen_at).total_seconds() <= _DEAD_PRUNE_GRACE_SECONDS
+    return False
+
 
 # Reality last: agencies cross-post, so existing sources win dedupe ties.
 _SCRAPERS = {
@@ -82,6 +110,16 @@ def run_search(
     existing, pruned_keys = refilter_stored_listings(
         load_listings(listings_path), config.search, config.scoring, saved_ids
     )
+    # Migrate stored topreality ids (numeric ``-r<id>`` / Next.js token)
+    # to the canonical URL slug before dedupe/merge, so the first run
+    # after the slug-id change refreshes the stored copies instead of
+    # storing (and notifying) every topreality flat as new. Runs after
+    # refilter so saved-favourite protection still matches the old ids.
+    for raw in existing.get("listings", []):
+        if isinstance(raw, dict) and raw.get("source") == "topreality" and raw.get("url"):
+            slug = topreality_detail_slug(str(raw["url"]))
+            if slug and slug != raw.get("id"):
+                raw["id"] = slug
     existing_listings: list[Listing] = []
     for raw in existing.get("listings", []):
         if isinstance(raw, dict):
@@ -90,6 +128,11 @@ def run_search(
             except (KeyError, TypeError):
                 continue
     existing_keys = {item.key for item in existing_listings}
+    # Self-heal duplicates already stored (e.g. seeded before the
+    # cross-run guard existed): keep the earliest copy, prune the rest.
+    _, stored_duplicate_keys = prune_stored_duplicates(existing_listings)
+    if stored_duplicate_keys:
+        pruned_keys = set(pruned_keys) | set(stored_duplicate_keys)
 
     # Same-batch dedupe, then drop cross-posts of listings already
     # stored (e.g. the bazos copy arriving after the nehnutelnosti one).
@@ -105,8 +148,11 @@ def run_search(
             timeout=config.search.verify_timeout,
             concurrency=config.search.verify_concurrency,
         )
+        kept_keys = {k.key for k in kept}
         dead_keys = {
-            item.key for item in candidates if item.key not in {k.key for k in kept}
+            item.key
+            for item in candidates
+            if item.key not in kept_keys and not _recently_verified_alive(existing, item.key)
         }
     else:
         kept = candidates

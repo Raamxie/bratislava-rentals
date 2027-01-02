@@ -55,7 +55,8 @@ def _page(*cards: str) -> str:
 
 def test_parse_rental_card_extracts_fields():
     item = parse_results_page(_page(_card()))[0]
-    assert item.id == "9481771"
+    # Canonical id is the URL slug, shared with the Next.js format.
+    assert item.id == "herrys-na-prenajom-prijemne-zariadeny-2-izbovy-byt-s-balkonom"
     assert item.source == "topreality"
     assert item.url.endswith("-r9481771.html")
     assert item.price == 750
@@ -79,7 +80,39 @@ def test_parse_rental_card_extracts_fields():
 def test_parse_skips_sales_and_empty_page_is_not_error():
     sale = _card(id="9482356", currency="EUR", price="156 900 €")
     assert parse_results_page(_page(sale)) == []
-    assert [item.id for item in parse_results_page(_page(_card(), sale))] == ["9481771"]
+    assert [item.id for item in parse_results_page(_page(_card(), sale))] == [
+        "herrys-na-prenajom-prijemne-zariadeny-2-izbovy-byt-s-balkonom"
+    ]
+
+
+def test_legacy_and_new_format_of_same_ad_share_an_id():
+    # The Fialová flat: legacy id 9445519 vs Next.js token JuSIy8A0MBJ,
+    # same slug, different price basis. One canonical slug id, so the
+    # store key survives whichever generation the site serves.
+    legacy = parse_results_page(_page(_card(
+        id="9445519",
+        slug="prenajom-priestranny-2-izbovy-byt-s-balkonom-klimatizaciou-a-garazovym-statim-slnecnice-fialova",
+        title="PRENÁJOM | Priestranný 2-izbový byt s balkónom, klimatizáciou a garážovým státím– Slnečnice, Fialová",
+        price="800,00 €",
+        currency="€/mesiac",
+        area="59 m<sup>2</sup>",
+        city="Bratislava-Petržalka",
+        category2="2 izbový byt",
+    )))[0]
+    new = parse_results_page(_page(_new_card(
+        id="JuSIy8A0MBJ",
+        slug="prenajom-priestranny-2-izbovy-byt-s-balkonom-klimatizaciou-a-garazovym-statim-slnecnice-fialova",
+        title="PRENÁJOM | Priestranný 2-izbový byt s balkónom, klimatizáciou a garážovým státím– Slnečnice, Fialová",
+        price="800 €/mes.",
+        area="59",
+        location="Fialová, Bratislava-Petržalka",
+        category="2 izbový byt",
+        description="2-izbový byt 59 m2, balkón, klimatizácia.",
+    )))[0]
+    assert legacy.key == new.key == (
+        "topreality:prenajom-priestranny-2-izbovy-byt-s-balkonom-"
+        "klimatizaciou-a-garazovym-statim-slnecnice-fialova"
+    )
 
 
 def test_parse_raises_without_cards():
@@ -120,7 +153,7 @@ def _new_card(**overrides):
 
 def test_parse_new_format_card_extracts_fields():
     item = parse_results_page(_page(_new_card()))[0]
-    assert item.id == "JuZ1R-ezuzQ"
+    assert item.id == "herrys-na-prenajom-velkometrazny-4-izbovy-byt"
     assert item.source == "topreality"
     assert item.url == (
         "https://www.topreality.sk/detail/"
@@ -142,7 +175,9 @@ def test_parse_new_format_card_extracts_fields():
 def test_parse_new_format_plain_price_kept_only_for_rentals():
     # Some new-format rentals show a bare "€" price (no "/mes.").
     rental = _new_card(id="abc123", price="2 200 €")
-    assert [item.id for item in parse_results_page(_page(rental))] == ["abc123"]
+    assert [item.id for item in parse_results_page(_page(rental))] == [
+        "herrys-na-prenajom-velkometrazny-4-izbovy-byt"
+    ]
     sale = _new_card(
         id="sale1", price="156 900 €", description="Na predaj 4-izbový byt."
     )
@@ -164,7 +199,9 @@ def test_fetch_keeps_earlier_room_types_when_a_later_page_fails(monkeypatch):
     monkeypatch.setattr(topreality, "fetch_html", fake_fetch_html)
     monkeypatch.setattr(topreality.time, "sleep", lambda *_args: None)
     listings = ToprealityScraper().fetch(SearchConfig(pages=1, delay_seconds=0))
-    assert [item.id for item in listings] == ["9481771"]
+    assert [item.id for item in listings] == [
+        "herrys-na-prenajom-prijemne-zariadeny-2-izbovy-byt-s-balkonom"
+    ]
 
 
 def test_fetch_raises_only_when_no_page_succeeds(monkeypatch):

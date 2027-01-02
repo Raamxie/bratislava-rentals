@@ -38,7 +38,11 @@ from pathlib import Path
 from . import extract
 from .extract import is_seeker_post  # re-exported: tests import it from here
 from .config import AppConfig, load_config
-from .dedupe import dedupe_listings
+from .dedupe import (
+    dedupe_listings,
+    drop_duplicates_against,
+    prune_stored_duplicates,
+)
 from .forum_proxy import check_updates as forum_check_updates
 from .filters import filter_listings, refilter_stored_listings
 from .models import Listing
@@ -524,6 +528,45 @@ def collect_group_posts(
     return merge_posts(*batches)
 
 
+def select_candidates(
+    fetched: list[Listing],
+    config: AppConfig,
+    listings_path: str | Path = DEFAULT_LISTINGS_PATH,
+) -> tuple[list[Listing], dict, set[str]]:
+    """Filter/dedupe freshly collected listings against the store.
+
+    Mirrors the scraper pipeline, but in strict mode: Facebook post
+    ids are per-group, so the same post cross-posted to another group
+    (or a Marketplace re-listing) arrives as a *new* key in a later run
+    and must be dropped against the stored copy — not just deduped
+    within one batch. Strict mode keeps templated Marketplace titles
+    (``1 spálňa 1 kúpeľňa Byt/obytný dom``) from collapsing unrelated
+    flats that merely share a title and price. Also prunes stored
+    duplicates, keeping the earliest copy.
+
+    Returns (candidates, refiltered_existing_payload, prune_keys).
+    """
+
+    saved_ids = set(load_user_state(DEFAULT_STATE_PATH).get("saved", []))
+    existing, pruned_keys = refilter_stored_listings(
+        load_listings(listings_path), config.search, config.scoring, saved_ids
+    )
+    existing_listings: list[Listing] = []
+    for raw in existing.get("listings", []):
+        if isinstance(raw, dict):
+            try:
+                existing_listings.append(Listing.from_dict(raw))
+            except (KeyError, TypeError):
+                continue
+    _, stored_duplicate_keys = prune_stored_duplicates(existing_listings, strict=True)
+    candidates = drop_duplicates_against(
+        dedupe_listings(filter_listings(fetched, config.search), strict=True),
+        existing_listings,
+        strict=True,
+    )
+    return candidates, existing, set(pruned_keys) | set(stored_duplicate_keys)
+
+
 def run_collector(
     config: AppConfig | None = None,
     listings_path: str | Path = DEFAULT_LISTINGS_PATH,
@@ -642,18 +685,13 @@ def run_collector(
                 errors.append(f"marketplace: {exc}")
         context.close()
 
-    candidates = dedupe_listings(filter_listings(fetched, config.search))
-    scored = score_all(candidates, config.search, config.scoring)
-    # Same store re-filter as the scraper pipeline: prune stored entries
-    # that no longer pass the current layout/city rules, saving
-    # favourites untouched.
-    saved_ids = set(load_user_state(DEFAULT_STATE_PATH).get("saved", []))
-    existing, pruned_keys = refilter_stored_listings(
-        load_listings(listings_path), config.search, config.scoring, saved_ids
+    candidates, existing, prune_keys = select_candidates(
+        fetched, config, listings_path
     )
+    scored = score_all(candidates, config.search, config.scoring)
     payload, new_keys = merge_listings(
         existing, scored, listings_path,
-        prune_keys=pruned_keys | marketplace_pruned_keys,
+        prune_keys=prune_keys | marketplace_pruned_keys,
     )
     new_set = set(new_keys)
     notified = 0

@@ -9,6 +9,7 @@ from app.facebook_collector import (
     parse_embedded_json,
     parse_graphql_body,
     post_to_listing,
+    select_candidates,
 )
 
 GROUP = "https://www.facebook.com/groups/724349171023932/"
@@ -273,6 +274,32 @@ def test_post_to_listing_skips_room_in_shared_flat():
         "kde bývajú výhradne dievčatá, za 310 € mesačne vrátane energií."
     )
     assert post_to_listing(RawPost("12", GROUP, room, group_url=GROUP)) is None
+
+
+def test_select_candidates_drops_cross_post_seen_in_later_run(tmp_path):
+    # Same post in a second group gets a new per-group id, so same-batch
+    # dedupe alone would store and notify it again. The stored copy
+    # (corroborated by district + area) must win.
+    from app.config import AppConfig
+    from app.models import Listing
+    from app.store import save_listings
+
+    stored = Listing(
+        id="111", source="facebook_group",
+        title="🏡 Hľadáme spoľahlivých nájomníkov do nášho 2-izbového bytu v Karlovej Vsi",
+        url="https://www.facebook.com/groups/1/posts/111/", price=640.0, area=54.0,
+        district="Karlova Ves",
+    )
+    duplicate = Listing(
+        id="222", source="facebook_group",
+        title="🏡 Hľadáme spoľahlivých nájomníkov do nášho 2-izbového bytu v Karlovej Vsi",
+        url="https://www.facebook.com/groups/2/posts/222/", price=640.0, area=54.0,
+        district="Karlova Ves",
+    )
+    path = tmp_path / "listings.json"
+    save_listings(path, {"updated_at": None, "listings": [stored.to_dict()]})
+    candidates, _, _ = select_candidates([duplicate], AppConfig(), listings_path=path)
+    assert candidates == []
 
 
 def test_post_to_listing_skips_sale_and_scrubs_international_phone():

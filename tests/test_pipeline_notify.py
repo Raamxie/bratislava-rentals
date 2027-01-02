@@ -148,6 +148,131 @@ def test_gallery_enrichment_only_for_new_unitedclassifieds_listings(tmp_path, mo
     assert calls == ["nehnutelnosti:A", "reality:C"]
 
 
+def test_stored_duplicates_are_pruned_on_next_run(tmp_path, monkeypatch):
+    # Two copies of the same flat were stored before the cross-run
+    # guard existed; a later run must self-heal the store even when
+    # neither copy is re-fetched, without notifying.
+    from app.store import save_listings
+
+    neh = Listing(id="JulrF6hBMFJ", source="nehnutelnosti",
+                  title="Prenájom kompletne zariadeného 2-izbového bytu – Bratislava, Karlova Ves",
+                  url="https://example.com/neh", price=680.0, area=38.0)
+    reality = Listing(id="JulrF6hBMFJ", source="reality",
+                      title="Prenájom kompletne zariadeného 2-izbového bytu – Bratislava, Karlova Ves",
+                      url="https://example.com/reality", price=680.0, area=38.0)
+    neh.first_seen = neh.last_seen = "2026-12-29T04:53:39+00:00"
+    reality.first_seen = reality.last_seen = "2026-12-30T11:41:51+00:00"
+    path = tmp_path / "listings.json"
+    save_listings(path, {"updated_at": None, "listings": [neh.to_dict(), reality.to_dict()]})
+
+    monkeypatch.setattr("app.pipeline.notify_discord", lambda *a, **k: 0)
+    result = run_search(config=_make_config(), listings_path=path, notify=True, scrapers=[])
+    assert result["total_stored"] == 1
+    assert result["notified"] == 0
+    from app.store import load_listings
+
+    assert [item["source"] for item in load_listings(path)["listings"]] == ["nehnutelnosti"]
+
+
+def test_stored_topreality_numeric_id_migrates_to_slug_without_renotifying(tmp_path, monkeypatch):
+    # Stored before the slug-id change (numeric id, legacy URL); the
+    # next fetch serves the same ad. It must refresh under the slug
+    # key, preserving first_seen, not notify as new.
+    from app.store import load_listings, save_listings
+
+    config = _make_config()
+    slug = "prenajom-priestranny-2-izbovy-byt-slnecnice-fialova"
+    stored = Listing(
+        id="9445519", source="topreality",
+        title="PRENÁJOM | Priestranný 2-izbový byt s balkónom, klimatizáciou a garážovým státím– Slnečnice, Fialová",
+        url=f"https://www.topreality.sk/prenajom-priestranny-2-izbovy-byt-slnecnice-fialova-r9445519.html",
+        price=800.0, area=59.0,
+    )
+    stored.first_seen = "2027-01-02T04:52:35+00:00"
+    path = tmp_path / "listings.json"
+    save_listings(path, {"updated_at": None, "listings": [stored.to_dict()]})
+
+    notified = []
+    monkeypatch.setattr(
+        "app.pipeline.notify_discord",
+        lambda listings, max_per_run=None, webhook_url=None: notified.extend(
+            item.key for item in listings
+        ) or len(listings),
+    )
+    fresh = Listing(
+        id=slug, source="topreality", title=stored.title, url=stored.url,
+        price=800.0, area=59.0,
+    )
+    result = run_search(config=config, listings_path=path, notify=True,
+                        scrapers=[FixedScraper([fresh], name="topreality")])
+    assert result["new"] == 0 and result["notified"] == 0 and notified == []
+    assert result["total_stored"] == 1
+    payload = load_listings(path)
+    assert payload["listings"][0]["id"] == slug
+    assert payload["listings"][0]["first_seen"] == "2027-01-02T04:52:35+00:00"
+
+
+def test_dead_verdict_within_grace_does_not_prune_or_renotify(tmp_path, monkeypatch):
+    # topreality.sk flaps between detail-page generations, so verify
+    # intermittently calls a live ad dead. A stored listing verified
+    # alive moments ago must survive one dead verdict; only a dead
+    # verdict after the grace window prunes it.
+    from datetime import datetime, timedelta, timezone
+
+    from app.store import load_listings, save_listings
+
+    config = _make_config()
+    config.search.verify_enabled = True
+    listing = Listing(
+        id="prenajom-priestranny-2-izbovy-byt-slnecnice-fialova",
+        source="topreality",
+        title="PRENÁJOM | Priestranný 2-izbový byt s balkónom, klimatizáciou a garážovým státím– Slnečnice, Fialová",
+        url="https://www.topreality.sk/prenajom-priestranny-2-izbovy-byt-slnecnice-fialova-r9445519.html",
+        price=800.0, area=59.0,
+    )
+    notified = []
+    monkeypatch.setattr(
+        "app.pipeline.notify_discord",
+        lambda listings, max_per_run=None, webhook_url=None: notified.extend(
+            item.key for item in listings
+        ) or len(listings),
+    )
+
+    def alive_verify(items, timeout=15.0, concurrency=5):
+        now = datetime.now(timezone.utc).isoformat(timespec="seconds")
+        for item in items:
+            item.verified = True
+            item.verified_at = now
+        return list(items), len(items), 0, 0
+
+    def dead_verify(items, timeout=15.0, concurrency=5):
+        return [], len(items), len(items), 0
+
+    path = tmp_path / "listings.json"
+    monkeypatch.setattr("app.pipeline.verify_listings", alive_verify)
+    first = run_search(config=config, listings_path=path, notify=True,
+                       scrapers=[FixedScraper([listing], name="topreality")])
+    assert first["new"] == 1 and first["total_stored"] == 1
+    notified.clear()
+
+    # Flaky dead verdict right after an alive one: kept, no renotify.
+    monkeypatch.setattr("app.pipeline.verify_listings", dead_verify)
+    second = run_search(config=config, listings_path=path, notify=True,
+                        scrapers=[FixedScraper([listing], name="topreality")])
+    assert second["total_stored"] == 1
+    assert second["notified"] == 0 and notified == []
+
+    # Grace expired (last alive verification 2h ago): dead prunes it.
+    payload = load_listings(path)
+    payload["listings"][0]["verified_at"] = (
+        datetime.now(timezone.utc) - timedelta(hours=2)
+    ).isoformat(timespec="seconds")
+    save_listings(path, payload)
+    third = run_search(config=config, listings_path=path, notify=True,
+                       scrapers=[FixedScraper([listing], name="topreality")])
+    assert third["total_stored"] == 0
+
+
 class BrokenScraper:
     """Raises ScraperError, as when a source's page structure changed."""
 

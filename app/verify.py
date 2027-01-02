@@ -19,6 +19,8 @@ from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone
 from urllib.parse import urlsplit
 
+import re
+
 import httpx
 
 from .models import Listing
@@ -40,20 +42,43 @@ _DEAD_MARKERS = (
 )
 
 
+_DETAIL_URL_RE = re.compile(r"(?:/detail/|-r\d+\.html)")
+
+
+def _is_detail_url(url: str) -> bool:
+    """True for a listing detail page (as opposed to an index/search page).
+
+    Covers the two generations of topreality.sk detail URLs —
+    ``/<slug>-r<id>.html`` and ``/detail/<slug>/<token>/`` — which
+    redirect to each other while the site migrates.
+    """
+
+    return bool(_DETAIL_URL_RE.search(urlsplit(url).path))
+
+
 def _redirected_to_other_page(requested_url: str, final_url: str) -> bool:
-    """True when a fetch landed on a different page than requested.
+    """True when a fetch landed on a different, non-detail page.
 
     reality.sk returns 200 for bogus detail IDs but redirects to the
     ``/byty/`` index, which looks alive by status alone. Scheme and
     trailing-slash differences are not a redirect to another page.
+
+    A redirect to *another detail URL* on the same host is not dead:
+    topreality.sk serves the legacy ``-r<id>.html`` URL and the
+    Next.js ``/detail/<slug>/<token>/`` URL interchangeably, so a
+    legacy URL 302ing to its Next.js twin (or back) is the same live
+    ad, not a removed one. Marking those dead pruned stored listings
+    and re-notified them as new on the next run.
     """
 
     requested = urlsplit(requested_url)
     final = urlsplit(final_url)
-    return (final.netloc, final.path.rstrip("/")) != (
+    if (final.netloc, final.path.rstrip("/")) == (
         requested.netloc,
         requested.path.rstrip("/"),
-    )
+    ):
+        return False
+    return final.netloc != requested.netloc or not _is_detail_url(final_url)
 
 
 def looks_dead(status: int, body_prefix: str) -> bool:

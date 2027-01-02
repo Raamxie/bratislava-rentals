@@ -70,5 +70,23 @@ def test_redirected_to_other_page_catches_reality_index_fallback():
     )
 
 
+def test_redirect_between_topreality_detail_generations_is_not_dead():
+    # Legacy URL 302s to its Next.js twin (and the reverse): same ad,
+    # same host, still a detail page — not a removed listing.
+    legacy = (
+        "https://www.topreality.sk/prenajom-priestranny-2-izbovy-byt-"
+        "s-balkonom-klimatizaciou-a-garazovym-statim-slnecnice-fialova-r9445519.html"
+    )
+    new = (
+        "https://www.topreality.sk/detail/prenajom-priestranny-2-izbovy-byt-"
+        "s-balkonom-klimatizaciou-a-garazovym-statim-slnecnice-fialova/JuSIy8A0MBJ/"
+    )
+    assert not _redirected_to_other_page(legacy, new)
+    assert not _redirected_to_other_page(new, legacy)
+    # ... but a redirect to a category/index page still means dead.
+    assert _redirected_to_other_page(legacy, "https://www.topreality.sk/bratislava/byty/2-izbovy-byt/prenajom/")
+    assert _redirected_to_other_page(legacy, "https://www.topreality.sk/")
+
+
 def test_verify_listings_empty():
     assert verify_listings([], timeout=1) == ([], 0, 0, 0)

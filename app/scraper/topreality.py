@@ -43,6 +43,7 @@ import time
 from datetime import date
 
 from bs4 import BeautifulSoup
+from urllib.parse import urlsplit
 
 from .. import extract
 from ..config import SearchConfig
@@ -55,6 +56,29 @@ ROOM_TYPES = ("2-izbovy-byt", "3-izbovy-byt", "4-izbovy-byt")
 _DATE_RE = re.compile(r"(\d{1,2})\.(\d{1,2})\.(\d{4})")
 _ROOM_CATEGORY_RE = re.compile(r"^(\d+)\s*izb", re.IGNORECASE)
 _DETAIL_ID_RE = re.compile(r"-r(\d+)\.html")
+
+
+def detail_slug(url: str) -> str | None:
+    """Canonical id for a detail URL: the slug, shared by both generations.
+
+    Legacy URLs are ``/<slug>-r<id>.html`` and Next.js URLs are
+    ``/detail/<slug>/<token>/``. The numeric id and the token are
+    different identifiers for the same ad, so keying on either makes
+    the same flat appear as a new listing whenever the site serves
+    the other generation (and its price basis can differ: legacy
+    base + services vs the Next.js all-in monthly price, which
+    defeats price-based dedupe). The slug is identical in both.
+    """
+
+    path = urlsplit(url).path.strip("/")
+    parts = path.split("/")
+    if parts and parts[0] == "detail" and len(parts) > 1 and parts[1]:
+        return parts[1]
+    if parts:
+        match = re.match(r"(.+)-r\d+\.html$", parts[-1])
+        if match and match.group(1):
+            return match.group(1)
+    return None
 # New-format card fields, matched against whole leaf-text strings
 # (Tailwind class names are not stable enough to key on).
 _NEW_PRICE_RE = re.compile(r"^([\d][\d\s.,]*)\s*€\s*(/mes\.?)?$")
@@ -115,7 +139,9 @@ def _listing_from_card(card) -> Listing | None:  # type: ignore[no-untyped-def]
     url = href if href.startswith("http") else f"{HOST}{href}"
     title = heading.get_text(" ", strip=True)
 
-    listing_id = card.get("data-idinz") or ga4.get("data-ga4-container-item_id_generic")
+    listing_id = detail_slug(url) or card.get("data-idinz") or ga4.get(
+        "data-ga4-container-item_id_generic"
+    )
     if not listing_id:
         match = _DETAIL_ID_RE.search(url)
         listing_id = match.group(1) if match else None
@@ -220,7 +246,7 @@ def _listing_from_new_card(article) -> Listing | None:  # type: ignore[no-untype
         return None
     href = str(heading["href"])
     url = href if href.startswith("http") else f"{HOST}{href}"
-    listing_id = href.rstrip("/").rsplit("/", 1)[-1]
+    listing_id = detail_slug(url) or href.rstrip("/").rsplit("/", 1)[-1]
     if not listing_id:
         return None
     title = heading.get_text(" ", strip=True)
