@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T09:21:59+00:00",
+  "updated_at": "2027-01-02T09:26:06+00:00",
   "listings": [
     {
       "id": "198992110",
@@ -42,7 +42,7 @@
       "parking": false,
       "posted_at": "2027-01-01",
       "verified": true,
-      "verified_at": "2027-01-02T09:21:50+00:00",
+      "verified_at": "2027-01-02T09:25:56+00:00",
       "score": 95,
       "reasons": [
         "€701/mo rent",
@@ -53,8 +53,9 @@
         "70 m²"
       ],
       "first_seen": "2027-01-01T12:22:51+00:00",
-      "last_seen": "2027-01-02T09:21:59+00:00",
-      "is_new": false
+      "last_seen": "2027-01-02T09:26:06+00:00",
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "JuPnZRU-zKB",
@@ -95,7 +96,8 @@
       ],
       "first_seen": "2026-12-29T04:53:39+00:00",
       "last_seen": "2026-12-30T05:13:33+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "198923677",
@@ -136,7 +138,8 @@
       ],
       "first_seen": "2026-12-29T17:12:11+00:00",
       "last_seen": "2026-12-30T11:41:51+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "Ju9F-B_QebY",
@@ -179,7 +182,8 @@
       ],
       "first_seen": "2027-01-02T07:01:37+00:00",
       "last_seen": "2027-01-02T07:11:36+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "3fb11fd3e7a9",
@@ -220,7 +224,8 @@
       ],
       "first_seen": "2026-12-29T05:03:06+00:00",
       "last_seen": "2026-12-29T05:15:43+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "Ju3RZQqAFyQ",
@@ -262,7 +267,8 @@
       ],
       "first_seen": "2026-12-29T23:21:47+00:00",
       "last_seen": "2027-01-02T09:10:20+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "30406282222394580",
@@ -309,7 +315,8 @@
       ],
       "first_seen": "2026-12-30T23:28:43+00:00",
       "last_seen": "2026-12-31T02:21:11+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "3926015814213471",
@@ -350,7 +357,8 @@
       ],
       "first_seen": "2026-12-30T23:28:43+00:00",
       "last_seen": "2027-01-01T20:44:42+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "198952139",
@@ -408,7 +416,8 @@
       ],
       "first_seen": "2026-12-30T14:10:19+00:00",
       "last_seen": "2026-12-31T00:32:08+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "3927612567387129",
@@ -454,7 +463,8 @@
       ],
       "first_seen": "2027-01-01T02:05:46+00:00",
       "last_seen": "2027-01-01T20:44:42+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "JuRrktf5it4",
@@ -495,7 +505,8 @@
       ],
       "first_seen": "2026-12-29T23:21:47+00:00",
       "last_seen": "2026-12-30T05:13:33+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "Ju0G4Kzq9wx",
@@ -538,7 +549,8 @@
       ],
       "first_seen": "2027-01-02T00:46:53+00:00",
       "last_seen": "2027-01-02T00:51:42+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "JuCFYbiEQZn",
@@ -579,7 +591,8 @@
       ],
       "first_seen": "2026-12-29T04:53:39+00:00",
       "last_seen": "2026-12-30T05:13:33+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "JuTa1-We7Zo",
@@ -620,7 +633,8 @@
       ],
       "first_seen": "2026-12-29T23:21:47+00:00",
       "last_seen": "2026-12-30T05:13:33+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "JuIVXrkyEfE",
@@ -663,7 +677,8 @@
       ],
       "first_seen": "2026-12-30T14:30:12+00:00",
       "last_seen": "2026-12-30T14:40:41+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "JugggSj2ZlU",
@@ -706,7 +721,8 @@
       ],
       "first_seen": "2026-12-30T23:43:59+00:00",
       "last_seen": "2026-12-31T02:48:08+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "30391192740570195",
@@ -747,7 +763,8 @@
       ],
       "first_seen": "2026-12-29T16:26:40+00:00",
       "last_seen": "2026-12-29T18:08:04+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "Ju7RhrA-7uy",
@@ -778,7 +795,7 @@
       "parking": true,
       "posted_at": "2026-12-29T11:55:39.774Z",
       "verified": true,
-      "verified_at": "2027-01-02T09:21:50+00:00",
+      "verified_at": "2027-01-02T09:25:56+00:00",
       "score": 81,
       "reasons": [
         "€790/mo rent",
@@ -789,8 +806,9 @@
         "58 m²"
       ],
       "first_seen": "2026-12-29T17:12:11+00:00",
-      "last_seen": "2027-01-02T09:21:59+00:00",
-      "is_new": false
+      "last_seen": "2027-01-02T09:26:06+00:00",
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "198921485",
@@ -831,7 +849,8 @@
       ],
       "first_seen": "2026-12-29T17:12:11+00:00",
       "last_seen": "2026-12-30T11:41:51+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "198892710",
@@ -872,7 +891,8 @@
       ],
       "first_seen": "2026-12-29T05:02:24+00:00",
       "last_seen": "2026-12-30T05:13:33+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "198224519",
@@ -918,7 +938,7 @@
       "parking": true,
       "posted_at": "2027-01-02",
       "verified": true,
-      "verified_at": "2027-01-02T09:21:50+00:00",
+      "verified_at": "2027-01-02T09:25:56+00:00",
       "score": 81,
       "reasons": [
         "€560/mo rent",
@@ -929,8 +949,9 @@
         "55 m²"
       ],
       "first_seen": "2026-12-29T05:02:24+00:00",
-      "last_seen": "2027-01-02T09:21:59+00:00",
-      "is_new": false
+      "last_seen": "2027-01-02T09:26:06+00:00",
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "Ju-7letWcRO",
@@ -1032,7 +1053,7 @@
       "parking": true,
       "posted_at": "2026-12-31T13:19:33.355Z",
       "verified": true,
-      "verified_at": "2027-01-02T09:21:50+00:00",
+      "verified_at": "2027-01-02T09:25:56+00:00",
       "score": 81,
       "reasons": [
         "€700/mo rent",
@@ -1043,8 +1064,9 @@
         "60 m²"
       ],
       "first_seen": "2026-12-31T19:49:29+00:00",
-      "last_seen": "2027-01-02T09:21:59+00:00",
-      "is_new": false
+      "last_seen": "2027-01-02T09:26:06+00:00",
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "JutW0SHVEdl",
@@ -1087,7 +1109,8 @@
       ],
       "first_seen": "2026-12-29T23:21:47+00:00",
       "last_seen": "2026-12-31T02:48:08+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "JuoN5Bjx5wC",
@@ -1130,7 +1153,8 @@
       ],
       "first_seen": "2026-12-29T23:21:47+00:00",
       "last_seen": "2027-01-01T20:31:51+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "JuMh2gU4Nw4",
@@ -1161,7 +1185,7 @@
       "parking": true,
       "posted_at": "2026-12-28T17:40:32.946Z",
       "verified": true,
-      "verified_at": "2027-01-02T09:21:50+00:00",
+      "verified_at": "2027-01-02T09:25:56+00:00",
       "score": 79,
       "reasons": [
         "€550/mo rent",
@@ -1172,8 +1196,9 @@
         "60 m²"
       ],
       "first_seen": "2026-12-29T04:53:39+00:00",
-      "last_seen": "2027-01-02T09:21:59+00:00",
-      "is_new": false
+      "last_seen": "2027-01-02T09:26:06+00:00",
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "JudGZJl0xd2",
@@ -1216,7 +1241,8 @@
       ],
       "first_seen": "2026-12-29T04:53:39+00:00",
       "last_seen": "2026-12-30T14:40:41+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "JuXk9owsAa_",
@@ -1259,7 +1285,8 @@
       ],
       "first_seen": "2026-12-29T23:21:47+00:00",
       "last_seen": "2027-01-02T07:41:50+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "JuNiYGXTQh_",
@@ -1302,7 +1329,8 @@
       ],
       "first_seen": "2026-12-29T23:21:47+00:00",
       "last_seen": "2027-01-01T20:31:51+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "JuVFlNkcAIw",
@@ -1333,7 +1361,7 @@
       "parking": false,
       "posted_at": "2026-12-29T09:03:06.610Z",
       "verified": true,
-      "verified_at": "2027-01-02T09:21:50+00:00",
+      "verified_at": "2027-01-02T09:25:56+00:00",
       "score": 79,
       "reasons": [
         "€650/mo rent",
@@ -1344,8 +1372,9 @@
         "55 m²"
       ],
       "first_seen": "2026-12-29T17:12:11+00:00",
-      "last_seen": "2027-01-02T09:21:59+00:00",
-      "is_new": false
+      "last_seen": "2027-01-02T09:26:06+00:00",
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "JuvemhUHEy6",
@@ -1376,7 +1405,7 @@
       "parking": true,
       "posted_at": "2027-01-01T14:55:55.244Z",
       "verified": true,
-      "verified_at": "2027-01-02T09:21:50+00:00",
+      "verified_at": "2027-01-02T09:25:56+00:00",
       "score": 79,
       "reasons": [
         "€620/mo rent",
@@ -1387,8 +1416,9 @@
         "55 m²"
       ],
       "first_seen": "2027-01-01T18:31:36+00:00",
-      "last_seen": "2027-01-02T09:21:59+00:00",
-      "is_new": false
+      "last_seen": "2027-01-02T09:26:06+00:00",
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "JuYM_9bFwKC",
@@ -1431,7 +1461,8 @@
       ],
       "first_seen": "2026-12-29T04:53:39+00:00",
       "last_seen": "2026-12-31T12:03:07+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "JugxxpeGeaz",
@@ -1462,7 +1493,7 @@
       "parking": false,
       "posted_at": "2026-12-29T12:26:47.222Z",
       "verified": true,
-      "verified_at": "2027-01-02T09:21:50+00:00",
+      "verified_at": "2027-01-02T09:25:56+00:00",
       "score": 78,
       "reasons": [
         "€650/mo rent",
@@ -1473,8 +1504,9 @@
         "45 m²"
       ],
       "first_seen": "2026-12-29T17:12:11+00:00",
-      "last_seen": "2027-01-02T09:21:59+00:00",
-      "is_new": false
+      "last_seen": "2027-01-02T09:26:06+00:00",
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "Ju9v_9tXU6N",
@@ -1517,7 +1549,8 @@
       ],
       "first_seen": "2026-12-29T23:21:47+00:00",
       "last_seen": "2027-01-01T20:31:51+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "198898649",
@@ -1558,7 +1591,8 @@
       ],
       "first_seen": "2026-12-29T05:02:24+00:00",
       "last_seen": "2026-12-30T05:13:33+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "JuiPUn8RgOF",
@@ -1589,7 +1623,7 @@
       "parking": true,
       "posted_at": "2026-12-30T15:12:45.302Z",
       "verified": true,
-      "verified_at": "2027-01-02T09:21:50+00:00",
+      "verified_at": "2027-01-02T09:25:56+00:00",
       "score": 78,
       "reasons": [
         "€700/mo rent",
@@ -1600,8 +1634,9 @@
         "52 m²"
       ],
       "first_seen": "2026-12-30T23:43:59+00:00",
-      "last_seen": "2027-01-02T09:21:59+00:00",
-      "is_new": false
+      "last_seen": "2027-01-02T09:26:06+00:00",
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "Jup4XZXzhHJ",
@@ -1632,7 +1667,7 @@
       "parking": false,
       "posted_at": "2026-12-28T13:20:47.388Z",
       "verified": true,
-      "verified_at": "2027-01-02T09:21:50+00:00",
+      "verified_at": "2027-01-02T09:25:56+00:00",
       "score": 77,
       "reasons": [
         "€800/mo rent",
@@ -1643,8 +1678,9 @@
         "59 m²"
       ],
       "first_seen": "2026-12-29T04:53:39+00:00",
-      "last_seen": "2027-01-02T09:21:59+00:00",
-      "is_new": false
+      "last_seen": "2027-01-02T09:26:06+00:00",
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "Juppsxys0Au",
@@ -1675,7 +1711,7 @@
       "parking": true,
       "posted_at": "2026-12-28T20:41:05.285Z",
       "verified": true,
-      "verified_at": "2027-01-02T09:21:50+00:00",
+      "verified_at": "2027-01-02T09:25:56+00:00",
       "score": 76,
       "reasons": [
         "€657.4/mo rent",
@@ -1686,8 +1722,9 @@
         "45 m²"
       ],
       "first_seen": "2026-12-29T04:53:39+00:00",
-      "last_seen": "2027-01-02T09:21:59+00:00",
-      "is_new": false
+      "last_seen": "2027-01-02T09:26:06+00:00",
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "JuQ8xS3rrUi",
@@ -1718,7 +1755,7 @@
       "parking": true,
       "posted_at": "2026-12-28T21:29:10.158Z",
       "verified": true,
-      "verified_at": "2027-01-02T09:21:50+00:00",
+      "verified_at": "2027-01-02T09:25:56+00:00",
       "score": 76,
       "reasons": [
         "€650/mo rent",
@@ -1729,8 +1766,9 @@
         "50 m²"
       ],
       "first_seen": "2026-12-29T04:53:39+00:00",
-      "last_seen": "2027-01-02T09:21:59+00:00",
-      "is_new": false
+      "last_seen": "2027-01-02T09:26:06+00:00",
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "29619903240992377",
@@ -1770,7 +1808,8 @@
       ],
       "first_seen": "2026-12-29T22:49:59+00:00",
       "last_seen": "2026-12-30T05:05:38+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "JuT-GT_0KhS",
@@ -1853,7 +1892,7 @@
       "parking": true,
       "posted_at": "2027-01-02",
       "verified": true,
-      "verified_at": "2027-01-02T09:21:50+00:00",
+      "verified_at": "2027-01-02T09:25:56+00:00",
       "score": 76,
       "reasons": [
         "€730/mo rent",
@@ -1864,8 +1903,9 @@
         "45 m²"
       ],
       "first_seen": "2026-12-29T17:12:11+00:00",
-      "last_seen": "2027-01-02T09:21:59+00:00",
-      "is_new": false
+      "last_seen": "2027-01-02T09:26:06+00:00",
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "198892784",
@@ -1906,7 +1946,8 @@
       ],
       "first_seen": "2026-12-29T05:02:24+00:00",
       "last_seen": "2026-12-30T05:13:33+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "30398958076460328",
@@ -1953,7 +1994,8 @@
       ],
       "first_seen": "2026-12-30T05:05:38+00:00",
       "last_seen": "2026-12-31T02:21:11+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "2979062865807059",
@@ -2000,7 +2042,8 @@
       ],
       "first_seen": "2026-12-30T23:28:43+00:00",
       "last_seen": "2026-12-31T02:21:11+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "30451289004560568",
@@ -2089,7 +2132,8 @@
       ],
       "first_seen": "2026-12-29T04:53:39+00:00",
       "last_seen": "2026-12-29T05:15:04+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "30397942453228557",
@@ -2136,7 +2180,8 @@
       ],
       "first_seen": "2026-12-29T22:49:59+00:00",
       "last_seen": "2026-12-31T02:21:11+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "198892807",
@@ -2177,7 +2222,8 @@
       ],
       "first_seen": "2026-12-29T05:02:24+00:00",
       "last_seen": "2026-12-30T05:13:33+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "Ju3IJBeOqJe",
@@ -2218,7 +2264,8 @@
       ],
       "first_seen": "2026-12-30T02:15:20+00:00",
       "last_seen": "2026-12-30T05:13:33+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "JuNJXbGhJ8m",
@@ -2261,7 +2308,8 @@
       ],
       "first_seen": "2026-12-30T11:41:51+00:00",
       "last_seen": "2026-12-31T02:48:08+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "JubL6FDysty",
@@ -2292,7 +2340,7 @@
       "parking": true,
       "posted_at": "2026-12-28T19:10:47.441Z",
       "verified": true,
-      "verified_at": "2027-01-02T09:21:50+00:00",
+      "verified_at": "2027-01-02T09:25:56+00:00",
       "score": 73,
       "reasons": [
         "€960/mo rent",
@@ -2303,8 +2351,9 @@
         "55 m²"
       ],
       "first_seen": "2026-12-29T04:53:39+00:00",
-      "last_seen": "2027-01-02T09:21:59+00:00",
-      "is_new": false
+      "last_seen": "2027-01-02T09:26:06+00:00",
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "Ju4o5QxQwyG",
@@ -2345,7 +2394,8 @@
       ],
       "first_seen": "2026-12-29T04:53:39+00:00",
       "last_seen": "2026-12-29T05:15:04+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "JuLqcedjaA8",
@@ -2386,7 +2436,8 @@
       ],
       "first_seen": "2026-12-29T04:53:39+00:00",
       "last_seen": "2026-12-29T05:15:04+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "198903165",
@@ -2427,7 +2478,8 @@
       ],
       "first_seen": "2026-12-29T05:02:24+00:00",
       "last_seen": "2026-12-30T05:13:33+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "Jubu7IuqCoe",
@@ -2468,7 +2520,8 @@
       ],
       "first_seen": "2026-12-29T04:53:39+00:00",
       "last_seen": "2026-12-29T18:48:33+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "198951431",
@@ -2499,7 +2552,7 @@
       "parking": false,
       "posted_at": "2026-12-30",
       "verified": true,
-      "verified_at": "2027-01-02T09:21:50+00:00",
+      "verified_at": "2027-01-02T09:25:56+00:00",
       "score": 72,
       "reasons": [
         "€680/mo rent",
@@ -2509,8 +2562,9 @@
         "from 2027-01-01"
       ],
       "first_seen": "2026-12-30T14:10:19+00:00",
-      "last_seen": "2027-01-02T09:21:59+00:00",
-      "is_new": false
+      "last_seen": "2027-01-02T09:26:06+00:00",
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "Ju-5ziLQ6M5",
@@ -2553,7 +2607,8 @@
       ],
       "first_seen": "2026-12-31T19:49:29+00:00",
       "last_seen": "2027-01-01T20:31:51+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "198988736",
@@ -2603,7 +2658,7 @@
       "parking": true,
       "posted_at": "2027-01-01",
       "verified": true,
-      "verified_at": "2027-01-02T09:21:50+00:00",
+      "verified_at": "2027-01-02T09:25:56+00:00",
       "score": 72,
       "reasons": [
         "€825/mo rent",
@@ -2614,8 +2669,9 @@
         "83 m²"
       ],
       "first_seen": "2027-01-01T12:22:51+00:00",
-      "last_seen": "2027-01-02T09:21:59+00:00",
-      "is_new": false
+      "last_seen": "2027-01-02T09:26:06+00:00",
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "JuhPdSJf-sl",
@@ -2658,7 +2714,8 @@
       ],
       "first_seen": "2027-01-01T12:22:51+00:00",
       "last_seen": "2027-01-01T12:51:03+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "Jui7hhxRURY",
@@ -2698,7 +2755,8 @@
       ],
       "first_seen": "2026-12-29T04:53:39+00:00",
       "last_seen": "2026-12-29T05:15:04+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "JuaLNJlQeRp",
@@ -2729,7 +2787,7 @@
       "parking": false,
       "posted_at": "2026-12-29T11:51:12.896Z",
       "verified": true,
-      "verified_at": "2027-01-02T09:21:50+00:00",
+      "verified_at": "2027-01-02T09:25:56+00:00",
       "score": 71,
       "reasons": [
         "€690/mo rent",
@@ -2740,8 +2798,9 @@
         "56 m²"
       ],
       "first_seen": "2026-12-29T17:12:11+00:00",
-      "last_seen": "2027-01-02T09:21:59+00:00",
-      "is_new": false
+      "last_seen": "2027-01-02T09:26:06+00:00",
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "JuyE22syhX3",
@@ -2784,7 +2843,8 @@
       ],
       "first_seen": "2026-12-29T23:21:47+00:00",
       "last_seen": "2027-01-01T20:31:51+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "Ju0xe3WUYhR",
@@ -2815,7 +2875,7 @@
       "parking": false,
       "posted_at": "2026-12-31T13:19:32.502Z",
       "verified": true,
-      "verified_at": "2027-01-02T09:21:50+00:00",
+      "verified_at": "2027-01-02T09:25:56+00:00",
       "score": 71,
       "reasons": [
         "€690/mo rent",
@@ -2826,8 +2886,9 @@
         "56 m²"
       ],
       "first_seen": "2026-12-31T19:49:29+00:00",
-      "last_seen": "2027-01-02T09:21:59+00:00",
-      "is_new": false
+      "last_seen": "2027-01-02T09:26:06+00:00",
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "1101189",
@@ -2860,7 +2921,7 @@
       "parking": true,
       "posted_at": null,
       "verified": true,
-      "verified_at": "2027-01-02T09:21:50+00:00",
+      "verified_at": "2027-01-02T09:25:56+00:00",
       "score": 71,
       "reasons": [
         "€750/mo rent",
@@ -2871,8 +2932,9 @@
         "60 m²"
       ],
       "first_seen": "2027-01-01T20:36:09+00:00",
-      "last_seen": "2027-01-02T09:21:59+00:00",
-      "is_new": false
+      "last_seen": "2027-01-02T09:26:06+00:00",
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "JuOcNYXnNSz",
@@ -2903,7 +2965,7 @@
       "parking": true,
       "posted_at": "2026-12-28T13:02:45.547Z",
       "verified": true,
-      "verified_at": "2027-01-02T09:21:50+00:00",
+      "verified_at": "2027-01-02T09:25:56+00:00",
       "score": 70,
       "reasons": [
         "€885/mo rent",
@@ -2914,8 +2976,9 @@
         "81 m²"
       ],
       "first_seen": "2026-12-29T04:53:39+00:00",
-      "last_seen": "2027-01-02T09:21:59+00:00",
-      "is_new": false
+      "last_seen": "2027-01-02T09:26:06+00:00",
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "JujtmLHJdS9",
@@ -2958,7 +3021,8 @@
       ],
       "first_seen": "2026-12-29T23:21:47+00:00",
       "last_seen": "2027-01-02T09:10:20+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "JuY9yfpjjVP",
@@ -2999,7 +3063,8 @@
       ],
       "first_seen": "2026-12-29T04:53:39+00:00",
       "last_seen": "2026-12-29T05:15:04+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "JulrX34c6lo",
@@ -3040,7 +3105,8 @@
       ],
       "first_seen": "2026-12-29T04:53:39+00:00",
       "last_seen": "2026-12-30T11:41:51+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "JuSyDe6KHNo",
@@ -3071,7 +3137,7 @@
       "parking": false,
       "posted_at": "2026-12-30T08:49:24.839Z",
       "verified": true,
-      "verified_at": "2027-01-02T09:21:50+00:00",
+      "verified_at": "2027-01-02T09:25:56+00:00",
       "score": 69,
       "reasons": [
         "€1000/mo rent",
@@ -3082,8 +3148,9 @@
         "74 m²"
       ],
       "first_seen": "2026-12-30T11:41:51+00:00",
-      "last_seen": "2027-01-02T09:21:59+00:00",
-      "is_new": false
+      "last_seen": "2027-01-02T09:26:06+00:00",
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "JuCdWhT5SW4",
@@ -3126,7 +3193,8 @@
       ],
       "first_seen": "2026-12-30T14:10:19+00:00",
       "last_seen": "2027-01-01T14:33:33+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "Ju14qPKYCk8",
@@ -3169,7 +3237,8 @@
       ],
       "first_seen": "2027-01-01T18:49:24+00:00",
       "last_seen": "2027-01-02T09:10:20+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "198932321",
@@ -3221,7 +3290,8 @@
       ],
       "first_seen": "2026-12-29T22:50:41+00:00",
       "last_seen": "2026-12-30T14:30:12+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "JuDq8WJ64qB",
@@ -3264,7 +3334,8 @@
       ],
       "first_seen": "2026-12-31T19:49:29+00:00",
       "last_seen": "2027-01-02T07:52:38+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "29341313935567407",
@@ -3310,7 +3381,8 @@
       ],
       "first_seen": "2027-01-01T02:05:46+00:00",
       "last_seen": "2027-01-01T20:44:42+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "30450108921345243",
@@ -3357,7 +3429,8 @@
       ],
       "first_seen": "2027-01-01T18:45:29+00:00",
       "last_seen": "2027-01-01T20:44:42+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "199003580",
@@ -3399,7 +3472,7 @@
       "parking": false,
       "posted_at": "2027-01-01",
       "verified": true,
-      "verified_at": "2027-01-02T09:21:50+00:00",
+      "verified_at": "2027-01-02T09:25:56+00:00",
       "score": 68,
       "reasons": [
         "€750/mo rent",
@@ -3410,8 +3483,9 @@
         "51 m²"
       ],
       "first_seen": "2027-01-01T20:26:47+00:00",
-      "last_seen": "2027-01-02T09:21:59+00:00",
-      "is_new": false
+      "last_seen": "2027-01-02T09:26:06+00:00",
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "1103173",
@@ -3444,7 +3518,7 @@
       "parking": true,
       "posted_at": null,
       "verified": true,
-      "verified_at": "2027-01-02T09:21:50+00:00",
+      "verified_at": "2027-01-02T09:25:56+00:00",
       "score": 68,
       "reasons": [
         "€750/mo rent",
@@ -3455,8 +3529,9 @@
         "54 m²"
       ],
       "first_seen": "2027-01-01T20:36:09+00:00",
-      "last_seen": "2027-01-02T09:21:59+00:00",
-      "is_new": false
+      "last_seen": "2027-01-02T09:26:06+00:00",
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "JutEHSs2BhO",
@@ -3487,7 +3562,7 @@
       "parking": true,
       "posted_at": "2026-12-29T01:33:04.644Z",
       "verified": true,
-      "verified_at": "2027-01-02T09:21:50+00:00",
+      "verified_at": "2027-01-02T09:25:56+00:00",
       "score": 67,
       "reasons": [
         "€900/mo rent",
@@ -3498,8 +3573,9 @@
         "105 m²"
       ],
       "first_seen": "2026-12-29T04:53:39+00:00",
-      "last_seen": "2027-01-02T09:21:59+00:00",
-      "is_new": false
+      "last_seen": "2027-01-02T09:26:06+00:00",
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "198608540",
@@ -3561,7 +3637,8 @@
       ],
       "first_seen": "2026-12-29T05:02:24+00:00",
       "last_seen": "2026-12-31T00:32:08+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "198917310",
@@ -3602,7 +3679,8 @@
       ],
       "first_seen": "2026-12-30T02:15:20+00:00",
       "last_seen": "2026-12-30T11:41:51+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "JuKoy6ldsSz",
@@ -3633,7 +3711,7 @@
       "parking": false,
       "posted_at": "2026-12-31T09:20:13.782Z",
       "verified": true,
-      "verified_at": "2027-01-02T09:21:50+00:00",
+      "verified_at": "2027-01-02T09:25:56+00:00",
       "score": 67,
       "reasons": [
         "€850/mo rent",
@@ -3644,8 +3722,9 @@
         "82 m²"
       ],
       "first_seen": "2026-12-31T12:03:07+00:00",
-      "last_seen": "2027-01-02T09:21:59+00:00",
-      "is_new": false
+      "last_seen": "2027-01-02T09:26:06+00:00",
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "Ju0dqCLAQB5",
@@ -3688,7 +3767,8 @@
       ],
       "first_seen": "2027-01-01T22:47:03+00:00",
       "last_seen": "2027-01-01T22:51:44+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "3925349390946780",
@@ -3735,7 +3815,8 @@
       ],
       "first_seen": "2026-12-29T22:49:59+00:00",
       "last_seen": "2027-01-01T20:44:42+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "JuyNf66-2bM",
@@ -3778,7 +3859,8 @@
       ],
       "first_seen": "2026-12-29T23:21:47+00:00",
       "last_seen": "2027-01-01T20:31:51+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "198921186",
@@ -3819,7 +3901,8 @@
       ],
       "first_seen": "2026-12-29T17:12:11+00:00",
       "last_seen": "2026-12-30T11:41:51+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "JurQi3wB21N",
@@ -3861,7 +3944,8 @@
       ],
       "first_seen": "2026-12-30T11:41:51+00:00",
       "last_seen": "2027-01-01T20:31:51+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "JueZVUWk7wD",
@@ -3904,7 +3988,8 @@
       ],
       "first_seen": "2026-12-30T23:43:59+00:00",
       "last_seen": "2026-12-31T02:48:08+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "3927682614046791",
@@ -3951,7 +4036,8 @@
       ],
       "first_seen": "2027-01-01T02:05:46+00:00",
       "last_seen": "2027-01-01T20:44:42+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "1103593",
@@ -3984,7 +4070,7 @@
       "parking": false,
       "posted_at": null,
       "verified": true,
-      "verified_at": "2027-01-02T09:21:50+00:00",
+      "verified_at": "2027-01-02T09:25:56+00:00",
       "score": 66,
       "reasons": [
         "€650/mo rent",
@@ -3995,8 +4081,9 @@
         "52 m²"
       ],
       "first_seen": "2027-01-01T21:48:00+00:00",
-      "last_seen": "2027-01-02T09:21:59+00:00",
-      "is_new": false
+      "last_seen": "2027-01-02T09:26:06+00:00",
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "198864392",
@@ -4037,7 +4124,8 @@
       ],
       "first_seen": "2026-12-29T05:02:24+00:00",
       "last_seen": "2026-12-29T05:15:04+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "198840429",
@@ -4078,7 +4166,8 @@
       ],
       "first_seen": "2026-12-29T05:02:24+00:00",
       "last_seen": "2026-12-29T05:15:04+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "29321475714217896",
@@ -4125,7 +4214,8 @@
       ],
       "first_seen": "2026-12-29T16:26:40+00:00",
       "last_seen": "2027-01-01T20:44:42+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "Ju9NbGXAp--",
@@ -4168,7 +4258,8 @@
       ],
       "first_seen": "2026-12-29T23:21:47+00:00",
       "last_seen": "2027-01-02T07:41:50+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "198949041",
@@ -4221,7 +4312,8 @@
       ],
       "first_seen": "2026-12-30T11:41:51+00:00",
       "last_seen": "2026-12-30T14:40:41+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "JuRLl-91Dc0",
@@ -4252,7 +4344,7 @@
       "parking": true,
       "posted_at": "2026-12-30T07:37:22.921Z",
       "verified": true,
-      "verified_at": "2027-01-02T09:21:50+00:00",
+      "verified_at": "2027-01-02T09:25:56+00:00",
       "score": 64,
       "reasons": [
         "€760/mo rent",
@@ -4263,8 +4355,9 @@
         "71.6 m²"
       ],
       "first_seen": "2026-12-30T11:41:51+00:00",
-      "last_seen": "2027-01-02T09:21:59+00:00",
-      "is_new": false
+      "last_seen": "2027-01-02T09:26:06+00:00",
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "Juh9x7Wafyb",
@@ -4307,7 +4400,8 @@
       ],
       "first_seen": "2026-12-31T01:30:50+00:00",
       "last_seen": "2026-12-31T02:48:08+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "807946",
@@ -4340,7 +4434,7 @@
       "parking": true,
       "posted_at": null,
       "verified": true,
-      "verified_at": "2027-01-02T09:21:50+00:00",
+      "verified_at": "2027-01-02T09:25:56+00:00",
       "score": 64,
       "reasons": [
         "€850/mo rent",
@@ -4351,8 +4445,9 @@
         "60 m²"
       ],
       "first_seen": "2027-01-01T20:36:09+00:00",
-      "last_seen": "2027-01-02T09:21:59+00:00",
-      "is_new": false
+      "last_seen": "2027-01-02T09:26:06+00:00",
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "JuQXC2JmO5k",
@@ -4383,7 +4478,7 @@
       "parking": true,
       "posted_at": "2026-12-29T14:26:27.877Z",
       "verified": true,
-      "verified_at": "2027-01-02T09:21:50+00:00",
+      "verified_at": "2027-01-02T09:25:56+00:00",
       "score": 62,
       "reasons": [
         "€750/mo rent",
@@ -4394,8 +4489,9 @@
         "78 m²"
       ],
       "first_seen": "2026-12-29T17:12:11+00:00",
-      "last_seen": "2027-01-02T09:21:59+00:00",
-      "is_new": false
+      "last_seen": "2027-01-02T09:26:06+00:00",
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "JuFI-vhfCkP",
@@ -4436,7 +4532,8 @@
       ],
       "first_seen": "2026-12-29T04:53:39+00:00",
       "last_seen": "2026-12-30T05:13:33+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "198362301",
@@ -4474,7 +4571,7 @@
       "parking": false,
       "posted_at": "2027-01-02",
       "verified": true,
-      "verified_at": "2027-01-02T09:21:50+00:00",
+      "verified_at": "2027-01-02T09:25:56+00:00",
       "score": 62,
       "reasons": [
         "€350/mo rent",
@@ -4484,8 +4581,9 @@
         "availability date unknown"
       ],
       "first_seen": "2026-12-29T05:02:24+00:00",
-      "last_seen": "2027-01-02T09:21:59+00:00",
-      "is_new": false
+      "last_seen": "2027-01-02T09:26:06+00:00",
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "198839945",
@@ -4525,7 +4623,8 @@
       ],
       "first_seen": "2026-12-29T05:02:24+00:00",
       "last_seen": "2026-12-29T05:15:04+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "198849637",
@@ -4566,7 +4665,8 @@
       ],
       "first_seen": "2026-12-29T05:02:24+00:00",
       "last_seen": "2026-12-29T18:25:03+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "29314310968267704",
@@ -4612,7 +4712,8 @@
       ],
       "first_seen": "2026-12-29T16:26:40+00:00",
       "last_seen": "2026-12-31T02:21:11+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "JuWm2lNnsyN",
@@ -4655,7 +4756,8 @@
       ],
       "first_seen": "2026-12-30T14:10:19+00:00",
       "last_seen": "2027-01-01T14:33:33+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "198961070",
@@ -4703,7 +4805,8 @@
       ],
       "first_seen": "2026-12-30T23:43:59+00:00",
       "last_seen": "2026-12-31T00:32:08+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "JuwBVlo8BkQ",
@@ -4734,7 +4837,7 @@
       "parking": false,
       "posted_at": "2026-12-31T06:53:34.415Z",
       "verified": true,
-      "verified_at": "2027-01-02T09:21:50+00:00",
+      "verified_at": "2027-01-02T09:25:56+00:00",
       "score": 62,
       "reasons": [
         "€850/mo rent",
@@ -4745,8 +4848,9 @@
         "70 m²"
       ],
       "first_seen": "2026-12-31T12:03:07+00:00",
-      "last_seen": "2027-01-02T09:21:59+00:00",
-      "is_new": false
+      "last_seen": "2027-01-02T09:26:06+00:00",
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "29339680092397458",
@@ -4792,7 +4896,8 @@
       ],
       "first_seen": "2027-01-01T02:05:46+00:00",
       "last_seen": "2027-01-01T20:44:42+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "1103202",
@@ -4825,7 +4930,7 @@
       "parking": true,
       "posted_at": null,
       "verified": true,
-      "verified_at": "2027-01-02T09:21:50+00:00",
+      "verified_at": "2027-01-02T09:25:56+00:00",
       "score": 62,
       "reasons": [
         "€560/mo rent",
@@ -4835,8 +4940,9 @@
         "availability date unknown"
       ],
       "first_seen": "2027-01-01T20:36:09+00:00",
-      "last_seen": "2027-01-02T09:21:59+00:00",
-      "is_new": false
+      "last_seen": "2027-01-02T09:26:06+00:00",
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "Ju7jP_tCnRX",
@@ -4933,7 +5039,8 @@
       ],
       "first_seen": "2026-12-29T04:53:39+00:00",
       "last_seen": "2026-12-30T05:13:33+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "Ju4Hjb7OIv7",
@@ -4974,7 +5081,8 @@
       ],
       "first_seen": "2026-12-29T04:53:39+00:00",
       "last_seen": "2026-12-30T11:41:51+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "JuOt3MMtS5c",
@@ -5015,7 +5123,8 @@
       ],
       "first_seen": "2026-12-29T04:53:39+00:00",
       "last_seen": "2026-12-30T05:13:33+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "27865591256473023",
@@ -5056,7 +5165,8 @@
       ],
       "first_seen": "2026-12-29T22:49:59+00:00",
       "last_seen": "2026-12-30T05:05:38+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "JuqlFGSkQqd",
@@ -5099,7 +5209,8 @@
       ],
       "first_seen": "2026-12-29T23:21:47+00:00",
       "last_seen": "2027-01-02T08:07:09+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "JuH8q-CVJF3",
@@ -5142,7 +5253,8 @@
       ],
       "first_seen": "2026-12-29T23:21:47+00:00",
       "last_seen": "2027-01-02T08:26:56+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "Ju7vaTtkKsX",
@@ -5173,7 +5285,7 @@
       "parking": false,
       "posted_at": "2026-12-30T09:07:52.575Z",
       "verified": true,
-      "verified_at": "2027-01-02T09:21:50+00:00",
+      "verified_at": "2027-01-02T09:25:56+00:00",
       "score": 61,
       "reasons": [
         "€740/mo rent",
@@ -5184,8 +5296,9 @@
         "60 m²"
       ],
       "first_seen": "2026-12-30T11:41:51+00:00",
-      "last_seen": "2027-01-02T09:21:59+00:00",
-      "is_new": false
+      "last_seen": "2027-01-02T09:26:06+00:00",
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "JuWOR6Bw58g",
@@ -5289,7 +5402,8 @@
       ],
       "first_seen": "2027-01-02T06:26:40+00:00",
       "last_seen": "2027-01-02T06:32:25+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "JulUodW51NB",
@@ -5332,7 +5446,8 @@
       ],
       "first_seen": "2026-12-29T04:53:39+00:00",
       "last_seen": "2027-01-01T19:06:40+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "JuNGT9hdNAn",
@@ -5375,7 +5490,8 @@
       ],
       "first_seen": "2026-12-29T23:21:47+00:00",
       "last_seen": "2027-01-02T09:10:20+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "JuGbf6zxJc8",
@@ -5418,7 +5534,8 @@
       ],
       "first_seen": "2026-12-31T02:11:25+00:00",
       "last_seen": "2026-12-31T02:48:08+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "199001958",
@@ -5461,7 +5578,7 @@
       "parking": false,
       "posted_at": "2027-01-01",
       "verified": true,
-      "verified_at": "2027-01-02T09:21:50+00:00",
+      "verified_at": "2027-01-02T09:25:56+00:00",
       "score": 60,
       "reasons": [
         "€900/mo rent",
@@ -5472,8 +5589,9 @@
         "73.05 m²"
       ],
       "first_seen": "2027-01-01T19:14:20+00:00",
-      "last_seen": "2027-01-02T09:21:59+00:00",
-      "is_new": false
+      "last_seen": "2027-01-02T09:26:06+00:00",
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "JupexOr4igP",
@@ -5514,7 +5632,8 @@
       ],
       "first_seen": "2026-12-29T04:53:39+00:00",
       "last_seen": "2026-12-29T05:15:04+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "JuMokd0Fbxq",
@@ -5545,7 +5664,7 @@
       "parking": true,
       "posted_at": "2026-12-29T15:23:27.559Z",
       "verified": true,
-      "verified_at": "2027-01-02T09:21:50+00:00",
+      "verified_at": "2027-01-02T09:25:56+00:00",
       "score": 59,
       "reasons": [
         "€650/mo rent",
@@ -5556,8 +5675,9 @@
         "60.5 m²"
       ],
       "first_seen": "2026-12-29T17:12:11+00:00",
-      "last_seen": "2027-01-02T09:21:59+00:00",
-      "is_new": false
+      "last_seen": "2027-01-02T09:26:06+00:00",
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "198924723",
@@ -5608,7 +5728,8 @@
       ],
       "first_seen": "2026-12-29T17:12:11+00:00",
       "last_seen": "2026-12-30T14:30:12+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "198920048",
@@ -5649,7 +5770,8 @@
       ],
       "first_seen": "2026-12-29T17:12:11+00:00",
       "last_seen": "2026-12-29T18:48:33+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "Jubp_aUb608",
@@ -5690,7 +5812,8 @@
       ],
       "first_seen": "2026-12-29T23:21:47+00:00",
       "last_seen": "2026-12-30T05:13:33+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "198651213",
@@ -5730,7 +5853,7 @@
       "parking": true,
       "posted_at": "2027-01-02",
       "verified": true,
-      "verified_at": "2027-01-02T09:21:50+00:00",
+      "verified_at": "2027-01-02T09:25:56+00:00",
       "score": 59,
       "reasons": [
         "€980/mo rent",
@@ -5741,8 +5864,9 @@
         "79 m²"
       ],
       "first_seen": "2026-12-29T05:02:24+00:00",
-      "last_seen": "2027-01-02T09:21:59+00:00",
-      "is_new": false
+      "last_seen": "2027-01-02T09:26:06+00:00",
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "198932519",
@@ -5786,7 +5910,7 @@
       "parking": false,
       "posted_at": "2026-12-29",
       "verified": true,
-      "verified_at": "2027-01-02T09:21:50+00:00",
+      "verified_at": "2027-01-02T09:25:56+00:00",
       "score": 59,
       "reasons": [
         "€690/mo rent",
@@ -5797,8 +5921,9 @@
         "56 m²"
       ],
       "first_seen": "2026-12-29T22:50:41+00:00",
-      "last_seen": "2027-01-02T09:21:59+00:00",
-      "is_new": false
+      "last_seen": "2027-01-02T09:26:06+00:00",
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "Ju7fQWLjcba",
@@ -5829,7 +5954,7 @@
       "parking": true,
       "posted_at": "2026-12-30T09:18:26.832Z",
       "verified": true,
-      "verified_at": "2027-01-02T09:21:50+00:00",
+      "verified_at": "2027-01-02T09:25:56+00:00",
       "score": 59,
       "reasons": [
         "€513/mo rent",
@@ -5840,8 +5965,9 @@
         "56 m²"
       ],
       "first_seen": "2026-12-30T11:41:51+00:00",
-      "last_seen": "2027-01-02T09:21:59+00:00",
-      "is_new": false
+      "last_seen": "2027-01-02T09:26:06+00:00",
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "198944806",
@@ -5893,7 +6019,8 @@
       ],
       "first_seen": "2026-12-30T11:41:51+00:00",
       "last_seen": "2027-01-02T07:17:12+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "30411320605224075",
@@ -5935,7 +6062,8 @@
       ],
       "first_seen": "2026-12-30T23:28:43+00:00",
       "last_seen": "2026-12-31T02:21:11+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "198971894",
@@ -5987,7 +6115,8 @@
       ],
       "first_seen": "2026-12-31T12:03:07+00:00",
       "last_seen": "2027-01-02T07:17:12+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "JuXZSQRFuoO",
@@ -6030,7 +6159,8 @@
       ],
       "first_seen": "2026-12-31T19:49:29+00:00",
       "last_seen": "2027-01-01T01:56:35+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "Juz1pQciTpe",
@@ -6071,7 +6201,8 @@
       ],
       "first_seen": "2026-12-29T04:53:39+00:00",
       "last_seen": "2026-12-29T04:56:37+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "JuD3vDEWOu3",
@@ -6112,7 +6243,8 @@
       ],
       "first_seen": "2026-12-29T04:53:39+00:00",
       "last_seen": "2026-12-29T17:45:52+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "JuO9qr9sEio",
@@ -6153,7 +6285,8 @@
       ],
       "first_seen": "2026-12-29T04:53:39+00:00",
       "last_seen": "2026-12-30T11:41:51+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "JuRINn1Kzpr",
@@ -6196,7 +6329,8 @@
       ],
       "first_seen": "2026-12-29T04:53:39+00:00",
       "last_seen": "2026-12-31T12:03:07+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "198931041",
@@ -6258,7 +6392,8 @@
       ],
       "first_seen": "2026-12-29T18:18:26+00:00",
       "last_seen": "2027-01-01T01:56:35+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "198931735",
@@ -6309,7 +6444,8 @@
       ],
       "first_seen": "2026-12-29T18:48:33+00:00",
       "last_seen": "2026-12-30T14:30:12+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "198940085",
@@ -6353,7 +6489,7 @@
       "parking": true,
       "posted_at": "2026-12-30",
       "verified": true,
-      "verified_at": "2027-01-02T09:21:50+00:00",
+      "verified_at": "2027-01-02T09:25:56+00:00",
       "score": 58,
       "reasons": [
         "€990/mo rent",
@@ -6364,8 +6500,9 @@
         "50 m²"
       ],
       "first_seen": "2026-12-30T11:41:51+00:00",
-      "last_seen": "2027-01-02T09:21:59+00:00",
-      "is_new": false
+      "last_seen": "2027-01-02T09:26:06+00:00",
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "JuRTtlMCX97",
@@ -6405,7 +6542,8 @@
       ],
       "first_seen": "2026-12-29T04:53:39+00:00",
       "last_seen": "2026-12-30T05:13:33+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "JuanGonikX0",
@@ -6446,7 +6584,8 @@
       ],
       "first_seen": "2026-12-29T04:53:39+00:00",
       "last_seen": "2026-12-30T11:41:51+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "JuAkS9KetN0",
@@ -6489,7 +6628,8 @@
       ],
       "first_seen": "2026-12-29T04:53:39+00:00",
       "last_seen": "2026-12-30T14:40:41+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "JunVxI2QrM7",
@@ -6530,7 +6670,8 @@
       ],
       "first_seen": "2026-12-29T04:53:39+00:00",
       "last_seen": "2026-12-29T05:15:04+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "198862203",
@@ -6570,7 +6711,8 @@
       ],
       "first_seen": "2026-12-29T05:02:24+00:00",
       "last_seen": "2026-12-29T05:15:04+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "198847270",
@@ -6611,7 +6753,8 @@
       ],
       "first_seen": "2026-12-29T05:02:24+00:00",
       "last_seen": "2026-12-29T18:18:26+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "29311301998568601",
@@ -6657,7 +6800,8 @@
       ],
       "first_seen": "2026-12-29T16:26:40+00:00",
       "last_seen": "2026-12-31T02:21:11+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "30396712186684917",
@@ -6739,7 +6883,8 @@
       ],
       "first_seen": "2026-12-29T23:21:47+00:00",
       "last_seen": "2026-12-30T05:13:33+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "198950687",
@@ -6781,7 +6926,7 @@
       "parking": false,
       "posted_at": "2026-12-30",
       "verified": true,
-      "verified_at": "2027-01-02T09:21:50+00:00",
+      "verified_at": "2027-01-02T09:25:56+00:00",
       "score": 57,
       "reasons": [
         "€900/mo rent",
@@ -6792,8 +6937,9 @@
         "79 m²"
       ],
       "first_seen": "2026-12-30T14:10:19+00:00",
-      "last_seen": "2027-01-02T09:21:59+00:00",
-      "is_new": false
+      "last_seen": "2027-01-02T09:26:06+00:00",
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "29752744154374951",
@@ -6840,7 +6986,8 @@
       ],
       "first_seen": "2027-01-01T14:29:40+00:00",
       "last_seen": "2027-01-01T20:44:42+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "JuvK8_G6Tbc",
@@ -6881,7 +7028,8 @@
       ],
       "first_seen": "2026-12-29T04:53:39+00:00",
       "last_seen": "2026-12-29T05:15:04+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "JuB4dtl9i5R",
@@ -6912,7 +7060,7 @@
       "parking": true,
       "posted_at": "2026-12-28T19:43:28.503Z",
       "verified": true,
-      "verified_at": "2027-01-02T09:21:50+00:00",
+      "verified_at": "2027-01-02T09:25:56+00:00",
       "score": 56,
       "reasons": [
         "€750/mo rent",
@@ -6922,8 +7070,9 @@
         "available now"
       ],
       "first_seen": "2026-12-29T04:53:39+00:00",
-      "last_seen": "2027-01-02T09:21:59+00:00",
-      "is_new": false
+      "last_seen": "2027-01-02T09:26:06+00:00",
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "Ju1Ld-ZWWbb",
@@ -6954,7 +7103,7 @@
       "parking": true,
       "posted_at": "2026-12-29T15:23:03.255Z",
       "verified": true,
-      "verified_at": "2027-01-02T09:21:50+00:00",
+      "verified_at": "2027-01-02T09:25:56+00:00",
       "score": 56,
       "reasons": [
         "€900/mo rent",
@@ -6965,8 +7114,9 @@
         "66.2 m²"
       ],
       "first_seen": "2026-12-29T17:12:11+00:00",
-      "last_seen": "2027-01-02T09:21:59+00:00",
-      "is_new": false
+      "last_seen": "2027-01-02T09:26:06+00:00",
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "29301636099535191",
@@ -7007,7 +7157,8 @@
       ],
       "first_seen": "2026-12-29T16:26:40+00:00",
       "last_seen": "2026-12-29T22:49:59+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "198931962",
@@ -7055,7 +7206,8 @@
       ],
       "first_seen": "2026-12-29T22:50:41+00:00",
       "last_seen": "2026-12-31T12:03:07+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "198892960",
@@ -7095,7 +7247,8 @@
       ],
       "first_seen": "2026-12-29T05:02:24+00:00",
       "last_seen": "2026-12-30T05:13:33+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "198915582",
@@ -7136,7 +7289,8 @@
       ],
       "first_seen": "2026-12-29T17:12:11+00:00",
       "last_seen": "2026-12-30T05:13:33+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "198943936",
@@ -7179,7 +7333,7 @@
       "parking": true,
       "posted_at": "2026-12-30",
       "verified": true,
-      "verified_at": "2027-01-02T09:21:50+00:00",
+      "verified_at": "2027-01-02T09:25:56+00:00",
       "score": 56,
       "reasons": [
         "€600/mo rent",
@@ -7190,8 +7344,9 @@
         "52 m²"
       ],
       "first_seen": "2026-12-30T11:41:51+00:00",
-      "last_seen": "2027-01-02T09:21:59+00:00",
-      "is_new": false
+      "last_seen": "2027-01-02T09:26:06+00:00",
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "198943535",
@@ -7321,7 +7476,8 @@
       ],
       "first_seen": "2027-01-01T02:05:46+00:00",
       "last_seen": "2027-01-01T20:44:42+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "30421236397565829",
@@ -7367,7 +7523,8 @@
       ],
       "first_seen": "2027-01-01T02:05:46+00:00",
       "last_seen": "2027-01-01T14:29:40+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "Ju8QEnKotUn",
@@ -7387,26 +7544,9 @@
       "available_from": "2027-01-01",
       "available_immediately": false,
       "availability_unknown": false,
-      "image_url": "https://s.unitedclassifieds.sk/jul/yKLlUCQ64_fss?st=-NkS86uJ_GlA0tm3R6uGptixrh6EWjVOups3UGZkTmM&ts=1797593405&e=0",
+      "image_url": "https://img.unitedclassifieds.sk/foto/MjY4eDIwNi9maWx0ZXJzOnF1YWxpdHkoODApL2p1bA==/yKLlUCQ64_fss?st=iJejwvkpAMqbROo3WNoE-2XJv_zX8wvevfsOHIKR1xY&ts=1797593405&e=0",
       "image_urls": [
-        "https://s.unitedclassifieds.sk/jul/yKLlUCQ64_fss?st=-NkS86uJ_GlA0tm3R6uGptixrh6EWjVOups3UGZkTmM&ts=1797593405&e=0",
-        "https://s.unitedclassifieds.sk/jul/NGiS7JpOD_fss?st=DS_osgnOB1ucQQyWDSiZes7EQeZkJZpfGidBirNgzas&ts=1797593406&e=0",
-        "https://s.unitedclassifieds.sk/jul/qmC5JT85z_fss?st=YPbjwMsJrJfH7NLIoiW8t3-SR7x2v1SumaomeCvKN1c&ts=1797593410&e=0",
-        "https://s.unitedclassifieds.sk/jul/niuB5B71t_fss?st=YQgA3ZH98n7PgydmGir6fWwOcweaDwhxocnRW2Kqnzw&ts=1797593410&e=0",
-        "https://s.unitedclassifieds.sk/jul/xhnQpu7cg_fss?st=n4qrMn_fk5WfPJs8SWQXnUNnm4xWCdXEeeJFDe01y8U&ts=1797593412&e=0",
-        "https://s.unitedclassifieds.sk/jul/JA7S2UF2Z_fss?st=Wfqg4N57_OfdxRRS3TuINEYzB_Z491bjby1yG6MLSDU&ts=1797593414&e=0",
-        "https://s.unitedclassifieds.sk/jul/43tWjeHRI_fss?st=Scp2VNdkMfiGsEn3-EoH6CObTV0mLAKcYbcppy5CFuQ&ts=1797593416&e=0",
-        "https://s.unitedclassifieds.sk/jul/HErn5v3uJ_fss?st=6qgn0LEkwFihfnpuOE68bv3bEqHsZLuXS17KkML6uLk&ts=1797593417&e=0",
-        "https://s.unitedclassifieds.sk/jul/KHx5dMgWG_fss?st=q6Je2_l3PqWX7bamvjj_odv5uwNofsEylrxCTr0WD0Y&ts=1797593417&e=0",
-        "https://s.unitedclassifieds.sk/jul/T6tHkkN4g_fss?st=5CTReWUNnvdbojGs3IBD3GZFXAvTAibHR-IJPYhxc9g&ts=1797593419&e=0",
-        "https://s.unitedclassifieds.sk/jul/pObojDRSp_fss?st=ph4-hVZDwrcXImYltPtdCNgNEzURhlXHz3PQxbn2qso&ts=1797593420&e=0",
-        "https://s.unitedclassifieds.sk/jul/uqD3rSg1v_fss?st=gGnz_Nr5uhnF2OC-3IuKVPTRNFrn7HFbsedABkhSmkU&ts=1797593421&e=0",
-        "https://s.unitedclassifieds.sk/jul/kB1QEoUXk_fss?st=anqzisRQKVTc1dt4ZP_sSukdI7EtrA6sMPozf_3zYkQ&ts=1797593422&e=0",
-        "https://s.unitedclassifieds.sk/jul/0aWZX8OBX_fss?st=i0f0vW8TZYEASm4yoVZAAVW1vI16NB7RltlXbOcFhC8&ts=1797593424&e=0",
-        "https://s.unitedclassifieds.sk/jul/VyzoHE5sA_fss?st=sa73ycIKMFcMZKc4yDtw-WrZan4fBJk6vsKHnJefN6M&ts=1797593425&e=0",
-        "https://s.unitedclassifieds.sk/jul/nbFdVLYAB_fss?st=F0dUmLCMaIX2VPpUp2SRf95u1Z0xaMtSTxzyvahxP6s&ts=1796382762&e=0",
-        "https://s.unitedclassifieds.sk/jul/y55_NVlnL_fss?st=UwXfxpiVuoHxjrdNKxpyMk2REsJzXEF_kp46y70zaJY&ts=1796382763&e=0",
-        "https://s.unitedclassifieds.sk/jul/SycERsy9u_fss?st=wfYzM2C_uPtv1JokJuk7VNjxlG1it5MSyDEe56FxmM0&ts=1796382763&e=0"
+        "https://img.unitedclassifieds.sk/foto/MjY4eDIwNi9maWx0ZXJzOnF1YWxpdHkoODApL2p1bA==/yKLlUCQ64_fss?st=iJejwvkpAMqbROo3WNoE-2XJv_zX8wvevfsOHIKR1xY&ts=1797593405&e=0"
       ],
       "category": "Byt na prenájom",
       "description": "Ponúkame na prenájom veľký 2-izb. byt v centre Bratislavy - na ul. 29. augusta.\nLokalita: veľmi dobrá lokalita s kompletnou občianskou vybavenosťou, pešia dostupnosť OC Nivy, nábrežie Dunaja resp. Medická záhrada.\nPopis: Byt pozostáva z obývačky s kuchynským kútom, veľkej spálne orientovanej do dvora, chodby, kúpeľne (WC, umývadlo, vaňa, práčka) a loggie. Celková výmera je 65 m2, nachádza sa na 2. poschodí zo 4.\nStav bytu: po staršej kompletnej rekonštrukcii v dobrom stave.\n- plastové okná s vnútornými žalúziami\n- drevené parkety\n- vymenené radiátory\n- v spálni a na chodbe roldor\n- bezpečnostné vstupné dvere\n- klimatizácia\n- kuchynská linka so zabudovanými spotrebičmi (chladnička/mraznička, umývačka riadu, el. rúra, plyn. varná doska)\n- vlastný kotol\n- prenajíma sa zariadený \nStav domu:\n- zateplený tehlový dom\n- bez výťahu\n- slušný vchod\nParkovanie: v okolí domu PAAS. \nCena: 890,-€/mesiac (vrátane E) + internet. Pri podpise nájomnej zmluvy sa platí nájomné, kaucia, provízia RK.\nPodmienky: bez domácich zvierat, nefajčiari. Voľný od 01.01.2027.\nKontakt: 0905 221 888",
@@ -7415,7 +7555,7 @@
       "parking": true,
       "posted_at": "2026-12-18",
       "verified": true,
-      "verified_at": "2027-01-02T00:51:26+00:00",
+      "verified_at": "2027-01-02T09:25:56+00:00",
       "score": 56,
       "reasons": [
         "€890/mo rent",
@@ -7426,7 +7566,7 @@
         "65 m²"
       ],
       "first_seen": "2027-01-02T00:51:42+00:00",
-      "last_seen": "2027-01-02T00:51:42+00:00",
+      "last_seen": "2027-01-02T09:26:06+00:00",
       "is_new": false,
       "notified_at": "2027-01-02T00:51:42+00:00"
     },
@@ -7471,7 +7611,8 @@
       ],
       "first_seen": "2026-12-29T04:53:39+00:00",
       "last_seen": "2026-12-31T02:48:08+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "JulrF6hBMFJ",
@@ -7511,7 +7652,8 @@
       ],
       "first_seen": "2026-12-29T04:53:39+00:00",
       "last_seen": "2026-12-29T05:15:04+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "198922777",
@@ -7563,7 +7705,8 @@
       ],
       "first_seen": "2026-12-29T17:12:11+00:00",
       "last_seen": "2026-12-30T14:30:12+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "198948300",
@@ -7601,7 +7744,7 @@
       "parking": true,
       "posted_at": "2026-12-30",
       "verified": true,
-      "verified_at": "2027-01-02T09:21:50+00:00",
+      "verified_at": "2027-01-02T09:25:56+00:00",
       "score": 54,
       "reasons": [
         "€700/mo rent",
@@ -7611,8 +7754,9 @@
         "from 2026-01-04"
       ],
       "first_seen": "2026-12-30T11:41:51+00:00",
-      "last_seen": "2027-01-02T09:21:59+00:00",
-      "is_new": false
+      "last_seen": "2027-01-02T09:26:06+00:00",
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "JueBdW-Nzw2",
@@ -7643,7 +7787,7 @@
       "parking": true,
       "posted_at": "2026-12-30T09:31:25.980Z",
       "verified": true,
-      "verified_at": "2027-01-02T09:21:50+00:00",
+      "verified_at": "2027-01-02T09:25:56+00:00",
       "score": 54,
       "reasons": [
         "€740/mo rent",
@@ -7654,8 +7798,9 @@
         "50 m²"
       ],
       "first_seen": "2026-12-30T11:41:51+00:00",
-      "last_seen": "2027-01-02T09:21:59+00:00",
-      "is_new": false
+      "last_seen": "2027-01-02T09:26:06+00:00",
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "JuZbl7PLKw8",
@@ -7698,7 +7843,8 @@
       ],
       "first_seen": "2026-12-30T14:10:19+00:00",
       "last_seen": "2027-01-01T14:33:33+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "JumUZiwuIc-",
@@ -7729,7 +7875,7 @@
       "parking": false,
       "posted_at": "2026-12-30T15:29:30.528Z",
       "verified": true,
-      "verified_at": "2027-01-02T09:21:50+00:00",
+      "verified_at": "2027-01-02T09:25:56+00:00",
       "score": 54,
       "reasons": [
         "€650/mo rent",
@@ -7739,8 +7885,9 @@
         "available now"
       ],
       "first_seen": "2026-12-30T23:43:59+00:00",
-      "last_seen": "2027-01-02T09:21:59+00:00",
-      "is_new": false
+      "last_seen": "2027-01-02T09:26:06+00:00",
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "1097785",
@@ -7773,7 +7920,7 @@
       "parking": true,
       "posted_at": null,
       "verified": true,
-      "verified_at": "2027-01-02T09:21:50+00:00",
+      "verified_at": "2027-01-02T09:25:56+00:00",
       "score": 54,
       "reasons": [
         "€850/mo rent",
@@ -7784,8 +7931,9 @@
         "55 m²"
       ],
       "first_seen": "2027-01-01T20:36:09+00:00",
-      "last_seen": "2027-01-02T09:21:59+00:00",
-      "is_new": false
+      "last_seen": "2027-01-02T09:26:06+00:00",
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "JuUth0qv226",
@@ -7826,7 +7974,8 @@
       ],
       "first_seen": "2026-12-29T04:53:39+00:00",
       "last_seen": "2026-12-30T05:13:33+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "Ju6nocfbhxL",
@@ -7920,7 +8069,8 @@
       ],
       "first_seen": "2026-12-31T19:49:29+00:00",
       "last_seen": "2027-01-01T22:47:03+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "Ju891tWyHHS",
@@ -7963,7 +8113,8 @@
       ],
       "first_seen": "2026-12-29T04:53:39+00:00",
       "last_seen": "2027-01-01T19:14:20+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "198924523",
@@ -8009,7 +8160,8 @@
       ],
       "first_seen": "2026-12-29T17:12:11+00:00",
       "last_seen": "2026-12-31T12:03:07+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "198994672",
@@ -8058,7 +8210,7 @@
       "parking": false,
       "posted_at": "2027-01-01",
       "verified": true,
-      "verified_at": "2027-01-02T09:21:50+00:00",
+      "verified_at": "2027-01-02T09:25:56+00:00",
       "score": 52,
       "reasons": [
         "€780/mo rent",
@@ -8068,8 +8220,9 @@
         "available now"
       ],
       "first_seen": "2027-01-01T14:33:33+00:00",
-      "last_seen": "2027-01-02T09:21:59+00:00",
-      "is_new": false
+      "last_seen": "2027-01-02T09:26:06+00:00",
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "JuVmE5dK_DW",
@@ -8110,7 +8263,8 @@
       ],
       "first_seen": "2026-12-29T04:53:39+00:00",
       "last_seen": "2026-12-30T05:13:33+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "29321045594260908",
@@ -8156,7 +8310,8 @@
       ],
       "first_seen": "2026-12-29T16:26:40+00:00",
       "last_seen": "2027-01-01T20:44:42+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "198903836",
@@ -8197,7 +8352,8 @@
       ],
       "first_seen": "2026-12-29T05:02:24+00:00",
       "last_seen": "2026-12-30T05:13:33+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "198924666",
@@ -8238,7 +8394,8 @@
       ],
       "first_seen": "2026-12-29T17:12:11+00:00",
       "last_seen": "2026-12-30T05:13:33+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "198920141",
@@ -8279,7 +8436,8 @@
       ],
       "first_seen": "2026-12-29T17:12:11+00:00",
       "last_seen": "2026-12-30T11:41:51+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "198916494",
@@ -8320,7 +8478,8 @@
       ],
       "first_seen": "2026-12-29T17:12:11+00:00",
       "last_seen": "2026-12-29T22:50:41+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "198935835",
@@ -8368,7 +8527,8 @@
       ],
       "first_seen": "2026-12-29T22:50:41+00:00",
       "last_seen": "2027-01-01T14:33:33+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "198935870",
@@ -8409,7 +8569,8 @@
       ],
       "first_seen": "2026-12-29T23:21:47+00:00",
       "last_seen": "2026-12-30T05:13:33+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "198947887",
@@ -8459,7 +8620,7 @@
       "parking": true,
       "posted_at": "2027-01-02",
       "verified": true,
-      "verified_at": "2027-01-02T09:21:50+00:00",
+      "verified_at": "2027-01-02T09:25:56+00:00",
       "score": 51,
       "reasons": [
         "€680/mo rent",
@@ -8470,8 +8631,9 @@
         "68 m²"
       ],
       "first_seen": "2026-12-30T11:41:51+00:00",
-      "last_seen": "2027-01-02T09:21:59+00:00",
-      "is_new": false
+      "last_seen": "2027-01-02T09:26:06+00:00",
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "198944968",
@@ -8562,7 +8724,8 @@
       ],
       "first_seen": "2026-12-30T14:10:19+00:00",
       "last_seen": "2026-12-31T12:03:07+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "198949329",
@@ -8615,7 +8778,8 @@
       ],
       "first_seen": "2026-12-30T14:10:19+00:00",
       "last_seen": "2026-12-31T02:48:08+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "198960664",
@@ -8655,7 +8819,7 @@
       "parking": false,
       "posted_at": "2026-12-30",
       "verified": true,
-      "verified_at": "2027-01-02T09:21:50+00:00",
+      "verified_at": "2027-01-02T09:25:56+00:00",
       "score": 51,
       "reasons": [
         "€691/mo rent",
@@ -8666,8 +8830,9 @@
         "56 m²"
       ],
       "first_seen": "2026-12-30T23:43:59+00:00",
-      "last_seen": "2027-01-02T09:21:59+00:00",
-      "is_new": false
+      "last_seen": "2027-01-02T09:26:06+00:00",
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "JuxAu6U73HI",
@@ -8709,7 +8874,8 @@
       ],
       "first_seen": "2026-12-30T23:43:59+00:00",
       "last_seen": "2027-01-01T22:41:37+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "198971512",
@@ -8792,7 +8958,7 @@
       "parking": true,
       "posted_at": "2026-11-18",
       "verified": true,
-      "verified_at": "2027-01-02T09:18:07+00:00",
+      "verified_at": "2027-01-02T09:25:56+00:00",
       "score": 51,
       "reasons": [
         "€850/mo rent",
@@ -8803,8 +8969,9 @@
         "51.56 m²"
       ],
       "first_seen": "2027-01-01T22:47:03+00:00",
-      "last_seen": "2027-01-02T09:18:22+00:00",
-      "is_new": false
+      "last_seen": "2027-01-02T09:26:06+00:00",
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "198970553",
@@ -8851,7 +9018,7 @@
       "parking": false,
       "posted_at": "2026-12-31",
       "verified": true,
-      "verified_at": "2027-01-02T09:21:50+00:00",
+      "verified_at": "2027-01-02T09:25:56+00:00",
       "score": 50,
       "reasons": [
         "€320/mo rent",
@@ -8861,8 +9028,9 @@
         "available now"
       ],
       "first_seen": "2026-12-31T12:03:07+00:00",
-      "last_seen": "2027-01-02T09:21:59+00:00",
-      "is_new": false
+      "last_seen": "2027-01-02T09:26:06+00:00",
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "JumkdgOS7E2",
@@ -8905,7 +9073,8 @@
       ],
       "first_seen": "2026-12-31T19:49:29+00:00",
       "last_seen": "2027-01-01T22:41:37+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "JufcrwPVVEP",
@@ -8936,7 +9105,7 @@
       "parking": true,
       "posted_at": "2026-12-28T13:22:52.305Z",
       "verified": true,
-      "verified_at": "2027-01-02T09:21:50+00:00",
+      "verified_at": "2027-01-02T09:25:56+00:00",
       "score": 49,
       "reasons": [
         "€849/mo rent",
@@ -8946,8 +9115,9 @@
         "from 2027-01-15"
       ],
       "first_seen": "2026-12-29T04:53:39+00:00",
-      "last_seen": "2027-01-02T09:21:59+00:00",
-      "is_new": false
+      "last_seen": "2027-01-02T09:26:06+00:00",
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "JuAbCb18_uF",
@@ -8988,7 +9158,8 @@
       ],
       "first_seen": "2026-12-29T04:53:39+00:00",
       "last_seen": "2026-12-29T05:15:04+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "JuH1yg8STo6",
@@ -9019,7 +9190,7 @@
       "parking": true,
       "posted_at": "2026-12-29T15:08:29.083Z",
       "verified": true,
-      "verified_at": "2027-01-02T09:21:50+00:00",
+      "verified_at": "2027-01-02T09:25:56+00:00",
       "score": 49,
       "reasons": [
         "€700/mo rent",
@@ -9030,8 +9201,9 @@
         "64 m²"
       ],
       "first_seen": "2026-12-29T17:12:11+00:00",
-      "last_seen": "2027-01-02T09:21:59+00:00",
-      "is_new": false
+      "last_seen": "2027-01-02T09:26:06+00:00",
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "198834115",
@@ -9071,7 +9243,8 @@
       ],
       "first_seen": "2026-12-29T05:02:24+00:00",
       "last_seen": "2026-12-29T05:15:04+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "199001347",
@@ -9109,7 +9282,7 @@
       "parking": true,
       "posted_at": "2027-01-01",
       "verified": true,
-      "verified_at": "2027-01-02T09:21:50+00:00",
+      "verified_at": "2027-01-02T09:25:56+00:00",
       "score": 49,
       "reasons": [
         "€990/mo rent",
@@ -9119,8 +9292,9 @@
         "availability date unknown"
       ],
       "first_seen": "2027-01-01T18:43:52+00:00",
-      "last_seen": "2027-01-02T09:21:59+00:00",
-      "is_new": false
+      "last_seen": "2027-01-02T09:26:06+00:00",
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "1095775",
@@ -9208,7 +9382,8 @@
       ],
       "first_seen": "2026-12-29T23:21:47+00:00",
       "last_seen": "2027-01-02T08:07:09+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "JueSUBRD1GK",
@@ -9251,7 +9426,8 @@
       ],
       "first_seen": "2026-12-30T14:10:19+00:00",
       "last_seen": "2027-01-01T14:33:33+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "198958768",
@@ -9289,7 +9465,7 @@
       "parking": true,
       "posted_at": "2026-12-30",
       "verified": true,
-      "verified_at": "2027-01-02T09:21:50+00:00",
+      "verified_at": "2027-01-02T09:25:56+00:00",
       "score": 48,
       "reasons": [
         "€950/mo rent",
@@ -9300,8 +9476,9 @@
         "48.38 m²"
       ],
       "first_seen": "2026-12-30T23:43:59+00:00",
-      "last_seen": "2027-01-02T09:21:59+00:00",
-      "is_new": false
+      "last_seen": "2027-01-02T09:26:06+00:00",
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "198980877",
@@ -9344,7 +9521,8 @@
       ],
       "first_seen": "2027-01-01T01:20:17+00:00",
       "last_seen": "2027-01-02T08:26:56+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "198995812",
@@ -9387,7 +9565,8 @@
       ],
       "first_seen": "2027-01-01T14:33:33+00:00",
       "last_seen": "2027-01-02T08:26:56+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "199012693",
@@ -9429,7 +9608,7 @@
       "parking": true,
       "posted_at": "2027-01-02",
       "verified": true,
-      "verified_at": "2027-01-02T09:21:50+00:00",
+      "verified_at": "2027-01-02T09:25:56+00:00",
       "score": 48,
       "reasons": [
         "€720/mo rent",
@@ -9440,7 +9619,7 @@
         "47 m²"
       ],
       "first_seen": "2027-01-02T09:02:11+00:00",
-      "last_seen": "2027-01-02T09:21:59+00:00",
+      "last_seen": "2027-01-02T09:26:06+00:00",
       "is_new": false,
       "notified_at": "2027-01-02T09:02:11+00:00"
     },
@@ -9473,7 +9652,7 @@
       "parking": true,
       "posted_at": "2026-12-28T14:39:50.514Z",
       "verified": true,
-      "verified_at": "2027-01-02T09:21:50+00:00",
+      "verified_at": "2027-01-02T09:25:56+00:00",
       "score": 47,
       "reasons": [
         "€800/mo rent",
@@ -9484,8 +9663,9 @@
         "55 m²"
       ],
       "first_seen": "2026-12-29T04:53:39+00:00",
-      "last_seen": "2027-01-02T09:21:59+00:00",
-      "is_new": false
+      "last_seen": "2027-01-02T09:26:06+00:00",
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "198590766",
@@ -9525,7 +9705,7 @@
       "parking": true,
       "posted_at": "2026-12-29",
       "verified": true,
-      "verified_at": "2027-01-02T09:21:50+00:00",
+      "verified_at": "2027-01-02T09:25:56+00:00",
       "score": 47,
       "reasons": [
         "€780/mo rent",
@@ -9536,8 +9716,9 @@
         "63 m²"
       ],
       "first_seen": "2026-12-29T05:02:24+00:00",
-      "last_seen": "2027-01-02T09:21:59+00:00",
-      "is_new": false
+      "last_seen": "2027-01-02T09:26:06+00:00",
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "29737737802548372",
@@ -9577,7 +9758,8 @@
       ],
       "first_seen": "2026-12-29T17:58:33+00:00",
       "last_seen": "2027-01-01T20:44:42+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "30379813601708109",
@@ -9617,7 +9799,8 @@
       ],
       "first_seen": "2026-12-29T16:26:40+00:00",
       "last_seen": "2026-12-29T18:08:04+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "198923512",
@@ -9657,7 +9840,8 @@
       ],
       "first_seen": "2026-12-29T17:12:11+00:00",
       "last_seen": "2026-12-29T23:21:47+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "198927705",
@@ -9698,7 +9882,8 @@
       ],
       "first_seen": "2026-12-29T17:12:11+00:00",
       "last_seen": "2026-12-30T11:41:51+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "198896702",
@@ -9739,7 +9924,8 @@
       ],
       "first_seen": "2026-12-29T05:02:24+00:00",
       "last_seen": "2026-12-30T05:13:33+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "198950731",
@@ -9789,7 +9975,7 @@
       "parking": true,
       "posted_at": "2026-12-30",
       "verified": true,
-      "verified_at": "2027-01-02T09:21:50+00:00",
+      "verified_at": "2027-01-02T09:25:56+00:00",
       "score": 47,
       "reasons": [
         "€900/mo rent",
@@ -9799,8 +9985,9 @@
         "from 2027-01-01"
       ],
       "first_seen": "2026-12-30T14:10:19+00:00",
-      "last_seen": "2027-01-02T09:21:59+00:00",
-      "is_new": false
+      "last_seen": "2027-01-02T09:26:06+00:00",
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "JuR8m_OAFJj",
@@ -9892,7 +10079,8 @@
       ],
       "first_seen": "2026-12-29T04:53:39+00:00",
       "last_seen": "2026-12-29T05:15:04+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "197870272",
@@ -9933,7 +10121,7 @@
       "parking": true,
       "posted_at": "2027-01-02",
       "verified": true,
-      "verified_at": "2027-01-02T09:21:50+00:00",
+      "verified_at": "2027-01-02T09:25:56+00:00",
       "score": 46,
       "reasons": [
         "€55/mo rent",
@@ -9944,8 +10132,9 @@
         "45 m²"
       ],
       "first_seen": "2026-12-29T17:12:11+00:00",
-      "last_seen": "2027-01-02T09:21:59+00:00",
-      "is_new": false
+      "last_seen": "2027-01-02T09:26:06+00:00",
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "JuVJXKGsZmk",
@@ -9976,7 +10165,7 @@
       "parking": false,
       "posted_at": "2026-12-29T12:08:09.560Z",
       "verified": true,
-      "verified_at": "2027-01-02T09:21:50+00:00",
+      "verified_at": "2027-01-02T09:25:56+00:00",
       "score": 46,
       "reasons": [
         "€700/mo rent",
@@ -9987,8 +10176,9 @@
         "50 m²"
       ],
       "first_seen": "2026-12-29T17:12:11+00:00",
-      "last_seen": "2027-01-02T09:21:59+00:00",
-      "is_new": false
+      "last_seen": "2027-01-02T09:26:06+00:00",
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "JulrEiBnUHy",
@@ -10031,7 +10221,8 @@
       ],
       "first_seen": "2026-12-30T11:41:51+00:00",
       "last_seen": "2027-01-01T12:51:03+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "198863823",
@@ -10072,7 +10263,8 @@
       ],
       "first_seen": "2026-12-29T05:02:24+00:00",
       "last_seen": "2026-12-29T05:15:04+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "198865533",
@@ -10113,7 +10305,8 @@
       ],
       "first_seen": "2026-12-29T05:02:24+00:00",
       "last_seen": "2026-12-29T05:15:04+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "29737751119213707",
@@ -10153,7 +10346,8 @@
       ],
       "first_seen": "2026-12-29T16:26:40+00:00",
       "last_seen": "2027-01-01T20:44:42+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "198865720",
@@ -10194,7 +10388,8 @@
       ],
       "first_seen": "2026-12-29T05:02:24+00:00",
       "last_seen": "2026-12-29T05:15:04+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "198863441",
@@ -10235,7 +10430,8 @@
       ],
       "first_seen": "2026-12-29T05:02:24+00:00",
       "last_seen": "2026-12-29T05:15:04+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "198864354",
@@ -10276,7 +10472,8 @@
       ],
       "first_seen": "2026-12-29T05:02:24+00:00",
       "last_seen": "2026-12-29T18:48:33+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "198931477",
@@ -10326,7 +10523,8 @@
       ],
       "first_seen": "2026-12-29T18:48:33+00:00",
       "last_seen": "2026-12-31T00:32:08+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "JuC5U2-gJ8n",
@@ -10357,7 +10555,7 @@
       "parking": true,
       "posted_at": "2026-12-29T20:51:04.397Z",
       "verified": true,
-      "verified_at": "2027-01-02T09:21:50+00:00",
+      "verified_at": "2027-01-02T09:25:56+00:00",
       "score": 44,
       "reasons": [
         "€900/mo rent",
@@ -10368,8 +10566,9 @@
         "61 m²"
       ],
       "first_seen": "2026-12-29T22:50:41+00:00",
-      "last_seen": "2027-01-02T09:21:59+00:00",
-      "is_new": false
+      "last_seen": "2027-01-02T09:26:06+00:00",
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "198256241",
@@ -10400,7 +10599,7 @@
       "parking": false,
       "posted_at": "2027-01-02",
       "verified": true,
-      "verified_at": "2027-01-02T09:21:50+00:00",
+      "verified_at": "2027-01-02T09:25:56+00:00",
       "score": 44,
       "reasons": [
         "€800/mo rent",
@@ -10411,8 +10610,9 @@
         "54 m²"
       ],
       "first_seen": "2026-12-30T23:43:59+00:00",
-      "last_seen": "2027-01-02T09:21:59+00:00",
-      "is_new": false
+      "last_seen": "2027-01-02T09:26:06+00:00",
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "JuLWTI5nR0T",
@@ -10455,7 +10655,8 @@
       ],
       "first_seen": "2026-12-31T19:49:29+00:00",
       "last_seen": "2027-01-02T07:52:38+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "JuUZ3WLPalc",
@@ -10498,7 +10699,8 @@
       ],
       "first_seen": "2026-12-29T23:21:47+00:00",
       "last_seen": "2026-12-31T12:03:07+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "JuvJK5bYjw3",
@@ -10586,7 +10788,7 @@
       "parking": true,
       "posted_at": "2026-12-31T19:16:32.862Z",
       "verified": true,
-      "verified_at": "2027-01-02T09:21:50+00:00",
+      "verified_at": "2027-01-02T09:25:56+00:00",
       "score": 43,
       "reasons": [
         "€920/mo rent",
@@ -10597,8 +10799,9 @@
         "65 m²"
       ],
       "first_seen": "2026-12-31T19:49:29+00:00",
-      "last_seen": "2027-01-02T09:21:59+00:00",
-      "is_new": false
+      "last_seen": "2027-01-02T09:26:06+00:00",
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "prenajom-4izbovy-byt-dubravka-blizko-british-school",
@@ -10641,7 +10844,8 @@
       ],
       "first_seen": "2027-01-02T08:26:56+00:00",
       "last_seen": "2027-01-02T09:21:59+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "JuYgEugK2eY",
@@ -10681,7 +10885,8 @@
       ],
       "first_seen": "2026-12-29T04:53:39+00:00",
       "last_seen": "2026-12-30T05:13:33+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "198892576",
@@ -10721,7 +10926,8 @@
       ],
       "first_seen": "2026-12-29T05:02:24+00:00",
       "last_seen": "2026-12-29T18:48:33+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "198890016",
@@ -10761,7 +10967,8 @@
       ],
       "first_seen": "2026-12-29T05:02:24+00:00",
       "last_seen": "2026-12-29T18:48:33+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "198902118",
@@ -10801,7 +11008,8 @@
       ],
       "first_seen": "2026-12-29T05:02:24+00:00",
       "last_seen": "2026-12-30T05:13:33+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "198855890",
@@ -10841,7 +11049,8 @@
       ],
       "first_seen": "2026-12-29T05:02:24+00:00",
       "last_seen": "2026-12-29T18:25:03+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "3923093467839039",
@@ -10881,7 +11090,8 @@
       ],
       "first_seen": "2026-12-29T16:26:40+00:00",
       "last_seen": "2026-12-29T18:08:04+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "992400869996269",
@@ -10923,7 +11133,8 @@
       ],
       "first_seen": "2026-12-29T16:45:54+00:00",
       "last_seen": "2027-01-01T20:44:42+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "2980944658952213",
@@ -10969,7 +11180,8 @@
       ],
       "first_seen": "2027-01-01T02:05:46+00:00",
       "last_seen": "2027-01-01T18:45:29+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "3927739184041134",
@@ -11015,7 +11227,8 @@
       ],
       "first_seen": "2027-01-01T02:05:46+00:00",
       "last_seen": "2027-01-01T20:44:42+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "slnecny-3-izbovy-byt-v-tehlovom-dome-s-vytahom-pri-hlavnej-stanici-sancova-ulica",
@@ -11046,7 +11259,7 @@
       "parking": false,
       "posted_at": "2027-01-02",
       "verified": true,
-      "verified_at": "2027-01-02T09:21:50+00:00",
+      "verified_at": "2027-01-02T09:25:56+00:00",
       "score": 42,
       "reasons": [
         "€980/mo rent",
@@ -11057,8 +11270,9 @@
         "72 m²"
       ],
       "first_seen": "2027-01-02T06:32:25+00:00",
-      "last_seen": "2027-01-02T09:21:59+00:00",
-      "is_new": false
+      "last_seen": "2027-01-02T09:26:06+00:00",
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "JuLyz51myZ4",
@@ -11099,7 +11313,8 @@
       ],
       "first_seen": "2026-12-29T23:21:47+00:00",
       "last_seen": "2026-12-30T11:41:51+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "JuYChp_geeZ",
@@ -11172,7 +11387,7 @@
       "parking": true,
       "posted_at": "2027-01-01T11:40:17.789Z",
       "verified": true,
-      "verified_at": "2027-01-02T09:21:50+00:00",
+      "verified_at": "2027-01-02T09:25:56+00:00",
       "score": 41,
       "reasons": [
         "€850/mo rent",
@@ -11183,8 +11398,9 @@
         "53 m²"
       ],
       "first_seen": "2027-01-01T12:22:51+00:00",
-      "last_seen": "2027-01-02T09:21:59+00:00",
-      "is_new": false
+      "last_seen": "2027-01-02T09:26:06+00:00",
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "2063450354265942",
@@ -11224,7 +11440,8 @@
       ],
       "first_seen": "2026-12-29T16:45:54+00:00",
       "last_seen": "2026-12-29T22:49:59+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "1936736306912497",
@@ -11264,7 +11481,8 @@
       ],
       "first_seen": "2026-12-29T16:45:54+00:00",
       "last_seen": "2026-12-29T22:49:59+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "1468882348424943",
@@ -11304,7 +11522,8 @@
       ],
       "first_seen": "2026-12-29T16:45:54+00:00",
       "last_seen": "2026-12-29T22:49:59+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "Ju2-R3FBSPr",
@@ -11335,7 +11554,7 @@
       "parking": true,
       "posted_at": "2026-12-30T11:33:10.571Z",
       "verified": true,
-      "verified_at": "2027-01-02T09:21:50+00:00",
+      "verified_at": "2027-01-02T09:25:56+00:00",
       "score": 40,
       "reasons": [
         "€950/mo rent",
@@ -11346,8 +11565,9 @@
         "48 m²"
       ],
       "first_seen": "2026-12-30T11:41:51+00:00",
-      "last_seen": "2027-01-02T09:21:59+00:00",
-      "is_new": false
+      "last_seen": "2027-01-02T09:26:06+00:00",
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "198947759",
@@ -11386,7 +11606,7 @@
       "parking": true,
       "posted_at": "2026-12-30",
       "verified": true,
-      "verified_at": "2027-01-02T09:21:50+00:00",
+      "verified_at": "2027-01-02T09:25:56+00:00",
       "score": 40,
       "reasons": [
         "€950/mo rent",
@@ -11397,8 +11617,9 @@
         "48 m²"
       ],
       "first_seen": "2026-12-30T11:41:51+00:00",
-      "last_seen": "2027-01-02T09:21:59+00:00",
-      "is_new": false
+      "last_seen": "2027-01-02T09:26:06+00:00",
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "JufKlrSZEJ0",
@@ -11441,7 +11662,8 @@
       ],
       "first_seen": "2026-12-30T14:10:19+00:00",
       "last_seen": "2027-01-01T14:33:33+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "JuN6UpfFtdA",
@@ -11484,7 +11706,8 @@
       ],
       "first_seen": "2027-01-01T18:49:24+00:00",
       "last_seen": "2027-01-02T09:10:20+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "JuLbQbeIsaJ",
@@ -11525,7 +11748,8 @@
       ],
       "first_seen": "2026-12-29T04:53:39+00:00",
       "last_seen": "2026-12-29T05:15:04+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "29721060884216064",
@@ -11571,7 +11795,8 @@
       ],
       "first_seen": "2026-12-29T16:26:40+00:00",
       "last_seen": "2027-01-01T20:44:42+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "198972964",
@@ -11602,7 +11827,7 @@
       "parking": false,
       "posted_at": "2026-12-31",
       "verified": true,
-      "verified_at": "2027-01-02T09:21:50+00:00",
+      "verified_at": "2027-01-02T09:25:56+00:00",
       "score": 39,
       "reasons": [
         "€990/mo rent",
@@ -11613,8 +11838,9 @@
         "62 m²"
       ],
       "first_seen": "2026-12-31T12:03:07+00:00",
-      "last_seen": "2027-01-02T09:21:59+00:00",
-      "is_new": false
+      "last_seen": "2027-01-02T09:26:06+00:00",
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "199003741",
@@ -11645,7 +11871,7 @@
       "parking": false,
       "posted_at": "2027-01-01",
       "verified": true,
-      "verified_at": "2027-01-02T09:21:50+00:00",
+      "verified_at": "2027-01-02T09:25:56+00:00",
       "score": 39,
       "reasons": [
         "€820/mo rent",
@@ -11656,8 +11882,9 @@
         "50 m²"
       ],
       "first_seen": "2027-01-01T21:48:00+00:00",
-      "last_seen": "2027-01-02T09:21:59+00:00",
-      "is_new": false
+      "last_seen": "2027-01-02T09:26:06+00:00",
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "30386768717679264",
@@ -11698,7 +11925,8 @@
       ],
       "first_seen": "2026-12-29T16:26:40+00:00",
       "last_seen": "2026-12-29T16:45:54+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "Jups0zzacVt",
@@ -11729,7 +11957,7 @@
       "parking": true,
       "posted_at": "2026-12-29T14:06:11.167Z",
       "verified": true,
-      "verified_at": "2027-01-02T09:21:50+00:00",
+      "verified_at": "2027-01-02T09:25:56+00:00",
       "score": 38,
       "reasons": [
         "€950/mo rent",
@@ -11740,8 +11968,9 @@
         "48.38 m²"
       ],
       "first_seen": "2026-12-29T17:12:11+00:00",
-      "last_seen": "2027-01-02T09:21:59+00:00",
-      "is_new": false
+      "last_seen": "2027-01-02T09:26:06+00:00",
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "198131202",
@@ -11791,7 +12020,7 @@
       "parking": true,
       "posted_at": "2027-01-02",
       "verified": true,
-      "verified_at": "2027-01-02T09:21:50+00:00",
+      "verified_at": "2027-01-02T09:25:56+00:00",
       "score": 38,
       "reasons": [
         "€940/mo rent",
@@ -11802,8 +12031,9 @@
         "64.5 m²"
       ],
       "first_seen": "2026-12-29T05:02:24+00:00",
-      "last_seen": "2027-01-02T09:21:59+00:00",
-      "is_new": false
+      "last_seen": "2027-01-02T09:26:06+00:00",
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "935682576143120",
@@ -11845,7 +12075,8 @@
       ],
       "first_seen": "2026-12-29T16:45:54+00:00",
       "last_seen": "2027-01-01T18:45:29+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "198814070",
@@ -11886,7 +12117,8 @@
       ],
       "first_seen": "2026-12-29T05:02:24+00:00",
       "last_seen": "2026-12-29T05:15:04+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "198639878",
@@ -11926,7 +12158,8 @@
       ],
       "first_seen": "2026-12-29T05:02:24+00:00",
       "last_seen": "2026-12-29T05:15:04+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "29741497362172416",
@@ -11966,7 +12199,8 @@
       ],
       "first_seen": "2026-12-29T16:26:40+00:00",
       "last_seen": "2027-01-01T20:44:42+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "1041524018744288",
@@ -12008,7 +12242,8 @@
       ],
       "first_seen": "2026-12-29T16:45:54+00:00",
       "last_seen": "2026-12-31T02:21:11+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "198638050",
@@ -12049,7 +12284,8 @@
       ],
       "first_seen": "2026-12-29T05:02:24+00:00",
       "last_seen": "2026-12-29T05:15:04+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "198812545",
@@ -12090,7 +12326,8 @@
       ],
       "first_seen": "2026-12-29T05:02:24+00:00",
       "last_seen": "2026-12-29T05:15:04+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "198963083",
@@ -12142,7 +12379,8 @@
       ],
       "first_seen": "2026-12-31T01:03:18+00:00",
       "last_seen": "2027-01-02T01:06:30+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "prenajom-priestranny-2-izbovy-byt-s-balkonom-klimatizaciou-a-garazovym-statim-slnecnice-fialova",
@@ -12173,7 +12411,7 @@
       "parking": true,
       "posted_at": "2027-01-02",
       "verified": true,
-      "verified_at": "2027-01-02T09:18:07+00:00",
+      "verified_at": "2027-01-02T09:25:56+00:00",
       "score": 34,
       "reasons": [
         "€800/mo rent",
@@ -12184,8 +12422,9 @@
         "59 m²"
       ],
       "first_seen": "2027-01-02T08:41:36+00:00",
-      "last_seen": "2027-01-02T09:18:22+00:00",
-      "is_new": false
+      "last_seen": "2027-01-02T09:26:06+00:00",
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "198980177",
@@ -12220,7 +12459,7 @@
       "parking": false,
       "posted_at": "2026-12-31",
       "verified": true,
-      "verified_at": "2027-01-02T09:21:50+00:00",
+      "verified_at": "2027-01-02T09:25:56+00:00",
       "score": 33,
       "reasons": [
         "€770/mo rent",
@@ -12231,8 +12470,9 @@
         "48 m²"
       ],
       "first_seen": "2026-12-31T19:49:29+00:00",
-      "last_seen": "2027-01-02T09:21:59+00:00",
-      "is_new": false
+      "last_seen": "2027-01-02T09:26:06+00:00",
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "198847181",
@@ -12272,7 +12512,8 @@
       ],
       "first_seen": "2026-12-29T05:02:24+00:00",
       "last_seen": "2026-12-29T18:11:43+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "198834547",
@@ -12312,7 +12553,8 @@
       ],
       "first_seen": "2026-12-29T05:02:24+00:00",
       "last_seen": "2026-12-29T05:15:04+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "945677801945547",
@@ -12354,7 +12596,8 @@
       ],
       "first_seen": "2026-12-29T16:45:54+00:00",
       "last_seen": "2026-12-31T02:21:11+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "1475866214012832",
@@ -12396,7 +12639,8 @@
       ],
       "first_seen": "2026-12-29T17:58:33+00:00",
       "last_seen": "2027-01-01T20:44:42+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "29331698923195575",
@@ -12442,7 +12686,8 @@
       ],
       "first_seen": "2027-01-01T02:05:46+00:00",
       "last_seen": "2027-01-01T20:44:42+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "prenajom-2izbovy-byt-novostavba-s-parkovanim",
@@ -12485,7 +12730,8 @@
       ],
       "first_seen": "2027-01-02T07:41:50+00:00",
       "last_seen": "2027-01-02T08:07:09+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "JumxySPggKY",
@@ -12525,7 +12771,8 @@
       ],
       "first_seen": "2026-12-29T04:53:39+00:00",
       "last_seen": "2026-12-29T18:48:33+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "198825039",
@@ -12565,7 +12812,8 @@
       ],
       "first_seen": "2026-12-29T05:02:24+00:00",
       "last_seen": "2026-12-29T05:15:04+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "198819428",
@@ -12605,7 +12853,8 @@
       ],
       "first_seen": "2026-12-29T05:02:24+00:00",
       "last_seen": "2026-12-29T05:15:04+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "198480171",
@@ -12646,7 +12895,8 @@
       ],
       "first_seen": "2026-12-29T05:02:24+00:00",
       "last_seen": "2026-12-29T05:15:04+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "198931144",
@@ -12686,7 +12936,8 @@
       ],
       "first_seen": "2026-12-29T18:25:03+00:00",
       "last_seen": "2026-12-30T05:13:33+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "198944572",
@@ -12717,7 +12968,7 @@
       "parking": false,
       "posted_at": "2026-12-30",
       "verified": true,
-      "verified_at": "2027-01-02T09:21:50+00:00",
+      "verified_at": "2027-01-02T09:25:56+00:00",
       "score": 30,
       "reasons": [
         "€100/mo rent",
@@ -12727,8 +12978,9 @@
         "availability date unknown"
       ],
       "first_seen": "2026-12-30T11:41:51+00:00",
-      "last_seen": "2027-01-02T09:21:59+00:00",
-      "is_new": false
+      "last_seen": "2027-01-02T09:26:06+00:00",
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "198846070",
@@ -12768,7 +13020,8 @@
       ],
       "first_seen": "2026-12-29T05:02:24+00:00",
       "last_seen": "2026-12-29T05:15:04+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "198865404",
@@ -12809,7 +13062,8 @@
       ],
       "first_seen": "2026-12-29T05:02:24+00:00",
       "last_seen": "2026-12-29T05:15:04+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "198931536",
@@ -12896,7 +13150,8 @@
       ],
       "first_seen": "2026-12-29T23:21:47+00:00",
       "last_seen": "2026-12-31T00:32:08+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "198921885",
@@ -12947,7 +13202,8 @@
       ],
       "first_seen": "2026-12-29T17:12:11+00:00",
       "last_seen": "2026-12-30T14:30:12+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "198976126",
@@ -12979,7 +13235,7 @@
       "parking": true,
       "posted_at": "2026-12-31",
       "verified": true,
-      "verified_at": "2027-01-02T09:21:50+00:00",
+      "verified_at": "2027-01-02T09:25:56+00:00",
       "score": 29,
       "reasons": [
         "€600/mo rent",
@@ -12989,8 +13245,9 @@
         "availability date unknown"
       ],
       "first_seen": "2026-12-31T19:49:29+00:00",
-      "last_seen": "2027-01-02T09:21:59+00:00",
-      "is_new": false
+      "last_seen": "2027-01-02T09:26:06+00:00",
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "topnovinka-bezkonkurencna-ponuka-velkorysy-2-izbovy-byt-s-balkonom-a-wellness-fitness-v-raci",
@@ -13021,7 +13278,7 @@
       "parking": false,
       "posted_at": "2026-03-13",
       "verified": true,
-      "verified_at": "2027-01-02T09:18:07+00:00",
+      "verified_at": "2027-01-02T09:25:56+00:00",
       "score": 29,
       "reasons": [
         "€900/mo rent",
@@ -13032,8 +13289,9 @@
         "60 m²"
       ],
       "first_seen": "2027-01-02T07:41:50+00:00",
-      "last_seen": "2027-01-02T09:18:22+00:00",
-      "is_new": false
+      "last_seen": "2027-01-02T09:26:06+00:00",
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "1903442137337247",
@@ -13073,7 +13331,8 @@
       ],
       "first_seen": "2026-12-29T16:45:54+00:00",
       "last_seen": "2026-12-29T22:49:59+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "927050633138479",
@@ -13156,7 +13415,8 @@
       ],
       "first_seen": "2026-12-29T16:45:54+00:00",
       "last_seen": "2027-01-01T20:44:42+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "1514326673275002",
@@ -13198,7 +13458,8 @@
       ],
       "first_seen": "2026-12-29T16:45:54+00:00",
       "last_seen": "2026-12-30T23:28:43+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "1109766035333254",
@@ -13240,7 +13501,8 @@
       ],
       "first_seen": "2026-12-29T16:45:54+00:00",
       "last_seen": "2026-12-31T02:21:11+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "1857970968878111",
@@ -13282,7 +13544,8 @@
       ],
       "first_seen": "2026-12-29T16:45:54+00:00",
       "last_seen": "2027-01-01T20:44:42+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "946389178167809",
@@ -13324,7 +13587,8 @@
       ],
       "first_seen": "2026-12-29T17:58:33+00:00",
       "last_seen": "2027-01-01T20:44:42+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "1965728594868048",
@@ -13366,7 +13630,8 @@
       ],
       "first_seen": "2026-12-29T17:58:33+00:00",
       "last_seen": "2027-01-01T20:44:42+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "198958981",
@@ -13397,7 +13662,7 @@
       "parking": false,
       "posted_at": "2026-12-30",
       "verified": true,
-      "verified_at": "2027-01-02T09:21:50+00:00",
+      "verified_at": "2027-01-02T09:25:56+00:00",
       "score": 27,
       "reasons": [
         "€1/mo rent",
@@ -13407,8 +13672,9 @@
         "availability date unknown"
       ],
       "first_seen": "2026-12-30T23:43:59+00:00",
-      "last_seen": "2027-01-02T09:21:59+00:00",
-      "is_new": false
+      "last_seen": "2027-01-02T09:26:06+00:00",
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "198953823",
@@ -13450,7 +13716,8 @@
       ],
       "first_seen": "2026-12-30T23:43:59+00:00",
       "last_seen": "2026-12-31T02:48:08+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "39730855259834783",
@@ -13593,7 +13860,8 @@
       ],
       "first_seen": "2027-01-01T02:05:46+00:00",
       "last_seen": "2027-01-01T20:44:42+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "novinka-na-prenajom-skvely-byt-na-racianskej-ul",
@@ -13624,7 +13892,7 @@
       "parking": false,
       "posted_at": "2026-02-27",
       "verified": true,
-      "verified_at": "2027-01-02T09:18:07+00:00",
+      "verified_at": "2027-01-02T09:25:56+00:00",
       "score": 27,
       "reasons": [
         "€890/mo rent",
@@ -13635,8 +13903,9 @@
         "60 m²"
       ],
       "first_seen": "2027-01-02T08:21:35+00:00",
-      "last_seen": "2027-01-02T09:18:22+00:00",
-      "is_new": false
+      "last_seen": "2027-01-02T09:26:06+00:00",
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "30445065335182935",
@@ -13680,7 +13949,8 @@
       ],
       "first_seen": "2027-01-01T14:29:40+00:00",
       "last_seen": "2027-01-01T20:44:42+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "4547758358834306",
@@ -13723,7 +13993,8 @@
       ],
       "first_seen": "2026-12-29T16:45:54+00:00",
       "last_seen": "2027-01-01T20:44:42+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "2551193015358188",
@@ -13765,7 +14036,8 @@
       ],
       "first_seen": "2027-01-01T02:05:46+00:00",
       "last_seen": "2027-01-01T20:44:42+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "Ju6Ou7Oym6q",
@@ -13796,7 +14068,7 @@
       "parking": true,
       "posted_at": "2026-12-31T15:32:11.979Z",
       "verified": true,
-      "verified_at": "2027-01-02T09:21:50+00:00",
+      "verified_at": "2027-01-02T09:25:56+00:00",
       "score": 23,
       "reasons": [
         "€1000/mo rent",
@@ -13807,8 +14079,9 @@
         "54 m²"
       ],
       "first_seen": "2026-12-31T19:49:29+00:00",
-      "last_seen": "2027-01-02T09:21:59+00:00",
-      "is_new": false
+      "last_seen": "2027-01-02T09:26:06+00:00",
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "1436860491106324",
@@ -13850,7 +14123,8 @@
       ],
       "first_seen": "2026-12-29T16:45:54+00:00",
       "last_seen": "2027-01-01T02:05:46+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "1127832810184016",
@@ -13890,7 +14164,8 @@
       ],
       "first_seen": "2026-12-29T17:58:33+00:00",
       "last_seen": "2026-12-30T05:05:38+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "1146198138198697",
@@ -13932,7 +14207,8 @@
       ],
       "first_seen": "2026-12-29T16:45:54+00:00",
       "last_seen": "2027-01-01T20:44:42+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "1609934840520449",
@@ -13974,7 +14250,8 @@
       ],
       "first_seen": "2026-12-29T16:45:54+00:00",
       "last_seen": "2026-12-31T02:21:11+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "1128771789508311",
@@ -14016,7 +14293,8 @@
       ],
       "first_seen": "2026-12-29T16:45:54+00:00",
       "last_seen": "2027-01-01T20:44:42+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "4719301148347348",
@@ -14058,7 +14336,8 @@
       ],
       "first_seen": "2026-12-29T16:45:54+00:00",
       "last_seen": "2026-12-31T02:21:11+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "29186337441058883",
@@ -14100,7 +14379,8 @@
       ],
       "first_seen": "2026-12-29T16:45:54+00:00",
       "last_seen": "2027-01-01T20:44:42+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "29919109851014316",
@@ -14140,7 +14420,8 @@
       ],
       "first_seen": "2026-12-29T16:45:54+00:00",
       "last_seen": "2026-12-29T22:49:59+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "37272260185750623",
@@ -14182,7 +14463,8 @@
       ],
       "first_seen": "2026-12-29T16:45:54+00:00",
       "last_seen": "2026-12-31T02:21:11+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "26983262598022539",
@@ -14224,7 +14506,8 @@
       ],
       "first_seen": "2026-12-29T17:58:33+00:00",
       "last_seen": "2026-12-31T02:21:11+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "1438969835975323",
@@ -14266,7 +14549,8 @@
       ],
       "first_seen": "2026-12-29T18:08:04+00:00",
       "last_seen": "2026-12-31T02:21:11+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "1143659534893909",
@@ -14349,7 +14633,8 @@
       ],
       "first_seen": "2026-12-30T23:28:43+00:00",
       "last_seen": "2026-12-31T02:21:11+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "198830472",
@@ -14389,7 +14674,8 @@
       ],
       "first_seen": "2026-12-29T05:02:24+00:00",
       "last_seen": "2026-12-29T05:15:04+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "198296955",
@@ -14446,7 +14732,8 @@
       ],
       "first_seen": "2026-12-29T05:02:24+00:00",
       "last_seen": "2026-12-31T19:49:29+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "971235825950498",
@@ -14488,7 +14775,8 @@
       ],
       "first_seen": "2026-12-29T16:45:54+00:00",
       "last_seen": "2026-12-31T02:21:11+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "2370708337022206",
@@ -14530,7 +14818,8 @@
       ],
       "first_seen": "2026-12-29T16:45:54+00:00",
       "last_seen": "2027-01-01T20:44:42+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "1352084740428605",
@@ -14572,7 +14861,8 @@
       ],
       "first_seen": "2026-12-29T16:45:54+00:00",
       "last_seen": "2026-12-31T02:21:11+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "1039076955795952",
@@ -14614,7 +14904,8 @@
       ],
       "first_seen": "2026-12-29T16:45:54+00:00",
       "last_seen": "2026-12-30T23:28:43+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "27499292093031421",
@@ -14656,7 +14947,8 @@
       ],
       "first_seen": "2026-12-29T22:49:59+00:00",
       "last_seen": "2026-12-31T02:21:11+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "1771379914046000",
@@ -14698,7 +14990,8 @@
       ],
       "first_seen": "2026-12-29T16:45:54+00:00",
       "last_seen": "2026-12-31T02:21:11+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "1800943218698842",
@@ -14738,7 +15031,8 @@
       ],
       "first_seen": "2026-12-29T16:26:40+00:00",
       "last_seen": "2027-01-01T20:44:42+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "29718447177810768",
@@ -14778,7 +15072,8 @@
       ],
       "first_seen": "2026-12-29T16:26:40+00:00",
       "last_seen": "2027-01-01T14:29:40+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "1157570793589483",
@@ -14820,7 +15115,8 @@
       ],
       "first_seen": "2026-12-29T16:45:54+00:00",
       "last_seen": "2027-01-01T20:44:42+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "902377782418529",
@@ -14860,7 +15156,8 @@
       ],
       "first_seen": "2026-12-29T16:45:54+00:00",
       "last_seen": "2026-12-29T22:49:59+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "1553987960094671",
@@ -14900,7 +15197,8 @@
       ],
       "first_seen": "2026-12-29T16:45:54+00:00",
       "last_seen": "2026-12-29T22:49:59+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "1594611132293482",
@@ -14942,7 +15240,8 @@
       ],
       "first_seen": "2026-12-29T16:45:54+00:00",
       "last_seen": "2026-12-31T02:21:11+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "1791256841981845",
@@ -14984,7 +15283,8 @@
       ],
       "first_seen": "2026-12-29T16:45:54+00:00",
       "last_seen": "2027-01-01T20:44:42+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "3054052311634117",
@@ -15067,7 +15367,8 @@
       ],
       "first_seen": "2026-12-29T16:45:54+00:00",
       "last_seen": "2026-12-30T23:28:43+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "1656837849181615",
@@ -15150,7 +15451,8 @@
       ],
       "first_seen": "2026-12-29T16:45:54+00:00",
       "last_seen": "2026-12-31T02:21:11+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "1184957940714682",
@@ -15192,7 +15494,8 @@
       ],
       "first_seen": "2026-12-29T16:45:54+00:00",
       "last_seen": "2027-01-01T20:44:42+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "1711780300365463",
@@ -15234,7 +15537,8 @@
       ],
       "first_seen": "2026-12-29T16:45:54+00:00",
       "last_seen": "2027-01-01T20:44:42+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "949016994923034",
@@ -15276,7 +15580,8 @@
       ],
       "first_seen": "2026-12-29T16:45:54+00:00",
       "last_seen": "2026-12-31T02:21:11+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "1824483418865648",
@@ -15318,7 +15623,8 @@
       ],
       "first_seen": "2026-12-29T16:45:54+00:00",
       "last_seen": "2027-01-01T20:44:42+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "1708192423839619",
@@ -15360,7 +15666,8 @@
       ],
       "first_seen": "2026-12-29T16:45:54+00:00",
       "last_seen": "2026-12-31T02:21:11+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "1507788404427630",
@@ -15400,7 +15707,8 @@
       ],
       "first_seen": "2026-12-29T16:45:54+00:00",
       "last_seen": "2026-12-29T22:49:59+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "1653861879774729",
@@ -15442,7 +15750,8 @@
       ],
       "first_seen": "2026-12-29T16:45:54+00:00",
       "last_seen": "2027-01-01T20:44:42+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "2992825591068751",
@@ -15484,7 +15793,8 @@
       ],
       "first_seen": "2026-12-29T16:45:54+00:00",
       "last_seen": "2026-12-31T02:21:11+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "1128178396809190",
@@ -15526,7 +15836,8 @@
       ],
       "first_seen": "2026-12-29T16:45:54+00:00",
       "last_seen": "2027-01-01T20:44:42+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "1202497165645191",
@@ -15568,7 +15879,8 @@
       ],
       "first_seen": "2026-12-29T16:45:54+00:00",
       "last_seen": "2026-12-31T02:21:11+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "1806831257829743",
@@ -15610,7 +15922,8 @@
       ],
       "first_seen": "2026-12-29T16:45:54+00:00",
       "last_seen": "2027-01-01T20:44:42+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "2042611479726872",
@@ -15652,7 +15965,8 @@
       ],
       "first_seen": "2026-12-29T16:45:54+00:00",
       "last_seen": "2027-01-01T20:44:42+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "1117459741051870",
@@ -15694,7 +16008,8 @@
       ],
       "first_seen": "2026-12-29T16:45:54+00:00",
       "last_seen": "2027-01-01T20:44:42+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "1818354629130830",
@@ -15736,7 +16051,8 @@
       ],
       "first_seen": "2026-12-29T16:45:54+00:00",
       "last_seen": "2026-12-31T02:21:11+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "1561031192707324",
@@ -15776,7 +16092,8 @@
       ],
       "first_seen": "2026-12-29T17:58:33+00:00",
       "last_seen": "2026-12-30T05:05:38+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "1430536175330198",
@@ -15818,7 +16135,8 @@
       ],
       "first_seen": "2026-12-29T17:58:33+00:00",
       "last_seen": "2027-01-01T20:44:42+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "1659804435742681",
@@ -15858,7 +16176,8 @@
       ],
       "first_seen": "2026-12-29T17:58:33+00:00",
       "last_seen": "2026-12-29T22:49:59+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "1440709287930055",
@@ -15941,7 +16260,8 @@
       ],
       "first_seen": "2026-12-29T17:58:33+00:00",
       "last_seen": "2027-01-01T20:44:42+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "36641464965497373",
@@ -15981,7 +16301,8 @@
       ],
       "first_seen": "2026-12-29T17:58:33+00:00",
       "last_seen": "2026-12-29T22:49:59+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "1906455054547518",
@@ -16021,7 +16342,8 @@
       ],
       "first_seen": "2026-12-29T17:58:33+00:00",
       "last_seen": "2026-12-29T18:08:04+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "2432735144249557",
@@ -16063,7 +16385,8 @@
       ],
       "first_seen": "2026-12-29T17:58:33+00:00",
       "last_seen": "2027-01-01T20:44:42+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "1109064631492049",
@@ -16105,7 +16428,8 @@
       ],
       "first_seen": "2026-12-29T18:08:04+00:00",
       "last_seen": "2026-12-31T02:21:11+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "1506929514886389",
@@ -16147,7 +16471,8 @@
       ],
       "first_seen": "2026-12-29T18:08:04+00:00",
       "last_seen": "2027-01-01T20:44:42+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "2769059213550642",
@@ -16189,7 +16514,8 @@
       ],
       "first_seen": "2026-12-29T22:49:59+00:00",
       "last_seen": "2027-01-01T20:44:42+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "29067222796303911",
@@ -16231,7 +16557,8 @@
       ],
       "first_seen": "2026-12-30T05:05:38+00:00",
       "last_seen": "2027-01-01T20:44:42+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "1664966344979668",
@@ -16355,7 +16682,8 @@
       ],
       "first_seen": "2026-12-30T14:10:19+00:00",
       "last_seen": "2027-01-01T01:56:35+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "1152654724195095",
@@ -16397,7 +16725,8 @@
       ],
       "first_seen": "2026-12-30T23:28:43+00:00",
       "last_seen": "2026-12-31T02:21:11+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "1505316388460576",
@@ -16439,7 +16768,8 @@
       ],
       "first_seen": "2026-12-30T23:28:43+00:00",
       "last_seen": "2026-12-31T02:21:11+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "1100529539360894",
@@ -16654,7 +16984,8 @@
       ],
       "first_seen": "2027-01-01T02:05:46+00:00",
       "last_seen": "2027-01-01T20:44:42+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "1407684401394189",
@@ -16696,7 +17027,8 @@
       ],
       "first_seen": "2027-01-01T02:05:46+00:00",
       "last_seen": "2027-01-01T20:44:42+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "3928267160655003",
@@ -16736,7 +17068,8 @@
       ],
       "first_seen": "2027-01-01T02:05:46+00:00",
       "last_seen": "2027-01-01T20:44:42+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "1300760505590212",
@@ -16778,7 +17111,8 @@
       ],
       "first_seen": "2027-01-01T02:05:46+00:00",
       "last_seen": "2027-01-01T20:44:42+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "2232817503967229",
@@ -16820,7 +17154,8 @@
       ],
       "first_seen": "2027-01-01T02:05:46+00:00",
       "last_seen": "2027-01-01T20:44:42+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "1735344101641106",
@@ -16862,7 +17197,8 @@
       ],
       "first_seen": "2027-01-01T02:05:46+00:00",
       "last_seen": "2027-01-01T20:44:42+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "2046720482675464",
@@ -16904,7 +17240,8 @@
       ],
       "first_seen": "2027-01-01T02:05:46+00:00",
       "last_seen": "2027-01-01T20:44:42+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "29751608637821836",
@@ -16944,7 +17281,8 @@
       ],
       "first_seen": "2027-01-01T14:29:40+00:00",
       "last_seen": "2027-01-01T20:44:42+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "1455127186781088",
@@ -16986,7 +17324,8 @@
       ],
       "first_seen": "2026-12-29T16:45:54+00:00",
       "last_seen": "2027-01-01T20:44:42+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "1641797563706086",
@@ -17028,7 +17367,8 @@
       ],
       "first_seen": "2026-12-29T16:45:54+00:00",
       "last_seen": "2026-12-31T02:21:11+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "1049193014383870",
@@ -17070,7 +17410,8 @@
       ],
       "first_seen": "2026-12-29T16:45:54+00:00",
       "last_seen": "2026-12-31T02:21:11+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "1150472954603978",
@@ -17112,7 +17453,8 @@
       ],
       "first_seen": "2026-12-29T16:45:54+00:00",
       "last_seen": "2027-01-01T20:44:42+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "1806531503602308",
@@ -17154,7 +17496,8 @@
       ],
       "first_seen": "2026-12-29T16:45:54+00:00",
       "last_seen": "2027-01-01T20:44:42+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "2311929922681597",
@@ -17196,7 +17539,8 @@
       ],
       "first_seen": "2027-01-01T02:05:46+00:00",
       "last_seen": "2027-01-01T20:44:42+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "1150116407908771",
@@ -17238,7 +17582,8 @@
       ],
       "first_seen": "2027-01-01T02:05:46+00:00",
       "last_seen": "2027-01-01T20:44:42+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "1991864571508493",
@@ -17280,7 +17625,8 @@
       ],
       "first_seen": "2027-01-01T02:05:46+00:00",
       "last_seen": "2027-01-01T20:44:42+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "4816361928591887",
@@ -17322,7 +17668,8 @@
       ],
       "first_seen": "2027-01-01T02:05:46+00:00",
       "last_seen": "2027-01-01T20:44:42+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "29164816943149126",
@@ -17364,7 +17711,8 @@
       ],
       "first_seen": "2026-12-29T16:45:54+00:00",
       "last_seen": "2027-01-01T20:44:42+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "2069477813658796",
@@ -17406,7 +17754,8 @@
       ],
       "first_seen": "2026-12-29T16:45:54+00:00",
       "last_seen": "2026-12-31T02:21:11+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "1064079506101211",
@@ -17448,7 +17797,8 @@
       ],
       "first_seen": "2026-12-30T23:28:43+00:00",
       "last_seen": "2026-12-31T02:21:11+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     },
     {
       "id": "1598679198072159",
@@ -17490,7 +17840,8 @@
       ],
       "first_seen": "2027-01-01T02:05:46+00:00",
       "last_seen": "2027-01-01T20:44:42+00:00",
-      "is_new": false
+      "is_new": false,
+      "notified_at": null
     }
   ]
 }
