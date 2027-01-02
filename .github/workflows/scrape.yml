@@ -54,6 +54,7 @@ jobs:
       - name: Commit refreshed data
         env:
           FORUM_PROXY_URL: ${{ secrets.FORUM_PROXY_URL }}
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -119,6 +120,24 @@ jobs:
                 sleep 5
               fi
             done
+
+            # Notify only now that the scrape commit is on main: the
+            # run itself stored without notifying, so an overlapping
+            # run cannot both claim the same flat. Claims
+            # (notified_at) are written back and pushed as their own
+            # commit; a failure here leaves listings pending for the
+            # next run instead of failing the scrape.
+            if python scripts/notify_pending.py; then
+              git add data/listings.json docs
+              if ! git diff --cached --quiet; then
+                git commit -m "Notify new listings ($(date -u +%Y-%m-%dT%H:%M:%SZ))"
+                if ! push_data; then
+                  echo "::warning::Notification claim push failed; next run will retry pending notifications."
+                fi
+              fi
+            else
+              echo "::warning::notify_pending failed; listings remain pending for the next run."
+            fi
           fi
 
       # Post follow-up messages in Discord forum threads for saved

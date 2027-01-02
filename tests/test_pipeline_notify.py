@@ -89,6 +89,23 @@ def test_only_new_keys_notify_and_rerun_is_silent(tmp_path, monkeypatch):
     assert notified == []
 
 
+def test_default_run_stores_without_notifying(tmp_path, monkeypatch):
+    # Production entry points use the default (no immediate notify):
+    # the store gains the listing, the summary reports new_keys, and
+    # notification happens later via notify_pending after the push.
+    def boom(*args, **kwargs):
+        raise AssertionError("run_search must not notify by default")
+
+    monkeypatch.setattr("app.pipeline.notify_discord", boom)
+    result = run_search(
+        config=_make_config(),
+        listings_path=tmp_path / "listings.json",
+        scrapers=[FakeScraper([("bazos", "1")])],
+    )
+    assert result["new"] == 1 and result["new_keys"] == ["bazos:1"]
+    assert result["notified"] == 0
+
+
 def test_same_bare_id_from_another_source_is_new(tmp_path, monkeypatch):
     _run(tmp_path, [("bazos", "1")], monkeypatch)
     result, notified = _run(tmp_path, [("bazos", "1"), ("reality", "1")], monkeypatch)

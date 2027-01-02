@@ -180,22 +180,22 @@ def _send_ping(client: httpx.Client, url: str, sent_listings: list[Listing]) -> 
     )
 
 
-def notify_discord(
+def notify_discord_detailed(
     listings: list[Listing],
     max_per_run: int | None = None,
     webhook_url: str | None = None,
-) -> int:
+) -> list[Listing]:
     """Send one silent message per listing, then one ``@everyone`` ping.
 
-    Returns the number of offer messages sent (the ping is not counted).
-    ``max_per_run`` caps how many listings are posted; ``None`` or a
-    value <= 0 means no cap (all new offers). No ping is sent if no
-    offer posted successfully.
+    Returns the listings whose offer message was actually sent (the
+    ping is not counted). ``max_per_run`` caps how many listings are
+    posted; ``None`` or a value <= 0 means no cap (all new offers).
+    No ping is sent if no offer posted successfully.
     """
 
     url = webhook_url or os.environ.get("DISCORD_WEBHOOK_URL", "").strip()
     if not url or not listings:
-        return 0
+        return []
     selected = listings if max_per_run is None or max_per_run <= 0 else listings[:max_per_run]
     sent_listings: list[Listing] = []
     with httpx.Client(timeout=15) as client:
@@ -204,7 +204,17 @@ def notify_discord(
                 sent_listings.append(item)
         if sent_listings:
             _send_ping(client, url, sent_listings)
-    return len(sent_listings)
+    return sent_listings
+
+
+def notify_discord(
+    listings: list[Listing],
+    max_per_run: int | None = None,
+    webhook_url: str | None = None,
+) -> int:
+    """Send new listings to Discord and return how many offers were sent."""
+
+    return len(notify_discord_detailed(listings, max_per_run, webhook_url))
 
 
 def notify_scraper_errors(errors: list[str], webhook_url: str | None = None) -> bool:

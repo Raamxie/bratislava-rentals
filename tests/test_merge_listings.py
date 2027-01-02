@@ -317,6 +317,15 @@ def test_merge_both_added_conflicting_price_without_first_seen_does_not_crash():
     assert merged["listings"][0]["price"] == 720.0  # fresher last_seen
 
 
+def test_merge_notified_at_takes_the_later_claim():
+    base = _payload(_rec(notified_at=None))
+    local = _payload(_rec(notified_at="2027-01-02T09:30:00+00:00", is_new=False))
+    remote = _payload(_rec(notified_at="2027-01-02T09:00:00+00:00", is_new=False))
+    merged = merge_listings.merge_payloads(base, local, remote)
+    assert merged["listings"][0]["notified_at"] == "2027-01-02T09:30:00+00:00"
+    assert merged["listings"][0]["is_new"] is False
+
+
 def test_merge_both_added_distinct_keys_are_both_kept():
     merged = merge_listings.merge_payloads(
         _payload(), _payload(_bazos()), _payload(_bazos(id="199012694")))

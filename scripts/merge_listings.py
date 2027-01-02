@@ -51,7 +51,7 @@ from app.scraper.topreality import detail_slug as _topreality_detail_slug  # noq
 
 _MISSING = object()
 # Fields where the later timestamp is the fresher fact (first_seen: earlier).
-_MAX_TS = {"last_seen", "verified_at", "posted_at", "available_from"}
+_MAX_TS = {"last_seen", "verified_at", "posted_at", "available_from", "notified_at"}
 _MIN_TS = {"first_seen"}
 # ``app.models.Listing`` requires these (no defaults); a merged record
 # without them cannot be loaded by the dashboard at all.

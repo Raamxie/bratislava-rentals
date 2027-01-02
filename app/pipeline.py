@@ -81,18 +81,23 @@ def default_scrapers(config: AppConfig) -> list:
 def run_search(
     config: AppConfig | None = None,
     listings_path: str | Path = DEFAULT_LISTINGS_PATH,
-    notify: bool | None = None,
+    notify: bool = False,
     scrapers: list | None = None,
 ) -> dict:
-    """Run all scrapers, keep matches, persist them, notify on new ones.
+    """Run all scrapers, keep matches, persist them, optionally notify.
 
-    A failing source is reported in the summary but does not abort the
-    whole run. Returns a JSON-serialisable summary dict.
+    Notification is off by default: production entry points store the
+    run first and notify via ``app.notify_pending`` only after the
+    store has been pushed, so overlapping runs cannot both notify the
+    same flat. ``notify=True`` keeps the legacy in-run notification
+    for tests and manual use. A failing source is reported in the
+    summary but does not abort the whole run. Returns a
+    JSON-serialisable summary dict, including ``new_keys``.
     """
 
     config = config or load_config()
     scrapers = scrapers if scrapers is not None else default_scrapers(config)
-    do_notify = config.discord_enabled if notify is None else notify
+    do_notify = notify
 
     fetched: list[Listing] = []
     errors: list[str] = []
@@ -196,6 +201,7 @@ def run_search(
         "fetched": len(fetched),
         "kept": len(scored),
         "new": len(new_keys),
+        "new_keys": new_keys,
         "notified": notified,
         "verified": checked,
         "dead_removed": dead,

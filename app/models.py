@@ -41,6 +41,7 @@ class Listing:
     first_seen: str | None = None
     last_seen: str | None = None
     is_new: bool = False
+    notified_at: str | None = None  # ISO datetime the Discord notification went out; None = still pending
 
     @property
     def key(self) -> str:

@@ -30,6 +30,26 @@ def test_merge_returns_source_qualified_keys(tmp_path):
     assert len(payload["listings"]) == 2
 
 
+def test_new_listing_starts_unnotified_and_refresh_preserves_claim(tmp_path):
+    path = tmp_path / "listings.json"
+    payload, new_keys = merge_listings({"updated_at": None, "listings": []},
+                                       [_listing("1")], path)
+    assert new_keys == ["bazos:1"]
+    assert payload["listings"][0]["is_new"] is True
+    assert payload["listings"][0]["notified_at"] is None
+
+    # Claim the notification, then refresh the same key: the claim
+    # must survive, or notify_pending would send it again.
+    claimed = _listing("1").to_dict()
+    claimed.update(is_new=False, notified_at="2027-01-02T09:30:00+00:00")
+    payload, new_keys = merge_listings(
+        {"updated_at": None, "listings": [claimed]}, [_listing("1", price=810.0)], path)
+    assert new_keys == []
+    assert payload["listings"][0]["is_new"] is False
+    assert payload["listings"][0]["notified_at"] == "2027-01-02T09:30:00+00:00"
+    assert payload["listings"][0]["price"] == 810.0
+
+
 def test_merge_prunes_dead_keys(tmp_path):
     path = tmp_path / "listings.json"
     existing = {

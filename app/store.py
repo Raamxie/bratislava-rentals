@@ -77,11 +77,16 @@ def merge_listings(
             listing.first_seen = now
             listing.last_seen = now
             listing.is_new = True
+            listing.notified_at = None
             new_keys.append(listing.key)
         else:
             listing.first_seen = previous.get("first_seen") or now
             listing.last_seen = now
             listing.is_new = False
+            # Carry the notification claim over: the fresh record
+            # overwrites the stored one below, so without this every
+            # refresh would look un-notified again.
+            listing.notified_at = previous.get("notified_at")
         by_key[listing.key] = listing.to_dict()
 
     payload = {"updated_at": now, "listings": sorted(by_key.values(), key=lambda item: -item.get("score", 0))}

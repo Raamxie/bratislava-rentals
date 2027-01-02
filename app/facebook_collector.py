@@ -572,7 +572,7 @@ def run_collector(
     listings_path: str | Path = DEFAULT_LISTINGS_PATH,
     *,
     groups: list[str] | None = None,
-    notify: bool | None = None,
+    notify: bool = False,
     scroll_steps: int = 15,
     headless: bool = False,
     profile_dir: str | Path = DEFAULT_PROFILE_DIR,
@@ -596,7 +596,7 @@ def run_collector(
     # Explicit empty list = groups skipped (e.g. Marketplace-only run).
     group_urls = config.facebook_groups if groups is None else groups
     if not group_urls and not marketplace:
-        return {"fetched": 0, "kept": 0, "new": 0, "notified": 0,
+        return {"fetched": 0, "kept": 0, "new": 0, "new_keys": [], "notified": 0,
                 "total_stored": len(load_listings(listings_path).get("listings", [])),
                 "errors": ["No Facebook groups configured."]}
 
@@ -695,7 +695,9 @@ def run_collector(
     )
     new_set = set(new_keys)
     notified = 0
-    if (config.discord_enabled if notify is None else notify) and new_set:
+    # Off by default, mirroring run_search: run_facebook.bat notifies
+    # via app.notify_pending after the collection has been pushed.
+    if notify and new_set:
         notified = notify_discord(
             [item for item in scored if item.key in new_set],
             max_per_run=config.discord_max_per_run,
@@ -710,6 +712,7 @@ def run_collector(
         "fetched": len(fetched),
         "kept": len(scored),
         "new": len(new_keys),
+        "new_keys": new_keys,
         "notified": notified,
         "total_stored": len(payload["listings"]),
         "updated_at": payload["updated_at"],

@@ -131,6 +131,30 @@ if errorlevel 1 (
     exit /b 1
 )
 
+REM Notify only now that the collection is pushed (see
+REM scripts/notify_pending.py). Pull first so a cloud commit landing
+REM in between is not overwritten by the claim commit.
+git pull --rebase origin main
+if errorlevel 1 (
+    if exist ".git\rebase-merge" git rebase --abort
+    echo Notification deferred: pull failed. Run this file again.
+    pause
+    exit /b 1
+)
+"%PY%" scripts\notify_pending.py
+if errorlevel 1 (
+    echo Notification failed - listings stay pending for the next run.
+) else (
+    "%PY%" scripts\build_static.py
+    git add data\listings.json docs
+    git diff --cached --quiet
+    if errorlevel 1 (
+        git commit -m "Notify new listings"
+        git push origin main
+        if errorlevel 1 echo Notification claim push failed - listings stay pending for the next run.
+    )
+)
+
 echo.
 echo Done. GitHub Actions will re-scrape and refresh the live site.
 pause

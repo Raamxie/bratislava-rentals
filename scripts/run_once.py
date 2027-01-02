@@ -21,7 +21,10 @@ load_dotenv(PROJECT_ROOT / ".env")
 
 
 def main() -> int:
-    result = run_search()
+    # Never notify here: the workflow notifies via
+    # scripts/notify_pending.py only after this run's commit has been
+    # pushed, so overlapping runs cannot both notify the same flat.
+    result = run_search(notify=False)
     print(json.dumps(result, indent=2, ensure_ascii=False))
     return 0 if not result["errors"] else 1
 
