@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T10:22:33+00:00",
+  "updated_at": "2027-01-02T10:22:35+00:00",
   "listings": [
     {
       "id": "198992110",
@@ -1692,8 +1692,8 @@
       ],
       "first_seen": "2027-01-02T10:22:33+00:00",
       "last_seen": "2027-01-02T10:22:33+00:00",
-      "is_new": true,
-      "notified_at": null
+      "is_new": false,
+      "notified_at": "2027-01-02T10:22:35+00:00"
     },
     {
       "id": "Jup4XZXzhHJ",
