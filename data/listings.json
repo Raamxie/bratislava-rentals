@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T09:56:40+00:00",
+  "updated_at": "2027-01-02T09:56:43+00:00",
   "listings": [
     {
       "id": "198992110",
@@ -2352,8 +2352,8 @@
       ],
       "first_seen": "2027-01-02T09:56:40+00:00",
       "last_seen": "2027-01-02T09:56:40+00:00",
-      "is_new": true,
-      "notified_at": null
+      "is_new": false,
+      "notified_at": "2027-01-02T09:56:43+00:00"
     },
     {
       "id": "JubL6FDysty",
@@ -13481,8 +13481,8 @@
       ],
       "first_seen": "2027-01-02T09:56:40+00:00",
       "last_seen": "2027-01-02T09:56:40+00:00",
-      "is_new": true,
-      "notified_at": null
+      "is_new": false,
+      "notified_at": "2027-01-02T09:56:43+00:00"
     },
     {
       "id": "1903442137337247",
