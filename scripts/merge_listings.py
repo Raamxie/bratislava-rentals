@@ -21,7 +21,10 @@ generated versions semantically instead:
 * if both sides changed a field, timestamps take the later value
   (``first_seen`` takes the earlier), ``image_url`` takes the side with
   the fresher ``last_seen`` (Facebook signed URLs rotate), and anything
-  else aborts loudly so a human can decide.
+  else aborts loudly so a human can decide;
+* a key added independently on both sides (not in base) is
+  field-merged the same way, so overlapping runs discovering the same
+  listing do not reset ``first_seen`` and re-notify it.
 
 Usage:
     py scripts/merge_listings.py BASE_REF LOCAL_REF REMOTE_REF [OUT_PATH]
@@ -123,9 +126,23 @@ def merge_record(key: str, base: dict | None, local: dict | None,
         elif lv == rv:
             value = lv
         elif field in _MAX_TS:
-            value = max(v for v in (lv, rv) if v is not _MISSING)
+            values = [v for v in (lv, rv) if v is not _MISSING and v is not None]
+            value = max(values) if values else None
         elif field in _MIN_TS:
-            value = min(v for v in (lv, rv) if v is not _MISSING)
+            values = [v for v in (lv, rv) if v is not _MISSING and v is not None]
+            value = min(values) if values else None
+        elif field == "is_new":
+            # Already notified on either side => not new again.
+            present = [v for v in (lv, rv) if v is not _MISSING]
+            value = all(present) if present else _MISSING
+        elif field == "verified":
+            present = [v for v in (lv, rv) if v is not _MISSING]
+            if True in present:
+                value = True
+            elif False in present:
+                value = False
+            else:
+                value = present[0] if present else _MISSING
         elif field == "image_url":
             # Signed Facebook URLs: keep the one from the fresher scrape.
             value = lv if ((local or {}).get("last_seen") or "") >= \
@@ -166,6 +183,49 @@ def _canonicalize_topreality_records(records: list[dict]) -> list[dict]:
     return list(by_key.values())
 
 
+def _merge_both_added(key: str, local: dict, remote: dict) -> dict:
+    """Merge a key added independently on both sides (not in base).
+
+    Two overlapping runs can discover the same listing minutes apart.
+    Keeping the local copy wholesale (the old behaviour) reset
+    ``first_seen`` to the later run, so the next pipeline run saw the
+    listing as brand new and re-notified it. Field-merge instead:
+    timestamps take the later value except ``first_seen``, which
+    takes the earlier. If a non-timestamp field genuinely conflicts
+    (e.g. one run enriched the detail page), keep the fresher
+    ``last_seen`` record but still preserve the earliest
+    ``first_seen``.
+    """
+
+    try:
+        return merge_record(key, None, local, remote)
+    except ValueError:
+        # Genuine non-timestamp conflict: keep the fresher record,
+        # but never let it resurrect an earlier discovery or lose
+        # notification/verification facts the other side already had.
+        fresher = local if (local.get("last_seen") or "") >= \
+            (remote.get("last_seen") or "") else remote
+        out = dict(fresher)
+        for field in _MAX_TS:
+            values = [rec.get(field) for rec in (local, remote) if rec.get(field)]
+            if values:
+                out[field] = max(values)
+        earliest = [rec.get("first_seen") for rec in (local, remote)
+                    if rec.get("first_seen")]
+        if earliest:
+            out["first_seen"] = min(earliest)
+        if any("is_new" in rec for rec in (local, remote)):
+            out["is_new"] = all(rec["is_new"] for rec in (local, remote)
+                                 if "is_new" in rec)
+        present_verified = [rec["verified"] for rec in (local, remote)
+                            if "verified" in rec]
+        if True in present_verified:
+            out["verified"] = True
+        elif False in present_verified:
+            out["verified"] = False
+        return out
+
+
 def merge_payloads(base: dict, local: dict, remote: dict) -> dict:
     """Merge three parsed listings payloads into one."""
     b, l, r = _by_key(base), _by_key(local), _by_key(remote)
@@ -176,6 +236,8 @@ def merge_payloads(base: dict, local: dict, remote: dict) -> dict:
     for key in ordered:
         if key in b and key in l and key in r:
             merged[key] = merge_record(key, b[key], l[key], r[key])
+        elif key in l and key in r:
+            merged[key] = _merge_both_added(key, l[key], r[key])
         elif key in b:
             # In base but missing on one side (or both): that side
             # pruned it deliberately -- deletion wins, see module

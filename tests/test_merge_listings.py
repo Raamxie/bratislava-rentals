@@ -218,6 +218,112 @@ def test_merge_shared_topreality_key_keeps_one_sided_field_change():
     assert merged["listings"][0]["is_new"] is False
 
 
+def _bazos(**overrides):
+    rec = _rec(
+        source="bazos", id="199012693",
+        title="2-izbový byt s parkovacím miestom – Ovocné Sady",
+        url="https://reality.bazos.sk/inzerat/199012693/"
+            "2-izbovy-byt-s-parkovacim-miestom-ovocne-sady.php",
+        price=720.0, area=47.0, score=95,
+        image_url="https://www.bazos.sk/img/1/693/199012693.jpg",
+        verified=True,
+        first_seen="2027-01-02T08:58:16+00:00",
+        last_seen="2027-01-02T08:58:16+00:00",
+        verified_at="2027-01-02T08:58:03+00:00",
+    )
+    rec.update(overrides)
+    return rec
+
+
+def test_merge_both_added_same_key_keeps_earliest_first_seen():
+    # Regression for the 2027-01-02T09:02Z commit: two overlapping
+    # runs both discovered bazos:199012693 minutes apart. The old
+    # union kept the local copy wholesale, resetting first_seen to
+    # 09:02 and re-notifying it. The merge must keep one entry with
+    # the earliest first_seen and the latest activity timestamps.
+    local = _payload(_bazos(first_seen="2027-01-02T09:02:11+00:00",
+                            last_seen="2027-01-02T09:02:11+00:00",
+                            verified_at="2027-01-02T09:01:57+00:00"))
+    remote = _payload(_bazos())
+    merged = merge_listings.merge_payloads(_payload(), local, remote)
+    assert len(merged["listings"]) == 1
+    entry = merged["listings"][0]
+    assert entry["id"] == "199012693"
+    assert entry["first_seen"] == "2027-01-02T08:58:16+00:00"
+    assert entry["last_seen"] == "2027-01-02T09:02:11+00:00"
+    assert entry["verified_at"] == "2027-01-02T09:01:57+00:00"
+    assert entry["is_new"] is True
+
+
+def test_merge_both_added_earliest_first_seen_regardless_of_side():
+    local = _payload(_bazos())
+    remote = _payload(_bazos(first_seen="2027-01-02T09:02:11+00:00",
+                             last_seen="2027-01-02T09:02:11+00:00",
+                             verified_at="2027-01-02T09:01:57+00:00"))
+    merged = merge_listings.merge_payloads(_payload(), local, remote)
+    assert len(merged["listings"]) == 1
+    assert merged["listings"][0]["first_seen"] == "2027-01-02T08:58:16+00:00"
+    assert merged["listings"][0]["last_seen"] == "2027-01-02T09:02:11+00:00"
+
+
+def test_merge_both_added_preserves_one_sided_fields():
+    local = _bazos(rooms=2, district="Nové Mesto")
+    remote = _bazos()  # no rooms/district keys at all
+    merged = merge_listings.merge_payloads(_payload(), _payload(local), _payload(remote))
+    assert len(merged["listings"]) == 1
+    assert merged["listings"][0]["rooms"] == 2
+    assert merged["listings"][0]["district"] == "Nové Mesto"
+
+
+def test_merge_both_added_conflicting_field_keeps_fresher_record():
+    # One run enriched the detail page (different price). Keep the
+    # fresher record's fields but never lose the earliest discovery.
+    local = _bazos(price=720.0, first_seen="2027-01-02T09:02:11+00:00",
+                   last_seen="2027-01-02T09:02:11+00:00")
+    remote = _bazos(price=730.0)
+    merged = merge_listings.merge_payloads(_payload(), _payload(local), _payload(remote))
+    assert len(merged["listings"]) == 1
+    assert merged["listings"][0]["price"] == 720.0
+    assert merged["listings"][0]["first_seen"] == "2027-01-02T08:58:16+00:00"
+
+
+def test_merge_both_added_is_new_false_on_either_side_wins():
+    # The first run already notified it (is_new False); the second
+    # run, starting from an older store, marked it new again. The
+    # merged entry must not be treated as new.
+    local = _bazos(is_new=True, first_seen="2027-01-02T09:02:11+00:00",
+                   last_seen="2027-01-02T09:02:11+00:00")
+    remote = _bazos(is_new=False)
+    merged = merge_listings.merge_payloads(_payload(), _payload(local), _payload(remote))
+    assert merged["listings"][0]["is_new"] is False
+    assert merged["listings"][0]["first_seen"] == "2027-01-02T08:58:16+00:00"
+
+
+def test_merge_both_added_verified_true_on_either_side_wins():
+    local = _bazos(verified=True, verified_at="2027-01-02T08:58:03+00:00",
+                   first_seen="2027-01-02T09:02:11+00:00",
+                   last_seen="2027-01-02T09:02:11+00:00")
+    remote = _bazos(verified=None, verified_at=None)
+    merged = merge_listings.merge_payloads(_payload(), _payload(local), _payload(remote))
+    assert merged["listings"][0]["verified"] is True
+    assert merged["listings"][0]["verified_at"] == "2027-01-02T08:58:03+00:00"
+
+
+def test_merge_both_added_conflicting_price_without_first_seen_does_not_crash():
+    local = _bazos(price=720.0, first_seen=None, last_seen="2027-01-02T09:02:11+00:00")
+    remote = _bazos(price=730.0, first_seen=None)
+    merged = merge_listings.merge_payloads(_payload(), _payload(local), _payload(remote))
+    assert len(merged["listings"]) == 1
+    assert merged["listings"][0]["price"] == 720.0  # fresher last_seen
+
+
+def test_merge_both_added_distinct_keys_are_both_kept():
+    merged = merge_listings.merge_payloads(
+        _payload(), _payload(_bazos()), _payload(_bazos(id="199012694")))
+    assert {(x["source"], x["id"]) for x in merged["listings"]} == {
+        ("bazos", "199012693"), ("bazos", "199012694")}
+
+
 def test_merge_payloads_rejects_record_missing_required_fields():
     # A one-sided new record copied as-is must not be written if the
     # dashboard could not load it.
