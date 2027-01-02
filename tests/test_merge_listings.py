@@ -103,6 +103,40 @@ def test_merge_record_with_missing_side_aborts_instead_of_stubbing():
             raise AssertionError("expected ValueError for deleted key")
 
 
+def _topreality(**overrides):
+    rec = _rec(source="topreality", id="9445519",
+               title="PRENÁJOM | Priestranný 2-izbový byt … Fialová",
+               url="https://www.topreality.sk/prenajom-priestranny-2-izbovy-byt-"
+                   "s-balkonom-klimatizaciou-a-garazovym-statim-slnecnice-fialova-r9445519.html",
+               price=800.0, area=59.0, score=34)
+    rec.update(overrides)
+    return rec
+
+
+def test_merge_collapses_topreality_numeric_and_slug_copies():
+    # Regression for the 2027-01-02T08:45Z bot commit: two overlapping
+    # runs added the same flat, one under the pre-fix numeric id and
+    # one under the post-fix slug id. The union must emit one slug
+    # entry, keeping the earliest first_seen.
+    slug = ("prenajom-priestranny-2-izbovy-byt-s-balkonom-klimatizaciou-"
+            "a-garazovym-statim-slnecnice-fialova")
+    base = _payload()
+    local = _payload(_topreality(first_seen="2027-01-02T08:41:36+00:00",
+                                 last_seen="2027-01-02T08:41:36+00:00"))
+    remote = _payload(_topreality(id=slug, first_seen="2027-01-02T08:45:40+00:00",
+                                  last_seen="2027-01-02T08:45:40+00:00"))
+    merged = merge_listings.merge_payloads(base, local, remote)
+    assert len(merged["listings"]) == 1
+    assert merged["listings"][0]["id"] == slug
+    assert merged["listings"][0]["first_seen"] == "2027-01-02T08:41:36+00:00"
+
+
+def test_merge_canonicalizes_one_sided_numeric_topreality_id():
+    merged = merge_listings.merge_payloads(
+        _payload(), _payload(_topreality()), _payload())
+    assert merged["listings"][0]["id"].startswith("prenajom-priestranny-")
+
+
 def test_merge_payloads_rejects_record_missing_required_fields():
     # A one-sided new record copied as-is must not be written if the
     # dashboard could not load it.

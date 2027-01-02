@@ -41,6 +41,10 @@ import sys
 from pathlib import Path
 
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
+if str(PROJECT_ROOT) not in sys.path:
+    sys.path.insert(0, str(PROJECT_ROOT))
+
+from app.scraper.topreality import detail_slug as _topreality_detail_slug  # noqa: E402
 
 _MISSING = object()
 # Fields where the later timestamp is the fresher fact (first_seen: earlier).
@@ -135,6 +139,33 @@ def merge_record(key: str, base: dict | None, local: dict | None,
     return out
 
 
+def _canonicalize_topreality_records(records: list[dict]) -> list[dict]:
+    """Rewrite topreality ids to the canonical URL slug and collapse.
+
+    Overlapping runs can add the same flat under two different keys:
+    one run checked out before the slug-id change (numeric ``-r<id>``)
+    and another after (slug). A plain key union keeps both copies,
+    which the next pipeline run then has to self-heal. Canonicalizing
+    here makes the two copies share a key; keep the earliest
+    ``first_seen`` (and, on a tie, the fresher ``last_seen``).
+    """
+
+    by_key: dict[str, dict] = {}
+    for rec in records:
+        rec = dict(rec)
+        if rec.get("source") == "topreality" and isinstance(rec.get("url"), str):
+            slug = _topreality_detail_slug(rec["url"])
+            if slug:
+                rec["id"] = slug
+        key = f"{rec.get('source')}:{rec.get('id')}"
+        current = by_key.get(key)
+        if current is None or (rec.get("first_seen") or "") < (current.get("first_seen") or "") \
+                or ((rec.get("first_seen") or "") == (current.get("first_seen") or "")
+                    and (rec.get("last_seen") or "") > (current.get("last_seen") or "")):
+            by_key[key] = rec
+    return list(by_key.values())
+
+
 def merge_payloads(base: dict, local: dict, remote: dict) -> dict:
     """Merge three parsed listings payloads into one."""
     b, l, r = _by_key(base), _by_key(local), _by_key(remote)
@@ -157,7 +188,9 @@ def merge_payloads(base: dict, local: dict, remote: dict) -> dict:
     payload = {
         "updated_at": max(local.get("updated_at") or "",
                           remote.get("updated_at") or "") or None,
-        "listings": sorted(merged.values(), key=lambda x: -x.get("score", 0)),
+        "listings": sorted(
+            _canonicalize_topreality_records(list(merged.values())),
+            key=lambda x: -x.get("score", 0)),
     }
     _validate_payload(payload)
     return payload
